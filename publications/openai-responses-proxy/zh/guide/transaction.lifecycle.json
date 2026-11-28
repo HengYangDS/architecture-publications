@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
       "provider": "github",
-      "revision": "bc63eca99a413d2e8b835cdb37649726cd9bb240"
+      "revision": "75dff7d329e0181c3a538be25a1876340156ef9d"
     }
   },
   "mainPath": ["tx-prepared", "tx-materialized", "tx-activated", "tx-finalized"],
