@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
       "provider": "github",
-      "revision": "bc63eca99a413d2e8b835cdb37649726cd9bb240"
+      "revision": "75dff7d329e0181c3a538be25a1876340156ef9d"
     }
   },
   "mainPath": ["ex-sending", "ex-sent", "ex-held", "ex-committed"],
@@ -22,8 +22,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/upstream.py",
-          "line": 346,
-          "end_line": 387,
+          "line": 351,
+          "end_line": 392,
           "label": "发送"
         }
       ]
@@ -36,8 +36,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/upstream.py",
-          "line": 409,
-          "end_line": 422,
+          "line": 414,
+          "end_line": 427,
           "label": "响应"
         }
       ]
@@ -64,8 +64,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/sse.py",
-          "line": 324,
-          "end_line": 328,
+          "line": 325,
+          "end_line": 329,
           "label": "终止符"
         }
       ]
@@ -78,8 +78,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/downstream.py",
-          "line": 400,
-          "end_line": 420,
+          "line": 439,
+          "end_line": 459,
           "label": "结果未知"
         }
       ]
@@ -92,8 +92,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/downstream.py",
-          "line": 385,
-          "end_line": 397,
+          "line": 424,
+          "end_line": 436,
           "label": "时限"
         }
       ]

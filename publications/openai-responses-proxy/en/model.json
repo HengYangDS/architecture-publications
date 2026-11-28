@@ -6,7 +6,7 @@
   "title": "OpenAI Responses Proxy",
   "question": "How does OpenAI Responses Proxy make a Codex Responses turn portable across third-party providers, and how does it install its own listener and keep it running?",
   "summary": "A loopback listener rebuilds each Responses request in one closed grammar with store=false, sends it, within one total deadline, to the upstream that its path names, and retries only what the failure class allows. A signed release asset installs through one journaled transaction as an immutable generation; an upgrade hands the listening socket to a successor process, and a watchdog under the native service manager restarts a stopped listener.",
-  "scope": "The OpenAI Responses Proxy product as released at v8.0.0: the openai_responses_proxy package, pyproject.toml and VERSION.",
+  "scope": "The OpenAI Responses Proxy product as released at v8.0.1: the openai_responses_proxy package, pyproject.toml and VERSION.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the files that import or call the other component.",
     "A relation shows only an import that carries behaviour, a process call, or a call on an object of the other component that was passed in; imports used only for an exception class, a type, a shared helper or the product's names are not drawn.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "openai-responses-proxy",
     "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-    "revision": "bc63eca99a413d2e8b835cdb37649726cd9bb240"
+    "revision": "75dff7d329e0181c3a538be25a1876340156ef9d"
   },
   "coverage": {
     "exclude": [
@@ -425,7 +425,7 @@
       "label": "Responses relay",
       "kind": "relay",
       "details": {
-        "orders": "route, body, projection, cooldown, admission, exchange, delivery",
+        "orders": "local client, route, body, projection, cooldown, admission, exchange, delivery",
         "resolves": "the upstream origin and resource from the request path; it stores no upstream",
         "relays": "model catalog reads once, without Responses policy"
       },
@@ -484,6 +484,7 @@
       "details": {
         "bounds": "DNS, connection, TLS, writes and reads by the exchange deadline",
         "reuses": "an idle keep-alive connection at most 30 s old",
+        "keeps": "at most 8 idle connections per address and 32 in all",
         "refuses": "redirects; resending a complete, unanswered request"
       },
       "files": [
@@ -760,10 +761,17 @@
       "files": ["src/openai_responses_proxy/serving/entrypoint.py"]
     },
     {
+      "id": "listener-upstream-transport",
+      "from": "listener",
+      "to": "upstream-transport",
+      "label": "closes idle upstream connections on time",
+      "files": ["src/openai_responses_proxy/serving/server.py"]
+    },
+    {
       "id": "responses-relay-request-admission",
       "from": "responses-relay",
       "to": "request-admission",
-      "label": "admits each request",
+      "label": "admits each request, checks local clients",
       "files": ["src/openai_responses_proxy/relay/responses.py"]
     },
     {
@@ -1052,7 +1060,7 @@
       "id": "request-path",
       "title": "One Responses turn, from the client to a provider",
       "question": "Which components handle the turn on the way, and in what order?",
-      "summary": "The loopback listener passes each turn to the Responses relay, which projects the body and admits it. The Upstream exchange sends it over the Upstream transport to the provider; Response delivery returns JSON or SSE.",
+      "summary": "The loopback listener passes each turn to the Responses relay, which projects the body and admits it. The Upstream exchange sends it over the Upstream transport to the provider; Response delivery returns JSON or SSE. The listener also closes idle upstream connections on time.",
       "members": [
         "client",
         "listener",
