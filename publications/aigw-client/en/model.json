@@ -6,7 +6,7 @@
   "title": "AIGW Client Projection",
   "question": "How does AIGW turn one reviewed configuration into guarded client files in every admitted client?",
   "summary": "Providers, models and client selections live in one configuration, aigw.toml, changed under one lock, and the provider Tokens in one selected store. Each client's files take only AIGW's own settings through one adapter seam, as a guarded, compensated transaction. No request passes through AIGW.",
-  "scope": "The AIGW program as released at v0.12.0: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
+  "scope": "The AIGW program as released at v0.13.0: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
   "limits": [
     "A component lists only the production files under the paths it claims, and a relation only the files of the packages that import the other component.",
     "Tests, their inputs and the repository's tools, CI and documentation are outside the scope."
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "e228861786b9206074d5fa1728527a277d7d54af"
+    "revision": "1186e29cef325f749450c22b75196de30a0dae3c"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -417,7 +417,7 @@
       "details": {
         "writes": "a bounded region of ~/.codex/config.toml and its model catalog",
         "names": "a model's alias in that catalog by the model's label without its provider, with the model's ID where another entry has that name",
-        "gives": "the selected model's entry in that catalog its declared context window"
+        "lists": "in Codex's picker the selected model and, for each other family, its provider's first model on Codex's protocol, each with its declared context window, leaving out a model that the catalog cannot describe and hiding its other entries"
       },
       "files": ["internal/adapter/codex/"]
     },

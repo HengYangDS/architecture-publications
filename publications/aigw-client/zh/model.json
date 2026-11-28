@@ -6,7 +6,7 @@
   "title": "AIGW 统一客户端配置",
   "question": "怎样把一份审阅过的配置，带防护地写入每个已准入客户端的文件？",
   "summary": "提供商、模型和客户端的模型选择都放在一份配置 aigw.toml 里，改动时加锁；提供商令牌放在选定的一个存储里。写入客户端文件时走统一的适配器接口，只改写其中归 AIGW 管的设置；整个写入是一次带防护的事务，中途出错会补偿。请求绝不经过 AIGW。",
-  "scope": "v0.12.0 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
+  "scope": "v0.13.0 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
   "limits": [
     "组件只列出它认领的路径下的生产代码文件，关系只列出导入了对方的那些包的文件。",
     "测试及其输入，以及仓库的工具、CI 和文档，都不在范围之内。"
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "e228861786b9206074d5fa1728527a277d7d54af"
+    "revision": "1186e29cef325f749450c22b75196de30a0dae3c"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -412,7 +412,7 @@
       "details": {
         "写入": "~/.codex/config.toml 中归 AIGW 管的一块，以及模型清单",
         "命名": "模型清单里的别名显示模型的 label，不带提供商；已有条目显示同一名称时，再附上模型 ID",
-        "窗口": "模型清单里所选模型那一条写入它声明的上下文窗口"
+        "列出": "在 Codex 模型选择器里列出所选模型，以及同一提供商其他各模型家族在 Codex 所用协议上的首个模型，各带声明的上下文窗口；模型清单描述不了的模型不列，其余条目隐藏"
       },
       "files": ["internal/adapter/codex/"]
     },
