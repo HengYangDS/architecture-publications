@@ -1,7 +1,7 @@
 # AIGW Client Projection: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `aigw-cli` at v0.12.0 (`e228861`) that defines or uses the term; the repository defines no Chinese
+names the file of `aigw-cli` at v0.13.0 (`1186e29`) that defines or uses the term; the repository defines no Chinese
 renderings of its own, and its glossary is `docs/concepts/product-concepts.md`. Command names, flags, paths, package
 names, `aigw check` depths and readiness JSON values stay in Latin type.
 
@@ -121,6 +121,7 @@ names, `aigw check` depths and readiness JSON values stay in Latin type.
 | waiting (a client, for its Token)                                                      | 等待                                                             | `CHANGELOG.md`                                                                              |
 | balance credentials (of a provider)                                                    | 余额凭据                                                         | `CHANGELOG.md`                                                                              |
 | derived; explicit (a label)                                                            | 自动生成；显式写明                                               | `internal/domain/model.go`                                                                  |
+| model picker (Codex's)                                                                 | 模型选择器                                                       | `CHANGELOG.md`                                                                              |
 | alias (in Codex's model catalog)                                                       | 别名                                                             | `internal/adapter/codex/modelcatalog/document.go`                                           |
 | literal block; folded block scalar (YAML)                                              | 字面块；折叠块标量                                               | `CHANGELOG.md`                                                                              |
 | local-only (a model, a family); remove (in an import)                                  | 本地独有的；移除                                                 | `internal/domain/team_merge.go`                                                             |
