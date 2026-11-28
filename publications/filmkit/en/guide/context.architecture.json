@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "8ef48f32a928f89f401ca0e9e9f4c23d27e6792e"
+      "revision": "ee03ad7ad060c85ed74d079e516a46b6dfcfcc28"
     }
   },
   "components": [
@@ -22,9 +22,9 @@
       "size": [180, 64],
       "sources": [
         {
-          "path": "README.md",
-          "line": 5,
-          "end_line": 5,
+          "path": "docs/film-layout.md",
+          "line": 11,
+          "end_line": 11,
           "label": "Film"
         }
       ],
@@ -39,9 +39,9 @@
       "size": [180, 64],
       "sources": [
         {
-          "path": "README.md",
-          "line": 30,
-          "end_line": 40,
+          "path": "docs/film-layout.md",
+          "line": 13,
+          "end_line": 23,
           "label": "Layout"
         }
       ]
@@ -135,9 +135,9 @@
       "size": [180, 64],
       "sources": [
         {
-          "path": "README.md",
-          "line": 9,
-          "end_line": 12,
+          "path": "docs/install.md",
+          "line": 15,
+          "end_line": 18,
           "label": "Requirements"
         }
       ]

@@ -1,58 +1,61 @@
 # How does Film Kit rebuild a narrated film from its tracked sources? {#guide}
 
-Film Kit rebuilds a film's editions, one for each language the film declares, from the film's own repository.[](source:readme-what) It narrates each script with a local speech model, then assembles, captions, renders and packages each edition.[](source:readme-what) Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.[](source:candidate-inputs)[](source:render-gate)
+Film Kit rebuilds a film's editions, one for each language the film declares, from the film's own repository.[](source:readme-what) It narrates each script with a local speech model, then assembles, captions, renders and packages each edition.[](source:docs-build) Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.[](source:candidate-inputs)[](source:render-gate)
 
-- [The engine holds no film's content](block:p-context): scripts, casts, pages and the picture's composition stay in the film's repository.[](source:readme-engine)
+- [The engine holds no film's content](block:p-context): scripts, casts, pages and the picture's composition stay in the film's repository.[](source:readme-engine)[](source:readme-layout)
 - [The sources are checked before any speech model loads](block:p-words), and the check names every finding at once.[](source:check-doc)[](source:narrate-gate)
 - [A take reaches the soundtrack only if it ends naturally](block:p-takes), or if the film declares a tail release for its join.[](source:abrupt)
 - [The picture renders only after its gate passes](block:p-picture) for the current composition, timeline, stylesheet, fonts and engine version.[](source:render-gate)
 
-@answer scope="Film Kit v0.35.0 · commit 8ef48f3 · its source and its own documents"
+@answer scope="Film Kit v0.36.0 · commit ee03ad7 · its source and its own documents"
 @meta locale=en style=editorial
 @source readme-what title="What Film Kit does" path="README.md" lines=3:3
 @source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=43:44
 @source withdrawn-fps title="A script declares no frame rate" path="src/filmkit/withdrawn.py" lines=51:56
 @source spec-sound title="Sample rate and program level" path="src/filmkit/specification.py" lines=29:41
 @source sample-declaration title="The sample film's declaration" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=765:769
-@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=478:493
-@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=461:477
-@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=430:436
-@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=424:428
-@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=411:422
-@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=389:409
-@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=364:387
-@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=356:362
-@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=350:354
-@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=298:348
-@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=290:296
-@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=257:288
-@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=226:249
-@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=204:224
-@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=197:202
-@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=175:195
-@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=162:173
-@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=143:160
-@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=128:141
-@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=102:126
-@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=87:100
-@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=70:85
-@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=40:68
-@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=25:38
-@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=19:23
-@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=7:17
-@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=705:705
-@source readme-engine title="The engine carries no film's content" path="README.md" lines=5:5
-@source readme-requirements title="Requirements" path="README.md" lines=9:12
-@source readme-layout title="A film's layout" path="README.md" lines=30:40
+@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=773:777
+@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=486:501
+@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=469:485
+@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=438:444
+@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=432:436
+@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=419:430
+@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=397:417
+@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=372:395
+@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=364:370
+@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=358:362
+@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=306:356
+@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=298:304
+@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=265:296
+@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=234:257
+@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=212:232
+@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=205:210
+@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=183:203
+@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=170:181
+@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=151:168
+@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=136:149
+@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=110:134
+@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=95:108
+@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=78:93
+@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=48:76
+@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=33:46
+@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=27:31
+@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=15:25
+@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=7:13
+@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=713:713
+@source readme-engine title="The engine carries no film's content" path="README.md" lines=3:3
+@source readme-requirements title="Prepare the host" path="docs/install.md" lines=15:18
+@source readme-layout title="A film's layout" path="docs/film-layout.md" lines=11:23
 @source readme-levels title="Segment level tolerance" path="src/filmkit/soundtrack/policy.py" lines=204:206
 @source readme-metrics title="Text measured with the film's fonts" path="src/filmkit/picture/frame-audit/typography/index.mjs" lines=7:10
 @source readme-balance title="Balance in every frame" path="src/filmkit/picture/rules/balance.mjs" lines=74:85
-@source readme-install title="Installing the engine in a film" path="README.md" lines=16:26
-@source readme-commands title="Commands" path="README.md" lines=58:77
+@source readme-install title="Installing the engine in a film" path="docs/install.md" lines=22:34
+@source readme-commands title="The verbs" path="docs/verbs.md" lines=11:28
+@source docs-build title="Building a film" path="docs/build-a-film.md" lines=13:13
+@source docs-supply-first title="Supply runs first" path="docs/build-a-film.md" lines=17:17
 @source readme-dev title="Development" path="CONTRIBUTING.md" lines=50:52
 @source agents-contract title="The engine contract" path="AGENTS.md" lines=10:16
-@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=665:665
+@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=673:673
 @source film-root title="Finding the film" path="src/filmkit/repository.py" lines=41:63
 @source film-load title="Checking the declaration" path="src/filmkit/film.py" lines=749:760
 @source languages-doc title="One declaration per language" path="src/filmkit/languages/en.toml" lines=1:3
@@ -171,7 +174,7 @@ The engine fixes these specifications, and a film uses them as they are.[](sourc
 @steps id=context-steps
 | step-ctx-film | Film repository | The declaration, each edition's script, cast and pronunciation, and the picture's composition.[](source:readme-layout) | context-map | ctx-film |
 | step-ctx-engine | Film Kit engine | The console command runs one verb of a film's build; the declaration is checked before any work.[](source:cli-doc)[](source:film-load) `filmkit build` makes its targets fresh from the run records, one node at a time in the derived order.[](source:build-doc) The plan calls a node ready only when every node upstream of it and every gate it waits for is fresh.[](source:plan-doc) | context-map | ctx-engine |
-| step-ctx-supply | Supply step | The only step that reaches the network. It checks the browser build, the pinned CMUdict and each model snapshot against pinned digests.[](source:supply-doc) | context-map | ctx-supply |
+| step-ctx-supply | Supply step | The only step that reaches the network. It checks the browser build, the pinned CMUdict and each model snapshot against pinned digests.[](source:supply-doc) The step runs first, because a build reads what it installs.[](source:docs-supply-first) | context-map | ctx-supply |
 | step-ctx-models | Speech models | A voice model narrates, a forced aligner times the words and a recognizer transcribes them, all on MLX.[](source:snapshots) | context-map | ctx-models |
 | step-ctx-browser | Canvas, Chrome | The film's npm packages install the canvas that draws the picture, and the engine refuses any version but `@napi-rs/canvas` 1.1.1.[](source:require-renderer)[](source:renderer-pin)[](source:released-record) The browser build runs only the checks: the geometry check, the whole-turn gate, the cover and the players' checks.[](source:browser-doc) | context-map | ctx-browser |
 | step-ctx-build | Build folder | Each edition's media and records go below the film's ignored `build/`.[](source:edition-places) | context-map | ctx-build |
@@ -363,9 +366,9 @@ For a film of two editions, delivery fills the film's delivery folder with exact
 
 ## How did Film Kit get here? {#p-history}
 
-Film Kit released v0.1.0 on 30 October 2026 and v0.35.0 on 26 November.[](source:changelog-010)[](source:changelog-0350) The timeline shows the thirty-one releases that changed how a film is made, v0.33.0, v0.34.0 and v0.35.0 the latest.[](source:changelog-0330)[](source:changelog-0340)[](source:changelog-0350) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
+Film Kit released v0.1.0 on 30 October 2026 and v0.36.0 on 28 November.[](source:changelog-010)[](source:changelog-0360) The timeline shows the thirty-one releases that changed how a film is made, v0.33.0, v0.34.0 and v0.35.0 the latest of them.[](source:changelog-0330)[](source:changelog-0340)[](source:changelog-0350) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
 
-The v0.26.1, v0.34.1 and v0.34.2 releases changed only the repository's tools, CI and locks, and are not on the timeline either.[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)
+The v0.26.1, v0.34.1 and v0.34.2 releases changed only the repository's tools, CI and locks, and are not on the timeline either.[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342) The v0.36.0 release moved most of the README to pages under `docs/` and moved the repository to a newer ETHOS. It changed no engine code and no film's output, so it is not on the timeline.[](source:changelog-0360)
 
 The v0.22.1 release moved the renderer to HyperFrames 0.9.46, and the sample film's twelve films decode to the same frames.[](source:changelog-0221) It is not on the timeline either. The repository keeps no dated roadmap; what is still open is listed last on this page.
 

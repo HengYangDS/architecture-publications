@@ -1,7 +1,7 @@
 # Film Kit: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `filmkit` at v0.35.0 (`8ef48f3`) that defines or uses the term. Film Kit's own Chinese words come
+names the file of `filmkit` at v0.36.0 (`ee03ad7`) that defines or uses the term. Film Kit's own Chinese words come
 from its player (`src/filmkit/delivery/player.py`) and its sample film (`examples/sample-film/`); the owner-approved
 film editions are cited as `ethos-film` at v1.0.1 (`c33e60f`) or `ddwg-film`, the repository
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`), with their file. An edition is one language version of
@@ -20,12 +20,12 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | offline                                                       | 不联网                               | `examples/sample-film/content/concepts.toml` (offline)                                                         |
 | engine                                                        | 引擎                                 | `README.md`                                                                                                    |
 | declaration (`film.toml`)                                     | 声明                                 | `src/filmkit/film.py`                                                                                          |
-| file prefix                                                   | 文件前缀                             | `README.md`                                                                                                    |
-| player colours                                                | 播放器配色                           | `README.md`; `src/filmkit/film.py`                                                                             |
+| file prefix                                                   | 文件前缀                             | `docs/film-layout.md`                                                                                          |
+| player colours                                                | 播放器配色                           | `docs/film-layout.md`; `src/filmkit/film.py`                                                                   |
 | source manifest; canonical sources                            | 来源清单；来源                       | `src/filmkit/sources.py`                                                                                       |
-| film repository                                               | 影片仓库                             | `README.md`                                                                                                    |
-| script                                                        | 脚本                                 | `examples/sample-film/content/zh/film-script.json`; `README.md`                                                |
-| segment                                                       | 段落                                 | `README.md`; `src/filmkit/concepts.py`                                                                         |
+| film repository                                               | 影片仓库                             | `docs/film-layout.md`                                                                                          |
+| script                                                        | 脚本                                 | `examples/sample-film/content/zh/film-script.json`; `docs/film-layout.md`                                      |
+| segment                                                       | 段落                                 | `src/filmkit/concepts.py`                                                                                      |
 | thought (utterance group)                                     | 意群                                 | `src/filmkit/narration/thought_groups.py`; `src/filmkit/narration/spoken_units.py`                             |
 | narration; narrator                                           | 旁白                                 | `examples/sample-film/content/zh/film-script.json`; `ethos-film` `content/film-script.json` (中文旁白)         |
 | narrate                                                       | 朗读                                 | `src/filmkit/narration/narrate.py`; `src/filmkit/narration/synthesis.py`                                       |
@@ -39,11 +39,11 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | recording (the audio file)                                    | 录音文件                             | `src/filmkit/narration/thought_groups.py`; `src/filmkit/narration/receipts.py`                                 |
 | seed                                                          | 种子                                 | `examples/sample-film/content/zh/film-script.json`; `src/filmkit/narration/retakes.py`                         |
 | retake                                                        | 重录                                 | `src/filmkit/narration/retakes.py`                                                                             |
-| cast                                                          | 配音设定                             | `README.md`; `src/filmkit/narration/retakes.py`                                                                |
+| cast                                                          | 配音设定                             | `docs/film-layout.md`; `src/filmkit/narration/retakes.py`                                                      |
 | audition                                                      | 试音                                 | `src/filmkit/narration/audition.py`                                                                            |
 | run-on take; read on                                          | 连读录音；连读                       | `src/filmkit/narration/run_on.py`                                                                              |
 | script edits                                                  | 脚本修改                             | `src/filmkit/narration/script_edits.py`                                                                        |
-| ends naturally                                                | 自然收尾                             | `src/filmkit/narration/take_edges.py`; `README.md`                                                             |
+| ends naturally                                                | 自然收尾                             | `src/filmkit/narration/take_edges.py`                                                                          |
 | abrupt                                                        | 收尾突兀                             | `src/filmkit/soundtrack/assembly.py`                                                                           |
 | release, tail release (declared, at a join)                   | 尾音淡出                             | `src/filmkit/soundtrack/policy.py`                                                                             |
 | phrase; stops; cut (while voiced)                             | 短语；戛然而止；截断                 | `src/filmkit/soundtrack/gates.py`; `src/filmkit/narration/take_edges.py`                                       |
@@ -92,7 +92,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | player                                                        | 播放器                               | `src/filmkit/delivery/player.py`; `ddwg-film` `content/player.html`                                            |
 | entry page; language page                                     | 入口页；语言选择页                   | `src/filmkit/delivery/player.py` (选择语言); `src/filmkit/delivery/folder.py`                                  |
 | picture                                                       | 画面                                 | `src/filmkit/picture/gates.py`; `ethos-film` `content/film-script.json` (画面)                                 |
-| composition (picture composition)                             | 画面合成                             | `examples/sample-film/picture/film.js` (画面合成); `README.md`                                                 |
+| composition (picture composition)                             | 画面合成                             | `examples/sample-film/picture/film.js` (画面合成); `docs/film-layout.md`                                       |
 | gate; gate record                                             | 门禁；门禁记录                       | `src/filmkit/picture/gates.py`                                                                                 |
 | audit; frame, sync, motion audit                              | 检测；逐帧、同步、动效检测           | `src/filmkit/picture/gates.py`; `src/filmkit/picture/sync_audit.py`                                            |
 | ghosts, stalls, pops, jumps, dash snaps                       | 残影、停滞、突现、跳变、虚线突变     | `src/filmkit/picture/motion-audit.mjs`                                                                         |
@@ -124,48 +124,48 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | accept (a review)                                             | 验收                                 | `src/filmkit/delivery/verification.py`; brief (acceptance → 验收)                                              |
 | review; review round                                          | 评审；评审轮次                       | `src/filmkit/review/round.py`                                                                                  |
 | reviewer; independent reviewer                                | 评审人；独立评审人                   | `src/filmkit/review/prompts.py`                                                                                |
-| review policy; review floors; dimensions                      | 评审规则；评审下限；维度             | `README.md`; `src/filmkit/delivery/verification.py`                                                            |
+| review policy; review floors; dimensions                      | 评审规则；评审下限；维度             | `docs/film-layout.md`; `src/filmkit/delivery/verification.py`                                                  |
 | prompts                                                       | 提示词                               | `src/filmkit/review/prompts.py`                                                                                |
 | set-aside                                                     | 封存                                 | `src/filmkit/review/round.py`                                                                                  |
 | supply; digests; snapshot                                     | 下载安装；摘要；快照                 | `src/filmkit/supply.py`; `src/filmkit/narration/snapshots.py`                                                  |
 | CMUdict (the pinned dictionary)                               | CMUdict 词典                         | `src/filmkit/narration/cmudict.py`; `src/filmkit/supply.py`                                                    |
 | browser build                                                 | 指定构建版本的浏览器                 | `src/filmkit/supply.py`                                                                                        |
 | media probe; frame cadence                                    | 媒体探测；帧间隔                     | `src/filmkit/media.py`                                                                                         |
-| host tools                                                    | 主机工具                             | `README.md`                                                                                                    |
+| host tools                                                    | 主机工具                             | `docs/install.md`                                                                                              |
 | console command; verb                                         | 控制台命令；子命令                   | `pyproject.toml`; `src/filmkit/graph/cli.py`                                                                   |
 | retired module command                                        | 已退役的模块命令                     | `src/filmkit/retired.py`                                                                                       |
 | narration command                                             | 旁白命令                             | `src/filmkit/narration/narrate.py`                                                                             |
 | adapter                                                       | 适配器                               | `ethos-film` `content/narration.md`                                                                            |
-| film author                                                   | 影片作者                             | `README.md` (guide)                                                                                            |
+| film author                                                   | 影片作者                             | `src/filmkit/film.py`                                                                                          |
 | credits                                                       | 片尾字幕                             | `src/filmkit/specification.py`; `src/filmkit/soundtrack/assembly.py`                                           |
-| build folder (`build/`); delivery folder                      | 构建文件夹；交付文件夹               | `README.md`; `src/filmkit/delivery/folder.py`                                                                  |
+| build folder (`build/`); delivery folder                      | 构建文件夹；交付文件夹               | `docs/film-layout.md`; `src/filmkit/delivery/folder.py`                                                        |
 | part (of the build, the guide's parts map)                    | 部件                                 | guide (parts); the model's components stay 组件                                                                |
-| release tag (the engine tag a film pins)                      | 发布标签                             | `README.md`                                                                                                    |
+| release tag (the engine tag a film pins)                      | 发布标签                             | `docs/install.md`                                                                                              |
 | release manifest; published assets                            | 发布清单；已发布资产                 | `src/filmkit/delivery/reproduction.py`                                                                         |
-| release prose (synopsis, comment, description)                | 发布文案                             | `README.md`; `src/filmkit/concepts.py`                                                                         |
+| release prose (synopsis, comment, description)                | 发布文案                             | `src/filmkit/concepts.py`                                                                                      |
 | quotation (of a concept)                                      | 引文                                 | `src/filmkit/concepts.py`                                                                                      |
-| normalization (per language)                                  | 文本规范化                           | `README.md`; `src/filmkit/narration/readings.py`                                                               |
+| normalization (per language)                                  | 文本规范化                           | `src/filmkit/narration/readings.py`                                                                            |
 | source check (`filmkit check`)                                | 源文件检查                           | `src/filmkit/check.py`                                                                                         |
 | register check; formal register                               | 语体检查；正式书面语体               | `src/filmkit/register/__init__.py`                                                                             |
 | anchor (in a script's words)                                  | 锚点                                 | `src/filmkit/narration/anchors.py`                                                                             |
 | hearing (the author's, of one take); for the author's ear     | 试听记录；留待作者试听               | `src/filmkit/narration/hearings.py`; `src/filmkit/narration/judgment.py`                                       |
 | transcript (the recognizer's output)                          | 转写结果                             | `src/filmkit/narration/transcription.py`; 讲稿 stays the delivered transcript                                  |
 | differing units                                               | 差异单元                             | `src/filmkit/narration/audition.py`                                                                            |
-| in-context take; codebook id                                  | 带参考上下文的录音；码本 id          | `README.md`                                                                                                    |
+| in-context take; codebook id                                  | 带参考上下文的录音；码本 id          | `CHANGELOG.md`                                                                                                 |
 | integrated loudness; true-peak ceiling                        | 综合响度；真峰值上限                 | `src/filmkit/specification.py`                                                                                 |
 | mux                                                           | 封装                                 | `src/filmkit/delivery/packaging.py`                                                                            |
 | caption band                                                  | 字幕带                               | `src/filmkit/picture/equivalence.py`                                                                           |
 | finding; gated finding                                        | 问题；门禁问题                       | `src/filmkit/picture/gates.py`                                                                                 |
-| off-centre                                                    | 偏离中心                             | `README.md`                                                                                                    |
+| off-centre                                                    | 偏离中心                             | `src/filmkit/picture/rules/balance.mjs`                                                                        |
 | stage (of a scene); stage cut                                 | 阶段；阶段切换                       | `src/filmkit/picture/rules/balance.mjs`; distinct from 组装 (staging the picture)                              |
-| still state (off centre)                                      | 静止状态                             | `README.md`                                                                                                    |
+| still state (off centre)                                      | 静止状态                             | `src/filmkit/picture/gates.py`                                                                                 |
 | verifier                                                      | 核验器                               | `src/filmkit/delivery/verification.py`                                                                         |
 | keywords; authors (as Spotlight imports them)                 | 关键词；作者                         | `src/filmkit/delivery/spotlight.py`                                                                            |
 | taste; aesthetic judgment                                     | 审美                                 | `src/filmkit/delivery/verification.py`; `src/filmkit/review/measurement.py`                                    |
 | human listening                                               | 人工试听                             | `src/filmkit/review/round.py`                                                                                  |
 | sample film (page)                                            | 样例影片                             | `examples/sample-film/` (its own title 示例影片; Archify's strict qualification rule refuses 示例 on the page) |
-| portable proof; hosted CI; local acceptance                   | 可移植的证明；托管 CI；本地验收      | `README.md`                                                                                                    |
-| Apple silicon                                                 | Apple 芯片                           | `README.md`                                                                                                    |
+| portable proof; hosted CI; local acceptance                   | 可移植的证明；托管 CI；本地验收      | `CONTRIBUTING.md`; `system/gates.toml`                                                                         |
+| Apple silicon                                                 | Apple 芯片                           | `docs/install.md`                                                                                              |
 | PSNR floor                                                    | PSNR 下限                            | `src/filmkit/delivery/reproduction.py`                                                                         |
 | detail audit                                                  | 细节检测                             | `src/filmkit/picture/detail-audit.mjs`; `src/filmkit/picture/detail_gates.py`                                  |
 | mass audit; mass (of the lit content)                         | 重心检测；重心                       | `src/filmkit/picture/mass-audit.mjs`; `src/filmkit/picture/gates.py`                                           |

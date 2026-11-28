@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "怎样用受版本管理的源文件，重建一部影片的各个语言版？又靠什么保证每一步用的都是该用的输入？",
   "summary": "用锁定版本的本地语音合成模型逐个意群朗读每个语言版，按统一的节目响度拼成一条音轨，给字幕打时间轴，画面先过门禁再渲染，最后打包出四部成片：超高清母版和 1080p 观看版，各有带字幕和无字幕两种。每一步都记下所读内容的 SHA-256，记录绑定的字节一旦对不上，后面的步骤就拒绝它。",
-  "scope": "v0.35.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和关注列表，以及用来打包它的 pyproject.toml 和 VERSION。",
+  "scope": "v0.36.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和关注列表，以及用来打包它的 pyproject.toml 和 VERSION。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出发起调用或启动进程的模块。",
     "关系只表示源码里的函数调用和子进程调用，不表示运行顺序。有四类调用没有画出，配套网页里都写明了：读取“朗读单元”和“影片与语言版”的多数调用；“核验”和“评审”的调用遍及整个构建；“录音判定”要调用“对齐与选定”；“试音与脚本修改”要运行旁白命令。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "8ef48f32a928f89f401ca0e9e9f4c23d27e6792e"
+    "revision": "ee03ad7ad060c85ed74d079e516a46b6dfcfcc28"
   },
   "coverage": {
     "exclude": [
@@ -34,6 +34,10 @@
       {
         "path": "*.md",
         "reason": "README、智能体入口、贡献指南和变更日志；导读引用的是同一提交上的这些文件。"
+      },
+      {
+        "path": "docs/",
+        "reason": "写给影片维护者的文档：在影片中安装引擎、影片的目录结构、子命令、构建影片和影片的测试；导读引用其中四页，取自同一提交。"
       },
       {
         "path": "LICENSE",
@@ -808,7 +812,7 @@
       "kind": "contract",
       "details": {
         "打包": "把 src/filmkit 打成一个 wheel，Node 工具也打在里面",
-        "版本": "0.35.0，取自 VERSION",
+        "版本": "0.36.0，取自 VERSION",
         "依赖": "mlx-audio 0.6.6、NumPy、Pillow、Pydantic、pypinyin 和 snowballstemmer",
         "记录": "在 released.json 里记下影片中要运行的 npm 包、引擎依赖解析到的各 Python 包版本和 Vale 的版本",
         "接口": "filmkit.api 和 Node 测试入口 picture/testing.mjs，影片自己的测试只导入这两处"

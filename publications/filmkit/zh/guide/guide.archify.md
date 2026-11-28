@@ -1,58 +1,61 @@
 # Film Kit 怎样从受版本管理的源文件重建带旁白的影片？ {#guide}
 
-Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种语言各一个。[](source:readme-what)先用本地语音合成模型朗读每份脚本，再为每个语言版拼接音轨、加字幕、渲染画面并打包。[](source:readme-what)每一步都记下所读内容的 SHA-256。记录绑定的字节一旦对不上，后面的步骤就拒绝它。[](source:candidate-inputs)[](source:render-gate)
+Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种语言各一个。[](source:readme-what)先用本地语音合成模型朗读每份脚本，再为每个语言版拼接音轨、加字幕、渲染画面并打包。[](source:docs-build)每一步都记下所读内容的 SHA-256。记录绑定的字节一旦对不上，后面的步骤就拒绝它。[](source:candidate-inputs)[](source:render-gate)
 
-- [引擎不存放任何影片的内容](block:p-context)：脚本、配音设定、页面和画面合成都留在影片仓库里。[](source:readme-engine)
+- [引擎不存放任何影片的内容](block:p-context)：脚本、配音设定、页面和画面合成都留在影片仓库里。[](source:readme-engine)[](source:readme-layout)
 - [任何语音模型加载之前，先检查源文件](block:p-words)；检查一次列出全部问题。[](source:check-doc)[](source:narrate-gate)
 - [录音只有自然收尾才能进入音轨](block:p-takes)，除非影片为它的衔接声明了尾音淡出。[](source:abrupt)
 - [画面只有通过门禁才会渲染](block:p-picture)，而且门禁针对的必须是当前的画面合成、时间线、样式表、字体和引擎版本。[](source:render-gate)
 
-@answer scope="Film Kit v0.35.0 · 提交 8ef48f3 · 源码及项目自带文档"
+@answer scope="Film Kit v0.36.0 · 提交 ee03ad7 · 源码及项目自带文档"
 @meta locale=zh-CN style=editorial
 @source readme-what title="Film Kit 做什么" path="README.md" lines=3:3
 @source spec-rate title="帧率" path="src/filmkit/film.py" lines=43:44
 @source withdrawn-fps title="脚本不声明帧率" path="src/filmkit/withdrawn.py" lines=51:56
 @source spec-sound title="采样率与节目响度" path="src/filmkit/specification.py" lines=29:41
 @source sample-declaration title="样例影片的声明" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=765:769
-@source changelog-019 title="0.19.0 的改动" path="CHANGELOG.md" lines=478:493
-@source changelog-020 title="0.20.0 的改动" path="CHANGELOG.md" lines=461:477
-@source changelog-0211 title="0.21.1 的改动" path="CHANGELOG.md" lines=430:436
-@source changelog-0212 title="0.21.2 的发布" path="CHANGELOG.md" lines=424:428
-@source changelog-0213 title="0.21.3 的发布" path="CHANGELOG.md" lines=411:422
-@source changelog-0220 title="0.22.0 的改动" path="CHANGELOG.md" lines=389:409
-@source changelog-0221 title="0.22.1 的发布" path="CHANGELOG.md" lines=364:387
-@source changelog-0222 title="0.22.2 的修复" path="CHANGELOG.md" lines=356:362
-@source changelog-0223 title="0.22.3 的新增" path="CHANGELOG.md" lines=350:354
-@source changelog-0230 title="0.23.0 的改动" path="CHANGELOG.md" lines=298:348
-@source changelog-0231 title="0.23.1 的发布" path="CHANGELOG.md" lines=290:296
-@source changelog-0240 title="0.24.0 的改动" path="CHANGELOG.md" lines=257:288
-@source changelog-0250 title="0.25.0 的改动" path="CHANGELOG.md" lines=226:249
-@source changelog-0260 title="0.26.0 的改动" path="CHANGELOG.md" lines=204:224
-@source changelog-0261 title="0.26.1 的发布" path="CHANGELOG.md" lines=197:202
-@source changelog-0270 title="0.27.0 的改动" path="CHANGELOG.md" lines=175:195
-@source changelog-0280 title="0.28.0 的改动" path="CHANGELOG.md" lines=162:173
-@source changelog-0290 title="0.29.0 的改动" path="CHANGELOG.md" lines=143:160
-@source changelog-0300 title="0.30.0 的改动" path="CHANGELOG.md" lines=128:141
-@source changelog-0310 title="0.31.0 的改动" path="CHANGELOG.md" lines=102:126
-@source changelog-0320 title="0.32.0 的改动" path="CHANGELOG.md" lines=87:100
-@source changelog-0330 title="0.33.0 的改动" path="CHANGELOG.md" lines=70:85
-@source changelog-0340 title="0.34.0 的改动" path="CHANGELOG.md" lines=40:68
-@source changelog-0341 title="0.34.1 的发布" path="CHANGELOG.md" lines=25:38
-@source changelog-0342 title="0.34.2 的发布" path="CHANGELOG.md" lines=19:23
-@source changelog-0350 title="0.35.0 的改动" path="CHANGELOG.md" lines=7:17
-@source changelog-050 title="0.5.0 关于收尾的说明" path="CHANGELOG.md" lines=705:705
-@source readme-engine title="引擎不带任何影片的内容" path="README.md" lines=5:5
-@source readme-requirements title="运行要求" path="README.md" lines=9:12
-@source readme-layout title="影片的目录结构" path="README.md" lines=30:40
+@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=773:777
+@source changelog-019 title="0.19.0 的改动" path="CHANGELOG.md" lines=486:501
+@source changelog-020 title="0.20.0 的改动" path="CHANGELOG.md" lines=469:485
+@source changelog-0211 title="0.21.1 的改动" path="CHANGELOG.md" lines=438:444
+@source changelog-0212 title="0.21.2 的发布" path="CHANGELOG.md" lines=432:436
+@source changelog-0213 title="0.21.3 的发布" path="CHANGELOG.md" lines=419:430
+@source changelog-0220 title="0.22.0 的改动" path="CHANGELOG.md" lines=397:417
+@source changelog-0221 title="0.22.1 的发布" path="CHANGELOG.md" lines=372:395
+@source changelog-0222 title="0.22.2 的修复" path="CHANGELOG.md" lines=364:370
+@source changelog-0223 title="0.22.3 的新增" path="CHANGELOG.md" lines=358:362
+@source changelog-0230 title="0.23.0 的改动" path="CHANGELOG.md" lines=306:356
+@source changelog-0231 title="0.23.1 的发布" path="CHANGELOG.md" lines=298:304
+@source changelog-0240 title="0.24.0 的改动" path="CHANGELOG.md" lines=265:296
+@source changelog-0250 title="0.25.0 的改动" path="CHANGELOG.md" lines=234:257
+@source changelog-0260 title="0.26.0 的改动" path="CHANGELOG.md" lines=212:232
+@source changelog-0261 title="0.26.1 的发布" path="CHANGELOG.md" lines=205:210
+@source changelog-0270 title="0.27.0 的改动" path="CHANGELOG.md" lines=183:203
+@source changelog-0280 title="0.28.0 的改动" path="CHANGELOG.md" lines=170:181
+@source changelog-0290 title="0.29.0 的改动" path="CHANGELOG.md" lines=151:168
+@source changelog-0300 title="0.30.0 的改动" path="CHANGELOG.md" lines=136:149
+@source changelog-0310 title="0.31.0 的改动" path="CHANGELOG.md" lines=110:134
+@source changelog-0320 title="0.32.0 的改动" path="CHANGELOG.md" lines=95:108
+@source changelog-0330 title="0.33.0 的改动" path="CHANGELOG.md" lines=78:93
+@source changelog-0340 title="0.34.0 的改动" path="CHANGELOG.md" lines=48:76
+@source changelog-0341 title="0.34.1 的发布" path="CHANGELOG.md" lines=33:46
+@source changelog-0342 title="0.34.2 的发布" path="CHANGELOG.md" lines=27:31
+@source changelog-0350 title="0.35.0 的改动" path="CHANGELOG.md" lines=15:25
+@source changelog-0360 title="0.36.0 的改动" path="CHANGELOG.md" lines=7:13
+@source changelog-050 title="0.5.0 关于收尾的说明" path="CHANGELOG.md" lines=713:713
+@source readme-engine title="引擎不带任何影片的内容" path="README.md" lines=3:3
+@source readme-requirements title="准备主机" path="docs/install.md" lines=15:18
+@source readme-layout title="影片的目录结构" path="docs/film-layout.md" lines=11:23
 @source readme-levels title="响度匹配的容差" path="src/filmkit/soundtrack/policy.py" lines=204:206
 @source readme-metrics title="用影片的字体测量文字" path="src/filmkit/picture/frame-audit/typography/index.mjs" lines=7:10
 @source readme-balance title="每一帧的平衡" path="src/filmkit/picture/rules/balance.mjs" lines=74:85
-@source readme-install title="在影片中安装引擎" path="README.md" lines=16:26
-@source readme-commands title="命令" path="README.md" lines=58:77
+@source readme-install title="在影片中安装引擎" path="docs/install.md" lines=22:34
+@source readme-commands title="子命令" path="docs/verbs.md" lines=11:28
+@source docs-build title="构建影片" path="docs/build-a-film.md" lines=13:13
+@source docs-supply-first title="先下载安装" path="docs/build-a-film.md" lines=17:17
 @source readme-dev title="开发" path="CONTRIBUTING.md" lines=50:52
 @source agents-contract title="引擎契约" path="AGENTS.md" lines=10:16
-@source changelog-pin title="影片保留原有的锁定版本" path="CHANGELOG.md" lines=665:665
+@source changelog-pin title="影片保留原有的锁定版本" path="CHANGELOG.md" lines=673:673
 @source film-root title="查找影片" path="src/filmkit/repository.py" lines=41:63
 @source film-load title="检查声明" path="src/filmkit/film.py" lines=749:760
 @source languages-doc title="每种语言一份声明" path="src/filmkit/languages/en.toml" lines=1:3
@@ -171,7 +174,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @steps id=context-steps
 | step-ctx-film | 影片仓库 | 声明，每个语言版的脚本、配音设定和读音契约，以及画面合成。[](source:readme-layout) | context-map | ctx-film |
 | step-ctx-engine | Film Kit 引擎 | 控制台命令每次运行影片构建流程中的一个子命令；开工之前先检查声明。[](source:cli-doc)[](source:film-load)`filmkit build` 按运行记录，依推导出的顺序逐个运行节点，使目标重新有效。[](source:build-doc)只有上游每个节点和它等待的每道门禁都有效，构建计划才认为这个节点可以运行。[](source:plan-doc) | context-map | ctx-engine |
-| step-ctx-supply | 下载安装步骤 | 只有这一步会联网。指定构建版本的浏览器、CMUdict 词典和每个模型快照，都按锁定摘要检查。[](source:supply-doc) | context-map | ctx-supply |
+| step-ctx-supply | 下载安装步骤 | 只有这一步会联网。指定构建版本的浏览器、CMUdict 词典和每个模型快照，都按锁定摘要检查。[](source:supply-doc)构建会读取这一步安装的内容，所以这一步最先运行。[](source:docs-supply-first) | context-map | ctx-supply |
 | step-ctx-models | 语音模型 | 语音合成模型负责朗读，强制对齐器标出每个词的时间，识别器负责转写，全部运行于 MLX。[](source:snapshots) | context-map | ctx-models |
 | step-ctx-browser | canvas、Chrome | 绘制画面用的 canvas 由影片的 npm 包安装，版本只能是 `@napi-rs/canvas` 1.1.1，引擎一律拒绝其他版本。[](source:require-renderer)[](source:renderer-pin)[](source:released-record)指定构建版本的浏览器只供检查：几何检查、整圈弧线门禁、封面检查和播放器检查。[](source:browser-doc) | context-map | ctx-browser |
 | step-ctx-build | 构建文件夹 | 每个语言版的媒体和记录都写在影片的 `build/` 下，这个文件夹不纳入版本管理。[](source:edition-places) | context-map | ctx-build |
@@ -363,9 +366,9 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 
 ## Film Kit 怎样走到今天？ {#p-history}
 
-Film Kit 在 2026 年 10 月 30 日发布 v0.1.0，11 月 26 日发布 v0.35.0。[](source:changelog-010)[](source:changelog-0350)时间线列出改变影片制作方式的三十一个版本，最近三个是 v0.33.0、v0.34.0 和 v0.35.0。[](source:changelog-0330)[](source:changelog-0340)[](source:changelog-0350)时间线上还有补丁版本 v0.21.1 和 v0.21.2，它们只更新了仓库工具链和锁定的依赖包。[](source:changelog-0211)[](source:changelog-0212)v0.21.3 也是如此，没有列入时间线。[](source:changelog-0213)
+Film Kit 在 2026 年 10 月 30 日发布 v0.1.0，11 月 28 日发布 v0.36.0。[](source:changelog-010)[](source:changelog-0360)时间线列出改变影片制作方式的三十一个版本，时间线上最近三个是 v0.33.0、v0.34.0 和 v0.35.0。[](source:changelog-0330)[](source:changelog-0340)[](source:changelog-0350)时间线上还有补丁版本 v0.21.1 和 v0.21.2，它们只更新了仓库工具链和锁定的依赖包。[](source:changelog-0211)[](source:changelog-0212)v0.21.3 也是如此，没有列入时间线。[](source:changelog-0213)
 
-v0.26.1、v0.34.1 和 v0.34.2 只改了仓库的工具链、CI 和锁文件，也没有列入时间线。[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)
+v0.26.1、v0.34.1 和 v0.34.2 只改了仓库的工具链、CI 和锁文件，也没有列入时间线。[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)v0.36.0 把 README 的大部分内容移到 `docs/` 下的页面，并让仓库改用新版 ETHOS。它没有改动引擎代码，也不改变任何影片的产出，所以没有列入时间线。[](source:changelog-0360)
 
 v0.22.1 把渲染器换成 HyperFrames 0.9.46，样例影片的十二部成片解码后各帧不变。[](source:changelog-0221)这个版本也没有列入时间线。仓库里没有带日期的路线图，还没做的事列在本页最后。
 
