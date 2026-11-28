@@ -93,7 +93,7 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 - The repository's tools run on Node 26.13.1, a security release, and its format check on Prettier
   3.10.1.
 - OpenAI Responses Proxy is pinned at v8.0.0, Architecture Publisher at v0.22.0, Film Kit at
-  v0.35.0, ETHOS at v0.2.0-beta.12, AIGW at v0.12.0 and the Data Department Work Guidelines at v10.2.0.
+  v0.36.0, ETHOS at v0.2.0-beta.12, AIGW at v0.12.0 and the Data Department Work Guidelines at v10.2.0.
   The Architecture Publisher work lists the `skill` command, describes strips,
   palettes, age bands and the sealed acceptance of an edition, and claims
   `src/style.mjs`. The Film Kit work claims the engine's own draft and picture
@@ -213,6 +213,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   interviews, which set neither the entry grade nor a tier; that the decision owner tells a member their tier and
   its records in person; that the four non-negotiable boundaries are the conditions under which colleagues can rely
   on one another; and that its tools take ETHOS 0.2.0-beta.12; its history ends at the release.
+  At v0.36.0 the Film Kit work cites the README's former content where v0.36.0 moved it, to pages under `docs/`,
+  which its coverage leaves to the documentation; it says that `filmkit supply` runs before a build; its term table
+  names, for nine terms, a file that uses each; and its history says that v0.36.0, which changed no engine code and
+  no film's output, stays off the timeline.
 - The ETHOS work claims the application layer and the operation catalog. The
   AIGW work uses the client's new vocabulary: it no longer has a renaming
   component, and its catalog, readiness, configuration and rollout panels follow

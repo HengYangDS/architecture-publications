@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.35.0: the src/filmkit package, with its Python modules, Node tools and watch list, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.36.0: the src/filmkit package, with its Python modules, Node tools and watch list, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "8ef48f32a928f89f401ca0e9e9f4c23d27e6792e"
+    "revision": "ee03ad7ad060c85ed74d079e516a46b6dfcfcc28"
   },
   "coverage": {
     "exclude": [
@@ -34,6 +34,10 @@
       {
         "path": "*.md",
         "reason": "The README, the agent entry, the contributing guide and the change log; the guide cites them at the same revision."
+      },
+      {
+        "path": "docs/",
+        "reason": "The documentation for a film's maintainer: installing the engine, a film's layout, the verbs, building a film and a film's tests; the guide cites four of its pages at the same revision."
       },
       {
         "path": "LICENSE",
@@ -832,7 +836,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.35.0, from VERSION",
+        "version": "0.36.0, from VERSION",
         "depends": "mlx-audio 0.6.6, NumPy, Pillow, Pydantic, pypinyin and snowballstemmer",
         "records": "the npm packages it runs in a film, the versions of the Python packages its dependencies resolve to and the version of Vale, in released.json",
         "offers": "filmkit.api and the Node test entry picture/testing.mjs, the only names a film's own tests import"
