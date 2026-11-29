@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.36.0: the src/filmkit package, with its Python modules, Node tools and watch list, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.38.0: the src/filmkit package, with its Python modules, Node tools and watch list, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "ee03ad7ad060c85ed74d079e516a46b6dfcfcc28"
+    "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
   },
   "coverage": {
     "exclude": [
@@ -409,7 +409,7 @@
       "label": "Console command",
       "kind": "command",
       "details": {
-        "runs": "one verb of a film's build in the film's folder: supply, check, edit, narrate, plan, build, verify, review, deliver or release",
+        "runs": "one verb of a film's build in the film's folder: supply, check, edit, narrate, plan, build, preview, verify, review, deliver or release",
         "calls": "the owner of what each verb does; plan and build through the build graph",
         "refuses": "in one line on standard error with status 1; a command that cannot finish exits 2",
         "retires": "each retired module command, run with python -m, in one line that names its verb"
@@ -422,7 +422,7 @@
       "kind": "command",
       "details": {
         "runs": "synthesis, alignment and transcription, each as its own step",
-        "refuses": "before any step while the plan calls the edition's narration not ready, as while the source check is stale or refused"
+        "refuses": "before any step while the plan calls the edition's narration not ready, as while the source check is refused, stale for a reason other than a changed source, or stale by a source the narration reads anew or only the check judges"
       },
       "files": ["src/filmkit/narration/__init__.py", "src/filmkit/narration/narrate.py"]
     },
@@ -583,7 +583,7 @@
         "assembles": "the selected takes with designed pauses at one program level",
         "refuses": "a take that ends abruptly without a declared tail release, an unmarked pause above its limit, and a declared term said unlike its reference",
         "writes": "the soundtrack, the timeline, the assembly receipt and the sound gate's record",
-        "judges": "the assembled soundtrack by the review's measures, and refuses a segment under the film's clarity floor, an abrupt or cut ending and a stopped phrase",
+        "judges": "the assembled soundtrack by the review's measures, and refuses a segment under the film's clarity floor, an abrupt or cut ending, a stopped phrase and a sentence whose voice begins late after its first word",
         "levels": "on the tolerances a script declares, each thought within its segment, each segment within its chapter and each chapter within the film, each by one static gain"
       },
       "files": ["src/filmkit/soundtrack/"]
@@ -605,13 +605,14 @@
       "kind": "check",
       "details": {
         "audits": "every frame at 1/30 s, each label's sync with its words, the opening title and each text's contrast, motion at 30 fps, and single lines, strokes and names at 60 fps",
-        "keeps": "a finding of the detail audit or a run far off centre that the film declares as an exception, recorded with its reason",
+        "keeps": "a finding of the detail audit, a run far off centre or a pair under a spacing floor that the film declares as an exception, recorded with its reason",
         "binds": "composition, timeline, stylesheet, fonts and engine version in the gate record",
         "refuses": "each anchor the picture reads that the edition does not mark"
       },
       "files": [
         "src/filmkit/picture/gates.py",
         "src/filmkit/picture/detail_gates.py",
+        "src/filmkit/picture/spacing_gates.py",
         "src/filmkit/picture/sync_audit.py",
         "src/filmkit/picture/text_trace.py",
         "src/filmkit/picture/label_matches.py",
@@ -639,7 +640,7 @@
       "kind": "check",
       "details": {
         "runs": "the film's composition headlessly on a canvas stand-in",
-        "measures": "layout, legibility, balance, typography, the label and text traces, motion, and the detail of single lines, strokes and names",
+        "measures": "layout, legibility, balance, typography, the space around a label at rest, the label and text traces, motion, and the detail of single lines, strokes and names",
         "compares": "each uncaptioned frame's paints with the captioned frame's, less its caption paints",
         "proves": "that the rows a derived uncaptioned picture paints hold caption paints and nothing else",
         "weighs": "the mass of each scene's lit paints on the uncaptioned stage, drawn as the renderer draws it"
@@ -695,6 +696,7 @@
         "validates": "each rendered picture's receipt, which must name the engine's canvas package, version and text renderer, its frames, size and cadence, and a keyframe every 2 s; a derived picture against its derivation's receipt",
         "qualifies": "the renderer by a second render of the captioned stage in another count of spans: the two must state one digest of their drawn frames and compare with no row left out",
         "scans": "a draft, and each edition's packaged 1080p captioned film, for speech over a still picture; the film's scan decides",
+        "previews": "a stretch of an edition from the narrated build as it stands, judged by the picture gate's own audits and, unless it only audits, drawn at 1080p with its sound",
         "compares": "each edition's two pictures before packaging: a rendered pair at every frame, which may differ only by its captions and must keep its edge slivers within the bound; a derived pair by the derivation's receipt, decoding no picture"
       },
       "files": [
@@ -706,6 +708,7 @@
         "src/filmkit/picture/faults.py",
         "src/filmkit/picture/slivers.py",
         "src/filmkit/picture/draft.py",
+        "src/filmkit/picture/preview.py",
         "src/filmkit/picture/repair.py",
         "src/filmkit/picture/derivation.py",
         "src/filmkit/picture/ground.py",
@@ -825,7 +828,7 @@
       "details": {
         "records": "a run record of every run of a node: each input and output by path, size, time and SHA-256, the engine and its pins, the outcome, and the run's start, seconds, phases and the host's 1-minute load at both ends",
         "plans": "each node's state (fresh, stale, behind or waiting), its host class and whether it is ready, from the run records, with filmkit plan",
-        "builds": "the targets fresh, one node at a time in the derived order, with filmkit build",
+        "builds": "the targets fresh, one node at a time in the derived order, with filmkit build; where the host lacks a tool that the heavy work will start, it names each such tool and runs no node",
         "verifies": "every recorded file by its SHA-256, and refuses bytes that no record of a declared writer accounts for, with filmkit verify"
       },
       "files": ["src/filmkit/graph/"]
@@ -836,7 +839,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.36.0, from VERSION",
+        "version": "0.38.0, from VERSION",
         "depends": "mlx-audio 0.6.6, NumPy, Pillow, Pydantic, pypinyin and snowballstemmer",
         "records": "the npm packages it runs in a film, the versions of the Python packages its dependencies resolve to and the version of Vale, in released.json",
         "offers": "filmkit.api and the Node test entry picture/testing.mjs, the only names a film's own tests import"
@@ -1270,8 +1273,16 @@
         "src/filmkit/picture/draft.py",
         "src/filmkit/picture/qualification.py",
         "src/filmkit/picture/derivation.py",
-        "src/filmkit/picture/repair.py"
+        "src/filmkit/picture/repair.py",
+        "src/filmkit/picture/preview.py"
       ]
+    },
+    {
+      "id": "picture-rendering-picture-gate",
+      "from": "picture-rendering",
+      "to": "picture-gate",
+      "label": "judges a preview",
+      "files": ["src/filmkit/picture/preview.py"]
     },
     {
       "id": "native-renderer-renderer",
@@ -1449,6 +1460,13 @@
       "files": ["src/filmkit/graph/cli.py"]
     },
     {
+      "id": "console-command-picture-rendering",
+      "from": "console-command",
+      "to": "picture-rendering",
+      "label": "previews",
+      "files": ["src/filmkit/graph/cli.py"]
+    },
+    {
       "id": "console-command-review",
       "from": "console-command",
       "to": "review",
@@ -1555,7 +1573,7 @@
       "id": "film",
       "title": "What the engine reads from a film",
       "question": "Which component reads the film's declaration, and what must hold before narration?",
-      "summary": "The part Film and editions reads the film repository's declaration and checks it before any work. filmkit check runs Word checks on concepts, register, readings and terms at once; while that check is stale or refused, narration is refused before any speech model loads.",
+      "summary": "The part Film and editions reads the film repository's declaration and checks it before any work. filmkit check runs Word checks on concepts, register, readings and terms at once; while that check is refused, stale for a reason other than a changed source, or stale by a source that narration reads anew or only the check judges, narration is refused before any speech model loads.",
       "members": [
         "film-repository",
         "film-and-editions",

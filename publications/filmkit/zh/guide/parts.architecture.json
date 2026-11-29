@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "ee03ad7ad060c85ed74d079e516a46b6dfcfcc28"
+      "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
     }
   },
   "components": [
@@ -40,7 +40,7 @@
         {
           "path": "src/filmkit/graph/build.py",
           "line": 1,
-          "end_line": 34,
+          "end_line": 39,
           "label": "构建"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 487,
-          "end_line": 598,
+          "line": 537,
+          "end_line": 689,
           "label": "Gate"
         }
       ]
@@ -151,8 +151,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
-          "line": 633,
-          "end_line": 668,
+          "line": 632,
+          "end_line": 667,
           "label": "Package"
         }
       ]
