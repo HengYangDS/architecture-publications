@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "ee03ad7ad060c85ed74d079e516a46b6dfcfcc28"
+      "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
     }
   },
   "layout": {
@@ -240,8 +240,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 580,
-          "end_line": 590,
+          "line": 671,
+          "end_line": 681,
           "label": "Record"
         }
       ]

@@ -7,63 +7,67 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 - [A take reaches the soundtrack only if it ends naturally](block:p-takes), or if the film declares a tail release for its join.[](source:abrupt)
 - [The picture renders only after its gate passes](block:p-picture) for the current composition, timeline, stylesheet, fonts and engine version.[](source:render-gate)
 
-@answer scope="Film Kit v0.36.0 · commit ee03ad7 · its source and its own documents"
+@answer scope="Film Kit v0.38.0 · commit 813c056 · its source and its own documents"
 @meta locale=en style=editorial
 @source readme-what title="What Film Kit does" path="README.md" lines=3:3
-@source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=43:44
-@source withdrawn-fps title="A script declares no frame rate" path="src/filmkit/withdrawn.py" lines=51:56
+@source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=44:45
+@source withdrawn-fps title="A script declares no frame rate" path="src/filmkit/withdrawn.py" lines=98:103
 @source spec-sound title="Sample rate and program level" path="src/filmkit/specification.py" lines=29:41
 @source sample-declaration title="The sample film's declaration" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=773:777
-@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=486:501
-@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=469:485
-@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=438:444
-@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=432:436
-@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=419:430
-@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=397:417
-@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=372:395
-@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=364:370
-@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=358:362
-@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=306:356
-@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=298:304
-@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=265:296
-@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=234:257
-@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=212:232
-@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=205:210
-@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=183:203
-@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=170:181
-@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=151:168
-@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=136:149
-@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=110:134
-@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=95:108
-@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=78:93
-@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=48:76
-@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=33:46
-@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=27:31
-@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=15:25
-@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=7:13
-@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=713:713
+@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=828:832
+@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=541:556
+@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=524:540
+@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=493:499
+@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=487:491
+@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=474:485
+@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=452:472
+@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=427:450
+@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=419:425
+@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=413:417
+@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=361:411
+@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=353:359
+@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=320:351
+@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=289:312
+@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=267:287
+@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=260:265
+@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=238:258
+@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=225:236
+@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=206:223
+@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=191:204
+@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=165:189
+@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=150:163
+@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=133:148
+@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=103:131
+@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=88:101
+@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=82:86
+@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=70:80
+@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=62:68
+@source changelog-0370 title="The 0.37.0 changes" path="CHANGELOG.md" lines=33:60
+@source changelog-0371 title="The 0.37.1 fix" path="CHANGELOG.md" lines=27:31
+@source changelog-0380 title="The 0.38.0 changes" path="CHANGELOG.md" lines=7:25
+@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=768:768
 @source readme-engine title="The engine carries no film's content" path="README.md" lines=3:3
 @source readme-requirements title="Prepare the host" path="docs/install.md" lines=15:18
-@source readme-layout title="A film's layout" path="docs/film-layout.md" lines=11:23
+@source readme-layout title="A film's layout" path="docs/film-layout.md" lines=11:29
 @source readme-levels title="Segment level tolerance" path="src/filmkit/soundtrack/policy.py" lines=204:206
 @source readme-metrics title="Text measured with the film's fonts" path="src/filmkit/picture/frame-audit/typography/index.mjs" lines=7:10
-@source readme-balance title="Balance in every frame" path="src/filmkit/picture/rules/balance.mjs" lines=74:85
+@source readme-balance title="Balance in every frame" path="src/filmkit/picture/rules/balance.mjs" lines=78:89
 @source readme-install title="Installing the engine in a film" path="docs/install.md" lines=22:34
-@source readme-commands title="The verbs" path="docs/verbs.md" lines=11:28
+@source readme-commands title="The verbs" path="docs/verbs.md" lines=11:29
 @source docs-build title="Building a film" path="docs/build-a-film.md" lines=13:13
 @source docs-supply-first title="Supply runs first" path="docs/build-a-film.md" lines=17:17
 @source readme-dev title="Development" path="CONTRIBUTING.md" lines=50:52
-@source agents-contract title="The engine contract" path="AGENTS.md" lines=10:16
-@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=673:673
+@source agents-contract title="The engine contract" path="AGENTS.md" lines=10:17
+@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=728:728
 @source film-root title="Finding the film" path="src/filmkit/repository.py" lines=41:63
-@source film-load title="Checking the declaration" path="src/filmkit/film.py" lines=749:760
+@source film-load title="Checking the declaration" path="src/filmkit/film.py" lines=789:800
 @source languages-doc title="One declaration per language" path="src/filmkit/languages/en.toml" lines=1:3
-@source film-editions title="A film's editions" path="src/filmkit/film.py" lines=649:653
+@source film-editions title="A film's editions" path="src/filmkit/film.py" lines=688:692
 @source edition-places title="Where an edition writes" path="src/filmkit/production.py" lines=231:247
-@source cli-doc title="The verbs" path="src/filmkit/graph/cli.py" lines=1:54
-@source build-doc title="Building from the run records" path="src/filmkit/graph/build.py" lines=1:34
-@source plan-doc title="A node's state" path="src/filmkit/graph/plan.py" lines=1:22
+@source cli-doc title="The verbs" path="src/filmkit/graph/cli.py" lines=1:63
+@source build-doc title="Building from the run records" path="src/filmkit/graph/build.py" lines=1:39
+@source plan-doc title="A node's state" path="src/filmkit/graph/plan.py" lines=1:27
+@source plan-holds title="What the source check holds" path="src/filmkit/graph/plan.py" lines=474:497
 @source records-doc title="The run record" path="src/filmkit/graph/records.py" lines=1:18
 @source runs-doc title="A run measured and recorded" path="src/filmkit/graph/runs.py" lines=1:30
 @source verify-doc title="filmkit verify" path="src/filmkit/graph/verify.py" lines=1:13
@@ -71,15 +75,15 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source program-level title="One program level" path="src/filmkit/specification.py" lines=39:41
 @source narrate-gate title="Narration waits for the source check" path="src/filmkit/narration/narrate.py" lines=7:11
 @source narrate-steps title="Synthesis, alignment, transcription" path="src/filmkit/narration/narrate.py" lines=62:118
-@source check-doc title="The source check" path="src/filmkit/check.py" lines=1:30
+@source check-doc title="The source check" path="src/filmkit/check.py" lines=1:32
 @source concepts-doc title="The concept check" path="src/filmkit/concepts.py" lines=1:17
-@source register-doc title="A form kept at its place" path="src/filmkit/film.py" lines=555:560
+@source register-doc title="A form kept at its place" path="src/filmkit/film.py" lines=594:599
 @source readings-doc title="The readings check" path="src/filmkit/narration/readings.py" lines=1:31
 @source watch-list title="The watched characters" path="src/filmkit/narration/watched-characters.toml" lines=1:14
 @source anchors-doc title="Anchors" path="src/filmkit/narration/anchors.py" lines=1:40
 @source anchor-reads-doc title="What a picture reads of its anchors" path="src/filmkit/picture/anchor_reads.py" lines=1:22
-@source synthesis-plan title="Each segment's job" path="src/filmkit/narration/synthesis.py" lines=261:280
-@source synthesis-reuse title="Reuse or refuse a recording" path="src/filmkit/narration/synthesis.py" lines=283:311
+@source synthesis-plan title="Each segment's job" path="src/filmkit/narration/synthesis.py" lines=262:281
+@source synthesis-reuse title="Reuse or refuse a recording" path="src/filmkit/narration/synthesis.py" lines=284:312
 @source narration-processes title="A narration's processes" path="src/filmkit/narration/processes.py" lines=1:21
 @source one-model title="The only module that runs the voice model" path="src/filmkit/narration/group_generation.py" lines=1:4
 @source thought-joins title="Thought requests, receipts and joins" path="src/filmkit/narration/thought_groups.py" lines=1:10
@@ -87,14 +91,14 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source take-fall title="A stopped ending" path="src/filmkit/narration/take_edges.py" lines=20:29
 @source retakes-doc title="Retakes bound to exact text" path="src/filmkit/narration/retakes.py" lines=1:9
 @source run-on-doc title="Run-on takes" path="src/filmkit/narration/run_on.py" lines=1:8
-@source audition-propose title="The proposed take" path="src/filmkit/narration/audition.py" lines=77:96
+@source audition-propose title="The proposed take" path="src/filmkit/narration/audition.py" lines=82:101
 @source audition-doc title="What an audition qualifies a take by" path="src/filmkit/narration/audition.py" lines=1:22
 @source judgment-doc title="One judgment of a take" path="src/filmkit/narration/judgment.py" lines=1:50
 @source judgment-units title="A take held to its words" path="src/filmkit/narration/judgment.py" lines=107:114
-@source hearings-doc title="The author's hearings" path="src/filmkit/narration/hearings.py" lines=1:17
+@source hearings-doc title="The author's hearings" path="src/filmkit/narration/hearings.py" lines=1:18
 @source reading-units title="Units compared by reading" path="src/filmkit/narration/recognition.py" lines=8:43
 @source judge-doc title="Judging a narration" path="src/filmkit/narration/judge.py" lines=1:23
-@source converge-doc title="A narration that settles by itself" path="src/filmkit/narration/converge.py" lines=1:66
+@source converge-doc title="A narration that settles by itself" path="src/filmkit/narration/converge.py" lines=1:67
 @source transcription-doc title="Transcription as a proxy" path="src/filmkit/narration/transcription.py" lines=1:20
 @source selection title="Selecting the recordings" path="src/filmkit/narration/selection.py" lines=84:124
 @source speech-refusals title="Pause limits and declared terms" path="src/filmkit/narration/selection.py" lines=127:137
@@ -107,12 +111,15 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source clip-levels title="Segments leveled before chapters" path="src/filmkit/soundtrack/assembly.py" lines=594:613
 @source assembly-record title="A segment's receipt record" path="src/filmkit/soundtrack/assembly.py" lines=439:459
 @source releases title="Declared releases" path="src/filmkit/soundtrack/policy.py" lines=159:170
-@source sound-gate title="The sound gate" path="src/filmkit/soundtrack/gates.py" lines=1:19
+@source sound-gate title="The sound gate" path="src/filmkit/soundtrack/gates.py" lines=1:21
+@source sentence-onsets title="A sentence's voice held to its first word" path="src/filmkit/soundtrack/gates.py" lines=179:243
 @source captions-doc title="Caption timing" path="src/filmkit/captions/timing.py" lines=1:10
-@source gate-doc title="The picture gate" path="src/filmkit/picture/gates.py" lines=1:53
-@source frame-gates title="Rules from the reviews" path="src/filmkit/picture/gates.py" lines=80:81
-@source gate-check title="check-picture" path="src/filmkit/picture/gates.py" lines=487:598
-@source detail-gates-doc title="Detail findings and exceptions" path="src/filmkit/picture/detail_gates.py" lines=1:16
+@source gate-doc title="The picture gate" path="src/filmkit/picture/gates.py" lines=1:57
+@source frame-gates title="Rules from the reviews" path="src/filmkit/picture/gates.py" lines=85:86
+@source gate-check title="check-picture" path="src/filmkit/picture/gates.py" lines=537:689
+@source detail-gates-doc title="Detail findings and exceptions" path="src/filmkit/picture/detail_gates.py" lines=1:17
+@source spacing-doc title="The space around a label, gated" path="src/filmkit/picture/spacing_gates.py" lines=1:9
+@source spacing-audit title="The four spacing floors" path="src/filmkit/picture/frame-audit/spacing.mjs" lines=1:14
 @source candidate-inputs title="The inputs a stage binds" path="src/filmkit/picture/rendering.py" lines=99:137
 @source rendering-doc title="Stage, render, validate" path="src/filmkit/picture/rendering.py" lines=1:18
 @source require-renderer title="One canvas version" path="src/filmkit/picture/renderer.py" lines=118:126
@@ -132,13 +139,14 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source derivation-doc title="A derived uncaptioned picture" path="src/filmkit/picture/derivation.py" lines=1:48
 @source derivation-way title="Derived or rendered" path="src/filmkit/picture/derivation.py" lines=111:128
 @source qualification-doc title="Qualifying the renderer" path="src/filmkit/picture/qualification.py" lines=1:36
+@source preview-doc title="A stretch previewed" path="src/filmkit/picture/preview.py" lines=1:24
 @source tools-doc title="The Node tool runner" path="src/filmkit/tools.py" lines=1:34
-@source headless-doc title="The composition, run headlessly" path="src/filmkit/picture/headless-composition.mjs" lines=1:14
+@source headless-doc title="The composition, run headlessly" path="src/filmkit/picture/headless-composition.mjs" lines=1:15
 @source detail-audit-doc title="The detail audit" path="src/filmkit/picture/detail-audit.mjs" lines=1:16
-@source mass-audit-doc title="The mass audit" path="src/filmkit/picture/mass-audit.mjs" lines=1:26
+@source mass-audit-doc title="The mass audit" path="src/filmkit/picture/mass-audit.mjs" lines=1:28
 @source package-doc title="Packaging" path="src/filmkit/delivery/packaging.py" lines=1:31
-@source delivered-check title="Checking a finished film" path="src/filmkit/delivery/packaging.py" lines=551:596
-@source package-film title="Packaging every film" path="src/filmkit/delivery/packaging.py" lines=633:668
+@source delivered-check title="Checking a finished film" path="src/filmkit/delivery/packaging.py" lines=550:595
+@source package-film title="Packaging every film" path="src/filmkit/delivery/packaging.py" lines=632:667
 @source package-inputs title="What the film package binds" path="src/filmkit/delivery/packaging.py" lines=277:289
 @source player-doc title="The player page" path="src/filmkit/delivery/player.py" lines=1:5
 @source verification-doc title="Verification" path="src/filmkit/delivery/verification.py" lines=1:15
@@ -173,7 +181,7 @@ The engine fixes these specifications, and a film uses them as they are.[](sourc
 
 @steps id=context-steps
 | step-ctx-film | Film repository | The declaration, each edition's script, cast and pronunciation, and the picture's composition.[](source:readme-layout) | context-map | ctx-film |
-| step-ctx-engine | Film Kit engine | The console command runs one verb of a film's build; the declaration is checked before any work.[](source:cli-doc)[](source:film-load) `filmkit build` makes its targets fresh from the run records, one node at a time in the derived order.[](source:build-doc) The plan calls a node ready only when every node upstream of it and every gate it waits for is fresh.[](source:plan-doc) | context-map | ctx-engine |
+| step-ctx-engine | Film Kit engine | The console command runs one verb of a film's build; the declaration is checked before any work.[](source:cli-doc)[](source:film-load) `filmkit build` makes its targets fresh from the run records, one node at a time in the derived order.[](source:build-doc) The plan calls a node ready only when every node upstream of it is fresh and no gate it waits for holds it.[](source:plan-doc) Where the host lacks a tool that the heavy work will start, `filmkit build` names it before any node runs and then runs none.[](source:build-doc) | context-map | ctx-engine |
 | step-ctx-supply | Supply step | The only step that reaches the network. It checks the browser build, the pinned CMUdict and each model snapshot against pinned digests.[](source:supply-doc) The step runs first, because a build reads what it installs.[](source:docs-supply-first) | context-map | ctx-supply |
 | step-ctx-models | Speech models | A voice model narrates, a forced aligner times the words and a recognizer transcribes them, all on MLX.[](source:snapshots) | context-map | ctx-models |
 | step-ctx-browser | Canvas, Chrome | The film's npm packages install the canvas that draws the picture, and the engine refuses any version but `@napi-rs/canvas` 1.1.1.[](source:require-renderer)[](source:renderer-pin)[](source:released-record) The browser build runs only the checks: the geometry check, the whole-turn gate, the cover and the players' checks.[](source:browser-doc) | context-map | ctx-browser |
@@ -210,12 +218,12 @@ Each verb runs in the film's folder. A target of `filmkit build` names a node fo
 | route-package > route-verify | |
 
 @steps id=route-steps
-| step-route-words | Check the sources | `filmkit check` asks every question of the film's sources at once. Narration is refused while that check is stale or refused.[](source:check-doc)[](source:narrate-gate) | route-flow | route-words |
+| step-route-words | Check the sources | `filmkit check` asks every question of the film's sources at once. Narration is refused while that check is refused, or stale for a reason other than a changed source, such as a missing record. It is refused too while the check is stale by a source that the narration reads anew or only the check judges.[](source:check-doc)[](source:plan-holds) | route-flow | route-words |
 | step-route-narrate | Narrate each thought | Each thought is a native take from the cast's seed or retake. A recording whose request still matches is reused.[](source:synthesis-reuse) | route-flow | route-narrate |
 | step-route-align | Align, transcribe | The pinned aligner times each word. The transcript is a proxy for pronunciation, not a certification.[](source:narrate-steps)[](source:transcription-doc) Each recording's transcript is cached under its waveform, the language and the recognizer's identity.[](source:transcription-doc) | route-flow | route-align |
 | step-route-select | Select the takes | The node `select` binds each recording and its alignment to the current script, cast and narrator reference. It refuses a recording that breaks the film's pause limits or says a declared term unlike its reference.[](source:selection)[](source:speech-refusals) | route-flow | route-select |
 | step-route-assemble | Assemble the sound | The assembly designs the pauses, levels each thought, segment and chapter, and reaches the program level with one gain. It refuses the laid-out soundtrack for an unmarked pause above the film's limit or a declared term said unlike its reference.[](source:assembly-doc)[](source:clip-levels)[](source:program-gain) The edition's runtime is the laid-out speech, gaps, closing quiet and credits, rounded up to a whole second.[](source:assembly-doc) The node `check-sound` then judges the assembled soundtrack, and refuses a segment under the film's clarity floor, an abrupt or cut ending and a stopped phrase.[](source:sound-gate) | route-flow | route-assemble |
-| step-route-gate | Check the picture | `check-picture` audits every frame, each label's sync, motion, the detail of single lines, strokes and names, and the uncaptioned stage's mass, then writes the gate record.[](source:gate-doc)[](source:detail-gates-doc) | route-flow | route-gate |
+| step-route-gate | Check the picture | `check-picture` audits every frame, each label's sync, motion, the detail of single lines, strokes and names, and the uncaptioned stage's mass, then writes the gate record.[](source:gate-doc)[](source:detail-gates-doc) With spacing floors declared, it also gates each pair of labels, or a label and a mark, closer at rest than its floor.[](source:spacing-doc)[](source:spacing-audit) | route-flow | route-gate |
 | step-route-render | Stage, render | The captioned and the uncaptioned picture are each staged, and the engine's renderer draws the captioned stage on a native canvas only after a passing gate record.[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc) A film that declares software capture derives the uncaptioned picture from the captioned one: one x264 encode paints the caption band's rows in the ground. Otherwise, or for an edition that `[picture] native_uncaptioned` names, the renderer draws the uncaptioned stage too.[](source:derivation-doc) A derived pair is compared by the derivation's receipt, and no picture is decoded.[](source:equivalence-doc) | route-flow | route-render |
 | step-route-compare | Compare the pictures | A rendered pair may differ only by its captions, in the composition at every caption and every half second, and in the decoded frames outside the captions' band. Every frame of both is then scanned for a fault that lasts one frame. The same scan measures the edge slivers: the samples more than 40 levels apart in each frame's densest block. A frame beyond the bound is refused.[](source:equivalence-doc) | route-flow | route-compare |
 | step-route-package | Package the films | FFmpeg muxes each film's picture, with captions or without, with the soundtrack and chapters; each film is checked before it is linked into place.[](source:package-doc)[](source:package-film) | route-flow | route-package |
@@ -235,7 +243,7 @@ Each verb runs in the film's folder. A target of `filmkit build` names a node fo
 | Anchors | A segment may mark anchors in its own words. Each edition's picture is drawn over a timeline derived from its script, and an id it reads that the edition does not mark is refused.[](source:anchors-doc)[](source:anchor-reads-doc) |
 
 @callout level=note title="One check names every finding"
-| The check lists every finding at once, and with `--read-only` it writes no file.[](source:check-doc)[](source:readme-commands) Narration is refused before any speech model loads while the check is stale or refused.[](source:narrate-gate) |
+| The check lists every finding at once, and with `--read-only` it writes no file.[](source:check-doc)[](source:readme-commands) Narration is refused before any speech model loads while the check is refused, or stale for a reason other than a changed source.[](source:narrate-gate)[](source:plan-holds) It is refused too while the check is stale by a source that the narration reads anew or only the check judges.[](source:plan-holds) |
 
 ## How does a thought's take reach the soundtrack? {#p-takes}
 
@@ -256,7 +264,7 @@ The assembly refuses a thought whose take ends inside its last syllable.[](sourc
 | Lines | The audition, `judge` and `converge` share one judgment of a take, by eight lines: its length, ending, phrase ends, opening, unmarked pauses, declared terms, units and clarity.[](source:judgment-doc)[](source:audition-doc) |
 | Words | No unit of a take's transcript may differ from its text by reading; every other limit is the film's declaration or the engine's constant.[](source:judgment-units)[](source:judgment-doc) By reading, Han characters with the same reading are alike. Latin units are compared by their letters and digits, and in English also by their pronunciation in the pinned CMUdict.[](source:reading-units) |
 | Clarity | A take under the film's line for a single thought is not refused but named for the author's ear, and waits for a hearing; with a floor alone its clarity is recorded.[](source:judgment-doc) |
-| Hearing | The author's hearing of one take, recorded under `[[narration.heard]]` by its audio's SHA-256, settles the lines it names for that take alone.[](source:hearings-doc) |
+| Hearing | The author's hearing of one take, recorded under `[[narration.heard]]` by its audio's SHA-256, settles the lines it names for that take alone.[](source:hearings-doc) Binding an audition names, before any narration, each such record whose thought it gives another take.[](source:hearings-doc) |
 | Choice | Among the takes no line refuses, the widest margin is chosen, then the quietest ending, then the lowest seed.[](source:judgment-doc) |
 | Convergence | `filmkit narrate` settles an edition's narration with no targets file, phrase or seed from its author.[](source:converge-doc) It narrates what is due, judges every thought and generates candidates for each refused one at the audition's seeds. It binds the accepted candidate with the widest margin, narrates and judges again, and then tries run-on takes.[](source:converge-doc) A thought still refused is named as not narratable as written, with no line lowered; one whose take reads under its clarity line waits for the author's ear.[](source:converge-doc)[](source:hearings-doc) |
 | Runtime | An edition lasts as long as its narration: the assembly counts its runtime and rounds it up to a whole second.[](source:assembly-doc) A settled convergence counts that runtime and never misses one.[](source:converge-doc) |
@@ -278,11 +286,11 @@ A record names the SHA-256 of the files its step read, and the step that reads t
 | step-rec-package | film-package.json | Binds both pictures and their equivalence record, the soundtrack, cover, script, chapters and the film's `VERSION`, and each film's own SHA-256.[](source:package-inputs)[](source:package-film) | records-erd | rec-package |
 
 @callout level=note title="A run record for every node"
-| Every node's run writes a run record: each input and output by its path, size, time and SHA-256, the engine and its pins, and the outcome.[](source:records-doc) It also states the run's start, seconds, phases and the host's 1-minute load at both ends.[](source:records-doc)[](source:runs-doc) `filmkit plan` judges each node by its record, and `filmkit verify` refuses bytes that no record of a declared writer accounts for.[](source:plan-doc)[](source:verify-doc) |
+| Every node's run writes a run record: each input and output by its path, size, time and SHA-256, the engine and its pins, and the outcome.[](source:records-doc) It also states the run's start, seconds, phases and the host's 1-minute load at both ends.[](source:records-doc)[](source:runs-doc) Where a node reads only part of a source, such as a table of the declaration, the record states that part by its own digest.[](source:records-doc) `filmkit plan` judges each node by its record, and `filmkit verify` refuses bytes that no record of a declared writer accounts for.[](source:plan-doc)[](source:verify-doc) |
 
 ## What must pass before the picture renders? {#p-picture}
 
-The frame, motion and detail audits run the film's own composition headlessly, on a canvas stand-in.[](source:headless-doc)[](source:detail-audit-doc) The mass audit draws the uncaptioned stage as the renderer does, and encodes nothing.[](source:mass-audit-doc)
+The frame, motion and detail audits run the film's own composition headlessly, on a canvas stand-in.[](source:headless-doc)[](source:detail-audit-doc) The mass audit draws the uncaptioned stage as the renderer does, and encodes nothing.[](source:mass-audit-doc) `filmkit preview` takes a stretch of an edition from the narrated build as it stands and judges it as the gate does. Unless it only audits, it then draws the stretch at 1080p with its sound.[](source:preview-doc)
 
 @sequence id=picture-flow title="From stage to a validated picture"
 | actor pic-command | Build graph | frontend | source:build-doc |
@@ -310,7 +318,7 @@ The frame, motion and detail audits run the film's own composition headlessly, o
 @steps id=picture-steps
 | step-pic-stage | Picture rendering | `stage-picture` inlines the timeline, script and style into one document, and records its inputs in `stage.json`.[](source:stage) The stage also holds the picture's data as `film.json`, and its record names the faces and the language.[](source:rendering-doc)[](source:stage) | picture-flow | pic-render | | pic-command-to-pic-render-1 |
 | step-pic-gate | Picture gate | `check-picture` runs the frame, motion, detail and mass audits through the tool runner at the same time, then the sync audit on the frame audit's traces.[](source:gate-check)[](source:tools-doc) A run of 1.5 s or more in which the mass of a scene's lit paints stands more than 90 px off x 960 is gated. So is each still state of 2 s or more that stands more than 50 px above or below y 510.[](source:gate-doc)[](source:changelog-0350) | picture-flow | pic-gate | | pic-command-to-pic-gate-1,pic-gate-to-pic-tools-1,pic-tools-to-pic-gate-1 |
-| step-pic-record | Gate record | It binds what the audits ran on and lists every gated finding. An opening that shows the declared title too briefly is one, and so is a text at rest below 4.5:1. One gated finding refuses the render.[](source:gate-doc) A film keeps a finding of the detail audit, or a run far off centre, by declaring an exception with its reason, which the record lists.[](source:detail-gates-doc) | picture-flow | pic-record | | pic-gate-to-pic-record-1 |
+| step-pic-record | Gate record | It binds what the audits ran on and lists every gated finding. An opening that shows the declared title too briefly is one, and so is a text at rest below 4.5:1. One gated finding refuses the render.[](source:gate-doc) A film keeps a detail finding, a run far off centre or a pair under a spacing floor as an exception, which the record lists with its reason.[](source:detail-gates-doc)[](source:spacing-doc) | picture-flow | pic-record | | pic-gate-to-pic-record-1 |
 | step-pic-render | Native renderer | `render-picture` refuses without a passing record for the current inputs, then renders the complete UHD stage of the captioned picture.[](source:render-gate)[](source:render) The renderer draws on a canvas of `@napi-rs/canvas` with the host's text renderer, and pipes each frame to x264 in four spans joined by stream copy.[](source:renderer-doc) The node `render-picture-uncaptioned` derives the uncaptioned picture for a film of software capture whose captioned picture the pinned canvas build drew. Otherwise, or for an edition that `[picture] native_uncaptioned` names, it renders that picture's own stage.[](source:derivation-doc)[](source:derivation-way) | picture-flow | pic-renderer | | pic-render-to-pic-record-1,pic-record-to-pic-render-1,pic-render-to-pic-renderer-1,pic-renderer-to-pic-render-1 |
 | step-pic-validate | Build graph | `validate-picture` binds the picture to its receipt and stage, and checks each frame's place on the 60 fps grid. It binds a derived uncaptioned picture to its derivation's receipt.[](source:validate) A render receipt names the canvas package, the native library the render loaded, the text renderer and a digest of every drawn frame.[](source:render-receipt) A receipt that names another canvas package, version or text renderer is refused, and so are keyframes off the 2 s grid.[](source:receipt-renderer)[](source:validate)[](source:encoding) | picture-flow | pic-command | | pic-command-to-pic-render-3 |
 
@@ -328,7 +336,7 @@ Each arrow points from a part to a part it calls.
 | step-part-produce | Build graph | Runs the owner of each stale node, one node at a time, and writes the node's run record.[](source:build-doc)[](source:runs-doc) | parts-map | part-produce |
 | step-part-takes | Thought takes | Requests, receipts and joins of each thought, checked again from every retained record.[](source:thought-joins) A narration divides the segments it has to generate among processes of the voice model, one for every 16 GB of host memory, up to three.[](source:narration-processes) | parts-map | part-takes |
 | step-part-judgment | Take judgment | Judges a take of one thought by every line the film holds for a take, and names every failing line at once.[](source:judgment-doc) `python -m filmkit.narration.judge` judges every thought of an edition's receipt and writes `judgment.json` beside it.[](source:judge-doc) | parts-map | part-judgment |
-| step-part-sound | Soundtrack assembly | Writes the soundtrack, the timeline with its captions, and the assembly receipt.[](source:assembly-doc) A caption cue's text is the typeset copy of its phrase, with typographic quotation marks.[](source:captions-doc) Its sound gate reads a segment's clarity as the reviewers do, over the whole soundtrack's kept frames whose centres lie in the segment.[](source:sound-gate)[](source:clarity-doc) | parts-map | part-sound |
+| step-part-sound | Soundtrack assembly | Writes the soundtrack, the timeline with its captions, and the assembly receipt.[](source:assembly-doc) A caption cue's text is the typeset copy of its phrase, with typographic quotation marks.[](source:captions-doc) Its sound gate reads a segment's clarity as the reviewers do, over the whole soundtrack's kept frames whose centres lie in the segment.[](source:sound-gate)[](source:clarity-doc) It refuses a sentence whose voice begins more than 0.15 s after its first word's aligned start, or is not heard in time.[](source:sentence-onsets) | parts-map | part-sound |
 | step-part-gate | Picture gate | Writes the gate record and refuses while one gated finding remains.[](source:gate-doc) | parts-map | part-gate |
 | step-part-render | Picture rendering | Stages and renders the captioned UHD picture, renders or derives the uncaptioned one, validates both and proves they differ only by their captions.[](source:render)[](source:equivalence-doc) `qualify-renderer` renders the captioned stage a second time and compares the two renders with no row left out.[](source:qualification-doc) The second render is drawn in another count of spans, and the two must state one digest of their drawn frames.[](source:qualification-doc) One reader takes the film's `@font-face` rules for the audits' text table and the renderer, and refuses by name a rule it cannot hold the canvas to.[](source:faces-doc) | parts-map | part-render |
 | step-part-renderer | Native renderer | Draws a staged picture on a native canvas, with no browser, and pipes each frame to an x264 encoder.[](source:renderer-doc) The engine pins `@napi-rs/canvas` 1.1.1 in its record `released.json`.[](source:released-record) For Apple silicon, the renderer also pins the SHA-256 of its native library.[](source:renderer-pin) | parts-map | part-renderer |
@@ -366,7 +374,7 @@ For a film of two editions, delivery fills the film's delivery folder with exact
 
 ## How did Film Kit get here? {#p-history}
 
-Film Kit released v0.1.0 on 30 October 2026 and v0.36.0 on 28 November.[](source:changelog-010)[](source:changelog-0360) The timeline shows the thirty-one releases that changed how a film is made, v0.33.0, v0.34.0 and v0.35.0 the latest of them.[](source:changelog-0330)[](source:changelog-0340)[](source:changelog-0350) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
+Film Kit released v0.1.0 on 30 October 2026 and v0.38.0 on 29 November.[](source:changelog-010)[](source:changelog-0380) The timeline shows the thirty-four releases that changed how a film is made, v0.37.0, v0.37.1 and v0.38.0 the latest of them.[](source:changelog-0370)[](source:changelog-0371)[](source:changelog-0380) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
 
 The v0.26.1, v0.34.1 and v0.34.2 releases changed only the repository's tools, CI and locks, and are not on the timeline either.[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342) The v0.36.0 release moved most of the README to pages under `docs/` and moved the repository to a newer ETHOS. It changed no engine code and no film's output, so it is not on the timeline.[](source:changelog-0360)
 

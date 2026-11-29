@@ -1,7 +1,7 @@
 # Film Kit: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `filmkit` at v0.36.0 (`ee03ad7`) that defines or uses the term. Film Kit's own Chinese words come
+names the file of `filmkit` at v0.38.0 (`813c056`) that defines or uses the term. Film Kit's own Chinese words come
 from its player (`src/filmkit/delivery/player.py`) and its sample film (`examples/sample-film/`); the owner-approved
 film editions are cited as `ethos-film` at v1.0.1 (`c33e60f`) or `ddwg-film`, the repository
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`), with their file. An edition is one language version of
@@ -172,17 +172,20 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | single lines, strokes and names (what the detail audit reads) | 单条线、逐步画出的线条和名称         | `src/filmkit/picture/detail_gates.py`                                                                          |
 | exception (a finding the film declares)                       | 例外                                 | `src/filmkit/picture/detail_gates.py`                                                                          |
 | run far off centre                                            | 大幅偏离中心的时段                   | `src/filmkit/picture/detail_gates.py`                                                                          |
+| spacing floor (around a label at rest)                        | 间距下限                             | `src/filmkit/picture/spacing_gates.py`; `src/filmkit/picture/frame-audit/spacing.mjs`                          |
 | derive; derivation; derivation's receipt                      | 派生；派生记录                       | `src/filmkit/picture/derivation.py`                                                                            |
 | ground (the picture holds in its caption band)                | 底色                                 | `src/filmkit/picture/ground.py`                                                                                |
 | capture; software capture                                     | 捕获方式；软件捕获                   | `src/filmkit/film.py`; `src/filmkit/picture/derivation.py`                                                     |
 | qualify (the renderer); qualification                         | 鉴定                                 | `src/filmkit/picture/qualification.py`                                                                         |
 | geometry check; geometry record                               | 几何检查；几何检查记录               | `src/filmkit/picture/geometry-check.mjs`; `src/filmkit/graph/chain.py`                                         |
 | draft (an edition's 10 fps draft)                             | 草稿                                 | `src/filmkit/picture/draft.py`                                                                                 |
+| preview (`filmkit preview`, of a stretch of an edition)       | 预览                                 | `src/filmkit/picture/preview.py`                                                                               |
 | run record; phase (of a run)                                  | 运行记录；环节                       | `src/filmkit/graph/records.py`; `src/filmkit/graph/runs.py`                                                    |
 | build graph; node (of the build graph)                        | 构建图；节点                         | `src/filmkit/graph/__init__.py`; `src/filmkit/graph/nodes.py`                                                  |
 | plan (of the build); ready (a node)                           | 构建计划；可以运行                   | `src/filmkit/graph/plan.py`                                                                                    |
 | fresh; stale (a node, a check)                                | 有效；已失效                         | `src/filmkit/graph/plan.py`                                                                                    |
 | host class (of a node's run)                                  | 主机负载类别                         | `src/filmkit/graph/host.py`                                                                                    |
+| heavy work (nodes of the heavy or GPU class)                  | 重负载工作                           | `src/filmkit/graph/build.py`                                                                                   |
 | declared writer (of a recorded file)                          | 已声明的写入方                       | `src/filmkit/graph/plan.py`; `src/filmkit/graph/verify.py`                                                     |
 | child process; interrupt; hang-up                             | 子进程；中断；挂断                   | `src/filmkit/child_processes.py`                                                                               |
 | destination (of a delivery)                                   | 目的地                               | `src/filmkit/delivery/folder.py`                                                                               |

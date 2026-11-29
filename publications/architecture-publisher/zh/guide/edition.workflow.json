@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/architecture-publisher",
       "provider": "github",
-      "revision": "5b6dd53e3d1c6b0a36680d33fccce4944a54ceea"
+      "revision": "7e5239ed999a1d418977f6456e49d59ff487a0dd"
     },
     "legend": {
       "entries": {
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "src/poster/compose/plates.mjs",
-          "line": 262,
-          "end_line": 273,
+          "line": 178,
+          "end_line": 191,
           "label": "Compositions"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "src/poster/compose/plates.mjs",
-          "line": 335,
-          "end_line": 353,
+          "line": 271,
+          "end_line": 289,
           "label": "Admitted"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "src/poster/compose/plates.mjs",
-          "line": 415,
-          "end_line": 470,
+          "line": 414,
+          "end_line": 471,
           "label": "Width"
         }
       ]
@@ -118,8 +118,8 @@
       "sources": [
         {
           "path": "src/poster/compose/gates.mjs",
-          "line": 5,
-          "end_line": 28,
+          "line": 4,
+          "end_line": 27,
           "label": "Gates"
         }
       ]
@@ -148,8 +148,8 @@
       "sources": [
         {
           "path": "docs/reference/operations.md",
-          "line": 314,
-          "end_line": 321,
+          "line": 285,
+          "end_line": 292,
           "label": "Text"
         }
       ]

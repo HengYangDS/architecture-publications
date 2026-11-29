@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/architecture-publisher",
       "provider": "github",
-      "revision": "5b6dd53e3d1c6b0a36680d33fccce4944a54ceea"
+      "revision": "7e5239ed999a1d418977f6456e49d59ff487a0dd"
     }
   },
   "mainPath": ["life-delivered", "life-accepted", "life-published"],
@@ -22,14 +22,14 @@
       "sources": [
         {
           "path": "src/build.mjs",
-          "line": 494,
-          "end_line": 508,
+          "line": 496,
+          "end_line": 510,
           "label": "Staging"
         },
         {
           "path": "src/build.mjs",
-          "line": 584,
-          "end_line": 599,
+          "line": 586,
+          "end_line": 601,
           "label": "Rename"
         }
       ]
