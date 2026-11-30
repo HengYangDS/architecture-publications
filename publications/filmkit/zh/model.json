@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "怎样用受版本管理的源文件，重建一部影片的各个语言版？又靠什么保证每一步用的都是该用的输入？",
   "summary": "用锁定版本的本地语音合成模型逐个意群朗读每个语言版，按统一的节目响度拼成一条音轨，给字幕打时间轴，画面先过门禁再渲染，最后打包出四部成片：超高清母版和 1080p 观看版，各有带字幕和无字幕两种。每一步都记下所读内容的 SHA-256，记录绑定的字节一旦对不上，后面的步骤就拒绝它。",
-  "scope": "v0.38.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和关注列表，以及用来打包它的 pyproject.toml 和 VERSION。",
+  "scope": "v0.40.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出发起调用或启动进程的模块。",
     "关系只表示源码里的函数调用和子进程调用，不表示运行顺序。有四类调用没有画出，配套网页里都写明了：读取“朗读单元”和“影片与语言版”的多数调用；“核验”和“评审”的调用遍及整个构建；“录音判定”要调用“对齐与选定”；“试音与脚本修改”要运行旁白命令。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
+    "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
   },
   "coverage": {
     "exclude": [
@@ -209,7 +209,7 @@
             {
               "id": "compare",
               "label": "比对",
-              "note": "report.json"
+              "note": "--report 指定的报告"
             }
           ]
         }
@@ -228,7 +228,10 @@
         "title": "开始朗读之前",
         "items": [
           ["概念", "每个段落都用认可的说法讲到它声明的概念；声明为反例的说法，任何地方都不得出现"],
-          ["读音", "关注列表里的每个汉字都有声明的读音，每个名称都有读法"],
+          [
+            "读音",
+            "关注列表里的每个汉字都有声明的读音，每个名称都有读法，每处同形异音词都记下了词性"
+          ],
           ["朗读文本", "每个语言版有一份读音契约，由它推导每个意群的朗读文本"],
           ["拒绝", "filmkit check 一次列出所有未通过的检查项；检查通过之前，旁白一律被拒绝"]
         ],
@@ -314,7 +317,7 @@
       {
         "title": "一次下载安装，此后不联网",
         "items": [
-          ["浏览器", "Chrome Headless Shell 152，供各项检查使用"],
+          ["浏览器", "Chrome Headless Shell 158，供各项检查使用"],
           ["语音", "Qwen3 语音合成、识别与对齐模型快照，运行于 MLX"],
           ["主机", "FFmpeg、ExifTool 和 rsync 3，来自 Homebrew"]
         ],
@@ -385,7 +388,7 @@
       "label": "控制台命令",
       "kind": "command",
       "details": {
-        "每次运行": "在影片文件夹里执行构建影片的一个子命令：supply、check、edit、narrate、plan、build、preview、verify、review、deliver 或 release",
+        "每次运行": "在影片文件夹里执行构建影片的一个子命令：supply、check、edit、subset、narrate、plan、build、preview、verify、review、deliver 或 release",
         "调用": "每个子命令所做之事的负责模块；plan 和 build 经由构建图",
         "拒绝": "在标准错误输出写一行并以状态 1 退出；无法完成的命令以状态 2 退出",
         "退役": "已退役的模块命令用 python -m 运行时，只输出一行，指明替代它的子命令"
@@ -410,7 +413,7 @@
         "定位": "FILMKIT_ROOT 指定的影片，或最近的 content/film.toml",
         "声明": "文件前缀、语言版、字体、播放器配色、评审规则和来源清单，开工前先检查",
         "固定规格": "60 fps、48 kHz、-16.5 LUFS，以及超高清母版和 1080p 观看版，各有带字幕和无字幕两种",
-        "语言": "引擎为支持的每种语言各写一份声明；影片的语言版就是它点名的那些语言"
+        "语言": "引擎为支持的每种语言各写一份声明，写明它的引号和读音检查；影片的语言版就是它点名的那些语言"
       },
       "files": [
         "src/filmkit/__init__.py",
@@ -422,6 +425,8 @@
         "src/filmkit/sources.py",
         "src/filmkit/places.py",
         "src/filmkit/declared_sources.py",
+        "src/filmkit/declared.py",
+        "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
         "src/filmkit/languages/"
       ]
@@ -432,16 +437,18 @@
       "kind": "check",
       "details": {
         "概念": "每个段落都用认可的说法讲到它声明的概念，不能出现反例",
-        "读音": "关注列表里的每个汉字都有声明的读音，每个名称都有读法",
+        "读音": "关注列表里的每个汉字都有声明的读音，每个名称都有读法，每处同形异音词都记下了词性",
         "术语": "每个声明的拉丁字母术语，送去朗读时拼写统一，读音与人工听过确认无误的那一处一致",
         "语体": "观众在画面之外读到的文字，用引擎锁定版本的 Vale 按正式书面语体检查",
+        "来源": "来源清单锁定的每份文档，对照下载安装步骤为锁定提交取回的内容",
+        "参考录音": "每个语言版的参考录音对照配音设定写明的 SHA-256；影片存有旁白基准录音时，每份配音设定的生成链要从它连到参考录音",
         "一并检查": "filmkit check 以全片节点 check 的身份一次问完影片源文件的所有问题，所有重负载和 GPU 节点都等它"
       },
       "files": [
         "src/filmkit/concepts.py",
         "src/filmkit/narration/readings.py",
-        "src/filmkit/narration/watched-characters.toml",
         "src/filmkit/narration/terms.py",
+        "src/filmkit/narration/references.py",
         "src/filmkit/check.py",
         "src/filmkit/register/"
       ]
@@ -455,6 +462,7 @@
         "分配": "把需要生成的段落分给语音合成模型的进程，主机每 16 GB 内存开一个，最多三个",
         "朗读文本": "按所属语言版的读音契约，为每个意群推导出来",
         "复用": "请求指纹和录音文件都还对得上的录音",
+        "沿用": "引擎新版本改了读音契约里的键名或类别名之后，把保留的录音沿用到新的请求指纹下，录音字节不变，也不加载语音合成模型",
         "判定": "录音是否自然收尾"
       },
       "files": [
@@ -466,7 +474,8 @@
         "src/filmkit/narration/thought_groups.py",
         "src/filmkit/narration/take_edges.py",
         "src/filmkit/narration/run_on.py",
-        "src/filmkit/narration/retakes.py"
+        "src/filmkit/narration/retakes.py",
+        "src/filmkit/narration/carry.py"
       ]
     },
     {
@@ -477,14 +486,16 @@
         "试音": "给一个意群换其他种子朗读，并推荐一条通过全部判定项的录音",
         "收敛": "不需要影片作者给出试音目标文件、短语或种子，就把一个语言版的旁白定下来：先用旁白命令朗读尚缺的部分，判定每个意群，为被拒绝的意群生成候选录音，再绑定通过判定且余量最大的一条；最后按拼接自己的算法核算定下来的语言版，得出它的片长",
         "绑定": "把选中的种子绑定到这个意群的原文和朗读文本",
-        "修改": "原地修改意群，每条重录跟着自己的文本移动"
+        "修改": "按脚本修改文件或审定表清单，原地修改意群、旁白之外的文字和字幕行；每条重录、字幕行和按位置记下的读音都跟着自己的词移动"
       },
       "files": [
         "src/filmkit/narration/audition.py",
         "src/filmkit/narration/candidates.py",
         "src/filmkit/narration/converge.py",
         "src/filmkit/narration/fitting.py",
-        "src/filmkit/narration/script_edits.py"
+        "src/filmkit/narration/script_edits.py",
+        "src/filmkit/narration/sheets.py",
+        "src/filmkit/narration/text_map.py"
       ]
     },
     {
@@ -531,10 +542,11 @@
       "label": "下载安装",
       "kind": "adapter",
       "details": {
-        "安装": "指定构建版本的浏览器、锁定版本的 CMUdict 词典和三个语音模型，每一项都按摘要检查",
+        "取回": "来源清单锁定的每份文档，版本以锁定提交为准；经由引擎唯一的 Git 运行器，不读主机的任何 Git 配置",
+        "安装": "指定构建版本的浏览器、锁定版本的 CMUdict 词典、三个语音模型和每个已声明字体子集的完整字体，每一项都按锁定值检查",
         "网络": "只有这一步会联网"
       },
-      "files": ["src/filmkit/supply.py", "src/filmkit/narration/snapshots.py"]
+      "files": ["src/filmkit/supply.py", "src/filmkit/narration/snapshots.py", "src/filmkit/git.py"]
     },
     {
       "id": "spoken-units",
@@ -666,6 +678,7 @@
       "kind": "step",
       "details": {
         "组装": "把画面数据、画面合成的脚本和样式、字体，连同内联这些内容的一份文档放在一起，绑定在 stage.json 中；记录还写明所用的字体和画面的语言",
+        "裁切": "用 filmkit subset 把影片声明的每个字体子集从完整字体裁到影片绘制的字符",
         "读取字体": "影片样式表里的 @font-face 规则只由一处读取，结果供检测用的文字宽度表和渲染器共用；canvas 无法照办的规则，拒绝时指明是哪一条",
         "渲染": "带字幕画面，以及不靠派生得到的无字幕画面；门禁记录通过后才交给原生渲染器",
         "派生": "影片声明软件捕获、且带字幕画面由指定构建版本的 canvas 绘制时，无字幕画面由带字幕画面派生：用 x264 重新编码一次，把字幕带所在的行涂成底色",
@@ -690,6 +703,7 @@
         "src/filmkit/picture/ground.py",
         "src/filmkit/picture/qualification.py",
         "src/filmkit/picture/faces.py",
+        "src/filmkit/picture/subsets.py",
         "src/filmkit/picture/template.py",
         "src/filmkit/picture/errors.py"
       ]
@@ -701,7 +715,7 @@
       "details": {
         "绘制": "在 @napi-rs/canvas 的 canvas 上运行影片的画面合成，画出组装好的画面；文字交给主机自带的文字渲染器，不用浏览器",
         "编码": "每一帧都送进 x264，每 2 s 一个关键帧，不含 B 帧；一份画面分四段绘制，每段是整数个帧组，各用一个进程，再以流复制合并；草稿只用一个进程",
-        "锁定": "@napi-rs/canvas 1.1.1；在 Apple 芯片上还锁定它原生库的 SHA-256；影片安装了别的版本，就拒绝",
+        "锁定": "@napi-rs/canvas 1.2.1；在 Apple 芯片上还锁定它原生库的 SHA-256；影片安装了别的版本，就拒绝",
         "记录": "每份渲染记录写明 canvas 包及其版本和完整性校验值、渲染时加载的原生库、文字渲染器、操作系统、分段数、帧数，以及全部所绘帧的摘要"
       },
       "files": [
@@ -735,7 +749,7 @@
       "label": "核验",
       "kind": "check",
       "details": {
-        "核验": "来源、旁白溯源链、两份画面及二者的等效性、两个包、1080p 带字幕观看版的静止画面扫描、解码后的每部成片和评审",
+        "核验": "旁白溯源链、两份画面及二者的等效性、两个包、1080p 带字幕观看版的静止画面扫描、解码后的每部成片和评审",
         "读回": "Spotlight 从每部成片导入的关键词和作者；主机上有 mdimport 才读",
         "拒绝": "文本没有排印好的字幕条",
         "写入": "什么也不写；只读取和解码"
@@ -748,9 +762,15 @@
       "kind": "check",
       "details": {
         "比对": "把重建结果与已发布版本比对：字节、解码后的音频、封装容器和每帧的 PSNR",
-        "写出": "依据已评审、已交付的构建写出发布清单，并暂存清单列出的资产"
+        "写出": "依据已评审、已交付的构建写出发布清单，并暂存清单列出的资产",
+        "核对": "加 --clean-clone 时，在对任何文件算哈希之前，先确认影片仓库是某个标签的干净克隆，且构建就在这个克隆里完成",
+        "报告": "加 --report 时写出完整的比对报告，这是 filmkit verify 唯一写出的文件"
       },
-      "files": ["src/filmkit/delivery/reproduction.py", "src/filmkit/delivery/release.py"]
+      "files": [
+        "src/filmkit/delivery/reproduction.py",
+        "src/filmkit/delivery/release.py",
+        "src/filmkit/delivery/clean_clone.py"
+      ]
     },
     {
       "id": "delivery",
@@ -815,8 +835,8 @@
       "kind": "contract",
       "details": {
         "打包": "把 src/filmkit 打成一个 wheel，Node 工具也打在里面",
-        "版本": "0.38.0，取自 VERSION",
-        "依赖": "mlx-audio 0.6.6、NumPy、Pillow、Pydantic、pypinyin 和 snowballstemmer",
+        "版本": "0.40.0，取自 VERSION",
+        "依赖": "fontTools 4.69.1、mlx-audio 0.6.8、NumPy、Pillow、Pydantic、pypinyin 和 snowballstemmer",
         "记录": "在 released.json 里记下影片中要运行的 npm 包、引擎依赖解析到的各 Python 包版本和 Vale 的版本",
         "接口": "filmkit.api 和 Node 测试入口 picture/testing.mjs，影片自己的测试只导入这两处"
       },
@@ -843,7 +863,7 @@
       "kind": "tool",
       "details": {
         "模型": "Qwen3-TTS 1.7B、Qwen3-ASR 0.6B 和 Qwen3-ForcedAligner 0.6B",
-        "运行时": "MLX 上的 mlx-audio 0.6.6"
+        "运行时": "MLX 上的 mlx-audio 0.6.8"
       }
     },
     {
@@ -851,8 +871,8 @@
       "label": "canvas 与浏览器",
       "kind": "tool",
       "details": {
-        "canvas": "@napi-rs/canvas 1.1.1，来自影片的 npm 包",
-        "浏览器": "Chrome Headless Shell 152.0.7977.30，用于几何检查、整圈弧线门禁、封面和播放器检查"
+        "canvas": "@napi-rs/canvas 1.2.1，来自影片的 npm 包",
+        "浏览器": "Chrome Headless Shell 158.0.8127.88，用于几何检查、整圈弧线门禁、封面和播放器检查"
       }
     },
     {
@@ -1439,7 +1459,7 @@
       "id": "console-command-picture-rendering",
       "from": "console-command",
       "to": "picture-rendering",
-      "label": "预览",
+      "label": "预览、裁切字体子集",
       "files": ["src/filmkit/graph/cli.py"]
     },
     {
@@ -1549,7 +1569,7 @@
       "id": "film",
       "title": "引擎从影片读取什么",
       "question": "影片的声明由哪个组件读取？朗读之前哪些条件必须成立？",
-      "summary": "“影片与语言版”读取影片仓库里的声明，开工前先检查一遍。filmkit check 一次做完“字词检查”，查概念、语体、读音和术语；这项检查被拒绝、因源文件改动以外的原因而失效，或因旁白重新读取、或只归这项检查判定的源文件改动而失效时，旁白在任何语音模型加载之前就被拒绝。",
+      "summary": "“影片与语言版”读取影片仓库里的声明，开工前先检查一遍。filmkit check 一次做完“字词检查”，查来源、概念、语体、读音、术语和参考录音；这项检查被拒绝、因源文件改动以外的原因而失效，或因旁白重新读取、或只归这项检查判定的源文件改动而失效时，旁白在任何语音模型加载之前就被拒绝。",
       "members": [
         "film-repository",
         "film-and-editions",
@@ -1565,7 +1585,7 @@
       "id": "narration",
       "title": "旁白与下载安装",
       "question": "每个意群怎样朗读、试音和对齐？下载安装这一步先装好什么？",
-      "summary": "“意群录音”朗读每个意群，种子或重录取自配音设定；“试音与脚本修改”则换其他种子再读；“录音判定”按影片的判定项逐项检查每条录音；“对齐与选定”把每份录音文件对齐到它的文本。“下载安装”负责装好指定构建版本的浏览器、锁定版本的 CMUdict 词典和三个语音模型。一次旁白运行被要求结束时，它的各个进程也随之结束。",
+      "summary": "“意群录音”朗读每个意群，种子或重录取自配音设定；“试音与脚本修改”则换其他种子再读；“录音判定”按影片的判定项逐项检查每条录音；“对齐与选定”把每份录音文件对齐到它的文本。“下载安装”先取回锁定的来源文档，再装好指定构建版本的浏览器、锁定版本的 CMUdict 词典、三个语音模型和每个字体子集的完整字体。一次旁白运行被要求结束时，它的各个进程也随之结束。",
       "members": [
         "narration-command",
         "thought-takes",

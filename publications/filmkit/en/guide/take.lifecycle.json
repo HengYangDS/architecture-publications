@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
+      "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
     }
   },
   "mainPath": ["take-narrated", "take-judged", "take-selected", "take-assembled"],
@@ -22,14 +22,14 @@
       "sources": [
         {
           "path": "src/filmkit/narration/synthesis.py",
-          "line": 262,
-          "end_line": 281,
+          "line": 277,
+          "end_line": 296,
           "label": "Plan"
         },
         {
           "path": "src/filmkit/narration/group_generation.py",
-          "line": 177,
-          "end_line": 214,
+          "line": 178,
+          "end_line": 215,
           "label": "Record"
         }
       ]
@@ -62,8 +62,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/selection.py",
-          "line": 84,
-          "end_line": 124,
+          "line": 86,
+          "end_line": 126,
           "label": "Select"
         }
       ]

@@ -2,8 +2,8 @@
 
 [`en/model.json`](en/model.json) is an Architecture Model of how Architecture
 Publisher turns an architecture model into a print edition and a page. It pins
-`architecture-publisher` at v0.23.0
-(`7e5239ed999a1d418977f6456e49d59ff487a0dd`), and its components own all 127
+`architecture-publisher` at v0.24.0
+(`0e91ea942a1d1be33ff8af4d68ae7bb44407fd4f`), and its components own all 127
 files of its coverage scope: the publisher's source under `src/`, its
 `package.json` and the manifests of its six vendored supplies. Thirty-three
 components, fifty-five relations and six views show one build from the author
@@ -22,7 +22,7 @@ page of the print edition and how a plate draws its parts as cards with the
 strips of their files, how the page and the overview are made and checked,
 what the manifest binds and how a delivery is accepted and published. It shows
 the releases that brought the publisher here and ends with what moving the pin
-changes. Each claim about the product cites a line range at v0.23.0, and the
+changes. Each claim about the product cites a line range at v0.24.0, and the
 diagrams the draft names sit beside it. The re-pin counts were measured on
 2026-11-18, when this work moved from v0.14.0 to v0.15.0. Of the moves before
 it, the move to v0.10.1
@@ -69,7 +69,10 @@ five files that release added to the parts whose directories claim them: three
 under `src/poster/compose/` to the plate composer and two under `src/edition/`
 to the print edition. It rewrote what the work says of where a plate sets its
 view's summary, the tiers figure's fill and a matrix's balance, and added no
-component and no relation.
+component and no relation. The move to v0.24.0 found no new file in the scope,
+where that release changed three: the package manifest and the supply manifests
+of the icons and the LikeC4 parser. It changed the Lucide version the overview
+lists, and added no component and no relation.
 
 Each component claims the directories and files its path rules name, and each
 file goes to its most specific claim, so every file in the scope has one owner;

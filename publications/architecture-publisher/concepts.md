@@ -1,7 +1,7 @@
 # Architecture Publisher: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source names the file of
-`architecture-publisher` at v0.23.0 (`7e5239e`) that defines or uses the term; the edition's own
+`architecture-publisher` at v0.24.0 (`0e91ea9`) that defines or uses the term; the edition's own
 Chinese words come from `src/edition/words.mjs` and `src/locale.mjs`. Renderings marked "approved" are the
 owner-approved shared renderings.
 

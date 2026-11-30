@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
+      "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
     }
   },
   "components": [
@@ -73,7 +73,7 @@
         {
           "path": "src/filmkit/supply.py",
           "line": 1,
-          "end_line": 12,
+          "end_line": 24,
           "label": "Supply"
         }
       ]
@@ -89,7 +89,7 @@
         {
           "path": "src/filmkit/graph/cli.py",
           "line": 1,
-          "end_line": 63,
+          "end_line": 79,
           "label": "子命令"
         }
       ]

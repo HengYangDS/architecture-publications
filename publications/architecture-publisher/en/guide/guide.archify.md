@@ -7,7 +7,7 @@
 - [A layout with an overlap is never drawn](block:p-layout), and a view that no layout draws is refused, not shrunk.[](source:contract-layout-floor)
 - [Only an accepted delivery is published](block:p-accept), and never over a different one.[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.23.0 · commit 7e5239e · its source and its own documents · re-pin counts measured on 2026-11-18"
+@answer scope="Architecture Publisher v0.24.0 · commit 0e91ea9 · its source and its own documents · re-pin counts measured on 2026-11-18"
 @meta locale=en style=editorial
 @source contract-product title="The product" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=38:43
@@ -131,9 +131,9 @@
 @source worklist-repin title="The worklist" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="A minimal model" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="The smallest model" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="The first release" path="CHANGELOG.md" lines=1670:1676
-@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1090:1095
-@source changelog-0230 title="The 0.23.0 release" path="CHANGELOG.md" lines=10:47
+@source changelog-first title="The first release" path="CHANGELOG.md" lines=1681:1687
+@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1101:1106
+@source changelog-0240 title="The 0.24.0 release" path="CHANGELOG.md" lines=10:19
 @source model-cards title="Every part is one card" path="docs/reference/model.md" lines=316:361
 @source model-ages title="The three age bands" path="docs/reference/model.md" lines=365:371
 @source model-count title="The number of cited files" path="docs/reference/model.md" lines=373:379
@@ -396,7 +396,7 @@ A build shows only that the delivery came from its inputs. A named reviewer acce
 
 ## How did Architecture Publisher get here? {#p-history}
 
-Architecture Publisher's changelog opens with 0.1.0-alpha.0 on 2026-09-18.[](source:changelog-first) Its 0.4.0, on 2026-10-30, made it a general model-to-media publisher.[](source:changelog-040) The timeline starts there and shows twenty-one of its releases, up to 0.23.0 on 2026-11-29; all but 0.13.1 changed what an author or a reviewer meets.[](source:changelog-0230)
+Architecture Publisher's changelog opens with 0.1.0-alpha.0 on 2026-09-18.[](source:changelog-first) Its 0.4.0, on 2026-10-30, made it a general model-to-media publisher.[](source:changelog-040) The timeline starts there and shows twenty-two of its releases, up to 0.24.0 on 2026-11-30; all but 0.13.1 changed what an author or a reviewer meets.[](source:changelog-0240)
 
 @diagram timeline id=history source=history.timeline.json title="How Architecture Publisher got here"
 

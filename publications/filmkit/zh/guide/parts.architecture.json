@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "813c0566f59b7f1b065bb5c77b39dd7b95f9145d"
+      "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
     }
   },
   "components": [
@@ -23,8 +23,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/narrate.py",
-          "line": 62,
-          "end_line": 118,
+          "line": 64,
+          "end_line": 120,
           "label": "Steps"
         }
       ]
@@ -167,8 +167,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/verification.py",
-          "line": 469,
-          "end_line": 514,
+          "line": 464,
+          "end_line": 511,
           "label": "Verify"
         }
       ]

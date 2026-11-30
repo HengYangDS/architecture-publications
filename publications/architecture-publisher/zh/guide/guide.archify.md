@@ -7,7 +7,7 @@
 - [有重叠的布局绝不画出](block:p-layout)；任何布局都画不出的视图会被拒绝，不会缩小。[](source:contract-layout-floor)
 - [只出版已验收的交付物](block:p-accept)，也绝不覆盖另一份不同的交付物。[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.23.0 · 提交 7e5239e · 源码与项目自身的文档 · 更换提交的计数测于 2026-11-18"
+@answer scope="Architecture Publisher v0.24.0 · 提交 0e91ea9 · 源码与项目自身的文档 · 更换提交的计数测于 2026-11-18"
 @meta locale=zh-CN style=editorial
 @source contract-product title="产品" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="含义与形式归谁" path="docs/product-contract.md" lines=38:43
@@ -131,9 +131,9 @@
 @source worklist-repin title="待办清单" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="最小模型" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="最小的模型" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=1670:1676
-@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1090:1095
-@source changelog-0230 title="0.23.0 版本" path="CHANGELOG.md" lines=10:47
+@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=1681:1687
+@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1101:1106
+@source changelog-0240 title="0.24.0 版本" path="CHANGELOG.md" lines=10:19
 @source model-cards title="每个组件一张卡片" path="docs/reference/model.md" lines=316:361
 @source model-ages title="新旧三档" path="docs/reference/model.md" lines=365:371
 @source model-count title="连线上的引用文件数" path="docs/reference/model.md" lines=373:379
@@ -396,7 +396,7 @@
 
 ## Architecture Publisher 怎样走到今天？ {#p-history}
 
-Architecture Publisher 的变更日志始于 2026 年 9 月 18 日的 0.1.0-alpha.0。[](source:changelog-first)10 月 30 日发布的 0.4.0 让它成为通用的出版工具，能把模型出版成多种媒介。[](source:changelog-040)下图从这一版起，列出其中二十一个版本，至 11 月 29 日的 0.23.0 为止；除 0.13.1 外，每版都改变了作者或审阅者看到的东西。[](source:changelog-0230)
+Architecture Publisher 的变更日志始于 2026 年 9 月 18 日的 0.1.0-alpha.0。[](source:changelog-first)10 月 30 日发布的 0.4.0 让它成为通用的出版工具，能把模型出版成多种媒介。[](source:changelog-040)下图从这一版起，列出其中二十二个版本，至 11 月 30 日的 0.24.0 为止；除 0.13.1 外，每版都改变了作者或审阅者看到的东西。[](source:changelog-0240)
 
 @diagram timeline id=history source=history.timeline.json title="Architecture Publisher 怎样走到今天"
 
