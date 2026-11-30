@@ -10,7 +10,7 @@ works already pin their latest.
   in its scope. Its overview lists Lucide 1.83.0 among the supplies, and its history takes v0.24.0, whose LikeC4
   importer parses with LikeC4 1.61.1.
 - The Film Kit work pins v0.40.0 in both languages, with every shifted citation moved and the touched ones reread; the
-  eight files new in its scope fall to the parts that own them, and the watched-characters file the release removed
+  nine files new in its scope fall to the parts that own them, and the watched-characters file the release removed
   leaves its claim. It describes the source checked at its pin, the heteronyms' parts of speech, the reference
   recordings bound to the cast, the font subsets cut from whole fonts, a retained take carried to new fingerprints and
   the check that a release was built in a clean clone of its tag. Its history takes v0.39.0 and v0.40.0.

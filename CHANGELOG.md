@@ -239,7 +239,7 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   release in which the LikeC4 importer parses with LikeC4 1.61.1. At v0.40.0 the Film Kit work describes the source
   checked at its pin, the heteronyms' parts of speech, the reference recordings bound to the cast, the font subsets
   cut from whole fonts, a retained take carried to new fingerprints, and the check that a release was built in a
-  clean clone of its tag; it claims the eight files new in its scope, no longer claims the watched-characters file
+  clean clone of its tag; it claims the nine files new in its scope, no longer claims the watched-characters file
   the release removed, and its history takes v0.39.0 and v0.40.0.
 - The ETHOS work claims the application layer and the operation catalog. The
   AIGW work uses the client's new vocabulary: it no longer has a renaming
