@@ -92,8 +92,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   instead of 2026.11.9, and the hosted jobs keep their CI artifacts for 14 days.
 - The repository's tools run on Node 26.13.1, a security release, and its format check on Prettier
   3.10.1.
-- OpenAI Responses Proxy is pinned at v8.0.1, Architecture Publisher at v0.23.0, Film Kit at
-  v0.38.0, ETHOS at v0.2.0-beta.12, AIGW at v0.13.0 and the Data Department Work Guidelines at v10.2.0.
+- OpenAI Responses Proxy is pinned at v8.0.1, Architecture Publisher at v0.24.0, Film Kit at
+  v0.40.0, ETHOS at v0.2.0-beta.12, AIGW at v0.13.0 and the Data Department Work Guidelines at v10.2.0.
   The Architecture Publisher work lists the `skill` command, describes strips,
   palettes, age bands and the sealed acceptance of an edition, and claims
   `src/style.mjs`. The Film Kit work claims the engine's own draft and picture
@@ -235,6 +235,12 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   sentence whose voice begins more than 0.15 s late, the tools a build names as missing before it runs any node, and
   when the source check holds the narration; it claims the two new files that no part's directory claimed, and its
   history takes v0.37.0, v0.37.1 and v0.38.0.
+  At v0.24.0 the Architecture Publisher work lists Lucide 1.83.0 among its supplies, and its history takes the
+  release in which the LikeC4 importer parses with LikeC4 1.61.1. At v0.40.0 the Film Kit work describes the source
+  checked at its pin, the heteronyms' parts of speech, the reference recordings bound to the cast, the font subsets
+  cut from whole fonts, a retained take carried to new fingerprints, and the check that a release was built in a
+  clean clone of its tag; it claims the eight files new in its scope, no longer claims the watched-characters file
+  the release removed, and its history takes v0.39.0 and v0.40.0.
 - The ETHOS work claims the application layer and the operation catalog. The
   AIGW work uses the client's new vocabulary: it no longer has a renaming
   component, and its catalog, readiness, configuration and rollout panels follow

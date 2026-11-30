@@ -6,7 +6,7 @@
   "title": "Architecture Publisher",
   "question": "How does Architecture Publisher turn an architecture model into a print edition and an HTML page?",
   "summary": "A build validates the model, gives each file in its scope at the pinned revision to the component that claims it, plans the views and lays each out on one grid. It typesets a print edition: the model's overview and one plate per view, each part a card with a strip whose length is in proportion to the size of its files. It also writes one HTML page, which is the author's guide when the model names one; the edition as data, with a reader file for a reader that works from text; and a manifest of their digests. A named reviewer accepts the delivery before it is published.",
-  "scope": "Architecture Publisher as released at v0.23.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
+  "scope": "Architecture Publisher as released at v0.24.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
   "limits": [
     "A component lists only the files under the paths it claims, each file given to its most specific claim; a relation lists only the modules that import or call the other component.",
     "Relations show only imports and process calls in the source, not runtime order; none is drawn for the shared refusal type, the child environment, or the delivery's names and house tokens that many modules read (src/names.mjs, src/house.mjs).",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "architecture-publisher",
     "url": "https://github.com/HengYangDS/architecture-publisher",
-    "revision": "7e5239ed999a1d418977f6456e49d59ff487a0dd"
+    "revision": "0e91ea942a1d1be33ff8af4d68ae7bb44407fd4f"
   },
   "coverage": {
     "include": ["src/", "package.json", "renderers/*/supply/supply.json", "supplies/*/supply.json"]
@@ -137,7 +137,7 @@
         "items": [
           ["Archify", "3.3.0"],
           ["opentype.js", "2.0.0"],
-          ["Lucide", "1.74.0"],
+          ["Lucide", "1.83.0"],
           ["Noto Sans CJK SC", "2.004"],
           ["Source Serif 4", "4.005"],
           ["Source Sans 3", "3.052"]

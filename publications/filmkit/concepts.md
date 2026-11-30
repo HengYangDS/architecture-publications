@@ -1,7 +1,7 @@
 # Film Kit: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `filmkit` at v0.38.0 (`813c056`) that defines or uses the term. Film Kit's own Chinese words come
+names the file of `filmkit` at v0.40.0 (`fd7388b`) that defines or uses the term. Film Kit's own Chinese words come
 from its player (`src/filmkit/delivery/player.py`) and its sample film (`examples/sample-film/`); the owner-approved
 film editions are cited as `ethos-film` at v1.0.1 (`c33e60f`) or `ddwg-film`, the repository
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`), with their file. An edition is one language version of
@@ -61,7 +61,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | approved words; counterexample                                | 认可的说法；反例                     | `src/filmkit/concepts.py`                                                                                      |
 | reading (of a character)                                      | 读音                                 | `src/filmkit/narration/readings.py`                                                                            |
 | spoken form (of a name)                                       | 读法                                 | `src/filmkit/narration/readings.py`                                                                            |
-| watch list; watched Chinese character                         | 关注列表；关注列表里的汉字           | `src/filmkit/narration/watched-characters.toml`                                                                |
+| watch list; watched Chinese character                         | 关注列表；关注列表里的汉字           | `src/filmkit/languages/zh.toml`                                                                                |
 | term (declared Latin-script term)                             | 术语（声明的拉丁字母术语）           | `src/filmkit/narration/terms.py`                                                                               |
 | reference occurrence                                          | 参照处                               | `src/filmkit/narration/terms.py`                                                                               |
 | occurrence plan                                               | 出现位置清单                         | `src/filmkit/narration/readings.py`                                                                            |
@@ -164,7 +164,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | taste; aesthetic judgment                                     | 审美                                 | `src/filmkit/delivery/verification.py`; `src/filmkit/review/measurement.py`                                    |
 | human listening                                               | 人工试听                             | `src/filmkit/review/round.py`                                                                                  |
 | sample film (page)                                            | 样例影片                             | `examples/sample-film/` (its own title 示例影片; Archify's strict qualification rule refuses 示例 on the page) |
-| portable proof; hosted CI; local acceptance                   | 可移植的证明；托管 CI；本地验收      | `CONTRIBUTING.md`; `system/gates.toml`                                                                         |
+| full proof; hosted CI; local acceptance                       | 完整的证明；托管 CI；本地验收        | `CONTRIBUTING.md`; `system/gates.toml`                                                                         |
 | Apple silicon                                                 | Apple 芯片                           | `docs/install.md`                                                                                              |
 | PSNR floor                                                    | PSNR 下限                            | `src/filmkit/delivery/reproduction.py`                                                                         |
 | detail audit                                                  | 细节检测                             | `src/filmkit/picture/detail-audit.mjs`; `src/filmkit/picture/detail_gates.py`                                  |
@@ -212,3 +212,12 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | whole-turn gate                                               | 整圈弧线门禁                         | `src/filmkit/picture/browser.py`                                                                               |
 | load (the host's 1-minute load average)                       | 主机负载；1 分钟平均负载             | `src/filmkit/graph/runs.py`                                                                                    |
 | text table (the audits', of advance widths)                   | 文字宽度表                           | `src/filmkit/picture/metrics.py`                                                                               |
+| font subset; whole font                                       | 字体子集；完整字体                   | `src/filmkit/picture/subsets.py`; `src/filmkit/supply.py`                                                      |
+| identity recording (the narrator's, one for the film)         | 旁白基准录音                         | `src/filmkit/narration/references.py`; `docs/film-layout.md`                                                   |
+| derivation (a cast's, the chain from the identity recording)  | 生成链                               | `src/filmkit/narration/references.py`                                                                          |
+| heteronym; part of speech (of a heteronym occurrence)         | 同形异音词；词性                     | `src/filmkit/narration/readings.py`; `src/filmkit/review/listening_plan.py`                                    |
+| readings (an edition's, `readings.json`)                      | 读音记录                             | `docs/film-layout.md`; `src/filmkit/narration/readings.py`                                                     |
+| carry (a retained take, across a rename)                      | 沿用                                 | `src/filmkit/narration/carry.py`                                                                               |
+| edits file; table of sheets (put to the owner)                | 脚本修改文件；审定表清单             | `src/filmkit/narration/script_edits.py`; `src/filmkit/narration/sheets.py`                                     |
+| clean clone (of a tag, built in place)                        | 干净克隆                             | `src/filmkit/delivery/clean_clone.py`                                                                          |
+| Git runner (the engine's one)                                 | Git 运行器                           | `src/filmkit/git.py`                                                                                           |
