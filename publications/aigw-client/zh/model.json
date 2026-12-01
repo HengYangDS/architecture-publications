@@ -6,7 +6,7 @@
   "title": "AIGW 统一客户端配置",
   "question": "怎样把一份审阅过的配置，带防护地写入每个已准入客户端的文件？",
   "summary": "提供商、模型和客户端的模型选择都放在一份配置 aigw.toml 里，改动时加锁；提供商令牌放在选定的一个存储里。写入客户端文件时走统一的适配器接口，只改写其中归 AIGW 管的设置；整个写入是一次带防护的事务，中途出错会补偿。请求绝不经过 AIGW。",
-  "scope": "v0.13.0 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
+  "scope": "v0.14.0 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
   "limits": [
     "组件只列出它认领的路径下的生产代码文件，关系只列出导入了对方的那些包的文件。",
     "测试及其输入，以及仓库的工具、CI 和文档，都不在范围之内。"
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "1186e29cef325f749450c22b75196de30a0dae3c"
+    "revision": "57265a0c4671a2ced2e614fd605ccda4322e1258"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -87,7 +87,7 @@
                 {
                   "id": "hermes",
                   "label": "Hermes",
-                  "note": "~/.hermes/config.yaml · 除 AIGW 自己的提供商和模型外，其余都归 Hermes"
+                  "note": "~/.hermes/config.yaml · 除 AIGW 自己的提供商、模型和辅助槽位外，其余都归 Hermes"
                 }
               ]
             }
@@ -378,6 +378,7 @@
         "操作": ["发现", "收敛", "规划", "应用", "检视", "验证", "撤回"],
         "测试": "每个适配器都要通过同一套契约测试",
         "记录": "把客户端文件显示的模型选择写进 AIGW 放在旁边的记录，不改动文件本身",
+        "受管设置": "AIGW 在客户端文件中管理的其他设置，另记一份记录，每项都记下 AIGW 写入前的值",
         "程序": "按声明确定每个客户端的程序；声明的程序不见了，就让这个客户端停下"
       },
       "files": [
@@ -391,6 +392,7 @@
         "internal/adapter/target_error.go",
         "internal/adapter/program.go",
         "internal/adapter/extensions.go",
+        "internal/adapter/owned_settings.go",
         "internal/adapter/contract/",
         "internal/adapter/surface/",
         "internal/adapter/verification/"
@@ -422,7 +424,8 @@
       "kind": "client",
       "details": {
         "写入": "~/.claude/settings.json",
-        "映射": "在 modelOverrides 里把每个 Anthropic 模型 ID 映射到所选提供商提供它时用的 ID，并在 settings.json.aigw-owned-keys.json 里记下这个键"
+        "映射": "在 modelOverrides 里把每个 Anthropic 模型 ID 映射到所选提供商提供它时用的 ID，并在 settings.json.aigw-owned-keys.json 里记下这个键",
+        "辅助模型": "写入 env.ANTHROPIC_DEFAULT_HAIKU_MODEL，供后台任务和 haiku 别名使用；用户自己设的值不覆盖"
       },
       "files": ["internal/adapter/claude/"]
     },
@@ -442,7 +445,8 @@
       "kind": "client",
       "details": {
         "写入": "提供商清单（每个模型带上下文窗口）、协议和模型",
-        "读写": "通过 go.yaml.in/yaml/v4；折叠块标量的值保持不变"
+        "读写": "通过 go.yaml.in/yaml/v4；折叠块标量的值保持不变",
+        "辅助模型": "把 approval、title_generation 和 compression 三个块指向它，上下文窗口达到 Hermes 的压缩阈值才写 compression；用户自己设的块不动"
       },
       "files": ["internal/adapter/hermes/"]
     },
@@ -483,6 +487,7 @@
       "details": {
         "管理": "提供商、模型、模型家族、推荐、客户端的模型选择和团队文件",
         "拒绝": "同一提供商的两个模型 label 相同；不分大小写，显式写明还是自动生成都一样",
+        "确定": "按模型家族指定的辅助模型家族，确定每个模型选择的辅助模型",
         "依赖": "只用标准库"
       },
       "files": ["internal/domain/", "manifests/", "go.mod"]
@@ -533,6 +538,7 @@
         "internal/cli/client/list.go",
         "internal/cli/client/program.go",
         "internal/cli/invocation/adopted.go",
+        "internal/cli/invocation/auxiliary.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -587,6 +593,7 @@
       "label": "预览",
       "files": [
         "internal/cli/invocation/adopted.go",
+        "internal/cli/invocation/auxiliary.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -667,6 +674,7 @@
         "internal/cli/config/config.go",
         "internal/cli/config/rollback.go",
         "internal/cli/invocation/adopted.go",
+        "internal/cli/invocation/auxiliary.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -764,6 +772,7 @@
       "to": "synchronization",
       "label": "提交",
       "files": [
+        "internal/app/auxiliary.go",
         "internal/app/catalog.go",
         "internal/app/dependencies.go",
         "internal/app/entrypoint.go",
@@ -776,6 +785,7 @@
       "to": "readiness",
       "label": "报告",
       "files": [
+        "internal/app/auxiliary.go",
         "internal/app/catalog.go",
         "internal/app/dependencies.go",
         "internal/app/entrypoint.go",
@@ -788,6 +798,7 @@
       "to": "diagnostics",
       "label": "探测",
       "files": [
+        "internal/app/auxiliary.go",
         "internal/app/catalog.go",
         "internal/app/dependencies.go",
         "internal/app/entrypoint.go",
@@ -938,6 +949,7 @@
         "internal/adapter/codex/extensions.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
+        "internal/adapter/codex/probe_once.go",
         "internal/adapter/codex/producer.go",
         "internal/adapter/codex/provider.go",
         "internal/adapter/codex/reconcile.go",
@@ -991,10 +1003,13 @@
       "files": [
         "internal/adapter/hermes/adapter.go",
         "internal/adapter/hermes/adapter_verification.go",
+        "internal/adapter/hermes/auxiliary.go",
+        "internal/adapter/hermes/auxiliary_plan.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
+        "internal/adapter/hermes/projection_apply.go",
         "internal/adapter/hermes/record.go",
         "internal/adapter/hermes/selection.go",
         "internal/adapter/hermes/selection_record.go",
@@ -1018,6 +1033,7 @@
         "internal/adapter/codex/extensions.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
+        "internal/adapter/codex/probe_once.go",
         "internal/adapter/codex/producer.go",
         "internal/adapter/codex/provider.go",
         "internal/adapter/codex/reconcile.go",
@@ -1071,10 +1087,13 @@
       "files": [
         "internal/adapter/hermes/adapter.go",
         "internal/adapter/hermes/adapter_verification.go",
+        "internal/adapter/hermes/auxiliary.go",
+        "internal/adapter/hermes/auxiliary_plan.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
+        "internal/adapter/hermes/projection_apply.go",
         "internal/adapter/hermes/record.go",
         "internal/adapter/hermes/selection.go",
         "internal/adapter/hermes/selection_record.go",
@@ -1091,6 +1110,7 @@
         "internal/adapter/apply_failure.go",
         "internal/adapter/conflict.go",
         "internal/adapter/extensions.go",
+        "internal/adapter/owned_settings.go",
         "internal/adapter/program.go",
         "internal/adapter/record.go",
         "internal/adapter/registry.go",
@@ -1110,6 +1130,7 @@
         "internal/adapter/conflict.go",
         "internal/adapter/contract/contract.go",
         "internal/adapter/extensions.go",
+        "internal/adapter/owned_settings.go",
         "internal/adapter/program.go",
         "internal/adapter/record.go",
         "internal/adapter/registry.go",

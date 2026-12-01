@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
       "provider": "github",
-      "revision": "c0308de82eb1714fafdfc19d7a9da58f32d11d41"
+      "revision": "019e53b92b0657061fe2939d20707535d72d5019"
     },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
@@ -42,8 +42,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 930,
-          "end_line": 967,
+          "line": 956,
+          "end_line": 993,
           "label": "4.0.0"
         }
       ]
@@ -57,8 +57,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 911,
-          "end_line": 921,
+          "line": 937,
+          "end_line": 947,
           "label": "4.1.0"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 864,
-          "end_line": 884,
+          "line": 890,
+          "end_line": 910,
           "label": "5.0.0"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 832,
-          "end_line": 847,
+          "line": 858,
+          "end_line": 873,
           "label": "5.0.3"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 783,
-          "end_line": 804,
+          "line": 809,
+          "end_line": 830,
           "label": "5.1.0"
         }
       ]
@@ -119,8 +119,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 646,
-          "end_line": 670,
+          "line": 672,
+          "end_line": 696,
           "label": "7.0.0"
         }
       ]
@@ -134,8 +134,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 630,
-          "end_line": 644,
+          "line": 656,
+          "end_line": 670,
           "label": "7.0.1"
         }
       ]
@@ -149,8 +149,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 574,
-          "end_line": 603,
+          "line": 600,
+          "end_line": 629,
           "label": "7.0.4"
         }
       ]
@@ -164,8 +164,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 541,
-          "end_line": 548,
+          "line": 567,
+          "end_line": 574,
           "label": "7.0.6"
         }
       ]
@@ -179,8 +179,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 416,
-          "end_line": 481,
+          "line": 442,
+          "end_line": 507,
           "label": "7.0.12"
         }
       ]
@@ -195,8 +195,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 250,
-          "end_line": 414,
+          "line": 276,
+          "end_line": 440,
           "label": "8.0.0"
         }
       ]
@@ -211,8 +211,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 185,
-          "end_line": 248,
+          "line": 211,
+          "end_line": 274,
           "label": "9.0.0"
         }
       ]
@@ -226,8 +226,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 160,
-          "end_line": 183,
+          "line": 186,
+          "end_line": 209,
           "label": "9.1.0"
         }
       ]
@@ -241,8 +241,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 134,
-          "end_line": 146,
+          "line": 160,
+          "end_line": 172,
           "label": "9.3.0"
         }
       ]
@@ -257,8 +257,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 104,
-          "end_line": 132,
+          "line": 130,
+          "end_line": 158,
           "label": "10.0.0"
         }
       ]
@@ -272,8 +272,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 59,
-          "end_line": 67,
+          "line": 85,
+          "end_line": 93,
           "label": "10.1.0"
         }
       ]
@@ -287,9 +287,24 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 25,
+          "line": 41,
+          "end_line": 51,
           "label": "10.2.0"
+        }
+      ]
+    },
+    {
+      "id": "v1030",
+      "at": "2026-11-30T19:17:45+08:00",
+      "lane": "duties",
+      "title": "v10.3.0 Next-grade responsibility on willingness and ability",
+      "detail": "A member grows by widening how far others can rely on their work. A responsibility the next grade adds is delegated only to a member who has shown willingness and ability to carry it. The delegation record names the member's agreement and the records each judgment rests on. An attempt in L0 work may come first; it is recorded, but it is not a delegation and gives no S.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 39,
+          "label": "10.3.0"
         }
       ]
     }

@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
+      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
     }
   },
   "components": [
@@ -65,14 +65,14 @@
       "id": "part-judgment",
       "type": "security",
       "label": "录音判定",
-      "sublabel": "录音的八个判定项",
+      "sublabel": "录音的九个判定项",
       "pos": [40, 340],
       "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/judgment.py",
           "line": 1,
-          "end_line": 50,
+          "end_line": 58,
           "label": "Judgment"
         }
       ]
@@ -87,8 +87,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 573,
-          "end_line": 651,
+          "line": 522,
+          "end_line": 600,
           "label": "Assemble"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 537,
-          "end_line": 689,
+          "line": 544,
+          "end_line": 707,
           "label": "Gate"
         }
       ]

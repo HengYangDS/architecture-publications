@@ -6,7 +6,7 @@
   "title": "数据部门工作指南",
   "question": "怎样把读者引到某项工作适用的规则？指南要改，又怎样提出、检查和发布？",
   "summary": "一张任务地图把每个工作问题引到八个主题之一，章程居首。指南及其维护须满足的要求，写在六份 OpenSpec 能力规格里。每项改动都要由已安装的 ETHOS 准入和核验，已签名的版本再分别发到各个代码托管平台。",
-  "scope": "v10.2.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、维护文档、OpenSpec 工作空间和其中的六份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置和 CI 配置。",
+  "scope": "v10.3.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、维护文档、OpenSpec 工作空间和其中的六份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置和 CI 配置。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出两类文件：一类生成、安装或运行对方组件，另一类用链接、写明的路径或需求把读者引到对方、把职责交给对方或约束对方。",
     "八个主题之间只画指向章程的链接；指回入口、任务地图或“仓库变更与发布”的链接，以及别的文档已经给出的指引，都不画。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "c0308de82eb1714fafdfc19d7a9da58f32d11d41"
+    "revision": "019e53b92b0657061fe2939d20707535d72d5019"
   },
   "coverage": {
     "exclude": [
@@ -63,7 +63,7 @@
               "branches": [
                 {
                   "part": "charter",
-                  "note": "两种依据、四条底线，以及四个主题引用的风险分级"
+                  "note": "两种依据、四条底线，以及六个主题引用的风险分级"
                 },
                 {
                   "part": "decide",
@@ -193,7 +193,7 @@
       {
         "title": "版本",
         "items": [
-          ["VERSION", "10.2.0，唯一的发布标识；变更日志跟着它走"],
+          ["VERSION", "10.3.0，唯一的发布标识；变更日志跟着它走"],
           ["标签", "已签名的 vX.Y.Z，与 VERSION 和对应的变更日志条目一致"]
         ],
         "view": "release"
@@ -400,7 +400,7 @@
       "label": "职级、绩效档位与成长",
       "kind": "topic",
       "details": {
-        "负责": "八个职级、S 到 D 绩效档位、评定和晋升"
+        "负责": "八个职级、S 到 D 绩效档位、评定和晋升，以及委托下一职级的责任"
       },
       "files": ["docs/grow.md"]
     },
@@ -527,7 +527,7 @@
       "label": "版本号与变更日志",
       "kind": "identity",
       "details": {
-        "版本": "10.2.0",
+        "版本": "10.3.0",
         "遵循": "SemVer 2.0.0 和 Keep a Changelog 1.1.0"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -737,14 +737,14 @@
       "id": "evolve-charter",
       "from": "evolve",
       "to": "charter",
-      "label": "底线",
+      "label": "底线、风险分级",
       "files": ["docs/evolve.md"]
     },
     {
       "id": "grow-charter",
       "from": "grow",
       "to": "charter",
-      "label": "依据、底线",
+      "label": "依据、底线、风险分级",
       "files": ["docs/grow.md"]
     },
     {
@@ -944,7 +944,7 @@
       "id": "spec-work-practice-grow",
       "from": "spec-work-practice",
       "to": "grow",
-      "label": "职级、绩效档位",
+      "label": "职级、绩效档位、责任委托",
       "files": ["openspec/specs/work-practice/spec.md"]
     },
     {
@@ -1107,7 +1107,7 @@
       "id": "overview",
       "title": "八个主题，章程居首",
       "question": "任务地图把哪类工作问题引到哪个主题？",
-      "summary": "任务地图把每个工作问题引到负责它的主题，处理紧急故障或越界事件的路线排在最前。依据和风险方面的问题引到章程，有四个主题引用它的风险分级。",
+      "summary": "任务地图把每个工作问题引到负责它的主题，处理紧急故障或越界事件的路线排在最前。依据和风险方面的问题引到章程，有六个主题引用它的风险分级。",
       "members": [
         "agent-entry",
         "task-map",
@@ -1141,7 +1141,7 @@
       "id": "practice",
       "title": "“工作实践”对各主题的要求",
       "question": "哪项职责落在哪个主题？各主题共用哪些规则？",
-      "summary": "“工作实践”给章程之下的七个主题规定职责，比如要求“分析与决策”主题界定问题、留下记录。其中四个主题共用章程的风险分级；“实践与演进”和“职级、绩效档位与成长”引用它的底线。",
+      "summary": "“工作实践”给章程之下的七个主题规定职责，比如要求“分析与决策”主题界定问题、留下记录。其中六个主题引用章程的风险分级，只有“沟通”除外；“实践与演进”和“职级、绩效档位与成长”还引用它的底线。",
       "members": [
         "spec-work-practice",
         "decision-records",
