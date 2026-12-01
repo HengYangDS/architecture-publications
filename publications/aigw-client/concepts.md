@@ -1,7 +1,7 @@
 # AIGW Client Projection: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `aigw-cli` at v0.14.0 (`57265a0`) that defines or uses the term; the repository defines no Chinese
+names the file of `aigw-cli` at v0.14.1 (`12daa1f`) that defines or uses the term; the repository defines no Chinese
 renderings of its own, and its glossary is `docs/concepts/product-concepts.md`. Command names, flags, paths, package
 names, `aigw check` depths and readiness JSON values stay in Latin type.
 
@@ -127,6 +127,9 @@ names, `aigw check` depths and readiness JSON values stay in Latin type.
 | auxiliary work; background work (of a client)                                          | 辅助任务；后台任务                                               | `internal/domain/model.go`, `internal/adapter/claude/owned_keys.go`                            |
 | auxiliary slot (Hermes); approval, title generation, compression (its tasks)           | 辅助槽位；审批、标题生成、压缩                                   | `internal/adapter/hermes/auxiliary.go`                                                         |
 | compression threshold (Hermes)                                                         | 压缩阈值                                                         | `internal/adapter/hermes/auxiliary.go`                                                         |
+| verification home (Hermes); install-state folder                                       | 验证用主目录；安装状态目录                                       | `internal/adapter/hermes/verification_home.go`                                                 |
+| dependency environment (that a Hermes installation selects)                            | 依赖环境                                                         | `internal/adapter/hermes/verification_runtime.go`                                              |
+| clone (a file); folder tree                                                            | 克隆；目录树                                                     | `internal/platform/clone.go`                                                                   |
 | owned setting; record of owned settings                                                | 受管设置；受管设置的记录                                         | `internal/adapter/owned_settings.go`                                                           |
 | selection preview                                                                      | 选择预览                                                         | `internal/app/auxiliary.go`                                                                    |
 | literal block; folded block scalar (YAML)                                              | 字面块；折叠块标量                                               | `CHANGELOG.md`                                                                                 |

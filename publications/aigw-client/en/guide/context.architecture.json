@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/aigw-cli.git",
       "provider": "github",
-      "revision": "57265a0c4671a2ced2e614fd605ccda4322e1258"
+      "revision": "12daa1f674b32849427fb4467d6d74082f7c7fb3"
     }
   },
   "components": [

@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/architecture-publisher",
       "provider": "github",
-      "revision": "0e91ea942a1d1be33ff8af4d68ae7bb44407fd4f"
+      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
     },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
@@ -39,8 +39,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1101,
-          "end_line": 1111,
+          "line": 1143,
+          "end_line": 1153,
           "label": "0.4.0"
         }
       ]
@@ -55,8 +55,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1056,
-          "end_line": 1061,
+          "line": 1098,
+          "end_line": 1103,
           "label": "0.6.0"
         }
       ]
@@ -71,8 +71,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 949,
-          "end_line": 994,
+          "line": 991,
+          "end_line": 1036,
           "label": "0.8.0"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 932,
-          "end_line": 940,
+          "line": 974,
+          "end_line": 982,
           "label": "0.9.0"
         }
       ]
@@ -102,14 +102,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 888,
-          "end_line": 899,
+          "line": 930,
+          "end_line": 941,
           "label": "0.10.0"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 924,
-          "end_line": 927,
+          "line": 966,
+          "end_line": 969,
           "label": "Removed"
         }
       ]
@@ -123,8 +123,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 875,
-          "end_line": 886,
+          "line": 917,
+          "end_line": 928,
           "label": "0.10.1"
         }
       ]
@@ -138,8 +138,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 866,
-          "end_line": 873,
+          "line": 908,
+          "end_line": 915,
           "label": "0.10.2"
         }
       ]
@@ -153,8 +153,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 845,
-          "end_line": 858,
+          "line": 887,
+          "end_line": 900,
           "label": "0.11.0"
         }
       ]
@@ -168,8 +168,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 817,
-          "end_line": 843,
+          "line": 859,
+          "end_line": 885,
           "label": "0.12.0"
         }
       ]
@@ -184,8 +184,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 760,
-          "end_line": 815,
+          "line": 802,
+          "end_line": 857,
           "label": "0.13.0"
         }
       ]
@@ -199,8 +199,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 748,
-          "end_line": 758,
+          "line": 790,
+          "end_line": 800,
           "label": "0.13.1"
         }
       ]
@@ -214,8 +214,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 712,
-          "end_line": 746,
+          "line": 754,
+          "end_line": 788,
           "label": "0.14.0"
         }
       ]
@@ -230,8 +230,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 480,
-          "end_line": 710,
+          "line": 522,
+          "end_line": 752,
           "label": "0.15.0"
         }
       ]
@@ -246,8 +246,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 386,
-          "end_line": 478,
+          "line": 428,
+          "end_line": 520,
           "label": "0.16.0"
         }
       ]
@@ -261,8 +261,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 338,
-          "end_line": 384,
+          "line": 380,
+          "end_line": 426,
           "label": "0.17.0"
         }
       ]
@@ -277,8 +277,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 277,
-          "end_line": 336,
+          "line": 319,
+          "end_line": 378,
           "label": "0.18.0"
         }
       ]
@@ -292,8 +292,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 256,
-          "end_line": 275,
+          "line": 298,
+          "end_line": 317,
           "label": "0.19.0"
         }
       ]
@@ -308,8 +308,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 210,
-          "end_line": 254,
+          "line": 252,
+          "end_line": 296,
           "label": "0.20.0"
         }
       ]
@@ -324,8 +324,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 146,
-          "end_line": 208,
+          "line": 188,
+          "end_line": 250,
           "label": "0.21.0"
         }
       ]
@@ -340,8 +340,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 60,
-          "end_line": 144,
+          "line": 102,
+          "end_line": 186,
           "label": "0.22.0"
         }
       ]
@@ -356,8 +356,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 21,
-          "end_line": 58,
+          "line": 63,
+          "end_line": 100,
           "label": "0.23.0"
         }
       ]
@@ -371,9 +371,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 10,
-          "end_line": 19,
+          "line": 52,
+          "end_line": 61,
           "label": "0.24.0"
+        }
+      ]
+    },
+    {
+      "id": "v0250",
+      "at": "2026-12-02T03:04:02+08:00",
+      "lane": "layout",
+      "kind": "change",
+      "title": "0.25.0 Notes, trunks and title blocks",
+      "detail": "Where its notes fit, a plate in tiers numbers its parts on their cards and sets the notes beside or under the figure. Relations that converge on one card may share a trunk. Each plate's foot is a title block, and no card is stretched to fill a plate.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 10,
+          "end_line": 50,
+          "label": "0.25.0"
         }
       ]
     }

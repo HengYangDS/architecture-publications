@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/aigw-cli.git",
       "provider": "github",
-      "revision": "57265a0c4671a2ced2e614fd605ccda4322e1258"
+      "revision": "12daa1f674b32849427fb4467d6d74082f7c7fb3"
     },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
@@ -42,14 +42,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1710,
-          "end_line": 1718,
+          "line": 1725,
+          "end_line": 1733,
           "label": "0.1.0"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1798,
-          "end_line": 1799,
+          "line": 1813,
+          "end_line": 1814,
           "label": "0.1.0"
         }
       ]
@@ -64,8 +64,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1624,
-          "end_line": 1648,
+          "line": 1639,
+          "end_line": 1663,
           "label": "0.2.0"
         }
       ]
@@ -80,8 +80,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1596,
-          "end_line": 1622,
+          "line": 1611,
+          "end_line": 1637,
           "label": "0.3.0"
         }
       ]
@@ -95,8 +95,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1375,
-          "end_line": 1401,
+          "line": 1390,
+          "end_line": 1416,
           "label": "0.4.1"
         }
       ]
@@ -110,8 +110,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1311,
-          "end_line": 1321,
+          "line": 1326,
+          "end_line": 1336,
           "label": "0.4.5"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1295,
-          "end_line": 1309,
+          "line": 1310,
+          "end_line": 1324,
           "label": "0.4.6"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1284,
-          "end_line": 1293,
+          "line": 1299,
+          "end_line": 1308,
           "label": "0.4.7"
         }
       ]
@@ -156,8 +156,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1262,
-          "end_line": 1272,
+          "line": 1277,
+          "end_line": 1287,
           "label": "0.4.9"
         }
       ]
@@ -172,8 +172,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1143,
-          "end_line": 1168,
+          "line": 1158,
+          "end_line": 1183,
           "label": "0.4.16"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1112,
-          "end_line": 1141,
+          "line": 1127,
+          "end_line": 1156,
           "label": "0.4.17"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 995,
-          "end_line": 1036,
+          "line": 1010,
+          "end_line": 1051,
           "label": "0.5.0"
         }
       ]
@@ -218,8 +218,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 965,
-          "end_line": 973,
+          "line": 980,
+          "end_line": 988,
           "label": "0.6.1"
         }
       ]
@@ -234,8 +234,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 743,
-          "end_line": 964,
+          "line": 758,
+          "end_line": 979,
           "label": "0.7.0"
         }
       ]
@@ -249,8 +249,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 704,
-          "end_line": 742,
+          "line": 719,
+          "end_line": 757,
           "label": "0.7.1"
         }
       ]
@@ -264,8 +264,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 666,
-          "end_line": 702,
+          "line": 681,
+          "end_line": 717,
           "label": "0.7.2"
         }
       ]
@@ -280,8 +280,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 599,
-          "end_line": 664,
+          "line": 614,
+          "end_line": 679,
           "label": "0.8.0"
         }
       ]
@@ -295,8 +295,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 577,
-          "end_line": 597,
+          "line": 592,
+          "end_line": 612,
           "label": "0.8.1"
         }
       ]
@@ -311,8 +311,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 520,
-          "end_line": 575,
+          "line": 535,
+          "end_line": 590,
           "label": "0.8.2"
         }
       ]
@@ -327,8 +327,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 472,
-          "end_line": 518,
+          "line": 487,
+          "end_line": 533,
           "label": "0.8.3"
         }
       ]
@@ -342,8 +342,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 441,
-          "end_line": 470,
+          "line": 456,
+          "end_line": 485,
           "label": "0.9.0"
         }
       ]
@@ -358,8 +358,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 320,
-          "end_line": 439,
+          "line": 335,
+          "end_line": 454,
           "label": "0.10.0"
         }
       ]
@@ -374,8 +374,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 178,
-          "end_line": 318,
+          "line": 193,
+          "end_line": 333,
           "label": "0.11.0"
         }
       ]
@@ -390,8 +390,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 84,
-          "end_line": 176,
+          "line": 99,
+          "end_line": 191,
           "label": "0.12.0"
         }
       ]
@@ -406,8 +406,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 57,
-          "end_line": 82,
+          "line": 72,
+          "end_line": 97,
           "label": "0.13.0"
         }
       ]
@@ -422,9 +422,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 14,
-          "end_line": 42,
+          "line": 29,
+          "end_line": 57,
           "label": "0.14.0"
+        }
+      ]
+    },
+    {
+      "id": "v0141",
+      "at": "2026-12-01T22:53:43+08:00",
+      "lane": "commands",
+      "kind": "alert",
+      "title": "v0.14.1 Hermes is checked on a private copy",
+      "detail": "aigw check hermes --depth client no longer links the operator's Hermes dependency state into its verification home, where a dependency sync could make Hermes delete the operator's selected environment through the link. Hermes now starts on a copy of that environment, with a private install-state folder. The check refuses a missing or incomplete environment, naming hermes pm repair, and a Hermes before 0.23.5.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 14,
+          "end_line": 27,
+          "label": "0.14.1"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "title": "Architecture Publisher",
   "question": "How does Architecture Publisher turn an architecture model into a print edition and an HTML page?",
   "summary": "A build validates the model, gives each file in its scope at the pinned revision to the component that claims it, plans the views and lays each out on one grid. It typesets a print edition: the model's overview and one plate per view, each part a card with a strip whose length is in proportion to the size of its files. It also writes one HTML page, which is the author's guide when the model names one; the edition as data, with a reader file for a reader that works from text; and a manifest of their digests. A named reviewer accepts the delivery before it is published.",
-  "scope": "Architecture Publisher as released at v0.24.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
+  "scope": "Architecture Publisher as released at v0.25.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
   "limits": [
     "A component lists only the files under the paths it claims, each file given to its most specific claim; a relation lists only the modules that import or call the other component.",
     "Relations show only imports and process calls in the source, not runtime order; none is drawn for the shared refusal type, the child environment, or the delivery's names and house tokens that many modules read (src/names.mjs, src/house.mjs).",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "architecture-publisher",
     "url": "https://github.com/HengYangDS/architecture-publisher",
-    "revision": "0e91ea942a1d1be33ff8af4d68ae7bb44407fd4f"
+    "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
   },
   "coverage": {
     "include": ["src/", "package.json", "renderers/*/supply/supply.json", "supplies/*/supply.json"]
@@ -415,7 +415,7 @@
       "kind": "engine",
       "details": {
         "places": "cards on one grid",
-        "fills": "the blank its rows leave, with a band, a card on its side or spread rows"
+        "sizes": "each card as large as its content; none is stretched to fill a plate"
       },
       "files": ["src/layout/"]
     },
@@ -424,7 +424,8 @@
       "label": "Rows",
       "kind": "engine",
       "details": {
-        "orders": "tiers or layers"
+        "orders": "tiers or layers",
+        "moves": "a lone card into the row above or below it, for a plate's further rows"
       },
       "files": ["src/layout/rows.mjs"]
     },
@@ -442,7 +443,7 @@
       "label": "Wires",
       "kind": "engine",
       "details": {
-        "forms": "buses and corridors"
+        "forms": "buses, corridors and trunks"
       },
       "files": ["src/layout/channels.mjs"]
     },
@@ -473,6 +474,7 @@
         "chooses": "for each view, tiers, a matrix, a radial figure or a spine",
         "records": "the balance gates each plate misses, for the reviewer",
         "draws": "each part as one card, its strip's length the size of its files, on one scale for the edition",
+        "numbers": "each part of a plate in tiers that states a detail or claims a path, on its card and in a note beside or under the figure, where the notes fit",
         "justifies": "a part's details in an edition written without spaces between words, each line but a detail's last spread to one measure",
         "names": "what a figure shows and a card does not say, in its plate's key; the hub by lines twice as heavy"
       },
@@ -553,6 +555,7 @@
         "typesets": "the record, every plate and the overview in one Typst pass, as PDF/A-3a and PDF/UA-1",
         "renders": "the overview's and each plate's page as PNG at each width, and each plate's figure alone as PNG and SVG",
         "sets": "its own words in the model's language",
+        "titles": "each plate's foot as a drawing sheet's title block: the work and its release, the plate among how many and its title, the commit and its date, the editors, the language and the licence; a field the work does not state is left out",
         "adds": "a colophon page to an accepted delivery: a round mark and an acceptance slip"
       },
       "files": ["src/edition/"]

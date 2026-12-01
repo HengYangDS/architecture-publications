@@ -7,7 +7,7 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 - [客户端文件里没有令牌](block:p-token)：客户端需要时，由凭据助手从选定的那个存储读取令牌。[](source:helper-projection)
 - [每一级检查多证明一件事](block:p-ready)，而客户端文件已同步，不等于请求已得到应答。[](source:experience-readiness)
 
-@answer scope="AIGW v0.14.0 · 提交 57265a0 · 源代码及自带文档"
+@answer scope="AIGW v0.14.1 · 提交 12daa1f · 源代码及自带文档"
 @meta locale=zh-CN style=editorial
 @source readme-what title="AIGW 是什么" path="README.md" lines=3:6
 @source readme-install title="安装" path="README.md" lines=30:43
@@ -44,7 +44,7 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source experience-questions title="三个问题" path="docs/experience/terminal-experience.md" lines=11:15
 @source experience-readiness title="就绪状态，逐项分解" path="docs/experience/terminal-experience.md" lines=17:27
 @source adapter-admission title="两种准入" path="docs/governance/adapter-admission.md" lines=13:23
-@source acceptance-journey title="真实客户端的发布流程" path="docs/operations/real-client-acceptance.md" lines=66:76
+@source acceptance-journey title="真实客户端的发布流程" path="docs/operations/real-client-acceptance.md" lines=72:82
 @source rollout-intro title="团队推行" path="docs/guides/team-rollout.md" lines=11:13
 @source rollout-maintainer title="维护者的步骤" path="docs/guides/team-rollout.md" lines=15:29
 @source boundary title="权威来源与统一配置的边界" path="docs/architecture/authority-and-projection-boundary.md" lines=38:41
@@ -74,22 +74,22 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source readme-for title="aigw 接受的客户端" path="README.md" lines=166:166
 @source readme-environment title="环境变量中的令牌" path="README.md" lines=185:187
 @source manifest-provider title="团队文件里的一个提供商" path="manifests/team.toml" lines=1:18
-@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1710:1718
-@source changelog-0120 title="0.12.0 的发布" path="CHANGELOG.md" lines=84:176
-@source changelog-0130 title="0.13.0 的发布" path="CHANGELOG.md" lines=57:82
-@source setup-model-kept title="首次 setup 保留的模型偏好" path="CHANGELOG.md" lines=708:712
-@source team-labels title="团队文件替换的 label" path="CHANGELOG.md" lines=713:715
-@source check-parent-session title="在智能体会话里检查客户端" path="CHANGELOG.md" lines=716:720
-@source check-client-report title="客户端自己报出的警告或错误" path="CHANGELOG.md" lines=670:681
-@source check-codex-memory title="检查客户端时 Codex 的记忆任务" path="CHANGELOG.md" lines=682:683
-@source redaction-forms title="脱敏涵盖的凭据形式" path="CHANGELOG.md" lines=684:688
-@source check-schema title="aigw check 的 JSON 文档" path="CHANGELOG.md" lines=692:696
-@source team-lines title="每条产品线的最新模型" path="CHANGELOG.md" lines=697:699
-@source keychain-foreign title="另一个程序存入的钥匙串条目" path="CHANGELOG.md" lines=603:628
-@source rollback-credentials title="程序回滚不移动凭据" path="CHANGELOG.md" lines=635:639
-@source keychain-migration title="没有命令迁移钥匙串条目" path="CHANGELOG.md" lines=640:646
-@source token-empty title="已存入但为空的令牌" path="CHANGELOG.md" lines=653:660
-@source team-per-provider title="按提供商挑选模型" path="CHANGELOG.md" lines=529:533
+@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1725:1733
+@source changelog-0120 title="0.12.0 的发布" path="CHANGELOG.md" lines=99:191
+@source changelog-0130 title="0.13.0 的发布" path="CHANGELOG.md" lines=72:97
+@source setup-model-kept title="首次 setup 保留的模型偏好" path="CHANGELOG.md" lines=723:727
+@source team-labels title="团队文件替换的 label" path="CHANGELOG.md" lines=728:730
+@source check-parent-session title="在智能体会话里检查客户端" path="CHANGELOG.md" lines=731:735
+@source check-client-report title="客户端自己报出的警告或错误" path="CHANGELOG.md" lines=685:696
+@source check-codex-memory title="检查客户端时 Codex 的记忆任务" path="CHANGELOG.md" lines=697:698
+@source redaction-forms title="脱敏涵盖的凭据形式" path="CHANGELOG.md" lines=699:703
+@source check-schema title="aigw check 的 JSON 文档" path="CHANGELOG.md" lines=707:711
+@source team-lines title="每条产品线的最新模型" path="CHANGELOG.md" lines=712:714
+@source keychain-foreign title="另一个程序存入的钥匙串条目" path="CHANGELOG.md" lines=618:643
+@source rollback-credentials title="程序回滚不移动凭据" path="CHANGELOG.md" lines=650:654
+@source keychain-migration title="没有命令迁移钥匙串条目" path="CHANGELOG.md" lines=655:661
+@source token-empty title="已存入但为空的令牌" path="CHANGELOG.md" lines=668:675
+@source team-per-provider title="按提供商挑选模型" path="CHANGELOG.md" lines=544:548
 @source team-selection title="应用团队文件时为谁选定模型" path="internal/cli/setup/team.go" lines=74:79
 @source model-label title="为模型自动生成的 label" path="internal/domain/model.go" lines=652:691
 @source label-shared title="同一提供商的两个模型 label 相同" path="internal/domain/model_validation.go" lines=90:103
@@ -104,8 +104,8 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source family-models title="客户端为一个提供商列出的模型" path="internal/domain/model.go" lines=613:634
 @source hermes-yaml title="YAML 库" path="go.mod" lines=22:22
 @source hermes-encode title="Hermes 的配置怎样写出" path="internal/adapter/hermes/document.go" lines=115:120
-@source hermes-blocks title="Hermes 配置里的字面块" path="CHANGELOG.md" lines=551:556
-@source hermes-folded title="Hermes 配置里的折叠块标量" path="CHANGELOG.md" lines=573:575
+@source hermes-blocks title="Hermes 配置里的字面块" path="CHANGELOG.md" lines=566:571
+@source hermes-folded title="Hermes 配置里的折叠块标量" path="CHANGELOG.md" lines=588:590
 @source team-apply title="不论令牌结果如何都应用团队文件" path="internal/cli/setup/team.go" lines=214:218
 @source team-acquire title="setup 要求输入哪些令牌" path="internal/cli/setup/team_tokens.go" lines=14:21
 @source team-choose title="询问你持有哪些提供商的令牌" path="internal/cli/setup/team_tokens.go" lines=60:62
@@ -116,10 +116,10 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source team-schema title="aigw setup --from 的 JSON 文档" path="internal/cli/setup/team.go" lines=25:29
 @source team-token-states title="应用团队文件后提供商令牌的状态" path="internal/cli/setup/team.go" lines=31:45
 @source team-token-item title="文档里令牌的状态和原因" path="internal/cli/setup/team_report.go" lines=137:145
-@source token-refusal title="提供商拒绝令牌" path="CHANGELOG.md" lines=495:498
+@source token-refusal title="提供商拒绝令牌" path="CHANGELOG.md" lines=510:513
 @source token-validate title="setup 怎样校验令牌" path="internal/cli/setup/team.go" lines=411:417
 @source token-catalog-request title="向提供商清单发出的请求" path="internal/domain/probe.go" lines=34:36
-@source token-limit title="令牌校验的已知局限" path="CHANGELOG.md" lines=510:518
+@source token-limit title="令牌校验的已知局限" path="CHANGELOG.md" lines=525:533
 @source team-suheai title="团队文件里的 Suhe.AI" path="manifests/team.toml" lines=473:476
 @source team-recommendations title="团队文件里的推荐" path="manifests/team.toml" lines=740:770
 @source team-export-arrays title="导出的团队文件里的宽数组" path="internal/store/file.go" lines=345:364
@@ -130,12 +130,13 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source follow-hermes title="Hermes 自选的模型" path="internal/adapter/hermes/adapter.go" lines=236:243
 @source claude-overrides title="Claude Code 的 modelOverrides" path="internal/adapter/claude/model_overrides.go" lines=12:17
 @source desktop-behaves title="Claude Desktop 模型条目中的 behavesAs" path="internal/adapter/claudedesktop/adapter.go" lines=257:260
-@source token-deadline title="凭据操作到时限时进行到哪一步" path="CHANGELOG.md" lines=463:466
+@source token-deadline title="凭据操作到时限时进行到哪一步" path="CHANGELOG.md" lines=478:481
 @source token-unobserved title="凭据存储说不清令牌在不在" path="internal/app/activation/activation.go" lines=70:73
 @source token-unobserved-action title="凭据存储说不清时的下一步" path="internal/app/activation/activation.go" lines=140:149
 @source waiting-checked title="等待令牌的客户端的文件" path="internal/app/synchronization/record.go" lines=62:68
 @source check-schema-version title="aigw check 的 JSON 文档版本" path="internal/cli/check/report.go" lines=14:19
-@source changelog-0140 title="0.14.0 的发布" path="CHANGELOG.md" lines=14:42
+@source changelog-0140 title="0.14.0 的发布" path="CHANGELOG.md" lines=29:57
+@source changelog-0141 title="0.14.1 的发布" path="CHANGELOG.md" lines=14:27
 @source auxiliary-model title="所选模型的辅助模型" path="internal/domain/auxiliary_model.go" lines=18:34
 @source team-auxiliary title="团队文件中的辅助模型家族" path="manifests/team.toml" lines=587:658
 @source claude-auxiliary title="Claude Code 的辅助模型" path="internal/adapter/claude/owned_keys.go" lines=15:39
@@ -143,6 +144,11 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source hermes-auxiliary title="Hermes 的辅助槽位" path="internal/adapter/hermes/auxiliary.go" lines=13:25
 @source hermes-slots title="用户自己设的辅助槽位" path="internal/adapter/hermes/auxiliary_plan.go" lines=34:43
 @source auxiliary-report title="报告中的辅助模型" path="internal/app/auxiliary.go" lines=12:19
+@source hermes-verification-home title="Hermes 的验证用主目录" path="internal/adapter/hermes/verification_home.go" lines=177:182
+@source hermes-verification-steps title="建立验证用主目录的步骤" path="internal/adapter/hermes/verification_home.go" lines=212:219
+@source hermes-verification-refusal title="Hermes 验证拒绝时给出的提示" path="internal/adapter/hermes/verification_runtime.go" lines=21:31
+@source hermes-environment-refusal title="所选依赖环境缺失或不完整" path="internal/adapter/hermes/verification_runtime.go" lines=124:138
+@source clone-tree title="复制目录树" path="internal/platform/clone.go" lines=13:20
 
 ## 谁使用 AIGW，它又牵涉到什么？ {#p-context}
 
@@ -335,6 +341,10 @@ AIGW 的输出回答三个问题：选中了什么，是否就绪，下一步做
 
 检查 Claude Code 时，如果它的设置指定了辅助模型，`--depth client` 还会用 `haiku` 别名再运行一次。这次运行只有在请求用的是辅助模型时才算通过。[](source:claude-auxiliary-check)
 
+检查 Hermes 时，`--depth client` 在一个临时的验证用主目录里启动 Hermes。所用依赖环境是一份私有副本，从已安装的 Hermes 选定的那个环境复制而来。[](source:hermes-verification-home)[](source:hermes-verification-steps)文件系统支持克隆时，副本里的每个普通文件都是克隆出来的。[](source:clone-tree)Hermes 另有自己的安装状态目录，所以对操作者已安装的 Hermes，它不修复、不构建，也不删除任何东西。[](source:hermes-verification-home)[](source:changelog-0141)
+
+所选环境缺失或不完整时，检查在启动 Hermes 之前就拒绝，并提示运行 `hermes pm repair`。[](source:hermes-verification-steps)[](source:hermes-environment-refusal)[](source:hermes-verification-refusal)已安装的 Hermes 早于 0.23.5 时，检查同样拒绝。[](source:hermes-verification-refusal)
+
 Codex 或 Claude Code 自己报出警告或错误时，`aigw check <client> --depth client` 会说明该怎么办。它会指出客户端称为已弃用的配置键，例如 `[features].multi_agent`，给出的修复办法就是删掉这个键。[](source:check-client-report)
 
 对其他报告，加上 `--verbose` 后，AIGW 的输出之后会附上客户端自己的输出，最多四行。这些行里没有提供商令牌，也没有已知形式的凭据。客户端自行认证或经外部凭据助手认证时，不显示这些行，修复办法是直接运行客户端本身。[](source:check-client-report)
@@ -412,7 +422,7 @@ AIGW 的脱敏涵盖从 `Authorization` 头到行尾这一段、cookie 头，以
 
 ## AIGW 怎样走到今天？ {#p-history}
 
-AIGW 于 2026 年 9 月 19 日发布 v0.1.0。本页所述的 v0.14.0，`CHANGELOG.md` 记的日期是 11 月 30 日。[](source:changelog-010)[](source:changelog-0140)下图选出二十五个版本，每个都改变了 AIGW 为用户做的事；仍待解决的事项列在本页最后。
+AIGW 于 2026 年 9 月 19 日发布 v0.1.0。本页所述的 v0.14.1，`CHANGELOG.md` 记的日期是 12 月 1 日。[](source:changelog-010)[](source:changelog-0141)下图选出二十六个版本，每个都改变了 AIGW 为用户做的事；仍待解决的事项列在本页最后。
 
 @diagram timeline id=history source=history.timeline.json title="AIGW 怎样走到今天"
 
