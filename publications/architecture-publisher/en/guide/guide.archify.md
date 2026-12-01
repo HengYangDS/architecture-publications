@@ -7,16 +7,16 @@
 - [A layout with an overlap is never drawn](block:p-layout), and a view that no layout draws is refused, not shrunk.[](source:contract-layout-floor)
 - [Only an accepted delivery is published](block:p-accept), and never over a different one.[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.24.0 · commit 0e91ea9 · its source and its own documents · re-pin counts measured on 2026-11-18"
+@answer scope="Architecture Publisher v0.25.0 · commit 6fe49dc · its source and its own documents · re-pin counts measured on 2026-11-18"
 @meta locale=en style=editorial
 @source contract-product title="The product" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=38:43
 @source contract-processing title="The six steps of a build" path="docs/product-contract.md" lines=73:86
 @source contract-bytes title="The same inputs, the same bytes" path="docs/product-contract.md" lines=88:90
-@source contract-guide title="The guide and the generated page" path="docs/product-contract.md" lines=135:145
-@source contract-layout-floor title="Cards, wires and no overlap" path="docs/product-contract.md" lines=158:171
-@source contract-acceptance title="Acceptance and publication" path="docs/product-contract.md" lines=183:187
-@source contract-counts title="Counts, never refusals" path="docs/product-contract.md" lines=198:200
+@source contract-guide title="The guide and the generated page" path="docs/product-contract.md" lines=142:152
+@source contract-layout-floor title="Cards, wires and no overlap" path="docs/product-contract.md" lines=165:178
+@source contract-acceptance title="Acceptance and publication" path="docs/product-contract.md" lines=190:194
+@source contract-counts title="Counts, never refusals" path="docs/product-contract.md" lines=205:207
 @source model-meaning title="The only source of meaning" path="docs/reference/model.md" lines=11:17
 @source model-fields title="Top-level fields" path="docs/reference/model.md" lines=61:89
 @source model-unknown title="Unknown fields" path="docs/reference/model.md" lines=108:109
@@ -35,19 +35,19 @@
 @source ops-build title="archpub build" path="docs/reference/operations.md" lines=113:115
 @source ops-migrate title="Import, scaffold and migrate" path="docs/reference/operations.md" lines=129:131
 @source cli-exit title="Exit status and refusals" path="docs/reference/command-line.md" lines=40:57
-@source ops-rows title="Rows, placement and channels" path="docs/reference/operations.md" lines=149:163
-@source ops-overlap title="A layout never overlaps" path="docs/reference/operations.md" lines=165:170
-@source ops-gates title="The four balance gates" path="docs/reference/operations.md" lines=203:208
-@source ops-page title="The generated page" path="docs/reference/operations.md" lines=303:312
-@source ops-page-grid title="The page's diagrams on the same grid" path="docs/reference/operations.md" lines=314:319
-@source ops-overview title="The overview" path="docs/reference/operations.md" lines=378:394
-@source ops-guide title="The guide" path="docs/reference/operations.md" lines=398:415
-@source ops-guide-clone title="Sources verified at the revision" path="docs/reference/operations.md" lines=417:425
-@source ops-scaffold title="A starting guide" path="docs/reference/operations.md" lines=427:430
-@source ops-delivery title="The delivery's files" path="docs/reference/operations.md" lines=437:453
-@source ops-manifest title="The manifest" path="docs/reference/operations.md" lines=459:477
-@source ops-accept title="archpub accept" path="docs/reference/operations.md" lines=481:485
-@source ops-publish title="archpub publish" path="docs/reference/operations.md" lines=533:537
+@source ops-rows title="Rows, placement and channels" path="docs/reference/operations.md" lines=149:165
+@source ops-overlap title="A layout never overlaps" path="docs/reference/operations.md" lines=167:172
+@source ops-gates title="The four balance gates" path="docs/reference/operations.md" lines=208:213
+@source ops-page title="The generated page" path="docs/reference/operations.md" lines=321:330
+@source ops-page-grid title="The page's diagrams on the same grid" path="docs/reference/operations.md" lines=332:337
+@source ops-overview title="The overview" path="docs/reference/operations.md" lines=396:412
+@source ops-guide title="The guide" path="docs/reference/operations.md" lines=416:433
+@source ops-guide-clone title="Sources verified at the revision" path="docs/reference/operations.md" lines=435:443
+@source ops-scaffold title="A starting guide" path="docs/reference/operations.md" lines=445:448
+@source ops-delivery title="The delivery's files" path="docs/reference/operations.md" lines=455:471
+@source ops-manifest title="The manifest" path="docs/reference/operations.md" lines=477:495
+@source ops-accept title="archpub accept" path="docs/reference/operations.md" lines=499:503
+@source ops-publish title="archpub publish" path="docs/reference/operations.md" lines=551:555
 @source readme-layout title="Layout is a grid" path="README.md" lines=63:65
 @source build-prepare title="One build's route" path="src/build.mjs" lines=193:313
 @source overview-warnings title="What a check warns of on the overview" path="src/build.mjs" lines=127:168
@@ -86,26 +86,28 @@
 @source overview-forms title="What a statement may hold" path="src/model/overview.mjs" lines=1:10
 @source drawn-layout title="How the page is laid out" path="src/overview/drawn.typ" lines=3:11
 @source drawn-fit title="A page at two spacings" path="src/overview/drawn.typ" lines=763:780
-@source contract-plate-floor title="The plate quality floor" path="docs/product-contract.md" lines=149:154
-@source ops-plate title="A plate" path="docs/reference/operations.md" lines=192:199
-@source ops-reading title="A plate's width and reading" path="docs/reference/operations.md" lines=219:257
-@source ops-edition title="The print edition" path="docs/reference/operations.md" lines=259:276
+@source contract-plate-floor title="The plate quality floor" path="docs/product-contract.md" lines=156:161
+@source ops-plate title="A plate" path="docs/reference/operations.md" lines=194:204
+@source ops-reading title="A plate's width and reading" path="docs/reference/operations.md" lines=226:266
+@source ops-edition title="The print edition" path="docs/reference/operations.md" lines=268:285
 @source house-reading title="What a plate's reading does when it is too tall" path="src/overview/house.typ" lines=621:657
-@source ops-edition-text title="Text, dates and page images" path="docs/reference/operations.md" lines=278:301
+@source ops-edition-text title="Text, dates and page images" path="docs/reference/operations.md" lines=287:319
 @source ops-refusal-paths title="Where a refusal points" path="docs/reference/refusals.md" lines=17:19
-@source plates-compositions title="Every composition a plate tries" path="src/poster/compose/plates.mjs" lines=178:191
-@source plates-line-warnings title="What a build says of its plates' lines" path="src/poster/compose/plates.mjs" lines=98:130
-@source plates-admit title="A view the body admits" path="src/poster/compose/plates.mjs" lines=271:289
-@source plates-width title="The plate width rule" path="src/poster/compose/plates.mjs" lines=396:471
+@source plates-compositions title="Every composition a plate tries" path="src/poster/compose/plates.mjs" lines=179:192
+@source plates-line-warnings title="What a build says of its plates' lines" path="src/poster/compose/plates.mjs" lines=105:137
+@source plates-admit title="A view the body admits" path="src/poster/compose/plates.mjs" lines=281:294
+@source plates-width title="The plate width rule" path="src/poster/compose/plates.mjs" lines=413:488
 @source plates-gates title="Gates recorded, not refused" path="src/poster/compose/gates.mjs" lines=4:27
-@source plates-rule title="Which composition a view is drawn in" path="src/poster/compose/composition.mjs" lines=77:95
-@source ops-fill title="The tiers figure's fill" path="docs/reference/compositions.md" lines=16:26
-@source ops-matrix title="A matrix" path="docs/reference/compositions.md" lines=43:54
+@source plates-rule title="Which composition a view is drawn in" path="src/poster/compose/composition.mjs" lines=96:114
+@source ops-fill title="The tiers figure in its box" path="docs/reference/compositions.md" lines=16:31
+@source ops-matrix title="A matrix" path="docs/reference/compositions.md" lines=98:109
 @source balance-band title="A blank band" path="src/poster/balance.mjs" lines=122:123
-@source ops-radial title="A radial figure" path="docs/reference/compositions.md" lines=56:61
-@source ops-spine title="A spine" path="docs/reference/compositions.md" lines=63:74
-@source ops-ranked title="The terms a plate takes a fill on" path="docs/reference/compositions.md" lines=28:39
-@source fill-side title="The side card's rule" path="src/layout/fill.mjs" lines=16:19
+@source ops-radial title="A radial figure" path="docs/reference/compositions.md" lines=111:118
+@source ops-spine title="A spine" path="docs/reference/compositions.md" lines=120:131
+@source ops-ranked title="The terms of a ranked layout" path="docs/reference/compositions.md" lines=33:40
+@source ops-trunk title="A trunk into one card" path="docs/reference/compositions.md" lines=42:57
+@source ops-letters title="Tiers by letter, parts by number" path="docs/reference/compositions.md" lines=59:62
+@source ops-notes title="Part notes" path="docs/reference/compositions.md" lines=66:94
 @source matrix-heads title="The cards that head a matrix's rows" path="src/poster/compose/matrix-draw.mjs" lines=178:181
 @source measure-slant title="Wires across, down and at a slant" path="src/layout/measure.mjs" lines=1:7
 @source edition-typeset title="One pass, one PDF" path="src/edition/typeset.mjs" lines=23:27
@@ -131,9 +133,9 @@
 @source worklist-repin title="The worklist" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="A minimal model" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="The smallest model" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="The first release" path="CHANGELOG.md" lines=1681:1687
-@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1101:1106
-@source changelog-0240 title="The 0.24.0 release" path="CHANGELOG.md" lines=10:19
+@source changelog-first title="The first release" path="CHANGELOG.md" lines=1723:1729
+@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1143:1148
+@source changelog-0250 title="The 0.25.0 release" path="CHANGELOG.md" lines=10:50
 @source model-cards title="Every part is one card" path="docs/reference/model.md" lines=316:361
 @source model-ages title="The three age bands" path="docs/reference/model.md" lines=365:371
 @source model-count title="The number of cited files" path="docs/reference/model.md" lines=373:379
@@ -141,13 +143,13 @@
 @source model-palette-rules title="The rules a palette must pass" path="docs/reference/model.md" lines=413:424
 @source model-no-strip title="When a card has no strip" path="docs/reference/model.md" lines=329:339
 @source model-palette-overview title="The overview in the same palette" path="docs/reference/model.md" lines=436:437
-@source ops-strip-box title="A card's box" path="docs/reference/operations.md" lines=210:214
-@source ops-acceptance-scope title="What acceptance establishes" path="docs/reference/operations.md" lines=487:488
-@source ops-colophon title="The colophon page" path="docs/reference/operations.md" lines=490:508
-@source ops-statement title="The acceptance record" path="docs/reference/operations.md" lines=510:515
-@source ops-sign title="Signing the record" path="docs/reference/operations.md" lines=517:520
-@source ops-verify title="archpub verify" path="docs/reference/operations.md" lines=522:531
-@source ops-earlier-records title="Records of earlier releases" path="docs/reference/operations.md" lines=539:541
+@source ops-strip-box title="A card's box" path="docs/reference/operations.md" lines=215:221
+@source ops-acceptance-scope title="What acceptance establishes" path="docs/reference/operations.md" lines=505:506
+@source ops-colophon title="The colophon page" path="docs/reference/operations.md" lines=508:526
+@source ops-statement title="The acceptance record" path="docs/reference/operations.md" lines=528:533
+@source ops-sign title="Signing the record" path="docs/reference/operations.md" lines=535:538
+@source ops-verify title="archpub verify" path="docs/reference/operations.md" lines=540:549
+@source ops-earlier-records title="Records of earlier releases" path="docs/reference/operations.md" lines=557:559
 @source manifest-version title="Manifest version 9" path="src/manifest.mjs" lines=17:18
 @source style-choice title="Choosing the edition's style" path="src/style.mjs" lines=9:25
 @source ages-bands title="The same bands for every edition" path="src/facts/ages.mjs" lines=1:10
@@ -155,17 +157,18 @@
 @source edition-read title="Reading the edition object" path="src/model/edition.mjs" lines=277:310
 @source strip-marks title="What a strip shows" path="src/poster/strip.mjs" lines=5:14
 @source strip-lengths title="One strip length for the edition" path="src/poster/strip.mjs" lines=50:60
-@source placement-narrowest title="No column narrower than a strip" path="src/layout/placement.mjs" lines=210:217
+@source placement-narrowest title="No column narrower than a strip" path="src/layout/placement.mjs" lines=263:270
 @source delivery-statement title="An in-toto Statement" path="src/delivery.mjs" lines=11:18
 @source delivery-sign title="Signing the record's exact bytes" path="src/delivery.mjs" lines=151:159
 @source delivery-check title="Verifying an acceptance" path="src/delivery.mjs" lines=313:332
 @source colophon-page title="What the colophon page sets" path="src/edition/colophon.mjs" lines=46:86
-@source ops-key-line title="The key's line" path="docs/reference/operations.md" lines=280:283
+@source ops-key-line title="The key's line" path="docs/reference/operations.md" lines=297:300
+@source ops-title-block title="A plate's title block" path="docs/reference/operations.md" lines=289:297
 @source house-key title="A key set by its baseline" path="src/overview/house.typ" lines=596:599
 @source strip-key title="The key where strips are drawn" path="src/poster/strip.mjs" lines=209:215
 @source strip-hub title="The hub's line in the key" path="src/poster/strip.mjs" lines=275:278
-@source words-leads title="The words beside the hub's line" path="src/locale.mjs" lines=105:105
-@source locale-unspaced title="Languages written without word spaces" path="src/locale.mjs" lines=253:260
+@source words-leads title="The words beside the hub's line" path="src/locale.mjs" lines=107:107
+@source locale-unspaced title="Languages written without word spaces" path="src/locale.mjs" lines=259:266
 @source text-paragraph title="A detail wrapped as a paragraph" path="src/poster/text.mjs" lines=307:311
 @source spread-lines title="Which details are spread" path="src/poster/spread.mjs" lines=3:9
 @source spread-limit title="The slack a spread line closes" path="src/breaks.mjs" lines=85:95
@@ -254,7 +257,7 @@ Plates and the page's diagrams use one grid. Plates set it at their own type ste
 @steps id=layout-steps
 | step-lay-rows | Rows | Declared tiers are the rows, in order. Otherwise every relation points down or stays within one row.[](source:ops-rows) | layout-map | lay-rows |
 | step-lay-placement | Placement | Places the cards in their rows exactly, with the fewest weighted crossings, bends and unused columns.[](source:ops-rows) No column is narrower than the view's longest strip.[](source:placement-narrowest) | layout-map | lay-placement |
-| step-lay-wires | Wires | Run the relations between rows as buses, corridors, lanes beside the cards and straight arrows.[](source:ops-rows) | layout-map | lay-wires |
+| step-lay-wires | Wires | Run the relations between rows as buses, corridors, lanes beside the cards and straight arrows. On plates, relations that converge on one card may share a trunk.[](source:ops-rows)[](source:ops-trunk) | layout-map | lay-wires |
 | step-lay-solver | Channel solver | Gives each channel the routing with the fewest crossings, then, on plates, the fewest route defects.[](source:ops-overlap) | layout-map | lay-solver |
 | step-lay-measure | Neatness measure | In tiers, a diagonal, a shared segment, a wire through a card or a touching label rejects that layout.[](source:ops-overlap) A radial figure's slanting lines are measured by the same spacings along their own lines.[](source:measure-slant) | layout-map | lay-measure |
 
@@ -270,16 +273,16 @@ A plate draws each part as one card. With a checkout, the card holds a strip who
 @diagram workflow id=edition-flow source=edition.workflow.json
 
 @steps id=edition-steps
-| step-ed-compose | Compose each view | A plate tries every type step, row wrapping, centring and tier-label column. It takes the fewest crossings, then the fewest route defects.[](source:plates-compositions)[](source:ops-plate) A plate is composed for cards without their details. Its cards set every detail only when the view lays out with them in the same size, at the same type step, and wires no worse.[](source:model-cards) | edition-flow | ed-compose |
+| step-ed-compose | Compose each view | A plate tries every type step, row wrapping, centring and tier-label column. It takes the fewest crossings, then the fewest route defects.[](source:plates-compositions)[](source:ops-plate) A plate is composed for cards without their details. Without notes, its cards set every detail only where the view lays out with them at the same size and type step, wiring no worse.[](source:model-cards)[](source:ops-strip-box) | edition-flow | ed-compose |
 | step-ed-fits | Laid out in the body? | A view no composition lays out in the body is refused with `plate_unfittable`; its text is never shrunk.[](source:plates-admit)[](source:contract-plate-floor) With strips, an edition one of whose views does not fit at 320 px is planned again with every strip shorter.[](source:strip-lengths) | edition-flow | ed-fits |
 | step-ed-width | Choose its width | The figure takes the narrowest of 100, 80 and 65 percent of the body that wires no worse. A view with a summary gives up a fifth for its reading. When that wires worse, the figure keeps the full width and its summary is set above it.[](source:plates-width)[](source:ops-reading) When that wires worse too, the figure keeps the whole body, and the summary stands in the plate's head where it fits there.[](source:ops-reading) | edition-flow | ed-width |
 | step-ed-gates | Measure four gates | Its largest blank rectangle, blank bands, holes and centre of mass are measured. A missed gate is recorded for the reviewer, not refused.[](source:plates-gates)[](source:ops-gates) A matrix's rules count as lines there, so a ruled empty cell is not blank, though a band crossed only by rules still is.[](source:ops-matrix)[](source:balance-band) | edition-flow | ed-gates |
 | step-ed-typeset | Typeset in one pass | The house class sets the title page, contents, overview, every plate and an index into one PDF that conforms to PDF/A-3a and PDF/UA-1.[](source:edition-typeset)[](source:ops-edition) The contents link to the overview and to every plate, and each plate's head links back to the overview. The index gives each part a short paragraph of its kind, details, relations and paths. Its plates, related parts and paths are links.[](source:ops-edition) | edition-flow | ed-typeset |
-| step-ed-text | Text as measured? | A run Typst sets wider than the engine measured it or a title longer than its line is refused. So is a line of a summary above its figure that Typst sets wider than 32 ems.[](source:ops-edition-text) A reading taller than the body sets its summary alone, and is refused only when that does not fit either.[](source:house-reading) A summary in the head is measured as Typst sets it, to the right of the title and the question, in at most three lines.[](source:ops-reading) | edition-flow | ed-text |
+| step-ed-text | Text as measured? | A run Typst sets wider than the engine measured it or a title longer than its line is refused. So are a note's line wider than its column and a summary line above its figure that Typst sets wider than 32 ems.[](source:ops-edition-text) A reading taller than the body sets its summary alone, and is refused only when that does not fit either.[](source:house-reading) A summary in the head is measured as Typst sets it, to the right of the title and the question, in at most three lines.[](source:ops-reading) | edition-flow | ed-text |
 | step-ed-images | PDF and page images | Typst renders the overview's and each plate's page as PNG at each width, 3840 px unless the build names others.[](source:edition-images)[](source:edition-width)[](source:ops-edition-text) It also sets each plate's figure and key alone, as a PNG on a transparent ground and as an SVG.[](source:edition-figures)[](source:ops-delivery) | edition-flow | ed-images |
 | step-ed-refused | Edition refused | A plate's refusal names its view, and a Typst refusal the line Typst reported.[](source:ops-refusal-paths)[](source:typeset-problems) | edition-flow | ed-refused |
 
-The manifest records each plate's share of the body, its reading, its figure files and the gates it misses.[](source:ops-manifest)
+The manifest records each plate's share of the body, its reading, its figure files and the gates it misses.[](source:ops-manifest) Where notes stand beside the figure, the summary heads them and the reading is `notes`.[](source:ops-reading)
 
 A summary the head cannot hold goes above the figure or beside a narrower one. The plate takes whichever ranks first by crossings, route defects, the blank gate (weighed only where the plan is ranked), and type step.[](source:plates-width)[](source:ops-reading)
 
@@ -288,9 +291,10 @@ A view left in tiers whose figure beside its summary misses the blank gate may s
 A plate is drawn in tiers unless its view names another composition or, declaring no tiers, a rule chooses one.[](source:plates-rule)[](source:model-composition) Every composition keeps the box its figure in tiers takes, so its width, reading and summary stay as in tiers.[](source:ops-matrix) A named composition that cannot be drawn there is drawn in tiers, with the warning `plate_composition_unfitted`.[](source:model-composition)
 
 @facts id=composition-facts
-| Band | In tiers, a lone card of the figure's first or last row may be drawn as a band across it. Its category may span the figure (external, database, cloud or messagebus), and at least half the cards of the row beside it relate to it.[](source:ops-fill) Where the figure misses a balance gate, its rows are spread across the width if that passes a gate the figure missed and misses none it passed. No fill is kept where it wires worse or brings an outside card inside the boundary.[](source:ops-fill)[](source:contract-layout-floor) |
-| Side card | In tiers, a lone outside card of the figure's first or last column may stand on its side, across the figure's height. Its category may span the figure, and at least two cards and half the nearest column relate to it.[](source:ops-fill)[](source:fill-side) |
-| Ranked layout | Where a plate in tiers still misses a gate, its layouts that wire as well are ranked by the blank gate before the type step.[](source:ops-ranked) A plate takes a side card or a ranked layout only where that passes a gate it missed, misses none it passed and wires no worse. A ranked layout is also refused where it leaves a larger blank rectangle, sets the cards' names smaller or sets a label on more lines.[](source:ops-ranked) |
+| Further rows | In tiers, a card is as large as its content and type step make it; none is stretched to fill the body.[](source:ops-fill) Where a view's rows follow its relations, the plate also tries them layered under narrower limits, or with a lone card set in the row above or below.[](source:ops-fill) Such a figure never wires worse or sets smaller type than the box's own, and how much of the box it covers is weighed after the type step.[](source:ops-fill)[](source:contract-layout-floor) |
+| Trunk | Where at least three relations that no bus takes enter one card from one side, those from its adjacent row may run on a trunk.[](source:ops-trunk) Two or more of one status share one bar, one stem and one arrowhead into the card, each label on its own branch.[](source:ops-trunk) A plate lays each such set of rows out with the trunk and without it, and prefers the plain wires where both wire alike.[](source:ops-trunk) |
+| Ranked layout | Where a plate in tiers still misses a gate, its layouts that wire as well are ranked by the blank gate before the type step.[](source:ops-ranked) A plate takes a ranked layout only where that passes a gate it missed, misses none it passed and wires no worse. A ranked layout is also refused where it leaves a larger blank rectangle, sets the cards' names smaller or sets a label on more lines.[](source:ops-ranked) |
+| Part notes | Where they fit, a plate in tiers sets a note for each part that states a detail or claims a path: its name, its details and its paths.[](source:ops-notes) A disc on the part's card carries the note's number, in reading order; tiers carry letters, so the two never read as one series.[](source:ops-notes)[](source:ops-letters) They stand in the first place they fit with no smaller type or worse wiring: one column beside the figure, two, or a band under it.[](source:ops-notes) The plate then sets no details on its cards and no list of where its parts live; a matrix, a radial figure or a spine sets no notes.[](source:ops-notes) |
 | Radial figure | It sets the part related to the most others in the middle and the others round it, its lines straight at any slant.[](source:ops-radial) The rule takes a view without tiers whose centre relates to at least three quarters of the others, and no other part to more than half.[](source:model-composition) The centre must also have at least three parts round it and send at least twice as many relations as it receives.[](source:model-composition) |
 | Spine | It folds the view's main path into two or three rows read left to right and back, each other part beside the station it relates to most.[](source:ops-spine) Among its rule's conditions, the path has at least five stations, which are at least 60 percent of the parts.[](source:model-composition) Each relation from a station to the next is as heavy as one into the hub, and the key names it the main path.[](source:ops-spine) |
 | Matrix | A view of at least eight parts without tiers, drawn neither radial nor as a spine, becomes a matrix where its figure in tiers would tangle.[](source:model-composition) That means at least two route defects at the full width, and the matrix must fit.[](source:plates-rule)[](source:model-composition) Each part heads a row as a compact card with its strip, and names a column.[](source:matrix-heads) A cell holds the label of the relations from one part to another.[](source:ops-matrix) |
@@ -305,6 +309,7 @@ The edition sets each plate's runs where the engine measured them, with the face
 
 @facts id=edition-text-facts
 | Key | Each plate has a key of what its figure shows.[](source:ops-edition) It is set by its baseline, at 850 points on every plate, with each mark centred on the middle of its label. A key wider than the body takes a second line, and one that two lines do not hold is refused with `edition_key_too_long`.[](source:ops-key-line)[](source:house-key) |
+| Title block | Each plate's foot is a drawing sheet's title block, its labels in the edition's language and a field the work does not state left out.[](source:ops-title-block) It names the work and its release, the plate among how many and its title, the commit and its date, the editors, the language and the licence.[](source:ops-title-block) At its right end, every part the plates draw stands as a small square under the first plate that draws it, this plate's parts inked.[](source:ops-title-block) One wider than the body is refused with `edition_title_block_too_long`.[](source:ops-title-block) |
 | Hub | Where an edition draws strips, a plate's key shows the hub its view's relations lead to. Its sample is a line as heavy as the hub's lines, with their arrowhead, and its label says which part the heavy lines lead to.[](source:strip-key)[](source:strip-hub)[](source:words-leads) Relations into the hub are drawn twice as heavy.[](source:model-count) |
 | Details | Chinese, in either script, is written without spaces between words, so a Chinese edition sets a part's details as a justified paragraph. They break wherever the script allows, and a last line of one character takes the unit before it.[](source:locale-unspaced)[](source:text-paragraph) |
 | Spread lines | Each line of a detail but its last is spread to the measure the details wrap to. A line whose slack is more than a tenth of an em for each place it opens stays flush left. So do details in every other language.[](source:spread-lines)[](source:spread-limit) |
@@ -396,7 +401,7 @@ A build shows only that the delivery came from its inputs. A named reviewer acce
 
 ## How did Architecture Publisher get here? {#p-history}
 
-Architecture Publisher's changelog opens with 0.1.0-alpha.0 on 2026-09-18.[](source:changelog-first) Its 0.4.0, on 2026-10-30, made it a general model-to-media publisher.[](source:changelog-040) The timeline starts there and shows twenty-two of its releases, up to 0.24.0 on 2026-11-30; all but 0.13.1 changed what an author or a reviewer meets.[](source:changelog-0240)
+Architecture Publisher's changelog opens with 0.1.0-alpha.0 on 2026-09-18.[](source:changelog-first) Its 0.4.0, on 2026-10-30, made it a general model-to-media publisher.[](source:changelog-040) The timeline starts there and shows twenty-three of its releases, up to 0.25.0 on 2026-12-02; all but 0.13.1 changed what an author or a reviewer meets.[](source:changelog-0250)
 
 @diagram timeline id=history source=history.timeline.json title="How Architecture Publisher got here"
 

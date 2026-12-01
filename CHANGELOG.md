@@ -92,8 +92,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   instead of 2026.11.9, and the hosted jobs keep their CI artifacts for 14 days.
 - The repository's tools run on Node 26.13.1, a security release, and its format check on Prettier
   3.10.1.
-- OpenAI Responses Proxy is pinned at v8.0.1, Architecture Publisher at v0.24.0, Film Kit at
-  v0.41.0, ETHOS at v0.2.0-beta.12, AIGW at v0.14.0 and the Data Department Work Guidelines at v10.3.0.
+- OpenAI Responses Proxy is pinned at v8.0.1, Architecture Publisher at v0.25.0, Film Kit at
+  v0.41.0, ETHOS at v0.2.0-beta.12, AIGW at v0.14.1 and the Data Department Work Guidelines at v10.3.0.
   The Architecture Publisher work lists the `skill` command, describes strips,
   palettes, age bands and the sealed acceptance of an edition, and claims
   `src/style.mjs`. The Film Kit work claims the engine's own draft and picture
@@ -247,6 +247,12 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   ability, and counts six topics that cite the charter's risk levels. At v0.41.0 the Film Kit work describes
   captions held to a reading rate, the caption terms and written sources the check asks about, supplies by part, the
   picture gate's lit floor and the sync audit by line.
+  At v0.25.0 the Architecture Publisher work describes cards sized by their content and none stretched, a plate's
+  further rows, converging relations on one trunk, the part notes a plate in tiers sets where they fit and the
+  drawing sheet's title block, and no longer describes the band, the side card and the spread rows its release
+  withdrew; its history takes v0.25.0. At v0.14.1 the AIGW work describes the Hermes client check on a private copy
+  of the dependency environment its installation selects, with an install-state folder of its own, and the check's
+  refusals; it claims the six files new in its scope, and its history takes v0.14.1.
 - The ETHOS work claims the application layer and the operation catalog. The
   AIGW work uses the client's new vocabulary: it no longer has a renaming
   component, and its catalog, readiness, configuration and rollout panels follow

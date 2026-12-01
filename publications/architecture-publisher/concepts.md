@@ -1,7 +1,7 @@
 # Architecture Publisher: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source names the file of
-`architecture-publisher` at v0.24.0 (`0e91ea9`) that defines or uses the term; the edition's own
+`architecture-publisher` at v0.25.0 (`6fe49dc`) that defines or uses the term; the edition's own
 Chinese words come from `src/edition/words.mjs` and `src/locale.mjs`. Renderings marked "approved" are the
 owner-approved shared renderings.
 
@@ -119,10 +119,12 @@ owner-approved shared renderings.
 | tangle (a figure in tiers with route defects)                                                | 缠绕                                                                                     | `src/poster/compose/plates.mjs`, `docs/reference/model.md` (Views)                                       |
 | radial figure; centre (of a radial figure)                                                   | 放射图; 中心                                                                             | `src/poster/compose/radial.mjs`                                                                          |
 | spine; main path; station (of a spine)                                                       | 主干图; 主线 (the key's word in `src/locale.mjs`; the overview's 主线 is a course); 站点 | `src/poster/compose/spine.mjs`, `src/poster/compose/spine-path.mjs`, `src/locale.mjs`                    |
-| band (a lone card drawn across a figure in tiers)                                            | 通栏 (空白带 is a blank band)                                                            | `src/layout/fill.mjs`                                                                                    |
-| side card (a lone outside card standing the height of a figure in tiers)                     | 竖通栏                                                                                   | `src/layout/fill.mjs`                                                                                    |
-| fill (of a figure in tiers); spread (rows across the width)                                  | 填充; 铺开                                                                               | `src/layout/fill.mjs`                                                                                    |
+| band (a lone card drawn across a figure in tiers; withdrawn in 0.25.0)                       | 通栏 (空白带 is a blank band)                                                            | `CHANGELOG.md` (0.22.0, 0.25.0)                                                                          |
 | ranked layout (its layouts that wire as well, ranked by the blank gate before the type step) | 择优布局                                                                                 | `src/poster/compose/terms.mjs`, `docs/reference/compositions.md`                                         |
+| further rows (sets of rows a plate tries in its box beside those its engine draws)           | 备选分行                                                                                 | `src/poster/compose/plates.mjs`, `src/layout/rows.mjs`                                                   |
+| trunk; branch (of a trunk)                                                                   | 汇流线; 分支                                                                             | `src/layout/channels.mjs`, `src/layout/placement.mjs`                                                    |
+| part note; disc (the note's number on its card)                                              | 组件注释, 注释; 圆标                                                                     | `src/poster/compose/notes.mjs`                                                                           |
+| title block (a plate's foot, as a drawing sheet's)                                           | 标题栏                                                                                   | `src/edition/record.mjs`, `src/overview/house.typ`                                                       |
 | slant (a line at any angle)                                                                  | 斜走                                                                                     | `src/layout/measure.mjs`                                                                                 |
 | body (the edition's)                                                                         | 正文区                                                                                   | `src/overview/house.typ`                                                                                 |
 | balance gate                                                                                 | 平衡检查                                                                                 | `src/poster/compose/gates.mjs`                                                                           |

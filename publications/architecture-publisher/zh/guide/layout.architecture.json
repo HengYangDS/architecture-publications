@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/architecture-publisher",
       "provider": "github",
-      "revision": "0e91ea942a1d1be33ff8af4d68ae7bb44407fd4f"
+      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
     }
   },
   "components": [
@@ -23,8 +23,8 @@
       "sources": [
         {
           "path": "src/poster/plate.mjs",
-          "line": 105,
-          "end_line": 105,
+          "line": 123,
+          "end_line": 123,
           "label": "Plate layout"
         }
       ]
@@ -55,8 +55,8 @@
       "sources": [
         {
           "path": "src/layout/grid.mjs",
-          "line": 98,
-          "end_line": 128,
+          "line": 100,
+          "end_line": 134,
           "label": "layoutView"
         }
       ]
@@ -87,8 +87,8 @@
       "sources": [
         {
           "path": "src/layout/placement.mjs",
-          "line": 149,
-          "end_line": 162,
+          "line": 200,
+          "end_line": 215,
           "label": "placeRows"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "src/layout/channels.mjs",
-          "line": 61,
-          "end_line": 70,
+          "line": 63,
+          "end_line": 71,
           "label": "buildWires"
         }
       ]
@@ -119,8 +119,8 @@
       "sources": [
         {
           "path": "src/layout/channel-solver/search.mjs",
-          "line": 207,
-          "end_line": 213,
+          "line": 211,
+          "end_line": 217,
           "label": "solveChannel"
         }
       ]

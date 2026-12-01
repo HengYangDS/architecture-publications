@@ -6,7 +6,7 @@
   "title": "AIGW 统一客户端配置",
   "question": "怎样把一份审阅过的配置，带防护地写入每个已准入客户端的文件？",
   "summary": "提供商、模型和客户端的模型选择都放在一份配置 aigw.toml 里，改动时加锁；提供商令牌放在选定的一个存储里。写入客户端文件时走统一的适配器接口，只改写其中归 AIGW 管的设置；整个写入是一次带防护的事务，中途出错会补偿。请求绝不经过 AIGW。",
-  "scope": "v0.14.0 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
+  "scope": "v0.14.1 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
   "limits": [
     "组件只列出它认领的路径下的生产代码文件，关系只列出导入了对方的那些包的文件。",
     "测试及其输入，以及仓库的工具、CI 和文档，都不在范围之内。"
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "57265a0c4671a2ced2e614fd605ccda4322e1258"
+    "revision": "12daa1f674b32849427fb4467d6d74082f7c7fb3"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -446,7 +446,8 @@
       "details": {
         "写入": "提供商清单（每个模型带上下文窗口）、协议和模型",
         "读写": "通过 go.yaml.in/yaml/v4；折叠块标量的值保持不变",
-        "辅助模型": "把 approval、title_generation 和 compression 三个块指向它，上下文窗口达到 Hermes 的压缩阈值才写 compression；用户自己设的块不动"
+        "辅助模型": "把 approval、title_generation 和 compression 三个块指向它，上下文窗口达到 Hermes 的压缩阈值才写 compression；用户自己设的块不动",
+        "验证": "在已安装的 Hermes 所选依赖环境的私有副本上进行，另用私有的安装状态目录；Hermes 早于 0.23.5 时拒绝"
       },
       "files": ["internal/adapter/hermes/"]
     },
@@ -497,7 +498,8 @@
       "label": "平台",
       "kind": "boundary",
       "details": {
-        "管理": "AIGW 自己的路径、带防护的文件写入及其补偿、受限的子进程"
+        "管理": "AIGW 自己的路径、带防护的文件写入及其补偿、受限的子进程",
+        "复制": "目录树；文件系统支持克隆时，其中的普通文件逐个克隆"
       },
       "files": ["internal/platform/"]
     }
@@ -1013,7 +1015,8 @@
         "internal/adapter/hermes/record.go",
         "internal/adapter/hermes/selection.go",
         "internal/adapter/hermes/selection_record.go",
-        "internal/adapter/hermes/verification_home.go"
+        "internal/adapter/hermes/verification_home.go",
+        "internal/adapter/hermes/verification_runtime.go"
       ]
     },
     {
@@ -1097,7 +1100,8 @@
         "internal/adapter/hermes/record.go",
         "internal/adapter/hermes/selection.go",
         "internal/adapter/hermes/selection_record.go",
-        "internal/adapter/hermes/verification_home.go"
+        "internal/adapter/hermes/verification_home.go",
+        "internal/adapter/hermes/verification_runtime.go"
       ]
     },
     {
