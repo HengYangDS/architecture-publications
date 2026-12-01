@@ -6,7 +6,7 @@
   "title": "Data Department Work Guidelines",
   "question": "How do the Data Department work guidelines lead a reader to the rule that governs a task, and how is a change to them proposed, checked and released?",
   "summary": "One task map routes each work question to one of eight topics led by the charter. Six OpenSpec capability specs state what the guidance and its upkeep must do, installed ETHOS admits and proves every change, and each Forge receives the signed release independently.",
-  "scope": "The guidelines as released at v10.2.0: the entries, the task map, the eight topics, the decision records, the maintenance documents, the OpenSpec workspace with its six capability specs, and the configuration of ETHOS, tools, checks and CI that maintains them.",
+  "scope": "The guidelines as released at v10.3.0: the entries, the task map, the eight topics, the decision records, the maintenance documents, the OpenSpec workspace with its six capability specs, and the configuration of ETHOS, tools, checks and CI that maintains them.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only those that generate, install or run the other component, or whose link, named path or requirement routes a reader to it, places a duty on it or constrains it.",
     "Between the eight topics, only links to the charter are drawn. Links back to an entry, the task map or Repository change and release, and pointers that another document already holds, are not.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "c0308de82eb1714fafdfc19d7a9da58f32d11d41"
+    "revision": "019e53b92b0657061fe2939d20707535d72d5019"
   },
   "coverage": {
     "exclude": [
@@ -63,7 +63,7 @@
               "branches": [
                 {
                   "part": "charter",
-                  "note": "two kinds of authority, four non-negotiable boundaries, the risk levels four topics cite"
+                  "note": "two kinds of authority, four non-negotiable boundaries, the risk levels six topics cite"
                 },
                 {
                   "part": "decide",
@@ -217,7 +217,7 @@
       {
         "title": "The release",
         "items": [
-          ["VERSION", "10.2.0, the one release identity; the Changelog follows it"],
+          ["VERSION", "10.3.0, the one release identity; the Changelog follows it"],
           ["Tag", "a signed vX.Y.Z that matches VERSION and its Changelog entry"]
         ],
         "view": "release"
@@ -424,7 +424,7 @@
       "label": "Grades, tiers and growth",
       "kind": "topic",
       "details": {
-        "owns": "eight grades, tiers S to D, assessment and promotion"
+        "owns": "eight grades, tiers S to D, assessment, promotion and delegation of a next grade's responsibility"
       },
       "files": ["docs/grow.md"]
     },
@@ -551,7 +551,7 @@
       "label": "Version and Changelog",
       "kind": "identity",
       "details": {
-        "release": "10.2.0",
+        "release": "10.3.0",
         "follows": "SemVer 2.0.0 and Keep a Changelog 1.1.0"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -761,14 +761,14 @@
       "id": "evolve-charter",
       "from": "evolve",
       "to": "charter",
-      "label": "non-negotiable boundaries",
+      "label": "boundaries, risk levels",
       "files": ["docs/evolve.md"]
     },
     {
       "id": "grow-charter",
       "from": "grow",
       "to": "charter",
-      "label": "authority, boundaries",
+      "label": "authority, boundaries, risk levels",
       "files": ["docs/grow.md"]
     },
     {
@@ -968,7 +968,7 @@
       "id": "spec-work-practice-grow",
       "from": "spec-work-practice",
       "to": "grow",
-      "label": "grades, tiers",
+      "label": "grades, tiers, delegation",
       "files": ["openspec/specs/work-practice/spec.md"]
     },
     {
@@ -1131,7 +1131,7 @@
       "id": "overview",
       "title": "Eight topics led by the charter",
       "question": "Which topic does the task map send each work question to?",
-      "summary": "The task map routes each work question to the topic that owns it, with the route for an urgent failure or breach first. Questions of authority and risk go to the charter, and four topics cite its risk levels.",
+      "summary": "The task map routes each work question to the topic that owns it, with the route for an urgent failure or breach first. Questions of authority and risk go to the charter, and six topics cite its risk levels.",
       "members": [
         "agent-entry",
         "task-map",
@@ -1165,7 +1165,7 @@
       "id": "practice",
       "title": "What Work practice asks of each topic",
       "question": "Which duty falls to which topic, and which rules do the topics share?",
-      "summary": "Work practice places duties on the seven topics under the charter, such as framing and records on Analysis and decisions. Four of them share the charter's risk levels; Practice and evolution and Grades, tiers and growth cite its boundaries.",
+      "summary": "Work practice places duties on the seven topics under the charter, such as framing and records on Analysis and decisions. Six of them cite the charter's risk levels, all but Communication; Practice and evolution and Grades, tiers and growth also cite its boundaries.",
       "members": [
         "spec-work-practice",
         "decision-records",

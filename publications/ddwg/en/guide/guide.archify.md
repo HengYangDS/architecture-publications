@@ -7,7 +7,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
 - [Passing checks do not show adoption](block:p-open): a readable route and passing checks do not prove that members use the guidance.[](source:map-maintain)
 
-@answer scope="DDWG v10.2.0 · commit c0308de · its documents, specs and configuration"
+@answer scope="DDWG v10.3.0 · commit 019e53b · its documents, specs and configuration"
 @meta locale=en style=editorial
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:21
@@ -80,8 +80,8 @@ The guidelines are a documentation repository that members and Agents read witho
 @source github-job title="The GitHub job" path=".github/workflows/ci.yml" lines=36:43
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="Earlier editions had no release tags" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=930:967
-@source changelog-1020 title="The 10.2.0 release" path="CHANGELOG.md" lines=15:25
+@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=956:993
+@source changelog-1030 title="The 10.3.0 release" path="CHANGELOG.md" lines=15:39
 
 ## Who reads the guidelines, and where do they start? {#p-readers}
 
@@ -254,7 +254,7 @@ A withdrawn task keeps its line and identity without a checkbox, so the archived
 
 ## How did the guidelines get here? {#p-history}
 
-Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks seventeen releases that changed what members, Agents or maintainers read. The latest release, v10.2.0 of 2026-11-28, is the last of them.[](source:changelog-1020)
+Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks eighteen releases that changed what members, Agents or maintainers read. The latest release, v10.3.0 of 2026-11-30, is the last of them.[](source:changelog-1030)
 
 @diagram timeline id=history source=history.timeline.json title="How the guidelines got here"
 

@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/aigw-cli.git",
       "provider": "github",
-      "revision": "1186e29cef325f749450c22b75196de30a0dae3c"
+      "revision": "57265a0c4671a2ced2e614fd605ccda4322e1258"
     }
   },
   "layout": {
@@ -56,8 +56,8 @@
       "sources": [
         {
           "path": "internal/domain/clients.go",
-          "line": 250,
-          "end_line": 268,
+          "line": 254,
+          "end_line": 272,
           "label": "ClientBinding"
         }
       ],
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "internal/domain/model.go",
-          "line": 95,
-          "end_line": 109,
+          "line": 99,
+          "end_line": 113,
           "label": "Model"
         }
       ]
@@ -124,13 +124,19 @@
         {
           "name": "label",
           "type": "string"
+        },
+        {
+          "name": "auxiliary",
+          "type": "string",
+          "key": "fk",
+          "references": "erd-family.id"
         }
       ],
       "sources": [
         {
           "path": "internal/domain/model.go",
           "line": 88,
-          "end_line": 93,
+          "end_line": 97,
           "label": "Family"
         }
       ],

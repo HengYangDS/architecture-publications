@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
+      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
     }
   },
   "mainPath": ["take-narrated", "take-judged", "take-selected", "take-assembled"],
@@ -49,7 +49,7 @@
         {
           "path": "src/filmkit/narration/judgment.py",
           "line": 1,
-          "end_line": 50,
+          "end_line": 58,
           "label": "Judgment"
         }
       ]
@@ -62,8 +62,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/selection.py",
-          "line": 86,
-          "end_line": 126,
+          "line": 88,
+          "end_line": 130,
           "label": "Select"
         }
       ]
@@ -76,8 +76,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 573,
-          "end_line": 651,
+          "line": 522,
+          "end_line": 600,
           "label": "Assemble"
         }
       ]
@@ -90,8 +90,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 169,
-          "end_line": 192,
+          "line": 160,
+          "end_line": 183,
           "label": "Refuse"
         }
       ]
@@ -104,8 +104,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/audition.py",
-          "line": 82,
-          "end_line": 101,
+          "line": 88,
+          "end_line": 107,
           "label": "Propose"
         }
       ]
@@ -198,7 +198,7 @@
       "dot": "violet",
       "title": "录音按什么判定",
       "items": [
-        "长度、收尾、短语结尾、开头、停顿、术语、差异单元和清晰度。",
+        "长度、收尾、短语结尾、开头、停顿、术语、差异单元、清晰度和字幕阅读速度。",
         "转写结果按读音比较，不得有任何单元与文本不同。"
       ]
     }

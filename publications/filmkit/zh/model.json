@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "怎样用受版本管理的源文件，重建一部影片的各个语言版？又靠什么保证每一步用的都是该用的输入？",
   "summary": "用锁定版本的本地语音合成模型逐个意群朗读每个语言版，按统一的节目响度拼成一条音轨，给字幕打时间轴，画面先过门禁再渲染，最后打包出四部成片：超高清母版和 1080p 观看版，各有带字幕和无字幕两种。每一步都记下所读内容的 SHA-256，记录绑定的字节一旦对不上，后面的步骤就拒绝它。",
-  "scope": "v0.40.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
+  "scope": "v0.41.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出发起调用或启动进程的模块。",
     "关系只表示源码里的函数调用和子进程调用，不表示运行顺序。有四类调用没有画出，配套网页里都写明了：读取“朗读单元”和“影片与语言版”的多数调用；“核验”和“评审”的调用遍及整个构建；“录音判定”要调用“对齐与选定”；“试音与脚本修改”要运行旁白命令。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
+    "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
   },
   "coverage": {
     "exclude": [
@@ -391,7 +391,7 @@
         "每次运行": "在影片文件夹里执行构建影片的一个子命令：supply、check、edit、subset、narrate、plan、build、preview、verify、review、deliver 或 release",
         "调用": "每个子命令所做之事的负责模块；plan 和 build 经由构建图",
         "拒绝": "在标准错误输出写一行并以状态 1 退出；无法完成的命令以状态 2 退出",
-        "退役": "已退役的模块命令用 python -m 运行时，只输出一行，指明替代它的子命令"
+        "退役": "已退役的模块命令用 python -m 运行时，只输出一行，指明替代它的子命令；已停用的选项（如 supply 的 --source-only）也只输出一行，指明替代它的写法"
       },
       "files": ["src/filmkit/graph/cli.py", "src/filmkit/retired.py"]
     },
@@ -426,6 +426,7 @@
         "src/filmkit/places.py",
         "src/filmkit/declared_sources.py",
         "src/filmkit/declared.py",
+        "src/filmkit/film_picture.py",
         "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
         "src/filmkit/languages/"
@@ -438,10 +439,12 @@
       "details": {
         "概念": "每个段落都用认可的说法讲到它声明的概念，不能出现反例",
         "读音": "关注列表里的每个汉字都有声明的读音，每个名称都有读法，每处同形异音词都记下了词性",
-        "术语": "每个声明的拉丁字母术语，送去朗读时拼写统一，读音与人工听过确认无误的那一处一致",
+        "术语": "每个声明的拉丁字母术语，送去朗读时拼写统一，读音与参照处一致；参照处的首个元音，开口不得大于本语言版其他各处首个元音的中位数（只计显出两个共振峰的各处）",
         "语体": "观众在画面之外读到的文字，用引擎锁定版本的 Vale 按正式书面语体检查",
         "来源": "来源清单锁定的每份文档，对照下载安装步骤为锁定提交取回的内容",
         "参考录音": "每个语言版的参考录音对照配音设定写明的 SHA-256；影片存有旁白基准录音时，每份配音设定的生成链要从它连到参考录音",
+        "字幕术语": "本语言版旁白的字幕句子都没有说到的字幕术语",
+        "引擎写出的源文件": "引擎整份写出的每个源文件，对照引擎写出时的 JSON 格式",
         "一并检查": "filmkit check 以全片节点 check 的身份一次问完影片源文件的所有问题，所有重负载和 GPU 节点都等它"
       },
       "files": [
@@ -486,6 +489,7 @@
         "试音": "给一个意群换其他种子朗读，并推荐一条通过全部判定项的录音",
         "收敛": "不需要影片作者给出试音目标文件、短语或种子，就把一个语言版的旁白定下来：先用旁白命令朗读尚缺的部分，判定每个意群，为被拒绝的意群生成候选录音，再绑定通过判定且余量最大的一条；最后按拼接自己的算法核算定下来的语言版，得出它的片长",
         "绑定": "把选中的种子绑定到这个意群的原文和朗读文本",
+        "解除": "连读所接的后文已与脚本不符的连读重录，在脚本修改之后、收敛首次朗读之前被解除",
         "修改": "按脚本修改文件或审定表清单，原地修改意群、旁白之外的文字和字幕行；每条重录、字幕行和按位置记下的读音都跟着自己的词移动"
       },
       "files": [
@@ -503,17 +507,18 @@
       "label": "录音判定",
       "kind": "check",
       "details": {
-        "判定": "对一个意群的一条录音，逐项检查影片对每条录音设的全部判定项：长度、收尾、短语结尾、开头、无标点停顿、已声明术语、差异单元和清晰度；未通过的各项一次列全",
+        "判定": "对一个意群的一条录音，逐项检查影片对每条录音设的全部判定项：长度、收尾、短语结尾、开头、无标点停顿、已声明术语、差异单元、清晰度和字幕阅读速度；未通过的各项一次列全",
         "字词相符": "录音必须读出它的文本：转写结果按读音比较，不得有任何单元与文本不同",
         "选择": "在通过全部判定项的录音里，选余量最大的一条；余量相同，选收尾最安静的；仍相同，选种子最小的",
-        "选定门禁": "旁白记录旁边有旁白的对齐结果时，还让选定步骤的门禁按自己的测法检查每个段落；每条录音都用锁定版本的识别器转写",
-        "产物": "judgment.json，与语言版的旁白记录放在一起：每个意群的测量值、各判定项的结论和未通过的判定项",
+        "选定门禁": "旁白记录旁边有旁白的对齐结果时，还让选定步骤的门禁按自己的测法检查每个段落，并像声音门禁那样为每个段落的字幕条计时；每条录音都用锁定版本的识别器转写",
+        "产物": "judgment.json，与语言版的旁白记录放在一起：每个意群的测量值、各判定项的结论和未通过的判定项，以及每个术语参照处已试听还是待试听",
         "试听": "作者对某条录音的试听，只对这条录音、只对写明的判定项有效"
       },
       "files": [
         "src/filmkit/narration/judgment.py",
         "src/filmkit/narration/judge.py",
-        "src/filmkit/narration/hearings.py"
+        "src/filmkit/narration/hearings.py",
+        "src/filmkit/narration/caption_rate.py"
       ]
     },
     {
@@ -544,7 +549,8 @@
       "details": {
         "取回": "来源清单锁定的每份文档，版本以锁定提交为准；经由引擎唯一的 Git 运行器，不读主机的任何 Git 配置",
         "安装": "指定构建版本的浏览器、锁定版本的 CMUdict 词典、三个语音模型和每个已声明字体子集的完整字体，每一项都按锁定值检查",
-        "网络": "只有这一步会联网"
+        "网络": "只有这一步会联网",
+        "分项": "filmkit supply 后面列出的项：source、browser、dictionary、fonts 或 models，按同一张表的顺序下载安装；不列时下载安装全部各项"
       },
       "files": ["src/filmkit/supply.py", "src/filmkit/narration/snapshots.py", "src/filmkit/git.py"]
     },
@@ -582,6 +588,7 @@
       "kind": "step",
       "details": {
         "打时间轴": "单行字幕条，卡准对齐好的词，绝不跨意群",
+        "断行": "语言声明了阅读速度时，按各词时间为意群选择字幕断行，让读得太快的行更少",
         "排印": "每个字幕条的文本都换用弯引号；旁白和对齐好的词保持原样",
         "产物": "SRT、VTT、讲稿、章节及章节元数据"
       },
@@ -592,8 +599,10 @@
       "label": "画面门禁",
       "kind": "check",
       "details": {
-        "检测": "每隔 1/30 s 查一帧，标签与词句是否同步，片头标题的显示、每段文字的对比度，30 fps 下的动效，以及 60 fps 下的单条线、逐步画出的线条和名称",
-        "保留": "细节检测发现的问题、大幅偏离中心的时段，以及间距低于下限的一对，凡影片声明为例外的，连同理由记录下来",
+        "检测": "每隔 1/30 s 查一帧，标签与词句是否同步，名称的每一行、每一部分与它自己的词句是否同步，片头标题的显示、每段文字的对比度，30 fps 下的动效，以及 60 fps 下的单条线、逐步画出的线条和名称",
+        "保留": "细节检测发现的问题、大幅偏离中心的时段、间距低于下限的一对，以及说话时亮格占比低于下限的意群，凡影片声明为例外的，连同理由记录下来",
+        "允许": "名称及其每一行、每一部分在说出它的分句之内提前于词句显示，最多提前影片在 [picture.sync] 中声明的时长，未声明时为 1.5 s",
+        "列为门禁问题": "意群说话期间，内容区域中亮格所占比例低于影片在 [picture.lit] 中声明的下限、且达到声明时长的每一段",
         "绑定": "在门禁记录里绑定画面合成、时间线、样式表、字体和引擎版本",
         "拒绝": "画面读取而语言版没有标出的锚点"
       },
@@ -601,6 +610,7 @@
         "src/filmkit/picture/gates.py",
         "src/filmkit/picture/detail_gates.py",
         "src/filmkit/picture/spacing_gates.py",
+        "src/filmkit/picture/lit_gates.py",
         "src/filmkit/picture/sync_audit.py",
         "src/filmkit/picture/text_trace.py",
         "src/filmkit/picture/label_matches.py",
@@ -631,7 +641,7 @@
         "测量": "版面、易读性、平衡、排版、静止标签周围的间距、标签与文字的绘制记录、动效，以及单条线、逐步画出的线条和名称的细节",
         "比对": "每个无字幕帧的绘制内容，与带字幕帧去掉字幕绘制后的内容",
         "证明": "派生无字幕画面时要涂成底色的那些像素行里，只有字幕的绘制内容，没有别的",
-        "测量重心": "像渲染器一样绘制无字幕组装画面，测量每个场景亮部的重心"
+        "测量重心": "像渲染器一样绘制无字幕组装画面，测量每个场景亮部的重心，并找出意群说话期间亮格占比低于影片下限的每一段"
       },
       "files": [
         "src/filmkit/picture/frame-audit.mjs",
@@ -801,7 +811,7 @@
       "label": "媒体探测",
       "kind": "adapter",
       "details": {
-        "读取": "流、帧间隔、完整解码结果和响度，用 FFprobe 和 FFmpeg"
+        "读取": "流、帧间隔、完整解码结果、响度，以及按影片采样率解码出的录音样本，用 FFprobe 和 FFmpeg"
       },
       "files": ["src/filmkit/media.py"]
     },
@@ -835,7 +845,7 @@
       "kind": "contract",
       "details": {
         "打包": "把 src/filmkit 打成一个 wheel，Node 工具也打在里面",
-        "版本": "0.40.0，取自 VERSION",
+        "版本": "0.41.0，取自 VERSION",
         "依赖": "fontTools 4.69.1、mlx-audio 0.6.8、NumPy、Pillow、Pydantic、pypinyin 和 snowballstemmer",
         "记录": "在 released.json 里记下影片中要运行的 npm 包、引擎依赖解析到的各 Python 包版本和 Vale 的版本",
         "接口": "filmkit.api 和 Node 测试入口 picture/testing.mjs，影片自己的测试只导入这两处"
@@ -1099,8 +1109,8 @@
       "id": "take-judgment-soundtrack",
       "from": "take-judgment",
       "to": "soundtrack",
-      "label": "读取声明的尾音淡出",
-      "files": ["src/filmkit/narration/judgment.py"]
+      "label": "读取尾音淡出，整形停顿",
+      "files": ["src/filmkit/narration/judgment.py", "src/filmkit/narration/caption_rate.py"]
     },
     {
       "id": "take-judgment-speech-models",
@@ -1108,6 +1118,20 @@
       "to": "speech-models",
       "label": "对齐每条录音",
       "files": ["src/filmkit/narration/judgment.py"]
+    },
+    {
+      "id": "take-judgment-captions",
+      "from": "take-judgment",
+      "to": "captions",
+      "label": "按各词时间计算每条录音的字幕条",
+      "files": ["src/filmkit/narration/caption_rate.py"]
+    },
+    {
+      "id": "take-judgment-media-probe",
+      "from": "take-judgment",
+      "to": "media-probe",
+      "label": "解码每条录音",
+      "files": ["src/filmkit/narration/caption_rate.py"]
     },
     {
       "id": "supply-speech-models",
@@ -1569,7 +1593,7 @@
       "id": "film",
       "title": "引擎从影片读取什么",
       "question": "影片的声明由哪个组件读取？朗读之前哪些条件必须成立？",
-      "summary": "“影片与语言版”读取影片仓库里的声明，开工前先检查一遍。filmkit check 一次做完“字词检查”，查来源、概念、语体、读音、术语和参考录音；这项检查被拒绝、因源文件改动以外的原因而失效，或因旁白重新读取、或只归这项检查判定的源文件改动而失效时，旁白在任何语音模型加载之前就被拒绝。",
+      "summary": "“影片与语言版”读取影片仓库里的声明，开工前先检查一遍。filmkit check 一次做完“字词检查”，查来源、概念、语体、读音、术语、字幕术语、参考录音和引擎写出的源文件；这项检查被拒绝、因源文件改动以外的原因而失效，或因旁白重新读取、或只归这项检查判定的源文件改动而失效时，旁白在任何语音模型加载之前就被拒绝。",
       "members": [
         "film-repository",
         "film-and-editions",

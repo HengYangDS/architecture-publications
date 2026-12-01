@@ -1,7 +1,7 @@
 # Film Kit: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `filmkit` at v0.40.0 (`fd7388b`) that defines or uses the term. Film Kit's own Chinese words come
+names the file of `filmkit` at v0.41.0 (`792be19`) that defines or uses the term. Film Kit's own Chinese words come
 from its player (`src/filmkit/delivery/player.py`) and its sample film (`examples/sample-film/`); the owner-approved
 film editions are cited as `ethos-film` at v1.0.1 (`c33e60f`) or `ddwg-film`, the repository
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`), with their file. An edition is one language version of
@@ -221,3 +221,16 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | edits file; table of sheets (put to the owner)                | 脚本修改文件；审定表清单             | `src/filmkit/narration/script_edits.py`; `src/filmkit/narration/sheets.py`                                     |
 | clean clone (of a tag, built in place)                        | 干净克隆                             | `src/filmkit/delivery/clean_clone.py`                                                                          |
 | Git runner (the engine's one)                                 | Git 运行器                           | `src/filmkit/git.py`                                                                                           |
+| part (of the supply, by its key in the report)                | 项（下载安装的）                     | `src/filmkit/supply.py`                                                                                        |
+| withdrawn (an option or key, refused with its replacement)    | 已停用                               | `src/filmkit/graph/cli.py`; `src/filmkit/withdrawn.py`                                                         |
+| caption term                                                  | 字幕术语                             | `src/filmkit/check.py`; `src/filmkit/captions/phrasing.py`                                                     |
+| source the engine writes (whole, in its own form)             | 引擎写出的源文件                     | `src/filmkit/check.py`; `src/filmkit/places.py`                                                                |
+| reading rate (a language's, of caption cues); the line `rate` | 阅读速度；字幕阅读速度（判定项）     | `src/filmkit/captions/timing.py`; `src/filmkit/narration/caption_rate.py`                                      |
+| caption lines (chosen by the words' times)                    | 字幕断行                             | `src/filmkit/captions/timing.py`                                                                               |
+| first vowel; more open (than the median)                      | 首个元音；开口更大                   | `src/filmkit/narration/terms.py`                                                                               |
+| heard; to be heard (a term reference)                         | 已试听；待试听                       | `src/filmkit/narration/hearings.py`; `src/filmkit/narration/judge.py`                                          |
+| release (a run-on retake that no longer follows its thought)  | 解除（重录）                         | `src/filmkit/narration/retakes.py`; `src/filmkit/narration/converge.py`                                        |
+| line, part (of a name the picture paints)                     | 行、部分（名称的）                   | `src/filmkit/picture/sync_audit.py`                                                                            |
+| clause; lead (how far a name may lead its words)              | 分句；提前量                         | `src/filmkit/picture/sync_audit.py`; `src/filmkit/film_picture.py`                                             |
+| lit floor; lit cells (of the content band)                    | 亮部占比下限；亮格                   | `src/filmkit/film_picture.py`; `src/filmkit/picture/lit_gates.py`                                              |
+| formant (F1, F2, of a first vowel)                            | 共振峰                               | `src/filmkit/narration/terms.py`                                                                               |

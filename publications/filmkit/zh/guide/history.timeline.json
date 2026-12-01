@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
+      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
     },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
@@ -42,8 +42,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 890,
-          "end_line": 899,
+          "line": 926,
+          "end_line": 935,
           "label": "0.1.0"
         }
       ]
@@ -57,8 +57,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 851,
-          "end_line": 861,
+          "line": 887,
+          "end_line": 897,
           "label": "0.3.0"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 810,
-          "end_line": 819,
+          "line": 846,
+          "end_line": 855,
           "label": "0.6.0"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 777,
-          "end_line": 788,
+          "line": 813,
+          "end_line": 824,
           "label": "0.8.0"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 751,
-          "end_line": 755,
+          "line": 787,
+          "end_line": 791,
           "label": "0.9.0"
         }
       ]
@@ -118,8 +118,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 731,
-          "end_line": 739,
+          "line": 767,
+          "end_line": 775,
           "label": "0.10.0"
         }
       ]
@@ -134,8 +134,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 685,
-          "end_line": 699,
+          "line": 721,
+          "end_line": 735,
           "label": "0.12.0"
         }
       ]
@@ -150,8 +150,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 669,
-          "end_line": 681,
+          "line": 705,
+          "end_line": 717,
           "label": "0.13.0"
         }
       ]
@@ -165,8 +165,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 651,
-          "end_line": 660,
+          "line": 687,
+          "end_line": 696,
           "label": "0.14.0"
         }
       ]
@@ -180,8 +180,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 629,
-          "end_line": 637,
+          "line": 665,
+          "end_line": 673,
           "label": "0.17.0"
         }
       ]
@@ -196,8 +196,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 619,
-          "end_line": 627,
+          "line": 655,
+          "end_line": 663,
           "label": "0.18.0"
         }
       ]
@@ -212,8 +212,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 603,
-          "end_line": 618,
+          "line": 639,
+          "end_line": 654,
           "label": "0.19.0"
         }
       ]
@@ -227,8 +227,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 586,
-          "end_line": 602,
+          "line": 622,
+          "end_line": 638,
           "label": "0.20.0"
         }
       ]
@@ -243,8 +243,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 563,
-          "end_line": 584,
+          "line": 599,
+          "end_line": 620,
           "label": "0.21.0"
         }
       ]
@@ -258,8 +258,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 555,
-          "end_line": 561,
+          "line": 591,
+          "end_line": 597,
           "label": "0.21.1"
         }
       ]
@@ -273,8 +273,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 549,
-          "end_line": 553,
+          "line": 585,
+          "end_line": 589,
           "label": "0.21.2"
         }
       ]
@@ -289,8 +289,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 514,
-          "end_line": 534,
+          "line": 550,
+          "end_line": 570,
           "label": "0.22.0"
         }
       ]
@@ -304,8 +304,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 481,
-          "end_line": 487,
+          "line": 517,
+          "end_line": 523,
           "label": "0.22.2"
         }
       ]
@@ -319,8 +319,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 475,
-          "end_line": 479,
+          "line": 511,
+          "end_line": 515,
           "label": "0.22.3"
         }
       ]
@@ -335,8 +335,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 423,
-          "end_line": 473,
+          "line": 459,
+          "end_line": 509,
           "label": "0.23.0"
         }
       ]
@@ -351,8 +351,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 415,
-          "end_line": 421,
+          "line": 451,
+          "end_line": 457,
           "label": "0.23.1"
         }
       ]
@@ -367,8 +367,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 382,
-          "end_line": 413,
+          "line": 418,
+          "end_line": 449,
           "label": "0.24.0"
         }
       ]
@@ -383,8 +383,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 351,
-          "end_line": 374,
+          "line": 387,
+          "end_line": 410,
           "label": "0.25.0"
         }
       ]
@@ -399,8 +399,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 329,
-          "end_line": 349,
+          "line": 365,
+          "end_line": 385,
           "label": "0.26.0"
         }
       ]
@@ -415,8 +415,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 300,
-          "end_line": 320,
+          "line": 336,
+          "end_line": 356,
           "label": "0.27.0"
         }
       ]
@@ -431,8 +431,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 287,
-          "end_line": 298,
+          "line": 323,
+          "end_line": 334,
           "label": "0.28.0"
         }
       ]
@@ -447,8 +447,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 268,
-          "end_line": 285,
+          "line": 304,
+          "end_line": 321,
           "label": "0.29.0"
         }
       ]
@@ -463,8 +463,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 253,
-          "end_line": 266,
+          "line": 289,
+          "end_line": 302,
           "label": "0.30.0"
         }
       ]
@@ -479,8 +479,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 227,
-          "end_line": 251,
+          "line": 263,
+          "end_line": 287,
           "label": "0.31.0"
         }
       ]
@@ -495,8 +495,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 212,
-          "end_line": 225,
+          "line": 248,
+          "end_line": 261,
           "label": "0.32.0"
         }
       ]
@@ -511,8 +511,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 195,
-          "end_line": 210,
+          "line": 231,
+          "end_line": 246,
           "label": "0.33.0"
         }
       ]
@@ -527,8 +527,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 165,
-          "end_line": 193,
+          "line": 201,
+          "end_line": 229,
           "label": "0.34.0"
         }
       ]
@@ -543,8 +543,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 132,
-          "end_line": 142,
+          "line": 168,
+          "end_line": 178,
           "label": "0.35.0"
         }
       ]
@@ -559,8 +559,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 95,
-          "end_line": 122,
+          "line": 131,
+          "end_line": 158,
           "label": "0.37.0"
         }
       ]
@@ -575,8 +575,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 89,
-          "end_line": 93,
+          "line": 125,
+          "end_line": 129,
           "label": "0.37.1"
         }
       ]
@@ -591,8 +591,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 69,
-          "end_line": 87,
+          "line": 105,
+          "end_line": 123,
           "label": "0.38.0"
         }
       ]
@@ -607,8 +607,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 30,
-          "end_line": 67,
+          "line": 66,
+          "end_line": 103,
           "label": "0.39.0"
         }
       ]
@@ -623,9 +623,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 7,
-          "end_line": 28,
+          "line": 43,
+          "end_line": 64,
           "label": "0.40.0"
+        }
+      ]
+    },
+    {
+      "id": "v410",
+      "at": "2026-12-01T10:13:56+08:00",
+      "lane": "narration",
+      "kind": "alert",
+      "title": "v0.41.0 字幕受阅读速度约束",
+      "detail": "语言声明了阅读速度时，字幕按各词时间选择断行，录音判定也新增第九个判定项 rate。filmkit check 新增 captions 和 written 两个问题。check-picture 逐一判定名称的每一行和每一部分，影片还可以声明 [picture.lit]。filmkit supply 可以只下载安装命令列出的项，--source-only 已停用。",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 7,
+          "end_line": 41,
+          "label": "0.41.0"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "title": "AIGW Client Projection",
   "question": "How does AIGW turn one reviewed configuration into guarded client files in every admitted client?",
   "summary": "Providers, models and client selections live in one configuration, aigw.toml, changed under one lock, and the provider Tokens in one selected store. Each client's files take only AIGW's own settings through one adapter seam, as a guarded, compensated transaction. No request passes through AIGW.",
-  "scope": "The AIGW program as released at v0.13.0: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
+  "scope": "The AIGW program as released at v0.14.0: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
   "limits": [
     "A component lists only the production files under the paths it claims, and a relation only the files of the packages that import the other component.",
     "Tests, their inputs and the repository's tools, CI and documentation are outside the scope."
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "1186e29cef325f749450c22b75196de30a0dae3c"
+    "revision": "57265a0c4671a2ced2e614fd605ccda4322e1258"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -87,7 +87,7 @@
                 {
                   "id": "hermes",
                   "label": "Hermes",
-                  "note": "~/.hermes/config.yaml · everything but AIGW's own providers and model stays with Hermes"
+                  "note": "~/.hermes/config.yaml · everything but AIGW's own providers, model and auxiliary slots stays with Hermes"
                 }
               ]
             }
@@ -383,6 +383,7 @@
         "operations": ["discover", "converge", "plan", "apply", "inspect", "verify", "withdraw"],
         "proves": "every adapter against one contract suite",
         "records": "the selection that a client's file shows, in AIGW's record beside it, without writing the file",
+        "keeps": "the other settings that AIGW owns in a client file in a record of their own, each with what it held before AIGW wrote it",
         "resolves": "each client's program from its declaration, stopping a client whose declared program is gone"
       },
       "files": [
@@ -396,6 +397,7 @@
         "internal/adapter/target_error.go",
         "internal/adapter/program.go",
         "internal/adapter/extensions.go",
+        "internal/adapter/owned_settings.go",
         "internal/adapter/contract/",
         "internal/adapter/surface/",
         "internal/adapter/verification/"
@@ -427,7 +429,8 @@
       "kind": "client",
       "details": {
         "writes": "~/.claude/settings.json",
-        "maps": "each Anthropic model ID to the ID that the selected provider serves, in modelOverrides, and records that key in settings.json.aigw-owned-keys.json"
+        "maps": "each Anthropic model ID to the ID that the selected provider serves, in modelOverrides, and records that key in settings.json.aigw-owned-keys.json",
+        "auxiliary": "the auxiliary model in env.ANTHROPIC_DEFAULT_HAIKU_MODEL, for its background work and haiku alias, leaving a value that the user set"
       },
       "files": ["internal/adapter/claude/"]
     },
@@ -447,7 +450,8 @@
       "kind": "client",
       "details": {
         "writes": "its provider catalog with each model's context window, protocol and model",
-        "through": "go.yaml.in/yaml/v4, leaving the value of a folded block scalar unchanged"
+        "through": "go.yaml.in/yaml/v4, leaving the value of a folded block scalar unchanged",
+        "auxiliary": "the auxiliary model in the approval, title_generation and compression blocks, compression only while its window reaches Hermes's compression threshold, leaving a block that the user set"
       },
       "files": ["internal/adapter/hermes/"]
     },
@@ -488,6 +492,7 @@
       "details": {
         "owns": "providers, models, families, recommendations, client selections and the team file",
         "refuses": "two models of one provider with one label, derived or explicit, ignoring case",
+        "resolves": "each selection's auxiliary model from the auxiliary family that its family names",
         "imports": "the standard library only"
       },
       "files": ["internal/domain/", "manifests/", "go.mod"]
@@ -538,6 +543,7 @@
         "internal/cli/client/list.go",
         "internal/cli/client/program.go",
         "internal/cli/invocation/adopted.go",
+        "internal/cli/invocation/auxiliary.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -592,6 +598,7 @@
       "label": "previews",
       "files": [
         "internal/cli/invocation/adopted.go",
+        "internal/cli/invocation/auxiliary.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -672,6 +679,7 @@
         "internal/cli/config/config.go",
         "internal/cli/config/rollback.go",
         "internal/cli/invocation/adopted.go",
+        "internal/cli/invocation/auxiliary.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -769,6 +777,7 @@
       "to": "synchronization",
       "label": "commits",
       "files": [
+        "internal/app/auxiliary.go",
         "internal/app/catalog.go",
         "internal/app/dependencies.go",
         "internal/app/entrypoint.go",
@@ -781,6 +790,7 @@
       "to": "readiness",
       "label": "reports",
       "files": [
+        "internal/app/auxiliary.go",
         "internal/app/catalog.go",
         "internal/app/dependencies.go",
         "internal/app/entrypoint.go",
@@ -793,6 +803,7 @@
       "to": "diagnostics",
       "label": "probes",
       "files": [
+        "internal/app/auxiliary.go",
         "internal/app/catalog.go",
         "internal/app/dependencies.go",
         "internal/app/entrypoint.go",
@@ -943,6 +954,7 @@
         "internal/adapter/codex/extensions.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
+        "internal/adapter/codex/probe_once.go",
         "internal/adapter/codex/producer.go",
         "internal/adapter/codex/provider.go",
         "internal/adapter/codex/reconcile.go",
@@ -996,10 +1008,13 @@
       "files": [
         "internal/adapter/hermes/adapter.go",
         "internal/adapter/hermes/adapter_verification.go",
+        "internal/adapter/hermes/auxiliary.go",
+        "internal/adapter/hermes/auxiliary_plan.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
+        "internal/adapter/hermes/projection_apply.go",
         "internal/adapter/hermes/record.go",
         "internal/adapter/hermes/selection.go",
         "internal/adapter/hermes/selection_record.go",
@@ -1023,6 +1038,7 @@
         "internal/adapter/codex/extensions.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
+        "internal/adapter/codex/probe_once.go",
         "internal/adapter/codex/producer.go",
         "internal/adapter/codex/provider.go",
         "internal/adapter/codex/reconcile.go",
@@ -1076,10 +1092,13 @@
       "files": [
         "internal/adapter/hermes/adapter.go",
         "internal/adapter/hermes/adapter_verification.go",
+        "internal/adapter/hermes/auxiliary.go",
+        "internal/adapter/hermes/auxiliary_plan.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
+        "internal/adapter/hermes/projection_apply.go",
         "internal/adapter/hermes/record.go",
         "internal/adapter/hermes/selection.go",
         "internal/adapter/hermes/selection_record.go",
@@ -1096,6 +1115,7 @@
         "internal/adapter/apply_failure.go",
         "internal/adapter/conflict.go",
         "internal/adapter/extensions.go",
+        "internal/adapter/owned_settings.go",
         "internal/adapter/program.go",
         "internal/adapter/record.go",
         "internal/adapter/registry.go",
@@ -1115,6 +1135,7 @@
         "internal/adapter/conflict.go",
         "internal/adapter/contract/contract.go",
         "internal/adapter/extensions.go",
+        "internal/adapter/owned_settings.go",
         "internal/adapter/program.go",
         "internal/adapter/record.go",
         "internal/adapter/registry.go",

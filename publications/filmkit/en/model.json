@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.40.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.41.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "fd7388bbe1a4d9a527623e9c02eca1a4256715a3"
+    "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
   },
   "coverage": {
     "exclude": [
@@ -412,7 +412,7 @@
         "runs": "one verb of a film's build in the film's folder: supply, check, edit, subset, narrate, plan, build, preview, verify, review, deliver or release",
         "calls": "the owner of what each verb does; plan and build through the build graph",
         "refuses": "in one line on standard error with status 1; a command that cannot finish exits 2",
-        "retires": "each retired module command, run with python -m, in one line that names its verb"
+        "retires": "each retired module command, run with python -m, in one line that names its verb, and a withdrawn option, such as supply's --source-only, in one line that names its replacement"
       },
       "files": ["src/filmkit/graph/cli.py", "src/filmkit/retired.py"]
     },
@@ -447,6 +447,7 @@
         "src/filmkit/places.py",
         "src/filmkit/declared_sources.py",
         "src/filmkit/declared.py",
+        "src/filmkit/film_picture.py",
         "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
         "src/filmkit/languages/"
@@ -459,10 +460,12 @@
       "details": {
         "concepts": "each segment says its declared concepts in approved words, and no counterexample appears",
         "readings": "each watched Chinese character has a declared reading, each name a spoken form, and each heteronym occurrence a recorded part of speech",
-        "terms": "each declared Latin-script term is spelled alike for the narrator and said like the occurrence a person heard correct",
+        "terms": "each declared Latin-script term is spelled alike for the narrator and said like its reference occurrence, and the reference no more openly than the median first vowel of the edition's other occurrences that show two formants",
         "register": "the words a viewer meets outside the picture, against the formal register, with the Vale the engine pins",
         "source": "each document the source manifest pins, against what the supply placed for the pinned commit",
         "references": "each edition's reference recording against its cast's SHA-256 and, where the film holds the identity recording, each cast's derivation as the chain from it",
+        "captions": "each caption term that no caption sentence of its edition's narration says",
+        "written": "each source the engine writes whole, against the JSON form the engine writes it in",
         "asks": "every question of the film's sources at once with filmkit check, the film-wide node that every heavy or GPU node waits for"
       },
       "files": [
@@ -507,6 +510,7 @@
         "auditions": "other seeds of a thought, and proposes a take that no line of the judgment refuses",
         "converges": "an edition's narration with no targets file, phrase or seed from its author: it runs the narration command for what is due, judges every thought, generates candidates for each refused one and binds the accepted candidate with the widest margin; then it counts the settled edition by the assembly's own count, which states its runtime",
         "binds": "the chosen seed to the thought's exact text and speech",
+        "releases": "each run-on retake whose run-on no longer follows its thought in the script, after an edit and before a convergence first narrates",
         "edits": "thoughts, texts outside the narration and caption lines in place, from an edits file or a table of sheets; each retake, caption line and reading keyed by offset moves with its words"
       },
       "files": [
@@ -524,17 +528,18 @@
       "label": "Take judgment",
       "kind": "check",
       "details": {
-        "judges": "a take of one thought by every line the film holds for a take: its length, ending, phrase ends, opening, unmarked pauses, declared terms, units and clarity, and names every failing line at once",
+        "judges": "a take of one thought by every line the film holds for a take: its length, ending, phrase ends, opening, unmarked pauses, declared terms, units, clarity and the reading rate of its captions, and names every failing line at once",
         "holds": "a take to its words: no unit of its transcript may differ from its text by reading",
         "chooses": "among the takes no line refuses, the one with the widest margin, then the quietest ending, then the lowest seed",
-        "asks": "the selection's gates about each segment as they will measure it, where the narration's alignment stands beside the receipt; it transcribes each take with the pinned recognizer",
-        "writes": "judgment.json beside an edition's narration receipt, with each thought's measures, its verdict on each line and the lines it fails",
+        "asks": "the selection's gates about each segment as they will measure it, and times each segment's caption cues as the sound gate will, where the narration's alignment stands beside the receipt; it transcribes each take with the pinned recognizer",
+        "writes": "judgment.json beside an edition's narration receipt, with each thought's measures, its verdict on each line and the lines it fails, and each term reference heard or to be heard",
         "settles": "only the lines that the author's hearing of one take names, for that take alone"
       },
       "files": [
         "src/filmkit/narration/judgment.py",
         "src/filmkit/narration/judge.py",
-        "src/filmkit/narration/hearings.py"
+        "src/filmkit/narration/hearings.py",
+        "src/filmkit/narration/caption_rate.py"
       ]
     },
     {
@@ -565,7 +570,8 @@
       "details": {
         "fetches": "each document the source manifest pins, at the pinned commit, through the engine's one Git runner, which reads none of the host's Git configuration",
         "installs": "the pinned browser build, CMUdict, three speech models and each declared subset's whole font, each checked against its pin",
-        "network": "the only step that reaches it"
+        "network": "the only step that reaches it",
+        "supplies": "only the parts that a run of filmkit supply names (source, browser, dictionary, fonts or models), in the order of one table; every part where none is named"
       },
       "files": ["src/filmkit/supply.py", "src/filmkit/narration/snapshots.py", "src/filmkit/git.py"]
     },
@@ -603,6 +609,7 @@
       "kind": "step",
       "details": {
         "times": "one-line cues on the exact aligned words, never across a thought",
+        "breaks": "a thought's caption lines by its words' times where its language declares a reading rate, so that fewer lines read too fast",
         "typesets": "each cue's text, with typographic quotation marks; the narration and aligned words stay as written",
         "writes": "SRT, VTT, the transcript, the chapters and their metadata"
       },
@@ -613,8 +620,10 @@
       "label": "Picture gate",
       "kind": "check",
       "details": {
-        "audits": "every frame at 1/30 s, each label's sync with its words, the opening title and each text's contrast, motion at 30 fps, and single lines, strokes and names at 60 fps",
-        "keeps": "a finding of the detail audit, a run far off centre or a pair under a spacing floor that the film declares as an exception, recorded with its reason",
+        "audits": "every frame at 1/30 s, each label's sync with its words, each line and part of a name with its own words, the opening title and each text's contrast, motion at 30 fps, and single lines, strokes and names at 60 fps",
+        "keeps": "a finding of the detail audit, a run far off centre, a pair under a spacing floor or a thought's speech under the lit floor that the film declares as an exception, recorded with its reason",
+        "allows": "a name, or a line or part of it, legible ahead of its words within their clause by at most the lead the film declares in [picture.sync], 1.5 s where it declares none",
+        "gates": "each run of one thought's speech, for the declared seconds or more, over a stage lit under the floor the film declares in [picture.lit]",
         "binds": "composition, timeline, stylesheet, fonts and engine version in the gate record",
         "refuses": "each anchor the picture reads that the edition does not mark"
       },
@@ -622,6 +631,7 @@
         "src/filmkit/picture/gates.py",
         "src/filmkit/picture/detail_gates.py",
         "src/filmkit/picture/spacing_gates.py",
+        "src/filmkit/picture/lit_gates.py",
         "src/filmkit/picture/sync_audit.py",
         "src/filmkit/picture/text_trace.py",
         "src/filmkit/picture/label_matches.py",
@@ -652,7 +662,7 @@
         "measures": "layout, legibility, balance, typography, the space around a label at rest, the label and text traces, motion, and the detail of single lines, strokes and names",
         "compares": "each uncaptioned frame's paints with the captioned frame's, less its caption paints",
         "proves": "that the rows a derived uncaptioned picture paints hold caption paints and nothing else",
-        "weighs": "the mass of each scene's lit paints on the uncaptioned stage, drawn as the renderer draws it"
+        "weighs": "the mass of each scene's lit paints on the uncaptioned stage, drawn as the renderer draws it, and each run of one thought's speech under the film's lit floor"
       },
       "files": [
         "src/filmkit/picture/frame-audit.mjs",
@@ -822,7 +832,7 @@
       "label": "Media probe",
       "kind": "adapter",
       "details": {
-        "reads": "streams, frame cadence, complete decodes and loudness through FFprobe and FFmpeg"
+        "reads": "streams, frame cadence, complete decodes, loudness and a recording decoded to the film's samples, through FFprobe and FFmpeg"
       },
       "files": ["src/filmkit/media.py"]
     },
@@ -856,7 +866,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.40.0, from VERSION",
+        "version": "0.41.0, from VERSION",
         "depends": "fontTools 4.69.1, mlx-audio 0.6.8, NumPy, Pillow, Pydantic, pypinyin and snowballstemmer",
         "records": "the npm packages it runs in a film, the versions of the Python packages its dependencies resolve to and the version of Vale, in released.json",
         "offers": "filmkit.api and the Node test entry picture/testing.mjs, the only names a film's own tests import"
@@ -1120,8 +1130,8 @@
       "id": "take-judgment-soundtrack",
       "from": "take-judgment",
       "to": "soundtrack",
-      "label": "reads the declared tail releases",
-      "files": ["src/filmkit/narration/judgment.py"]
+      "label": "reads tail releases, shapes pauses",
+      "files": ["src/filmkit/narration/judgment.py", "src/filmkit/narration/caption_rate.py"]
     },
     {
       "id": "take-judgment-speech-models",
@@ -1129,6 +1139,20 @@
       "to": "speech-models",
       "label": "aligns each take",
       "files": ["src/filmkit/narration/judgment.py"]
+    },
+    {
+      "id": "take-judgment-captions",
+      "from": "take-judgment",
+      "to": "captions",
+      "label": "times each take's caption cues",
+      "files": ["src/filmkit/narration/caption_rate.py"]
+    },
+    {
+      "id": "take-judgment-media-probe",
+      "from": "take-judgment",
+      "to": "media-probe",
+      "label": "decodes each take",
+      "files": ["src/filmkit/narration/caption_rate.py"]
     },
     {
       "id": "supply-speech-models",
@@ -1590,7 +1614,7 @@
       "id": "film",
       "title": "What the engine reads from a film",
       "question": "Which component reads the film's declaration, and what must hold before narration?",
-      "summary": "The part Film and editions reads the film repository's declaration and checks it before any work. filmkit check runs Word checks on the source, concepts, register, readings, terms and reference recordings at once; while that check is refused, stale for a reason other than a changed source, or stale by a source that narration reads anew or only the check judges, narration is refused before any speech model loads.",
+      "summary": "The part Film and editions reads the film repository's declaration and checks it before any work. filmkit check runs Word checks on the source, concepts, register, readings, terms, caption terms, reference recordings and the sources the engine writes at once; while that check is refused, stale for a reason other than a changed source, or stale by a source that narration reads anew or only the check judges, narration is refused before any speech model loads.",
       "members": [
         "film-repository",
         "film-and-editions",

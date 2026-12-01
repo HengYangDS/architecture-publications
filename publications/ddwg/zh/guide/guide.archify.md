@@ -7,7 +7,7 @@
 - [改动先准入，后写入](block:p-change)：写入之前，先要选定一项正式变更，拿到自己的工作通道，并让确切路径通过准入。[](source:agents-change)
 - [检查通过，不等于已经采用](block:p-open)：路线读得通、仓库检查通过，都证明不了成员在用这份指南。[](source:map-maintain)
 
-@answer scope="DDWG v10.2.0 · 提交 c0308de · 文档、规格和配置"
+@answer scope="DDWG v10.3.0 · 提交 019e53b · 文档、规格和配置"
 @meta locale=zh-CN style=editorial
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:21
@@ -80,8 +80,8 @@
 @source github-job title="GitHub 作业" path=".github/workflows/ci.yml" lines=36:43
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="更早的版本没有发布标签" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=930:967
-@source changelog-1020 title="10.2.0 的发布" path="CHANGELOG.md" lines=15:25
+@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=956:993
+@source changelog-1030 title="10.3.0 的发布" path="CHANGELOG.md" lines=15:39
 
 ## 谁读这份指南，从哪里开始？ {#p-readers}
 
@@ -254,7 +254,7 @@ OpenSpec 工作空间里的六份能力规格，保存已验收的需求。需�
 
 ## 这套指南怎样走到今天？ {#p-history}
 
-正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出十七个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v10.2.0 于 2026 年 11 月 28 日发布，也是其中最后一个。[](source:changelog-1020)
+正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出十八个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v10.3.0 于 2026 年 11 月 30 日发布，也是其中最后一个。[](source:changelog-1030)
 
 @diagram timeline id=history source=history.timeline.json title="这套指南怎样走到今天"
 
