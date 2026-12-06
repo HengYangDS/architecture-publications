@@ -1,12 +1,12 @@
 ## Context
 
-See [proposal.md](proposal.md). `archpub check --repo <checkout> --against v0.44.0`, run on 2026-12-06 from 19:26 to
-19:27 with the released Architecture Publisher 0.19.0, lists what the re-pin has to do (the Chinese model's worklist;
+See [proposal.md](proposal.md). `archpub check --repo <checkout> --against v0.44.1`, run on 2026-12-06 from 21:10 to
+21:11 with the released Architecture Publisher 0.19.0, lists what the re-pin has to do (the Chinese model's worklist;
 the English one's is the same):
 
 | Work     | Release           | Commits | Files in scope changed           | Citations the same, shifted, touched, gone | Components and relations to reread | Refused, uncovered |
 | -------- | ----------------- | ------- | -------------------------------- | ------------------------------------------ | ---------------------------------- | ------------------ |
-| Film Kit | v0.41.0 → v0.44.0 | 408     | 75 of 213 modified and 2 deleted | 67, 101, 74, 0                             | 27 and 81                          | 0, 4               |
+| Film Kit | v0.41.0 → v0.44.1 | 414     | 75 of 213 modified and 2 deleted | 67, 101, 74, 0                             | 27 and 81                          | 0, 4               |
 
 ## Goals / Non-Goals
 
@@ -38,5 +38,5 @@ the English one's is the same):
   on each; a reader other than the writer reads what the move added or changed.
 - [A re-pinned detail no longer fits its view's notes] → The fit is measured in both languages before the work
   commit; a detail that runs over is shortened by decision 2, never by dropping a condition.
-- [Film Kit releases again before the lane lands] → The work step refuses a pin that is not its repository's latest
-  release.
+- [Film Kit releases again before the lane lands] → Before the work commit the pin is compared with the repository's
+  latest release, and a later release joins this Change, as v0.44.1 did on 2026-12-06.
