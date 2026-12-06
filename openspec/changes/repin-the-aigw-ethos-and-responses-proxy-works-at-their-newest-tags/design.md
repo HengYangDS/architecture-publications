@@ -7,6 +7,7 @@ English one is the same):
 | Work                   | Release                  | Commits | Files in scope changed                        | Citations the same, shifted, touched, gone | Components and relations to reread | Refused, uncovered |
 | ---------------------- | ------------------------ | ------- | --------------------------------------------- | ------------------------------------------ | ---------------------------------- | ------------------ |
 | AIGW Client            | v0.14.1 → v0.16.0        | 46      | 22 of 270 modified; 4 new in a part's scope   | 137, 58, 1, 0                              | 8 and 12                           | 0, 0               |
+| AIGW Client            | v0.16.0 → v0.17.0        | 17      | 16 modified; 4 new in a part's scope          | 144, 59, 4, 0                              | 5 and 11                           | 0, 0               |
 | ETHOS                  | v0.2.0-beta.12 → beta.13 | 170     | 98 of 549 modified; 1 file in no part's scope | 109, 55, 5, 0                              | 25 and 36                          | 0, 1               |
 | OpenAI Responses Proxy | v8.0.1 → v8.0.3          | 83      | 21 of 79 modified                             | 161, 34, 2, 0                              | 16 and 19                          | 0, 0               |
 
@@ -50,6 +51,6 @@ English one is the same):
   on each; a reader other than the writer reads what the move added or changed in each work.
 - [A repository releases again before the lane lands] → Before the work commit each pin is compared with its
   repository's latest release, and a later release joins this Change, as v0.44.1 joined the Film Kit re-pin on
-  2026-12-06.
+  2026-12-06 and v0.17.0 joined this one the same day.
 - [A new detail makes a view's notes overflow] → Measured before the work commit; a detail that runs over is
   shortened by decision 2, never by dropping a condition.
