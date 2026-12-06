@@ -33,6 +33,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Film Kit's six view summaries and its longer details, 113 of 131 in Chinese and 116 of 131 in English, say what
+  they said in fewer words, so that every view's part notes hold every detail beside the figure on a landscape
+  plate: each keeps its subject, its conditions and the numbers and names a reader acts on, and gives up examples,
+  restatements and lists that a count carries. A detail averages 26 Chinese characters instead of 46, and 62
+  English ones instead of 114.
 - The repository's README says how to run Architecture Publisher 0.19.0 where a later release is installed:
   `mise exec github:HengYangDS/architecture-publisher@0.19.0 -- archpub …`.
 - ETHOS 0.2.0-beta.12 replaces 0.2.0-beta.11, declared and locked for linux-arm64, linux-x64 and macos-arm64 only: the Windows declarations and the lock's Windows, musl and Intel macOS entries are gone, and `openspec/config.yaml` no longer names Windows.
