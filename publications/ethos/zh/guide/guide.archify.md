@@ -7,7 +7,7 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 - [每次改动都要经过编译和判定，当场放行，再用精确的 compare-and-swap 执行](block:p-plan)。[](source:invariants)
 - [每种证据只证明自己那个层面](block:p-evidence)，所以本地核验不是防伪保证。[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0-beta.12 · 提交 cdb51d4 · 它的源码和文档 · 核验耗时实测于 2026-11-19，所用版本为 v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0-beta.13 · 提交 67e8734 · 它的源码和文档 · 核验耗时实测于 2026-11-19，所用版本为 v0.2.0-beta.10"
 @meta locale=zh-CN style=editorial
 @source kernel title="内核" path="README.md" lines=98:105
 @source native title="哪些保持原生" path="README.md" lines=24:27
@@ -15,20 +15,20 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source isomorphic title="同构治理" path="README.md" lines=31:36
 @source status title="范围有限的读取入口" path="README.md" lines=54:56
 @source maturity-readme title="内核与完整的承诺" path="README.md" lines=16:22
-@source product-kernel title="信任内核" path="docs/governance/product-design-contract.md" lines=25:30
-@source promise title="承诺" path="docs/governance/product-design-contract.md" lines=32:36
-@source root-constraint title="根本约束" path="docs/governance/product-design-contract.md" lines=44:51
-@source custom-code title="ETHOS 在哪里自己写代码" path="docs/governance/product-design-contract.md" lines=56:63
-@source carrier title="OpenSpec：唯一的意图载体" path="docs/governance/product-design-contract.md" lines=119:126
-@source continuation title="唯一的下一步" path="docs/governance/product-design-contract.md" lines=185:191
-@source reconcile title="所有通道共用一个协调器" path="docs/governance/product-design-contract.md" lines=273:277
+@source product-kernel title="信任内核" path="docs/governance/product-design-contract.md" lines=29:34
+@source promise title="承诺" path="docs/governance/product-design-contract.md" lines=36:40
+@source root-constraint title="根本约束" path="docs/governance/product-design-contract.md" lines=48:55
+@source custom-code title="ETHOS 在哪里自己写代码" path="docs/governance/product-design-contract.md" lines=60:67
+@source carrier title="OpenSpec：唯一的意图载体" path="docs/governance/product-design-contract.md" lines=123:130
+@source continuation title="唯一的下一步" path="docs/governance/product-design-contract.md" lines=189:195
+@source reconcile title="所有通道共用一个协调器" path="docs/governance/product-design-contract.md" lines=275:277
 @source new-entity title="新增实体前的三个问题" path="docs/governance/product-design-contract.md" lines=347:357
 @source surfaces title="公开入口" path="docs/governance/product-design-contract.md" lines=368:378
 @source experience title="体验是内核的属性" path="docs/governance/product-design-contract.md" lines=380:392
 @source planes title="证据层面" path="docs/governance/product-design-contract.md" lines=498:502
 @source independent title="何时采用独立检验" path="docs/governance/product-design-contract.md" lines=504:508
 @source non-authorizing title="只是输入，不构成授权" path="docs/governance/product-design-contract.md" lines=532:537
-@source invariants title="不变量" path="docs/governance/product-design-contract.md" lines=586:602
+@source invariants title="不变量" path="docs/governance/product-design-contract.md" lines=586:603
 @source axioms title="工程公理" path="system/axioms.md" lines=15:31
 @source service title="唯一的应用服务" path="docs/plans/terminal-governance-product-design.md" lines=402:405
 @source recovery title="从仓库证据恢复" path="docs/plans/terminal-governance-product-design.md" lines=420:422
@@ -63,13 +63,13 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source publish-preview title="平台发布预览" path="docs/architecture/runner-and-mutation.md" lines=207:210
 @source publish title="发布到每个平台" path="docs/architecture/runner-and-mutation.md" lines=216:222
 @source verdict title="判定只有三种取值" path="docs/architecture/runner-and-mutation.md" lines=243:243
-@source proof-gates title="内置门禁与仓库自有门禁" path="docs/reference/command-plane.md" lines=344:348
-@source load-limit title="先就绪，再看主机负载" path="docs/reference/command-plane.md" lines=377:377
-@source standard-proof title="冻结头提交上的完整核验" path="docs/reference/command-plane.md" lines=350:353
+@source proof-gates title="内置门禁与仓库自有门禁" path="docs/reference/command-plane.md" lines=348:352
+@source load-limit title="先就绪，再看主机负载" path="docs/reference/command-plane.md" lines=381:381
+@source standard-proof title="冻结头提交上的完整核验" path="docs/reference/command-plane.md" lines=354:357
 @source blank-lines title="各种格式的空行" path="docs/reference/configuration.md" lines=199:213
 @source gates-floor title="内置的核验门禁集" path="system/gates.toml" lines=5:7
-@source preflight title="测试之前的就绪层" path="src/ethos/adapters/gates/runner.py" lines=321:353
-@source ready-set title="数量有限且互相兼容的就绪集" path="src/ethos/adapters/gates/runner.py" lines=356:381
+@source preflight title="测试之前的就绪层" path="src/ethos/adapters/gates/runner.py" lines=330:362
+@source ready-set title="数量有限且互相兼容的就绪集" path="src/ethos/adapters/gates/runner.py" lines=365:390
 @source proof-boundary title="DR-0006：决定" path="docs/decisions/dr-0006-proof-trust-boundary.md" lines=34:44
 @source proof-alternatives title="DR-0006：被否决的方案" path="docs/decisions/dr-0006-proof-trust-boundary.md" lines=46:53
 @source paradigm-context title="DR-0012：发现的漂移" path="docs/decisions/dr-0012-repository-paradigm.md" lines=21:34
@@ -81,9 +81,9 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source text-layout title="规范文本的版式" path="src/ethos/repository/paradigm/text_layout.py" lines=1:6
 @source package-docstring title="包标记文件的文档字符串" path="src/ethos/repository/paradigm/packages.py" lines=1:5
 @source commitment title="编译 Commitment" path="src/ethos/adapters/openspec/commitment.py" lines=46:58
-@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=199:204
-@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=400:409
-@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=257:270
+@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=198:203
+@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=399:408
+@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=256:269
 @source plan-class title="TransitionPlan" path="src/ethos/contracts/plan.py" lines=181:193
 @source node-class title="PlanNode" path="src/ethos/contracts/plan.py" lines=46:54
 @source plan-inputs title="PlanInputs" path="src/ethos/contracts/plan.py" lines=91:98
@@ -91,7 +91,7 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source lane title="开始一条工作通道" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=345:355
 @source lane-status title="查看通道状态" path="src/ethos/application/lane/lifecycle.py" lines=44:46
 @source worktree-record title="通道状态中的一个工作区" path="src/ethos/adapters/repo/status/workspace.py" lines=394:409
-@source hook title="唯一的钩子入口" path="src/ethos/adapters/repo/hook/protocol.py" lines=23:36
+@source hook title="唯一的钩子入口" path="src/ethos/adapters/repo/hook/protocol.py" lines=24:37
 @source staged-text title="pre-commit 放行的版式规则" path="src/ethos/adapters/repo/hook/staged_text.py" lines=1:7
 @source proof title="一个 HEAD 的核验" path="src/ethos/adapters/mutation/proof.py" lines=419:424
 @source landing title="落地到候选分支" path="src/ethos/adapters/mutation/landing.py" lines=57:70
@@ -101,12 +101,16 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source peers title="声明过的平台" path=".ethos/release.toml" lines=12:25
 @source profile-declaration title="ETHOS 自己的治理配置" path=".ethos/profile.toml" lines=1:7
 @source python-range title="支持的 Python 版本" path="pyproject.toml" lines=1:6
-@source branch-roles title="分支角色" path="src/ethos/contracts/paradigm/paradigm.toml" lines=61:68
-@source parameters title="单个文件的上限与门禁时限" path="src/ethos/contracts/paradigm/paradigm.toml" lines=105:140
-@source reporting title="只报告的义务" path="src/ethos/contracts/paradigm/paradigm.toml" lines=12:16
-@source changelog-first title="第一条记录：0.1.0-alpha.1" path="CHANGELOG.md" lines=3027:3033
-@source changelog-pinned title="本作品锁定的 0.2.0-beta.12" path="CHANGELOG.md" lines=15:28
-@source windows title="弃用 Windows" path="CHANGELOG.md" lines=171:173
+@source python-declared title="仓库自己声明的 Python 版本" path="src/ethos/contracts/paradigm/paradigm.toml" lines=460:472
+@source python-bound title="版本声明只写一个下限" path="src/ethos/contracts/paradigm/declaration.py" lines=343:344
+@source python-carrier title="载体自己设定的值" path="src/ethos/contracts/paradigm/declaration.py" lines=134:135
+@source branch-roles title="分支角色" path="src/ethos/contracts/paradigm/paradigm.toml" lines=66:73
+@source parameters title="单个文件的上限与门禁时限" path="src/ethos/contracts/paradigm/paradigm.toml" lines=110:145
+@source reporting title="只报告的义务" path="src/ethos/contracts/paradigm/paradigm.toml" lines=12:21
+@source changelog-first title="第一条记录：0.1.0-alpha.1" path="CHANGELOG.md" lines=3275:3281
+@source changelog-pinned title="本作品锁定的 0.2.0-beta.13" path="CHANGELOG.md" lines=33:48
+@source windows title="移除 Windows" path="CHANGELOG.md" lines=68:76
+@source host-refusal title="拒绝不受支持的主机" path="src/ethos/adapters/host.py" lines=10:13
 @source quiet-host title="主机空闲时省掉一轮等待" path="src/ethos/adapters/gates/proof_slot.py" lines=177:179
 @source structure-kept title="DR-0027：各仓库自留的部分" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=130:133
 @source structure-code title="DR-0027：0.2.0 之前不写代码" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=121:122
@@ -131,8 +135,8 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 接入只写入一份很小的治理配置；原生 OpenSpec 配置只在缺失时才写入。[](source:adopt-writes)[](source:adopt-keeps)用发布版接入时，还会在 `.config/mise/config.toml` 里固定 ETHOS 的版本，只添加新行。[](source:adopt-pin)其余的东西，要么放在所有工作区共用的 Git 公共目录里，要么放在主机存储中。[](source:state-home)[](source:host-store)
 
 @facts
-| 平台 | 必须支持 macOS 和 Linux。[](source:experience)Windows 已弃用，新的接入不应从 Windows 开始。[](source:windows) |
-| Python | `ethos` 包支持 Python 3.12 至 3.14。[](source:python-range) |
+| 平台 | 只支持 macOS 和 Linux。[](source:experience)`ethos` 命令、`python -m ethos.cli` 和 Git 钩子在读取仓库之前，都会拒绝其他主机。[](source:host-refusal)[](source:windows) |
+| Python | `ethos` 包支持 Python 3.12 至 3.14。[](source:python-range)受治理的仓库自己声明 Python 版本：`requires-python` 里只写一个 `>=` 下限，Ruff 的 `target-version` 也由仓库设定。[](source:python-declared)[](source:python-bound)[](source:python-carrier) |
 | 分支角色 | `main` 用于发布，`dev` 是已验收分支，`candidate/dev` 是候选分支；工作通道用 `work/` 前缀，提案用 `proposal/` 前缀[](source:branch-roles) |
 | 单个文件的上限 | 每个代码文件 500 个有效行，每份文档 500 个非空行，最多放宽到 1,000[](source:parameters) |
 | 门禁时限 | 门禁没有声明自己的时限时为 600 秒，最多 7,200 秒[](source:parameters) |
@@ -328,7 +332,7 @@ xychart-beta horizontal
 
 ## ETHOS 怎样走到今天？ {#p-history}
 
-变更日志从 2026 年 6 月 30 日的 0.1.0-alpha.1 写起，写到 11 月 28 日的 0.2.0-beta.12。[](source:changelog-first)[](source:changelog-pinned)其间有十八个 0.2.0 版本改变了 ETHOS 为受治理的仓库所做的事，图中按预发布名标注。
+变更日志从 2026 年 6 月 30 日的 0.1.0-alpha.1 写起，写到 12 月 5 日的 0.2.0-beta.13。[](source:changelog-first)[](source:changelog-pinned)其间有十九个 0.2.0 版本改变了 ETHOS 为受治理的仓库所做的事，图中按预发布名标注。
 
 @diagram timeline id=history source=history.timeline.json title="ETHOS 怎样走到今天"
 
@@ -340,7 +344,7 @@ xychart-beta horizontal
 | -------------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | 内核、通道、核验、落地和平台发布 | 在用 {good:在用}          | 它们治理着 ETHOS 和接入它的仓库。[](source:isomorphic)[](source:paradigm-context)                                                |
 | 面向 Agent 的 MCP                | 已交付 {caution:未经鉴定} | 真实客户端仍需跑符合性测试：发现、使用流程、拒绝、取消、隔离、升级和卸载。[](source:mcp-open)                                    |
-| Windows                          | 已弃用 {caution:待移除}   | 本版仍构建并发布 Windows 归档包，也仍在 Windows 上运行 CI；新的接入不应从 Windows 开始。[](source:windows)                       |
+| Windows                          | 已移除 {caution:不再支持} | 从本版起，发布版不再提供 Windows 的归档包与 wheel；ETHOS 只在 macOS 和 Linux 上运行。[](source:windows)[](source:experience)     |
 | 独立检验                         | 可选 {good:按需}          | 由声明的风险决定是否采用，绝不会默认阻止。[](source:independent)                                                                 |
 | 完整的产品路线                   | 未完成 {caution:P0 至 P7} | 从当前事实和质量，到实际使用中的收益和可互换的使用方。[](source:route)                                                           |
 | 按任务验收                       | 目标 {caution:未完成}     | 一位新用户、一个 Agent 和一个 SDK 客户端，各自都能查看、接入、核验、恢复和卸载，不必了解 ETHOS 的内部机制。[](source:acceptance) |

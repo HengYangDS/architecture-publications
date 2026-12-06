@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/ethos.git",
       "provider": "github",
-      "revision": "cdb51d469930a57771d9729713b7ec979938ce50"
+      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
     },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
@@ -43,8 +43,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2800,
-          "end_line": 2808,
+          "line": 3048,
+          "end_line": 3056,
           "label": "0.2.0-alpha.5"
         }
       ]
@@ -58,8 +58,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2712,
-          "end_line": 2725,
+          "line": 2960,
+          "end_line": 2973,
           "label": "0.2.0-alpha.6"
         }
       ]
@@ -73,20 +73,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2560,
-          "end_line": 2564,
+          "line": 2808,
+          "end_line": 2812,
           "label": "0.2.0-alpha.8"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2614,
-          "end_line": 2619,
+          "line": 2862,
+          "end_line": 2867,
           "label": "0.2.0-alpha.8"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2518,
-          "end_line": 2520,
+          "line": 2766,
+          "end_line": 2768,
           "label": "0.2.0-alpha.10"
         }
       ]
@@ -101,8 +101,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2301,
-          "end_line": 2312,
+          "line": 2549,
+          "end_line": 2560,
           "label": "0.2.0-alpha.18"
         }
       ]
@@ -116,8 +116,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2252,
-          "end_line": 2255,
+          "line": 2500,
+          "end_line": 2503,
           "label": "0.2.0-alpha.19"
         }
       ]
@@ -131,8 +131,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2112,
-          "end_line": 2118,
+          "line": 2360,
+          "end_line": 2366,
           "label": "0.2.0-alpha.22"
         }
       ]
@@ -147,8 +147,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1990,
-          "end_line": 1999,
+          "line": 2238,
+          "end_line": 2247,
           "label": "0.2.0-alpha.26"
         }
       ]
@@ -162,8 +162,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1932,
-          "end_line": 1941,
+          "line": 2180,
+          "end_line": 2189,
           "label": "0.2.0-alpha.27"
         }
       ]
@@ -177,8 +177,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1765,
-          "end_line": 1772,
+          "line": 2013,
+          "end_line": 2020,
           "label": "0.2.0-alpha.29"
         }
       ]
@@ -192,8 +192,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1633,
-          "end_line": 1655,
+          "line": 1881,
+          "end_line": 1903,
           "label": "0.2.0-beta.2"
         }
       ]
@@ -208,8 +208,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1533,
-          "end_line": 1548,
+          "line": 1781,
+          "end_line": 1796,
           "label": "0.2.0-beta.3"
         }
       ]
@@ -224,14 +224,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1320,
-          "end_line": 1329,
+          "line": 1568,
+          "end_line": 1577,
           "label": "0.2.0-beta.6"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1347,
-          "end_line": 1352,
+          "line": 1595,
+          "end_line": 1600,
           "label": "0.2.0-beta.6"
         }
       ]
@@ -246,14 +246,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1037,
-          "end_line": 1051,
+          "line": 1285,
+          "end_line": 1299,
           "label": "0.2.0-beta.7"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1312,
-          "end_line": 1314,
+          "line": 1560,
+          "end_line": 1562,
           "label": "0.2.0-beta.7"
         }
       ]
@@ -267,8 +267,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 917,
-          "end_line": 919,
+          "line": 1165,
+          "end_line": 1167,
           "label": "0.2.0-beta.8"
         }
       ]
@@ -283,14 +283,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 860,
-          "end_line": 865,
+          "line": 1108,
+          "end_line": 1113,
           "label": "0.2.0-beta.9"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 851,
-          "end_line": 852,
+          "line": 1099,
+          "end_line": 1100,
           "label": "0.2.0-beta.9"
         }
       ]
@@ -305,20 +305,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 762,
-          "end_line": 768,
+          "line": 1010,
+          "end_line": 1016,
           "label": "0.2.0-beta.10"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 769,
-          "end_line": 775,
+          "line": 1017,
+          "end_line": 1023,
           "label": "0.2.0-beta.10"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 776,
-          "end_line": 779,
+          "line": 1024,
+          "end_line": 1027,
           "label": "0.2.0-beta.10"
         }
       ]
@@ -333,20 +333,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 431,
-          "end_line": 439,
+          "line": 679,
+          "end_line": 687,
           "label": "0.2.0-beta.11"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 313,
-          "end_line": 322,
+          "line": 561,
+          "end_line": 570,
           "label": "0.2.0-beta.11"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 549,
-          "end_line": 560,
+          "line": 797,
+          "end_line": 808,
           "label": "0.2.0-beta.11"
         }
       ]
@@ -361,21 +361,43 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 19,
-          "end_line": 28,
+          "line": 267,
+          "end_line": 276,
           "label": "0.2.0-beta.12"
         },
+        {
+          "path": "CHANGELOG.md",
+          "line": 316,
+          "end_line": 321,
+          "label": "0.2.0-beta.12"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "line": 419,
+          "end_line": 421,
+          "label": "0.2.0-beta.12"
+        }
+      ]
+    },
+    {
+      "id": "beta-13",
+      "at": "2026-12-05T00:05:50+08:00",
+      "lane": "host",
+      "kind": "change",
+      "title": "beta.13 移除 Windows，仓库自定 Python 版本",
+      "detail": "ETHOS 只支持 macOS 和 Linux：从本版起，发布版不再提供 Windows 的归档包与 wheel，ethos 命令和 Git 钩子在读取仓库之前就会拒绝其他主机。每个受治理的仓库自己声明 Python 版本，范式不再固定为 3.12。",
+      "sources": [
         {
           "path": "CHANGELOG.md",
           "line": 68,
-          "end_line": 73,
-          "label": "0.2.0-beta.12"
+          "end_line": 76,
+          "label": "0.2.0-beta.13"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 171,
-          "end_line": 173,
-          "label": "0.2.0-beta.12"
+          "line": 99,
+          "end_line": 104,
+          "label": "0.2.0-beta.13"
         }
       ]
     }

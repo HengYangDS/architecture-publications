@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/aigw-cli.git",
       "provider": "github",
-      "revision": "12daa1f674b32849427fb4467d6d74082f7c7fb3"
+      "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
     }
   },
   "mainPath": ["cat-available", "cat-added", "cat-deprecated"],
@@ -22,8 +22,8 @@
       "sources": [
         {
           "path": "docs/concepts/product-concepts.md",
-          "line": 191,
-          "end_line": 191,
+          "line": 194,
+          "end_line": 194,
           "label": "available"
         }
       ]
@@ -36,8 +36,8 @@
       "sources": [
         {
           "path": "docs/concepts/product-concepts.md",
-          "line": 192,
-          "end_line": 192,
+          "line": 195,
+          "end_line": 195,
           "label": "added"
         }
       ]
@@ -50,8 +50,8 @@
       "sources": [
         {
           "path": "docs/concepts/product-concepts.md",
-          "line": 194,
-          "end_line": 194,
+          "line": 197,
+          "end_line": 197,
           "label": "deprecated"
         }
       ]
@@ -64,8 +64,8 @@
       "sources": [
         {
           "path": "docs/concepts/product-concepts.md",
-          "line": 193,
-          "end_line": 193,
+          "line": 196,
+          "end_line": 196,
           "label": "missing"
         }
       ]

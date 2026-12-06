@@ -45,6 +45,19 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   `filmkit narrate` refused before its first effect. It no longer describes the caption refresh and the set-aside
   that the releases retired, it gives the four narration files new in its scope to the parts that own them, and its
   history takes v0.42.0, v0.43.0, v0.44.0 and v0.44.1.
+- The AIGW Client work is pinned at v0.17.0. It describes the provider balance the bundled DMXAPI or AIHubMix
+  probe reads, of which only DMXAPI's reads a user ID; the auxiliary slots the Hermes check proves against the
+  provider and model AIGW wrote; the approval policy the Codex check sets; the client lines an answer AIGW does not
+  accept keeps, the answer first; and a client check that fails on the client's own warning or error only where it
+  names configuration AIGW wrote, and counts every other one as a notice. Its history takes v0.15.0, v0.16.0 and
+  v0.17.0.
+- The ETHOS work is pinned at v0.2.0-beta.13. It describes Windows removed: no release from this one publishes a
+  Windows archive or a Windows wheel, and the console, `python -m ethos.cli` and the Git hooks refuse any other host
+  before they read the repository. It describes each governed repository declaring its own Python version, and its
+  history takes v0.2.0-beta.13.
+- The OpenAI Responses Proxy work is pinned at v8.0.3. It records that the 8.0.2 and 8.0.3 releases changed the
+  release procedure, the repository's tools and the pinned versions of its dependencies, and that neither changed
+  what a client or an operator meets, so both stay off its timeline.
 - The repository's README says how to run Architecture Publisher 0.19.0 where a later release is installed:
   `mise exec github:HengYangDS/architecture-publisher@0.19.0 -- archpub …`.
 - ETHOS 0.2.0-beta.12 replaces 0.2.0-beta.11, declared and locked for linux-arm64, linux-x64 and macos-arm64 only: the Windows declarations and the lock's Windows, musl and Intel macOS entries are gone, and `openspec/config.yaml` no longer names Windows.

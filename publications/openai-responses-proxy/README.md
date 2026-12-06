@@ -2,8 +2,8 @@
 
 [`en/model.json`](en/model.json) is an Architecture Model of how OpenAI Responses Proxy makes a Codex
 Responses turn portable across third-party providers, and how it installs and keeps its own
-listener running. It pins `openai-responses-proxy` at v8.0.1
-(`75dff7d329e0181c3a538be25a1876340156ef9d`), and its components own all 79 files of its coverage
+listener running. It pins `openai-responses-proxy` at v8.0.3
+(`ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23`), and its components own all 79 files of its coverage
 scope: the `src/openai_responses_proxy` package, `pyproject.toml` and `VERSION`. Twenty-four
 components, forty relations and six views show one turn from the client to a provider, what
 leaves the listener, how each failure stays bounded to its upstream origin, one
@@ -17,7 +17,7 @@ Architecture Publisher delivers as its page. It opens with who sends traffic thr
 what one turn crosses, then shows what a request keeps on its way out and when it may be sent
 again. It ends with how a signed release becomes the serving generation, how an upgrade hands the
 listening socket to a new process, what an installation writes and what keeps the listener
-running. Each claim cites a line range at v8.0.1, and the diagrams the draft names sit beside it.
+running. Each claim cites a line range at v8.0.3, and the diagrams the draft names sit beside it.
 
 Each component claims the directories and files its path rules name, and each file in scope goes to
 its most specific claim. The scope is the whole repository less its declared exclusions, each with

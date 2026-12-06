@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/ethos.git",
       "provider": "github",
-      "revision": "cdb51d469930a57771d9729713b7ec979938ce50"
+      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
     }
   },
   "components": [
@@ -119,8 +119,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/repo/hook/protocol.py",
-          "line": 23,
-          "end_line": 36,
+          "line": 24,
+          "end_line": 37,
           "label": "钩子"
         }
       ]

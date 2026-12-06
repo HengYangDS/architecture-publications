@@ -6,7 +6,7 @@
   "title": "AIGW 统一客户端配置",
   "question": "怎样把一份审阅过的配置，带防护地写入每个已准入客户端的文件？",
   "summary": "提供商、模型和客户端的模型选择都放在一份配置 aigw.toml 里，改动时加锁；提供商令牌放在选定的一个存储里。写入客户端文件时走统一的适配器接口，只改写其中归 AIGW 管的设置；整个写入是一次带防护的事务，中途出错会补偿。请求绝不经过 AIGW。",
-  "scope": "v0.14.1 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
+  "scope": "v0.17.0 发布版本的 AIGW 程序：生产代码的 Go 包、命令入口、团队文件 manifests/team.toml 和 go.mod。",
   "limits": [
     "组件只列出它认领的路径下的生产代码文件，关系只列出导入了对方的那些包的文件。",
     "测试及其输入，以及仓库的工具、CI 和文档，都不在范围之内。"
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "12daa1f674b32849427fb4467d6d74082f7c7fb3"
+    "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -357,7 +357,7 @@
       "kind": "observer",
       "details": {
         "观测": "端点和认证的健康状况；探测有时限，结果会脱敏",
-        "余额": "通过内置探测查询提供商的余额，可选"
+        "余额": "可选，通过内置的 DMXAPI 或 AIHubMix 探测查询提供商的余额，其中只有 DMXAPI 的探测还要读用户 ID"
       },
       "files": ["internal/app/diagnostics/", "internal/balanceprobe/"]
     },
@@ -447,7 +447,7 @@
         "写入": "提供商清单（每个模型带上下文窗口）、协议和模型",
         "读写": "通过 go.yaml.in/yaml/v4；折叠块标量的值保持不变",
         "辅助模型": "把 approval、title_generation 和 compression 三个块指向它，上下文窗口达到 Hermes 的压缩阈值才写 compression；用户自己设的块不动",
-        "验证": "在已安装的 Hermes 所选依赖环境的私有副本上进行，另用私有的安装状态目录；Hermes 早于 0.23.5 时拒绝"
+        "验证": "先跑一轮对话，再逐个请求 AIGW 写入的辅助槽位，须由槽位所写的提供商和模型应答、不得回退，全程在已安装的 Hermes 所选依赖环境的私有副本上进行，另用私有的安装状态目录，Hermes 早于 0.23.5 时拒绝"
       },
       "files": ["internal/adapter/hermes/"]
     },
@@ -541,6 +541,7 @@
         "internal/cli/client/program.go",
         "internal/cli/invocation/adopted.go",
         "internal/cli/invocation/auxiliary.go",
+        "internal/cli/invocation/balance.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -596,6 +597,7 @@
       "files": [
         "internal/cli/invocation/adopted.go",
         "internal/cli/invocation/auxiliary.go",
+        "internal/cli/invocation/balance.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -677,6 +679,7 @@
         "internal/cli/config/rollback.go",
         "internal/cli/invocation/adopted.go",
         "internal/cli/invocation/auxiliary.go",
+        "internal/cli/invocation/balance.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -949,6 +952,7 @@
         "internal/adapter/codex/config.go",
         "internal/adapter/codex/conflict.go",
         "internal/adapter/codex/extensions.go",
+        "internal/adapter/codex/keys.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
         "internal/adapter/codex/probe_once.go",
@@ -974,6 +978,7 @@
         "internal/adapter/claude/adapter_verify.go",
         "internal/adapter/claude/conflict.go",
         "internal/adapter/claude/inspection.go",
+        "internal/adapter/claude/keys.go",
         "internal/adapter/claude/live_verification.go",
         "internal/adapter/claude/model_overrides.go",
         "internal/adapter/claude/native_paths.go",
@@ -1007,8 +1012,10 @@
         "internal/adapter/hermes/adapter_verification.go",
         "internal/adapter/hermes/auxiliary.go",
         "internal/adapter/hermes/auxiliary_plan.go",
+        "internal/adapter/hermes/auxiliary_verification.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
+        "internal/adapter/hermes/keys.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
         "internal/adapter/hermes/projection_apply.go",
@@ -1034,6 +1041,7 @@
         "internal/adapter/codex/config.go",
         "internal/adapter/codex/conflict.go",
         "internal/adapter/codex/extensions.go",
+        "internal/adapter/codex/keys.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
         "internal/adapter/codex/probe_once.go",
@@ -1059,6 +1067,7 @@
         "internal/adapter/claude/adapter_verify.go",
         "internal/adapter/claude/conflict.go",
         "internal/adapter/claude/inspection.go",
+        "internal/adapter/claude/keys.go",
         "internal/adapter/claude/live_verification.go",
         "internal/adapter/claude/model_overrides.go",
         "internal/adapter/claude/native_paths.go",
@@ -1092,8 +1101,10 @@
         "internal/adapter/hermes/adapter_verification.go",
         "internal/adapter/hermes/auxiliary.go",
         "internal/adapter/hermes/auxiliary_plan.go",
+        "internal/adapter/hermes/auxiliary_verification.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
+        "internal/adapter/hermes/keys.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
         "internal/adapter/hermes/projection_apply.go",
@@ -1141,6 +1152,7 @@
         "internal/adapter/selection.go",
         "internal/adapter/support.go",
         "internal/adapter/target_error.go",
+        "internal/adapter/verification/owned.go",
         "internal/adapter/verification/verify.go"
       ]
     },
@@ -1212,6 +1224,11 @@
       "label": "构建探测",
       "files": [
         "internal/app/diagnostics/probe.go",
+        "internal/balanceprobe/aihubmix/probe.go",
+        "internal/balanceprobe/diagnostic/credential.go",
+        "internal/balanceprobe/diagnostic/errors.go",
+        "internal/balanceprobe/diagnostic/report.go",
+        "internal/balanceprobe/diagnostic/request.go",
         "internal/balanceprobe/dmxapi/probe.go",
         "internal/balanceprobe/registry.go"
       ]

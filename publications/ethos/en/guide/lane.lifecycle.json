@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/ethos.git",
       "provider": "github",
-      "revision": "cdb51d469930a57771d9729713b7ec979938ce50"
+      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
     }
   },
   "mainPath": ["lane-started", "lane-writing", "lane-proven", "lane-accepted"],
@@ -124,7 +124,7 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 273,
+          "line": 275,
           "end_line": 277,
           "label": "Reconcile"
         }
