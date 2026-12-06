@@ -38,6 +38,13 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   plate: each keeps its subject, its conditions and the numbers and names a reader acts on, and gives up examples,
   restatements and lists that a count carries. A detail averages 26 Chinese characters instead of 46, and 62
   English ones instead of 114.
+- The Film Kit work is pinned at v0.44.1. It describes the voice's tokenizer, which supply installs and the readings
+  check reads with; takes carried across a pronunciation edit that leaves their spoken text, and heard takes kept
+  when a segment is narrated anew; the tenth line a take is judged by; runs written into folders named by their
+  key; verification after the record check; delivery refused while a disputed reading is unheard; and
+  `filmkit narrate` refused before its first effect. It no longer describes the caption refresh and the set-aside
+  that the releases retired, it gives the four narration files new in its scope to the parts that own them, and its
+  history takes v0.42.0, v0.43.0, v0.44.0 and v0.44.1.
 - The repository's README says how to run Architecture Publisher 0.19.0 where a later release is installed:
   `mise exec github:HengYangDS/architecture-publisher@0.19.0 -- archpub …`.
 - ETHOS 0.2.0-beta.12 replaces 0.2.0-beta.11, declared and locked for linux-arm64, linux-x64 and macos-arm64 only: the Windows declarations and the lock's Windows, musl and Intel macOS entries are gone, and `openspec/config.yaml` no longer names Windows.

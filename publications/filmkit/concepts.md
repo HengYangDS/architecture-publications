@@ -1,7 +1,7 @@
 # Film Kit: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `filmkit` at v0.41.0 (`792be19`) that defines or uses the term. Film Kit's own Chinese words come
+names the file of `filmkit` at v0.44.1 (`3cfaa92`) that defines or uses the term. Film Kit's own Chinese words come
 from its player (`src/filmkit/delivery/player.py`) and its sample film (`examples/sample-film/`); the owner-approved
 film editions are cited as `ethos-film` at v1.0.1 (`c33e60f`) or `ddwg-film`, the repository
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`), with their file. An edition is one language version of
@@ -65,6 +65,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | term (declared Latin-script term)                             | 术语（声明的拉丁字母术语）           | `src/filmkit/narration/terms.py`                                                                               |
 | reference occurrence                                          | 参照处                               | `src/filmkit/narration/terms.py`                                                                               |
 | occurrence plan                                               | 出现位置清单                         | `src/filmkit/narration/readings.py`                                                                            |
+| listening plan; readings to hear; disputed (reading)          | 试听清单；待试听的读音；有争议的读音 | `src/filmkit/review/listening_plan.py`; `src/filmkit/narration/voice_readings.py`                              |
 | word checks                                                   | 字词检查                             | `src/filmkit/narration/narrate.py`                                                                             |
 | dry run                                                       | 试运行                               | `src/filmkit/narration/narrate.py`                                                                             |
 | align; alignment; forced aligner                              | 对齐；对齐结果；强制对齐器           | `src/filmkit/narration/alignment.py`                                                                           |
@@ -126,8 +127,8 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | reviewer; independent reviewer                                | 评审人；独立评审人                   | `src/filmkit/review/prompts.py`                                                                                |
 | review policy; review floors; dimensions                      | 评审规则；评审下限；维度             | `docs/film-layout.md`; `src/filmkit/delivery/verification.py`                                                  |
 | prompts                                                       | 提示词                               | `src/filmkit/review/prompts.py`                                                                                |
-| set-aside                                                     | 封存                                 | `src/filmkit/review/round.py`                                                                                  |
 | supply; digests; snapshot                                     | 下载安装；摘要；快照                 | `src/filmkit/supply.py`; `src/filmkit/narration/snapshots.py`                                                  |
+| the voice's tokenizer; token                                  | 语音分词器；词元                     | `src/filmkit/narration/voice_tokens.py`; `src/filmkit/narration/voice_readings.py`                             |
 | CMUdict (the pinned dictionary)                               | CMUdict 词典                         | `src/filmkit/narration/cmudict.py`; `src/filmkit/supply.py`                                                    |
 | browser build                                                 | 指定构建版本的浏览器                 | `src/filmkit/supply.py`                                                                                        |
 | media probe; frame cadence                                    | 媒体探测；帧间隔                     | `src/filmkit/media.py`                                                                                         |
@@ -181,6 +182,8 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | draft (an edition's 10 fps draft)                             | 草稿                                 | `src/filmkit/picture/draft.py`                                                                                 |
 | preview (`filmkit preview`, of a stretch of an edition)       | 预览                                 | `src/filmkit/picture/preview.py`                                                                               |
 | run record; phase (of a run)                                  | 运行记录；环节                       | `src/filmkit/graph/records.py`; `src/filmkit/graph/runs.py`                                                    |
+| key (of a run); key folder                                    | 键；以输入命名的文件夹               | `src/filmkit/graph/places.py`                                                                                  |
+| kept (a node); adopt                                          | 已保留；采用                         | `src/filmkit/graph/plan.py`; `src/filmkit/graph/build.py`                                                      |
 | build graph; node (of the build graph)                        | 构建图；节点                         | `src/filmkit/graph/__init__.py`; `src/filmkit/graph/nodes.py`                                                  |
 | plan (of the build); ready (a node)                           | 构建计划；可以运行                   | `src/filmkit/graph/plan.py`                                                                                    |
 | fresh; stale (a node, a check)                                | 有效；已失效                         | `src/filmkit/graph/plan.py`                                                                                    |
@@ -195,6 +198,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | B-frames                                                      | B 帧                                 | `src/filmkit/delivery/packaging.py`                                                                            |
 | judgment (of a take); line (of the judgment)                  | 录音判定；判定项                     | `src/filmkit/narration/judgment.py`                                                                            |
 | phrase end                                                    | 短语结尾                             | `src/filmkit/narration/take_edges.py`                                                                          |
+| sound after the last word (the line `tail`)                   | 最后一个词之后的声音                 | `src/filmkit/narration/take_edges.py`; `src/filmkit/narration/judgment.py`                                     |
 | differ by reading (a unit of a transcript)                    | 读音不同                             | `src/filmkit/narration/recognition.py`                                                                         |
 | margin (a take's, from a line)                                | 余量                                 | `src/filmkit/narration/judgment.py`                                                                            |
 | clarity line (a single thought's)                             | 清晰度合格线                         | `src/filmkit/review/clarity.py`                                                                                |

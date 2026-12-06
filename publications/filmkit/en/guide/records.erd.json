@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
+      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
     }
   },
   "layout": {
@@ -42,8 +42,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/selection.py",
-          "line": 118,
-          "end_line": 128,
+          "line": 125,
+          "end_line": 135,
           "label": "Selection"
         }
       ]
@@ -67,8 +67,8 @@
       "sources": [
         {
           "path": "src/filmkit/production.py",
-          "line": 214,
-          "end_line": 216,
+          "line": 227,
+          "end_line": 229,
           "label": "Script"
         }
       ]
@@ -123,8 +123,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 572,
-          "end_line": 588,
+          "line": 573,
+          "end_line": 589,
           "label": "Timeline"
         }
       ]
@@ -205,8 +205,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
-          "line": 277,
-          "end_line": 319,
+          "line": 273,
+          "end_line": 300,
           "label": "Package"
         }
       ],
@@ -240,8 +240,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 689,
-          "end_line": 699,
+          "line": 690,
+          "end_line": 700,
           "label": "Record"
         }
       ]

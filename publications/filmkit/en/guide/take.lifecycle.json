@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
+      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
     }
   },
   "mainPath": ["take-narrated", "take-judged", "take-selected", "take-assembled"],
@@ -21,15 +21,15 @@
       "sublabel": "from a seed or retake",
       "sources": [
         {
-          "path": "src/filmkit/narration/synthesis.py",
-          "line": 277,
-          "end_line": 296,
+          "path": "src/filmkit/narration/jobs.py",
+          "line": 214,
+          "end_line": 233,
           "label": "Plan"
         },
         {
           "path": "src/filmkit/narration/group_generation.py",
-          "line": 178,
-          "end_line": 215,
+          "line": 172,
+          "end_line": 228,
           "label": "Record"
         }
       ]
@@ -42,14 +42,14 @@
       "sources": [
         {
           "path": "src/filmkit/narration/take_edges.py",
-          "line": 191,
-          "end_line": 218,
+          "line": 205,
+          "end_line": 232,
           "label": "Ending"
         },
         {
           "path": "src/filmkit/narration/judgment.py",
           "line": 1,
-          "end_line": 58,
+          "end_line": 70,
           "label": "Judgment"
         }
       ]
@@ -63,7 +63,7 @@
         {
           "path": "src/filmkit/narration/selection.py",
           "line": 88,
-          "end_line": 130,
+          "end_line": 132,
           "label": "Select"
         }
       ]
@@ -77,7 +77,7 @@
         {
           "path": "src/filmkit/soundtrack/assembly.py",
           "line": 522,
-          "end_line": 600,
+          "end_line": 601,
           "label": "Assemble"
         }
       ]
