@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.41.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.44.1: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
+    "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
   },
   "coverage": {
     "exclude": [
@@ -325,7 +325,7 @@
             "both pictures, their equivalence, the soundtrack, cover, script and chapters"
           ]
         ],
-        "text": "Verification reads each record again and decodes every film, writing nothing. Reproduction compares a rebuild with the published release, frame by frame."
+        "text": "Verification hashes every recorded file and decodes every film, writing nothing. Reproduction compares a rebuild with the published release, frame by frame."
       },
       {
         "title": "The film holds",
@@ -466,7 +466,8 @@
         "references": "each reference recording against its cast's SHA-256",
         "captions": "caption terms that no caption sentence of the edition says",
         "written": "sources the engine writes whole, against its JSON form",
-        "asks": "every source question at once, heavy and GPU nodes waiting for it"
+        "asks": "every source question at once, heavy and GPU nodes waiting for it",
+        "token": "each watched occurrence as the voice's own token reads it, refused if read otherwise unless its word says why or it was heard"
       },
       "files": [
         "src/filmkit/concepts.py",
@@ -474,7 +475,9 @@
         "src/filmkit/narration/terms.py",
         "src/filmkit/narration/references.py",
         "src/filmkit/check.py",
-        "src/filmkit/register/"
+        "src/filmkit/register/",
+        "src/filmkit/narration/voice_tokens.py",
+        "src/filmkit/narration/voice_readings.py"
       ]
     },
     {
@@ -486,7 +489,7 @@
         "divides": "the work over voice-model processes, one per 16 GB, up to three",
         "derives": "spoken text from the pronunciation contract",
         "reuses": "a take whose fingerprint and file still match",
-        "carries": "kept takes across a pronunciation key or kind rename, bytes unchanged",
+        "carries": "kept takes across a pronunciation edit that leaves their speech, bytes unchanged",
         "judges": "whether a take ends naturally"
       },
       "files": [
@@ -499,7 +502,8 @@
         "src/filmkit/narration/take_edges.py",
         "src/filmkit/narration/run_on.py",
         "src/filmkit/narration/retakes.py",
-        "src/filmkit/narration/carry.py"
+        "src/filmkit/narration/carry.py",
+        "src/filmkit/narration/jobs.py"
       ]
     },
     {
@@ -507,11 +511,11 @@
       "label": "Auditions and script edits",
       "kind": "narration",
       "details": {
-        "auditions": "other seeds of a thought, proposing a take that passes",
+        "auditions": "other seeds of a thought, proposing one that passes",
         "converges": "an edition unaided, binding each refused thought's passing take of widest margin, then counting its runtime as the assembly does",
         "binds": "the chosen seed to the thought's exact text and speech",
-        "releases": "run-on retakes whose next words changed, before convergence",
-        "edits": "thoughts, texts and captions in place, retakes following their words"
+        "releases": "retakes unbound from their speech or run-ons whose cut fails, before the first narration",
+        "edits": "thoughts, texts and captions in place, retakes moving with them"
       },
       "files": [
         "src/filmkit/narration/audition.py",
@@ -520,7 +524,8 @@
         "src/filmkit/narration/fitting.py",
         "src/filmkit/narration/script_edits.py",
         "src/filmkit/narration/sheets.py",
-        "src/filmkit/narration/text_map.py"
+        "src/filmkit/narration/text_map.py",
+        "src/filmkit/narration/admission.py"
       ]
     },
     {
@@ -569,9 +574,9 @@
       "kind": "adapter",
       "details": {
         "fetches": "each pinned document at its commit, ignoring the host's Git settings",
-        "installs": "the browser, CMUdict, three speech models and whole fonts, each against its pin",
+        "installs": "the browser, CMUdict, the voice's tokenizer, three speech models and whole fonts, each by its pin",
         "network": "the only step that reaches it",
-        "supplies": "only the parts named (source, browser, dictionary, fonts, models), else every part"
+        "supplies": "only the parts named (source, browser, dictionary, tokenizer, fonts, models), else all"
       },
       "files": ["src/filmkit/supply.py", "src/filmkit/narration/snapshots.py", "src/filmkit/git.py"]
     },
@@ -780,7 +785,7 @@
       "label": "Verification",
       "kind": "check",
       "details": {
-        "verifies": "custody, pictures, packages, the still scan, every film and the review",
+        "verifies": "after the record check: the narration's content, the pictures' equivalence, the still scan, every film and the review",
         "reads back": "Spotlight keywords and authors, where mdimport exists",
         "refuses": "a caption cue whose text is not typeset",
         "writes": "nothing, only reading and decoding"
@@ -810,7 +815,7 @@
       "details": {
         "delivers": "the 25 members to the delivery folder, then reads them back",
         "destination": "the folder --to names, else the declared one under FILMKIT_DELIVERY_ROOT, else under Videos",
-        "refuses": "a destination it must not fill or an edition failing its still scan, before changing anything",
+        "refuses": "a destination it must not fill, or an edition failing its still scan or with a disputed reading unheard, before changing anything",
         "reads": "the entry page and players in a real browser before rsync"
       },
       "files": ["src/filmkit/delivery/folder.py"]
@@ -820,7 +825,7 @@
       "label": "Review",
       "kind": "check",
       "details": {
-        "prepares": "an independent round: set-aside, one-command preparation and records",
+        "prepares": "an independent round in one command: films laid out by round, prompts naming each by name and SHA-256, records",
         "measures": "rate, pauses, endings, levels, clarity, recognition and picture records",
         "reads": "each segment's clarity from frames centred in it, as reviewers do",
         "judges": "each thought's ending as the assembly does"
@@ -855,8 +860,8 @@
       "details": {
         "records": "each run's inputs and outputs by SHA-256, engine, outcome, time and load at both ends",
         "plans": "each node's state, host class and readiness via filmkit plan",
-        "builds": "targets node by node via filmkit build, or names missing host tools and runs none",
-        "verifies": "recorded files' SHA-256 via filmkit verify, refusing unexplained bytes"
+        "builds": "node by node via filmkit build into key folders, or runs none, naming missing host tools",
+        "verifies": "recorded SHA-256s via filmkit verify, refusing unexplained bytes"
       },
       "files": ["src/filmkit/graph/"]
     },
@@ -866,7 +871,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.41.0, from VERSION",
+        "version": "0.44.1, from VERSION",
         "depends": "fontTools 4.69.1, mlx-audio 0.6.8, NumPy and four more",
         "records": "npm, Python and Vale versions in released.json",
         "offers": "filmkit.api and picture/testing.mjs to a film's tests"
@@ -971,13 +976,6 @@
       "from": "build-graph",
       "to": "soundtrack",
       "label": "assembles, checks the sound",
-      "files": ["src/filmkit/graph/chain.py"]
-    },
-    {
-      "id": "build-graph-captions",
-      "from": "build-graph",
-      "to": "captions",
-      "label": "refreshes captions",
       "files": ["src/filmkit/graph/chain.py"]
     },
     {

@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
+      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
     }
   },
   "components": [
@@ -23,8 +23,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/narrate.py",
-          "line": 64,
-          "end_line": 120,
+          "line": 82,
+          "end_line": 137,
           "label": "Steps"
         }
       ]
@@ -40,7 +40,7 @@
         {
           "path": "src/filmkit/graph/build.py",
           "line": 1,
-          "end_line": 39,
+          "end_line": 51,
           "label": "构建"
         }
       ]
@@ -65,14 +65,14 @@
       "id": "part-judgment",
       "type": "security",
       "label": "录音判定",
-      "sublabel": "录音的九个判定项",
+      "sublabel": "录音的十个判定项",
       "pos": [40, 340],
       "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/judgment.py",
           "line": 1,
-          "end_line": 58,
+          "end_line": 70,
           "label": "Judgment"
         }
       ]
@@ -88,7 +88,7 @@
         {
           "path": "src/filmkit/soundtrack/assembly.py",
           "line": 522,
-          "end_line": 600,
+          "end_line": 601,
           "label": "Assemble"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 544,
-          "end_line": 707,
+          "line": 545,
+          "end_line": 708,
           "label": "Gate"
         }
       ]
@@ -120,7 +120,7 @@
         {
           "path": "src/filmkit/picture/rendering.py",
           "line": 457,
-          "end_line": 473,
+          "end_line": 474,
           "label": "Render"
         }
       ]
@@ -151,8 +151,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
-          "line": 632,
-          "end_line": 667,
+          "line": 613,
+          "end_line": 648,
           "label": "Package"
         }
       ]
@@ -167,8 +167,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/verification.py",
-          "line": 464,
-          "end_line": 511,
+          "line": 389,
+          "end_line": 435,
           "label": "Verify"
         }
       ]

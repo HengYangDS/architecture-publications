@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
+      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
     }
   },
   "components": [
@@ -56,8 +56,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/snapshots.py",
-          "line": 58,
-          "end_line": 86,
+          "line": 93,
+          "end_line": 126,
           "label": "Pins"
         }
       ]
@@ -73,7 +73,7 @@
         {
           "path": "src/filmkit/supply.py",
           "line": 1,
-          "end_line": 25,
+          "end_line": 26,
           "label": "Supply"
         }
       ]
@@ -89,7 +89,7 @@
         {
           "path": "src/filmkit/graph/cli.py",
           "line": 1,
-          "end_line": 82,
+          "end_line": 93,
           "label": "Verbs"
         }
       ]
@@ -104,8 +104,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
-          "line": 118,
-          "end_line": 126,
+          "line": 117,
+          "end_line": 125,
           "label": "Canvas"
         }
       ]
@@ -120,8 +120,8 @@
       "sources": [
         {
           "path": "src/filmkit/production.py",
-          "line": 231,
-          "end_line": 247,
+          "line": 244,
+          "end_line": 262,
           "label": "Places"
         }
       ]
@@ -153,7 +153,7 @@
         {
           "path": "src/filmkit/delivery/folder.py",
           "line": 1,
-          "end_line": 53,
+          "end_line": 56,
           "label": "Delivery"
         }
       ]

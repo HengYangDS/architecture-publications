@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/filmkit.git",
       "provider": "github",
-      "revision": "792be194deae5c2583735b2b4d5293ed4ee37481"
+      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
     },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
@@ -42,8 +42,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 926,
-          "end_line": 935,
+          "line": 990,
+          "end_line": 999,
           "label": "0.1.0"
         }
       ]
@@ -57,8 +57,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 887,
-          "end_line": 897,
+          "line": 951,
+          "end_line": 961,
           "label": "0.3.0"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 846,
-          "end_line": 855,
+          "line": 910,
+          "end_line": 919,
           "label": "0.6.0"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 813,
-          "end_line": 824,
+          "line": 877,
+          "end_line": 888,
           "label": "0.8.0"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 787,
-          "end_line": 791,
+          "line": 851,
+          "end_line": 855,
           "label": "0.9.0"
         }
       ]
@@ -118,8 +118,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 767,
-          "end_line": 775,
+          "line": 831,
+          "end_line": 839,
           "label": "0.10.0"
         }
       ]
@@ -134,8 +134,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 721,
-          "end_line": 735,
+          "line": 785,
+          "end_line": 799,
           "label": "0.12.0"
         }
       ]
@@ -150,8 +150,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 705,
-          "end_line": 717,
+          "line": 769,
+          "end_line": 781,
           "label": "0.13.0"
         }
       ]
@@ -165,8 +165,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 687,
-          "end_line": 696,
+          "line": 751,
+          "end_line": 760,
           "label": "0.14.0"
         }
       ]
@@ -180,8 +180,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 665,
-          "end_line": 673,
+          "line": 729,
+          "end_line": 737,
           "label": "0.17.0"
         }
       ]
@@ -196,8 +196,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 655,
-          "end_line": 663,
+          "line": 719,
+          "end_line": 727,
           "label": "0.18.0"
         }
       ]
@@ -212,8 +212,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 639,
-          "end_line": 654,
+          "line": 703,
+          "end_line": 718,
           "label": "0.19.0"
         }
       ]
@@ -227,8 +227,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 622,
-          "end_line": 638,
+          "line": 686,
+          "end_line": 702,
           "label": "0.20.0"
         }
       ]
@@ -243,8 +243,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 599,
-          "end_line": 620,
+          "line": 663,
+          "end_line": 684,
           "label": "0.21.0"
         }
       ]
@@ -258,8 +258,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 591,
-          "end_line": 597,
+          "line": 655,
+          "end_line": 661,
           "label": "0.21.1"
         }
       ]
@@ -273,8 +273,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 585,
-          "end_line": 589,
+          "line": 649,
+          "end_line": 653,
           "label": "0.21.2"
         }
       ]
@@ -289,8 +289,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 550,
-          "end_line": 570,
+          "line": 614,
+          "end_line": 634,
           "label": "0.22.0"
         }
       ]
@@ -304,8 +304,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 517,
-          "end_line": 523,
+          "line": 581,
+          "end_line": 587,
           "label": "0.22.2"
         }
       ]
@@ -319,8 +319,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 511,
-          "end_line": 515,
+          "line": 575,
+          "end_line": 579,
           "label": "0.22.3"
         }
       ]
@@ -335,8 +335,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 459,
-          "end_line": 509,
+          "line": 523,
+          "end_line": 573,
           "label": "0.23.0"
         }
       ]
@@ -351,8 +351,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 451,
-          "end_line": 457,
+          "line": 515,
+          "end_line": 521,
           "label": "0.23.1"
         }
       ]
@@ -367,8 +367,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 418,
-          "end_line": 449,
+          "line": 482,
+          "end_line": 513,
           "label": "0.24.0"
         }
       ]
@@ -383,8 +383,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 387,
-          "end_line": 410,
+          "line": 451,
+          "end_line": 474,
           "label": "0.25.0"
         }
       ]
@@ -399,8 +399,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 365,
-          "end_line": 385,
+          "line": 429,
+          "end_line": 449,
           "label": "0.26.0"
         }
       ]
@@ -415,8 +415,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 336,
-          "end_line": 356,
+          "line": 400,
+          "end_line": 420,
           "label": "0.27.0"
         }
       ]
@@ -431,8 +431,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 323,
-          "end_line": 334,
+          "line": 387,
+          "end_line": 398,
           "label": "0.28.0"
         }
       ]
@@ -447,8 +447,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 304,
-          "end_line": 321,
+          "line": 368,
+          "end_line": 385,
           "label": "0.29.0"
         }
       ]
@@ -463,8 +463,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 289,
-          "end_line": 302,
+          "line": 353,
+          "end_line": 366,
           "label": "0.30.0"
         }
       ]
@@ -479,8 +479,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 263,
-          "end_line": 287,
+          "line": 327,
+          "end_line": 351,
           "label": "0.31.0"
         }
       ]
@@ -495,8 +495,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 248,
-          "end_line": 261,
+          "line": 312,
+          "end_line": 325,
           "label": "0.32.0"
         }
       ]
@@ -511,8 +511,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 231,
-          "end_line": 246,
+          "line": 295,
+          "end_line": 310,
           "label": "0.33.0"
         }
       ]
@@ -527,8 +527,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 201,
-          "end_line": 229,
+          "line": 265,
+          "end_line": 293,
           "label": "0.34.0"
         }
       ]
@@ -543,8 +543,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 168,
-          "end_line": 178,
+          "line": 232,
+          "end_line": 242,
           "label": "0.35.0"
         }
       ]
@@ -559,8 +559,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 131,
-          "end_line": 158,
+          "line": 195,
+          "end_line": 222,
           "label": "0.37.0"
         }
       ]
@@ -575,8 +575,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 125,
-          "end_line": 129,
+          "line": 189,
+          "end_line": 193,
           "label": "0.37.1"
         }
       ]
@@ -591,8 +591,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 105,
-          "end_line": 123,
+          "line": 169,
+          "end_line": 187,
           "label": "0.38.0"
         }
       ]
@@ -607,8 +607,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 66,
-          "end_line": 103,
+          "line": 130,
+          "end_line": 167,
           "label": "0.39.0"
         }
       ]
@@ -623,8 +623,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 43,
-          "end_line": 64,
+          "line": 107,
+          "end_line": 128,
           "label": "0.40.0"
         }
       ]
@@ -639,9 +639,73 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 7,
-          "end_line": 41,
+          "line": 71,
+          "end_line": 105,
           "label": "0.41.0"
+        }
+      ]
+    },
+    {
+      "id": "v420",
+      "at": "2026-12-03T04:46:15+08:00",
+      "lane": "engine",
+      "kind": "alert",
+      "title": "v0.42.0 Outputs kept by their inputs",
+      "detail": "Each output stands in a folder named by its run's inputs, and a build adopts what a refused or interrupted build left. A script states no spoken text: every reader derives it through the pronunciation. A narration pins its FFmpeg, and the judgment adds a tenth line, the sound after the last word.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 49,
+          "end_line": 69,
+          "label": "0.42.0"
+        }
+      ]
+    },
+    {
+      "id": "v430",
+      "at": "2026-12-03T08:35:28+08:00",
+      "lane": "narration",
+      "kind": "alert",
+      "title": "v0.43.0 Readings as the voice's token reads them",
+      "detail": "filmkit check reads each watched occurrence as the voice's own token reads it, and filmkit supply places the voice's tokenizer. The listening plan lists the readings to hear, and filmkit deliver waits for the hearing of each disputed one. An edit of the pronunciation keeps each take whose spoken text it leaves.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 41,
+          "end_line": 47,
+          "label": "0.43.0"
+        }
+      ]
+    },
+    {
+      "id": "v440",
+      "at": "2026-12-03T13:15:30+08:00",
+      "lane": "narration",
+      "kind": "change",
+      "title": "v0.44.0 Refusals stated before the work",
+      "detail": "filmkit plan states each line that the build and filmkit narrate refuse with, and filmkit narrate is refused by any of its own before its first effect. A thought that only units keeps refused waits for the author's ear, and a segment narrated anew keeps each heard take whose own request stands.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 27,
+          "end_line": 39,
+          "label": "0.44.0"
+        }
+      ]
+    },
+    {
+      "id": "v441",
+      "at": "2026-12-06T19:31:01+08:00",
+      "lane": "narration",
+      "kind": "change",
+      "title": "v0.44.1 A narration carries the edition's last takes",
+      "detail": "A narration reads the edition's receipt where the edition's last run left it, no longer in its own empty key folder, so the take the edition was last narrated with is tried first and carried. From v0.42.0 to v0.44.0 an older take could come first, and the run was refused. No output byte changes.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 7,
+          "end_line": 25,
+          "label": "0.44.1"
         }
       ]
     }
