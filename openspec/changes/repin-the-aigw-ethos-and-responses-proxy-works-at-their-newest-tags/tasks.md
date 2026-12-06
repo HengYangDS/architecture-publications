@@ -1,6 +1,6 @@
 ## 1. The works
 
-- [ ] 1.1 Re-pin AIGW Client at v0.16.0, ETHOS at v0.2.0-beta.13 and the OpenAI Responses Proxy at v8.0.3 in both
+- [ ] 1.1 Re-pin AIGW Client at v0.17.0, ETHOS at v0.2.0-beta.13 and the OpenAI Responses Proxy at v8.0.3 in both
       languages from their worklists: move the shifted citations, reread the touched ones, own the files new in scope,
       reread the listed parts and relations against the diff of their files, and take each release into the history
       where its work's rule admits it. Done when the six models verify whole against their tags with the released
