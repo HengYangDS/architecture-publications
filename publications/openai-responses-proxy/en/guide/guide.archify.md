@@ -7,7 +7,7 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 - [An upgrade keeps admitting turns](block:p-handoff): the successor process inherits the listening socket, and the old one finishes what it accepted.[](source:readme-handoff)
 - [Every installation step is journaled](block:p-install), so `recover` finishes or undoes an interrupted one.[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.1 · commit 75dff7d · its source and its own documents"
+@answer scope="OpenAI Responses Proxy v8.0.3 · commit ebe03dd · its source and its own documents"
 @meta locale=en style=editorial
 @source readme-what title="What the proxy is" path="README.md" lines=3:6
 @source readme-portable title="No conversation storage is edited" path="README.md" lines=11:12
@@ -121,17 +121,19 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source readme-budgets title="Limits a fresh installation may choose" path="README.md" lines=351:367
 @source code-defaults title="Runtime defaults" path="src/openai_responses_proxy/runtime/config.py" lines=66:82
 @source code-platforms title="Release platforms" path="src/openai_responses_proxy/product_identity.py" lines=13:20
-@source changelog-100 title="The 1.0.0 release" path="CHANGELOG.md" lines=2315:2321
-@source changelog-202 title="Renamed in 2.0.2" path="CHANGELOG.md" lines=1710:1720
-@source changelog-500 title="Renamed in 5.0.0" path="CHANGELOG.md" lines=810:817
-@source changelog-5111 title="The 5.1.11 release" path="CHANGELOG.md" lines=381:394
-@source changelog-5112 title="The 5.1.12 release" path="CHANGELOG.md" lines=359:379
-@source changelog-600 title="The 6.0.0 release" path="CHANGELOG.md" lines=303:357
-@source changelog-601 title="The 6.0.1 release" path="CHANGELOG.md" lines=263:301
-@source changelog-602 title="The 6.0.2 release" path="CHANGELOG.md" lines=210:261
-@source changelog-603 title="The 6.0.3 release" path="CHANGELOG.md" lines=180:208
-@source changelog-800 title="The 8.0.0 release" path="CHANGELOG.md" lines=70:112
-@source changelog-801 title="The 8.0.1 release" path="CHANGELOG.md" lines=11:68
+@source changelog-100 title="The 1.0.0 release" path="CHANGELOG.md" lines=2380:2386
+@source changelog-202 title="Renamed in 2.0.2" path="CHANGELOG.md" lines=1775:1785
+@source changelog-500 title="Renamed in 5.0.0" path="CHANGELOG.md" lines=875:882
+@source changelog-5111 title="The 5.1.11 release" path="CHANGELOG.md" lines=446:459
+@source changelog-5112 title="The 5.1.12 release" path="CHANGELOG.md" lines=424:444
+@source changelog-600 title="The 6.0.0 release" path="CHANGELOG.md" lines=368:422
+@source changelog-601 title="The 6.0.1 release" path="CHANGELOG.md" lines=328:366
+@source changelog-602 title="The 6.0.2 release" path="CHANGELOG.md" lines=275:326
+@source changelog-603 title="The 6.0.3 release" path="CHANGELOG.md" lines=245:273
+@source changelog-800 title="The 8.0.0 release" path="CHANGELOG.md" lines=135:177
+@source changelog-801 title="The 8.0.1 release" path="CHANGELOG.md" lines=76:133
+@source changelog-802 title="The 8.0.2 release" path="CHANGELOG.md" lines=54:74
+@source changelog-803 title="The 8.0.3 release" path="CHANGELOG.md" lines=11:52
 
 ## Who sends traffic through the proxy, and what does it leave to others? {#p-context}
 
@@ -328,7 +330,9 @@ These are the macOS defaults; Linux follows XDG directories.[](source:code-roots
 
 ## How did the proxy get here? {#p-history}
 
-The proxy went from 1.0.0 in July 2026 to 8.0.1 in November, and changed its name twice on the way.[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-801) Below are twenty-three of its releases that changed what a client or an operator meets.
+The proxy went from 1.0.0 in July 2026 to 8.0.3 in December, and changed its name twice on the way.[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-803) Below are twenty-three of its releases that changed what a client or an operator meets.
+
+The 8.0.2 and 8.0.3 releases changed the release procedure, the repository's tools and the pinned versions of its dependencies.[](source:changelog-802)[](source:changelog-803) The 8.0.3 release also dropped support for Python 3.12 and 3.13, and the release assets still bundle Python 3.14.10.[](source:changelog-803) Neither release changed what a client or an operator meets, so the timeline leaves both out.
 
 @diagram timeline id=history source=history.timeline.json title="How the proxy got here"
 

@@ -6,7 +6,7 @@
   "title": "AIGW Client Projection",
   "question": "How does AIGW turn one reviewed configuration into guarded client files in every admitted client?",
   "summary": "Providers, models and client selections live in one configuration, aigw.toml, changed under one lock, and the provider Tokens in one selected store. Each client's files take only AIGW's own settings through one adapter seam, as a guarded, compensated transaction. No request passes through AIGW.",
-  "scope": "The AIGW program as released at v0.14.1: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
+  "scope": "The AIGW program as released at v0.17.0: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
   "limits": [
     "A component lists only the production files under the paths it claims, and a relation only the files of the packages that import the other component.",
     "Tests, their inputs and the repository's tools, CI and documentation are outside the scope."
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "12daa1f674b32849427fb4467d6d74082f7c7fb3"
+    "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -362,7 +362,7 @@
       "kind": "observer",
       "details": {
         "observes": "bounded, redacted endpoint and authentication health",
-        "balance": "a provider's optional balance, through bundled probes"
+        "balance": "a provider's optional balance, through the bundled DMXAPI or AIHubMix probe, of which only DMXAPI's reads a user ID"
       },
       "files": ["internal/app/diagnostics/", "internal/balanceprobe/"]
     },
@@ -383,7 +383,7 @@
         "operations": ["discover", "converge", "plan", "apply", "inspect", "verify", "withdraw"],
         "proves": "every adapter against one contract suite",
         "records": "the selection that a client's file shows, in AIGW's record beside it, without writing the file",
-        "keeps": "the other settings that AIGW owns in a client file in a record of their own, each with what it held before AIGW wrote it",
+        "keeps": "the other settings AIGW owns in a client file in a record of their own, each with its value before AIGW wrote it",
         "resolves": "each client's program from its declaration, stopping a client whose declared program is gone"
       },
       "files": [
@@ -430,7 +430,7 @@
       "details": {
         "writes": "~/.claude/settings.json",
         "maps": "each Anthropic model ID to the ID that the selected provider serves, in modelOverrides, and records that key in settings.json.aigw-owned-keys.json",
-        "auxiliary": "the auxiliary model in env.ANTHROPIC_DEFAULT_HAIKU_MODEL, for its background work and haiku alias, leaving a value that the user set"
+        "auxiliary": "the auxiliary model in env.ANTHROPIC_DEFAULT_HAIKU_MODEL, for its background work and haiku alias, leaving a value the user set"
       },
       "files": ["internal/adapter/claude/"]
     },
@@ -451,8 +451,8 @@
       "details": {
         "writes": "its provider catalog with each model's context window, protocol and model",
         "through": "go.yaml.in/yaml/v4, leaving the value of a folded block scalar unchanged",
-        "auxiliary": "the auxiliary model in the approval, title_generation and compression blocks, compression only while its window reaches Hermes's compression threshold, leaving a block that the user set",
-        "verifies": "on a private copy of the dependency environment that Hermes's installation selects, with an install-state folder of its own, refusing a Hermes before 0.23.5"
+        "auxiliary": "the auxiliary model in the approval, title_generation and compression blocks, compression only while its window reaches Hermes's compression threshold, leaving a block the user set",
+        "verifies": "a chat turn, then each auxiliary slot that AIGW wrote, answered by the slot's provider and model with no fallback, on a private copy of the dependency environment that Hermes's installation selects, with its own install-state folder, refusing a Hermes before 0.23.5"
       },
       "files": ["internal/adapter/hermes/"]
     },
@@ -546,6 +546,7 @@
         "internal/cli/client/program.go",
         "internal/cli/invocation/adopted.go",
         "internal/cli/invocation/auxiliary.go",
+        "internal/cli/invocation/balance.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -601,6 +602,7 @@
       "files": [
         "internal/cli/invocation/adopted.go",
         "internal/cli/invocation/auxiliary.go",
+        "internal/cli/invocation/balance.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -682,6 +684,7 @@
         "internal/cli/config/rollback.go",
         "internal/cli/invocation/adopted.go",
         "internal/cli/invocation/auxiliary.go",
+        "internal/cli/invocation/balance.go",
         "internal/cli/invocation/catalog.go",
         "internal/cli/invocation/closest.go",
         "internal/cli/invocation/completion.go",
@@ -954,6 +957,7 @@
         "internal/adapter/codex/config.go",
         "internal/adapter/codex/conflict.go",
         "internal/adapter/codex/extensions.go",
+        "internal/adapter/codex/keys.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
         "internal/adapter/codex/probe_once.go",
@@ -979,6 +983,7 @@
         "internal/adapter/claude/adapter_verify.go",
         "internal/adapter/claude/conflict.go",
         "internal/adapter/claude/inspection.go",
+        "internal/adapter/claude/keys.go",
         "internal/adapter/claude/live_verification.go",
         "internal/adapter/claude/model_overrides.go",
         "internal/adapter/claude/native_paths.go",
@@ -1012,8 +1017,10 @@
         "internal/adapter/hermes/adapter_verification.go",
         "internal/adapter/hermes/auxiliary.go",
         "internal/adapter/hermes/auxiliary_plan.go",
+        "internal/adapter/hermes/auxiliary_verification.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
+        "internal/adapter/hermes/keys.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
         "internal/adapter/hermes/projection_apply.go",
@@ -1039,6 +1046,7 @@
         "internal/adapter/codex/config.go",
         "internal/adapter/codex/conflict.go",
         "internal/adapter/codex/extensions.go",
+        "internal/adapter/codex/keys.go",
         "internal/adapter/codex/live_verification.go",
         "internal/adapter/codex/missing.go",
         "internal/adapter/codex/probe_once.go",
@@ -1064,6 +1072,7 @@
         "internal/adapter/claude/adapter_verify.go",
         "internal/adapter/claude/conflict.go",
         "internal/adapter/claude/inspection.go",
+        "internal/adapter/claude/keys.go",
         "internal/adapter/claude/live_verification.go",
         "internal/adapter/claude/model_overrides.go",
         "internal/adapter/claude/native_paths.go",
@@ -1097,8 +1106,10 @@
         "internal/adapter/hermes/adapter_verification.go",
         "internal/adapter/hermes/auxiliary.go",
         "internal/adapter/hermes/auxiliary_plan.go",
+        "internal/adapter/hermes/auxiliary_verification.go",
         "internal/adapter/hermes/document.go",
         "internal/adapter/hermes/gateway.go",
+        "internal/adapter/hermes/keys.go",
         "internal/adapter/hermes/models.go",
         "internal/adapter/hermes/projection.go",
         "internal/adapter/hermes/projection_apply.go",
@@ -1146,6 +1157,7 @@
         "internal/adapter/selection.go",
         "internal/adapter/support.go",
         "internal/adapter/target_error.go",
+        "internal/adapter/verification/owned.go",
         "internal/adapter/verification/verify.go"
       ]
     },
@@ -1217,6 +1229,11 @@
       "label": "builds probes",
       "files": [
         "internal/app/diagnostics/probe.go",
+        "internal/balanceprobe/aihubmix/probe.go",
+        "internal/balanceprobe/diagnostic/credential.go",
+        "internal/balanceprobe/diagnostic/errors.go",
+        "internal/balanceprobe/diagnostic/report.go",
+        "internal/balanceprobe/diagnostic/request.go",
         "internal/balanceprobe/dmxapi/probe.go",
         "internal/balanceprobe/registry.go"
       ]
@@ -1270,7 +1287,7 @@
       "id": "overview",
       "title": "From a command to the client files",
       "question": "Which parts does a change pass through on the way?",
-      "summary": "Synchronization plans each change through the adapter seam, which every client adapter implements, saves it to the configuration store and then applies it through the same seam. A failed change is compensated under guard.",
+      "summary": "Synchronization plans each change through the adapter seam that every client adapter implements, saves it to the configuration store and applies it through the seam. A failure is compensated under guard.",
       "members": [
         "commands",
         "use-cases",
@@ -1302,7 +1319,7 @@
       "id": "adapters",
       "title": "Admitted clients and their seam",
       "question": "How are client adapters admitted, held to one contract and kept to guarded writes?",
-      "summary": "Client admission admits clients by listing their built-in adapters in admission order; the program entry loads that list at start. Each adapter implements the adapter seam, held to one contract, and makes guarded writes through Platform.",
+      "summary": "Client admission admits clients by listing their built-in adapters in admission order, loaded by the program entry at start. Each adapter implements the seam, held to one contract, and writes under guard through Platform.",
       "members": [
         "program-entry",
         "client-admission",

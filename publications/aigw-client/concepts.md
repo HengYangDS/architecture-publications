@@ -1,7 +1,7 @@
 # AIGW Client Projection: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `aigw-cli` at v0.14.1 (`12daa1f`) that defines or uses the term; the repository defines no Chinese
+names the file of `aigw-cli` at v0.17.0 (`cae927d`) that defines or uses the term; the repository defines no Chinese
 renderings of its own, and its glossary is `docs/concepts/product-concepts.md`. Command names, flags, paths, package
 names, `aigw check` depths and readiness JSON values stay in Latin type.
 
@@ -120,6 +120,7 @@ names, `aigw check` depths and readiness JSON values stay in Latin type.
 | Homebrew installation                                                                  | 用 Homebrew 安装的 AIGW                                          | `CHANGELOG.md`                                                                                 |
 | waiting (a client, for its Token)                                                      | 等待                                                             | `CHANGELOG.md`                                                                                 |
 | balance credentials (of a provider)                                                    | 余额凭据                                                         | `CHANGELOG.md`                                                                                 |
+| user ID (of balance credentials, which a balance probe may read)                       | 用户 ID                                                          | `internal/balanceprobe/diagnostic/credential.go`                                               |
 | derived; explicit (a label)                                                            | 自动生成；显式写明                                               | `internal/domain/model.go`                                                                     |
 | model picker (Codex's)                                                                 | 模型选择器                                                       | `CHANGELOG.md`                                                                                 |
 | alias (in Codex's model catalog; Claude Code's `haiku`)                                | 别名                                                             | `internal/adapter/codex/modelcatalog/document.go`, `internal/adapter/claude/adapter_verify.go` |
@@ -129,6 +130,9 @@ names, `aigw check` depths and readiness JSON values stay in Latin type.
 | compression threshold (Hermes)                                                         | 压缩阈值                                                         | `internal/adapter/hermes/auxiliary.go`                                                         |
 | verification home (Hermes); install-state folder                                       | 验证用主目录；安装状态目录                                       | `internal/adapter/hermes/verification_home.go`                                                 |
 | dependency environment (that a Hermes installation selects)                            | 依赖环境                                                         | `internal/adapter/hermes/verification_runtime.go`                                              |
+| auxiliary client (Hermes's); fall back (to another provider or model)                  | 辅助客户端；回退                                                 | `internal/adapter/hermes/auxiliary_verification.go`                                            |
+| answer (a client's, in a check); verification marker; exception                        | 答复；验证标记；异常                                             | `internal/adapter/verification/verify.go`, `internal/adapter/hermes/auxiliary_verification.go` |
+| approval policy (Codex's)                                                              | 审批策略                                                         | `internal/adapter/codex/client.go`                                                             |
 | clone (a file); folder tree                                                            | 克隆；目录树                                                     | `internal/platform/clone.go`                                                                   |
 | owned setting; record of owned settings                                                | 受管设置；受管设置的记录                                         | `internal/adapter/owned_settings.go`                                                           |
 | selection preview                                                                      | 选择预览                                                         | `internal/app/auxiliary.go`                                                                    |
@@ -154,3 +158,5 @@ names, `aigw check` depths and readiness JSON values stay in Latin type.
 | configuration control; request execution; session continuity; organizational access    | 配置控制；请求执行；会话连续性；组织访问                         | `docs/research/provider-tooling-assessment.md`                                                 |
 | value hypothesis                                                                       | 价值假设                                                         | `docs/research/provider-tooling-assessment.md`                                                 |
 | workbench                                                                              | 工作台                                                           | `docs/research/provider-tooling-assessment.md`                                                 |
+| notice (a client's diagnostic that names no configuration AIGW writes)                 | 提醒                                                             | `internal/adapter/verification/owned.go`                                                       |
+| owned key; declaration (the keys an adapter declares it writes)                        | 受管配置键；声明（适配器声明自己写入的键）                       | `internal/adapter/verification/owned.go`                                                       |

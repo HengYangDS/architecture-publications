@@ -10,7 +10,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/ethos.git",
       "provider": "github",
-      "revision": "cdb51d469930a57771d9729713b7ec979938ce50"
+      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
     }
   },
   "layout": {
@@ -37,8 +37,8 @@
       "sources": [
         {
           "path": "src/ethos/contracts/semantic.py",
-          "line": 199,
-          "end_line": 204,
+          "line": 198,
+          "end_line": 203,
           "label": "Commitment"
         }
       ]
@@ -67,8 +67,8 @@
       "sources": [
         {
           "path": "src/ethos/contracts/semantic.py",
-          "line": 400,
-          "end_line": 409,
+          "line": 399,
+          "end_line": 408,
           "label": "Facts"
         }
       ]
@@ -105,8 +105,8 @@
       "sources": [
         {
           "path": "src/ethos/contracts/semantic.py",
-          "line": 249,
-          "end_line": 270,
+          "line": 248,
+          "end_line": 269,
           "label": "Attestation"
         }
       ]

@@ -7,7 +7,7 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 - [No client file holds a Token](block:p-token): a helper reads it from one selected store when the client asks.[](source:helper-projection)
 - [Each check proves one more thing](block:p-ready), and synchronized client files are not an answered request.[](source:experience-readiness)
 
-@answer scope="AIGW v0.14.1 · commit 12daa1f · its source and its own documents"
+@answer scope="AIGW v0.17.0 · commit cae927d · its source and its own documents"
 @meta locale=en style=editorial
 @source readme-what title="What AIGW is" path="README.md" lines=3:6
 @source readme-install title="Install" path="README.md" lines=30:43
@@ -31,8 +31,8 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source family-concept title="Family" path="docs/concepts/product-concepts.md" lines=91:95
 @source selection-concept title="Client selection" path="docs/concepts/product-concepts.md" lines=97:123
 @source client-files-concept title="Client files" path="docs/concepts/product-concepts.md" lines=125:144
-@source catalog-states title="The provider catalog lifecycle" path="docs/concepts/product-concepts.md" lines=181:194
-@source catalog-qualify title="Qualification and removal" path="docs/concepts/product-concepts.md" lines=196:202
+@source catalog-states title="The provider catalog lifecycle" path="docs/concepts/product-concepts.md" lines=184:197
+@source catalog-qualify title="Qualification and removal" path="docs/concepts/product-concepts.md" lines=199:205
 @source provider-struct title="Provider in configuration" path="internal/domain/model.go" lines=79:86
 @source family-struct title="Family in configuration" path="internal/domain/model.go" lines=88:97
 @source model-struct title="Model in configuration" path="internal/domain/model.go" lines=99:113
@@ -58,13 +58,13 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source store-owner title="What the store owns" path="internal/store/store.go" lines=1:3
 @source store-lock title="The mutation lock" path="internal/store/store.go" lines=196:215
 @source client-program title="The program a client uses" path="internal/adapter/program.go" lines=25:32
-@source seam title="The adapter contract" path="internal/adapter/registry.go" lines=144:157
+@source seam title="The adapter contract" path="internal/adapter/registry.go" lines=150:163
 @source entrypoint title="The credential entrypoint" path="docs/architecture/security-model.md" lines=70:78
 @source credential title="The credential protocol" path="docs/architecture/security-model.md" lines=135:143
 @source token-storage title="Where Tokens live" path="docs/architecture/security-model.md" lines=13:16
 @source token-store title="Reading the selected store" path="docs/architecture/security-model.md" lines=37:43
 @source helper-projection title="Claude Desktop's client files" path="internal/adapter/claudedesktop/adapter.go" lines=230:244
-@source check-depths title="The ladder of check depths" path="internal/cli/check/depth.go" lines=16:35
+@source check-depths title="The ladder of check depths" path="internal/cli/check/depth.go" lines=17:36
 @source verify-snapshot title="When a check writes the verified snapshot" path="internal/cli/check/snapshot.go" lines=20:32
 @source rollback-snapshot title="What config rollback restores" path="internal/cli/config/rollback.go" lines=159:169
 @source decision title="DR-0006: one guarded transaction" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=15:30
@@ -74,22 +74,22 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source readme-for title="The clients aigw takes" path="README.md" lines=166:166
 @source readme-environment title="Environment Tokens" path="README.md" lines=185:187
 @source manifest-provider title="A provider in the team file" path="manifests/team.toml" lines=1:18
-@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1725:1733
-@source changelog-0120 title="The 0.12.0 release" path="CHANGELOG.md" lines=99:191
-@source changelog-0130 title="The 0.13.0 release" path="CHANGELOG.md" lines=72:97
-@source setup-model-kept title="A model preference kept at the first setup" path="CHANGELOG.md" lines=723:727
-@source team-labels title="The labels a team file replaces" path="CHANGELOG.md" lines=728:730
-@source check-parent-session title="A client check inside an agent session" path="CHANGELOG.md" lines=731:735
-@source check-client-report title="A client's own warning or error" path="CHANGELOG.md" lines=685:696
-@source check-codex-memory title="Codex's memory work in a client check" path="CHANGELOG.md" lines=697:698
-@source redaction-forms title="The credential forms that redaction covers" path="CHANGELOG.md" lines=699:703
-@source check-schema title="The JSON document of aigw check" path="CHANGELOG.md" lines=707:711
-@source team-lines title="The newest model of every line" path="CHANGELOG.md" lines=712:714
-@source keychain-foreign title="A Keychain item that another program stored" path="CHANGELOG.md" lines=618:643
-@source rollback-credentials title="A program rollback moves no credential" path="CHANGELOG.md" lines=650:654
-@source keychain-migration title="No command migrates a Keychain item" path="CHANGELOG.md" lines=655:661
-@source token-empty title="A stored Token that is empty" path="CHANGELOG.md" lines=668:675
-@source team-per-provider title="Models chosen per provider" path="CHANGELOG.md" lines=544:548
+@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1805:1813
+@source changelog-0120 title="The 0.12.0 release" path="CHANGELOG.md" lines=179:271
+@source changelog-0130 title="The 0.13.0 release" path="CHANGELOG.md" lines=152:177
+@source setup-model-kept title="A model preference kept at the first setup" path="CHANGELOG.md" lines=803:807
+@source team-labels title="The labels a team file replaces" path="CHANGELOG.md" lines=808:810
+@source check-parent-session title="A client check inside an agent session" path="CHANGELOG.md" lines=811:815
+@source check-client-report title="A client's own warning or error" path="CHANGELOG.md" lines=765:776
+@source check-codex-memory title="Codex's memory work in a client check" path="CHANGELOG.md" lines=777:778
+@source redaction-forms title="The credential forms that redaction covers" path="CHANGELOG.md" lines=779:783
+@source check-schema title="The JSON document of aigw check" path="CHANGELOG.md" lines=787:791
+@source team-lines title="The newest model of every line" path="CHANGELOG.md" lines=792:794
+@source keychain-foreign title="A Keychain item that another program stored" path="CHANGELOG.md" lines=698:723
+@source rollback-credentials title="A program rollback moves no credential" path="CHANGELOG.md" lines=730:734
+@source keychain-migration title="No command migrates a Keychain item" path="CHANGELOG.md" lines=735:741
+@source token-empty title="A stored Token that is empty" path="CHANGELOG.md" lines=748:755
+@source team-per-provider title="Models chosen per provider" path="CHANGELOG.md" lines=624:628
 @source team-selection title="What applying a team file selects" path="internal/cli/setup/team.go" lines=74:79
 @source model-label title="The label a model derives" path="internal/domain/model.go" lines=652:691
 @source label-shared title="Two models of one provider with one label" path="internal/domain/model_validation.go" lines=90:103
@@ -103,9 +103,9 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source codex-listing title="What Codex's model catalog lists" path="internal/adapter/codex/catalog.go" lines=208:215
 @source family-models title="The models a client lists for a provider" path="internal/domain/model.go" lines=613:634
 @source hermes-yaml title="The YAML library" path="go.mod" lines=22:22
-@source hermes-encode title="How Hermes's configuration is written" path="internal/adapter/hermes/document.go" lines=115:120
-@source hermes-blocks title="Literal blocks in Hermes's configuration" path="CHANGELOG.md" lines=566:571
-@source hermes-folded title="Folded block scalars in Hermes's configuration" path="CHANGELOG.md" lines=588:590
+@source hermes-encode title="How Hermes's configuration is written" path="internal/adapter/hermes/document.go" lines=131:136
+@source hermes-blocks title="Literal blocks in Hermes's configuration" path="CHANGELOG.md" lines=646:651
+@source hermes-folded title="Folded block scalars in Hermes's configuration" path="CHANGELOG.md" lines=668:670
 @source team-apply title="Applying a team file whatever becomes of each Token" path="internal/cli/setup/team.go" lines=214:218
 @source team-acquire title="The Tokens that setup asks for" path="internal/cli/setup/team_tokens.go" lines=14:21
 @source team-choose title="The question of which providers' Tokens you hold" path="internal/cli/setup/team_tokens.go" lines=60:62
@@ -116,12 +116,12 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source team-schema title="The JSON document of aigw setup --from" path="internal/cli/setup/team.go" lines=25:29
 @source team-token-states title="The states of a provider's Token after team setup" path="internal/cli/setup/team.go" lines=31:45
 @source team-token-item title="A Token's state and reason in the document" path="internal/cli/setup/team_report.go" lines=137:145
-@source token-refusal title="A provider's refusal of a Token" path="CHANGELOG.md" lines=510:513
+@source token-refusal title="A provider's refusal of a Token" path="CHANGELOG.md" lines=590:593
 @source token-validate title="How setup validates a Token" path="internal/cli/setup/team.go" lines=411:417
 @source token-catalog-request title="The provider catalog request" path="internal/domain/probe.go" lines=34:36
-@source token-limit title="The known limit of Token validation" path="CHANGELOG.md" lines=525:533
-@source team-suheai title="Suhe.AI in the team file" path="manifests/team.toml" lines=473:476
-@source team-recommendations title="The team file's recommendations" path="manifests/team.toml" lines=740:770
+@source token-limit title="The known limit of Token validation" path="CHANGELOG.md" lines=605:613
+@source team-suheai title="Suhe.AI in the team file" path="manifests/team.toml" lines=523:526
+@source team-recommendations title="The team file's recommendations" path="manifests/team.toml" lines=798:828
 @source team-export-arrays title="Wide arrays in an exported team file" path="internal/store/file.go" lines=345:364
 @source team-prune title="What an import keeps of the local configuration" path="internal/domain/team_merge.go" lines=96:103
 @source team-keep-local title="The --keep-local flag" path="internal/cli/setup/setup.go" lines=84:84
@@ -130,15 +130,15 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source follow-hermes title="Hermes's own choice of model" path="internal/adapter/hermes/adapter.go" lines=236:243
 @source claude-overrides title="Claude Code's modelOverrides" path="internal/adapter/claude/model_overrides.go" lines=12:17
 @source desktop-behaves title="behavesAs in Claude Desktop's model entries" path="internal/adapter/claudedesktop/adapter.go" lines=257:260
-@source token-deadline title="Where a credential operation stood at its deadline" path="CHANGELOG.md" lines=478:481
+@source token-deadline title="Where a credential operation stood at its deadline" path="CHANGELOG.md" lines=558:561
 @source token-unobserved title="A store that cannot tell whether a Token is there" path="internal/app/activation/activation.go" lines=70:73
 @source token-unobserved-action title="The next step when a store cannot tell" path="internal/app/activation/activation.go" lines=140:149
 @source waiting-checked title="The files of a client that waits for its Token" path="internal/app/synchronization/record.go" lines=62:68
-@source check-schema-version title="The version of aigw check's JSON document" path="internal/cli/check/report.go" lines=14:19
-@source changelog-0140 title="The 0.14.0 release" path="CHANGELOG.md" lines=29:57
-@source changelog-0141 title="The 0.14.1 release" path="CHANGELOG.md" lines=14:27
+@source check-schema-version title="The version of aigw check's JSON document" path="internal/cli/check/report.go" lines=14:20
+@source changelog-0140 title="The 0.14.0 release" path="CHANGELOG.md" lines=109:137
+@source changelog-0141 title="The 0.14.1 release" path="CHANGELOG.md" lines=94:107
 @source auxiliary-model title="A selection's auxiliary model" path="internal/domain/auxiliary_model.go" lines=18:34
-@source team-auxiliary title="Auxiliary families in the team file" path="manifests/team.toml" lines=587:658
+@source team-auxiliary title="Auxiliary families in the team file" path="manifests/team.toml" lines=637:716
 @source claude-auxiliary title="Claude Code's auxiliary model" path="internal/adapter/claude/owned_keys.go" lines=15:39
 @source claude-auxiliary-check title="Checking Claude Code's haiku alias" path="internal/adapter/claude/adapter_verify.go" lines=88:138
 @source hermes-auxiliary title="Hermes's auxiliary slots" path="internal/adapter/hermes/auxiliary.go" lines=13:25
@@ -149,6 +149,18 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source hermes-verification-refusal title="What a refused Hermes verification names" path="internal/adapter/hermes/verification_runtime.go" lines=21:31
 @source hermes-environment-refusal title="A selected environment that is missing or incomplete" path="internal/adapter/hermes/verification_runtime.go" lines=124:138
 @source clone-tree title="Copying a folder tree" path="internal/platform/clone.go" lines=13:20
+@source changelog-0150 title="The 0.15.0 release" path="CHANGELOG.md" lines=80:92
+@source changelog-0160 title="The 0.16.0 release" path="CHANGELOG.md" lines=30:60
+@source changelog-0170 title="The 0.17.0 release" path="CHANGELOG.md" lines=14:28
+@source codex-approval title="The approval policy of a Codex check" path="internal/adapter/codex/client.go" lines=93:95
+@source hermes-diagnostic title="Hermes's own warnings in a check" path="internal/adapter/hermes/adapter_verification.go" lines=131:137
+@source client-report-answer title="An answer that AIGW does not accept" path="internal/adapter/verification/verify.go" lines=135:139
+@source verify-diagnostic title="How a client's diagnostic is judged" path="internal/adapter/verification/verify.go" lines=150:180
+@source verify-declaration title="The keys an adapter declares" path="internal/adapter/verification/owned.go" lines=7:17
+@source hermes-auxiliary-check title="What a Hermes check asks" path="internal/adapter/hermes/adapter_verification.go" lines=76:80
+@source hermes-auxiliary-probe title="One request through Hermes's auxiliary client" path="internal/adapter/hermes/auxiliary_verification.go" lines=17:18
+@source hermes-auxiliary-written title="The auxiliary slots that a Hermes check proves" path="internal/adapter/hermes/auxiliary_verification.go" lines=107:110
+@source hermes-auxiliary-judged title="How a Hermes auxiliary slot is judged" path="internal/adapter/hermes/auxiliary_verification.go" lines=163:167
 
 ## Who uses AIGW, and what does it touch? {#p-context}
 
@@ -339,19 +351,27 @@ AIGW's output answers three questions: what is selected, whether it is ready, an
 
 A check to one depth runs every depth before it.[](source:check-depths) Setup, synchronization, inspection and verification all report in these states, and the depth, not a state, says how much a check proved.[](source:readiness)
 
+For Codex, `--depth client` sets `approval_policy` to `never` on the command line, so an approval policy in Codex's configuration cannot fail the check with a warning.[](source:codex-approval)
+
 For Claude Code, `--depth client` also runs its `haiku` alias once when its settings name the auxiliary model. That run fails unless the request names the auxiliary model.[](source:claude-auxiliary-check)
 
 For Hermes, `--depth client` starts Hermes in a disposable verification home, on a private copy of the dependency environment that its installation selects.[](source:hermes-verification-home)[](source:hermes-verification-steps) Where the file system can, each regular file of the copy is a clone.[](source:clone-tree) Hermes also gets an install-state folder of its own, so it repairs, builds and removes nothing in the operator's installation.[](source:hermes-verification-home)[](source:changelog-0141)
 
 The check refuses before starting Hermes when that environment is missing or incomplete, and names `hermes pm repair`.[](source:hermes-verification-steps)[](source:hermes-environment-refusal)[](source:hermes-verification-refusal) It also refuses when the installed Hermes predates 0.23.5.[](source:hermes-verification-refusal)
 
-When Codex or Claude Code itself reports a warning or an error, `aigw check <client> --depth client` says what to do. It names a configuration key that the client calls deprecated, such as `[features].multi_agent`, and the fix it gives is to remove that key.[](source:check-client-report)
+After the chat turn, the check sends one request through Hermes's own auxiliary client for each auxiliary slot that AIGW wrote.[](source:hermes-auxiliary-check)[](source:hermes-auxiliary-probe)[](source:hermes-auxiliary-written) A slot fails when Hermes falls back or another provider or model answers. It also fails on a probe that prints no report, on an exception, on an answer without AIGW's marker, or on a warning that names configuration AIGW writes.[](source:hermes-auxiliary-judged)
 
-For another report, `--verbose` adds at most four of the client's own lines after AIGW's, without the provider's Token and the known credential forms. A client that authenticates itself, or through an external credential helper, shows no such lines, and the fix is to run the client itself.[](source:check-client-report)
+When Codex, Claude Code or Hermes reports a warning or an error, `aigw check <client> --depth client` fails only for configuration AIGW wrote.[](source:hermes-diagnostic)[](source:verify-diagnostic) That is a key AIGW writes for that client, or the model AIGW selected. The failure says what to change. Each adapter declares the keys it writes, built from the structures that write them.[](source:verify-declaration)
+
+A key AIGW writes and does not declare fails that adapter's test.[](source:verify-declaration) Every other report is a notice that leaves the answer deciding. The check counts it. With `--verbose` it adds the client's own lines after AIGW's, at most four for each notice, without the provider's Token and the known credential forms.[](source:check-client-report)
+
+A client that authenticates itself, or through an external credential helper, shows no such lines, and the fix is to run the client itself.[](source:check-client-report)
+
+An answer that AIGW does not accept, such as one without AIGW's marker or a refused auxiliary slot of Hermes, also keeps these lines, the answer first.[](source:client-report-answer)[](source:hermes-auxiliary-judged)[](source:changelog-0160)
 
 AIGW's redaction covers an `Authorization` header to the end of its line, a cookie header, and a URL's user with or without a password. It also covers a `key`, `sig` or `signature` query parameter and a bare `sk-` key of at least 20 further characters.[](source:redaction-forms)
 
-The JSON document of `aigw check` has `schema_version` 7, which added each client's `auxiliary_model` and `auxiliary_detail`. Version 6 dropped each client's authentication: every client takes its provider's Token.[](source:check-schema-version) Version 4 added `clients[].failure.client_report`: the client's own lines behind a failed session, present only with `--verbose`. For such a failure the next step is prose in `next_detail`, and `next_action` is absent.[](source:check-schema)
+The JSON document of `aigw check` has `schema_version` 8, which added each client's `notices`: the client's own lines that name no configuration AIGW writes, present only with `--verbose`.[](source:check-schema-version) Version 7 added each client's `auxiliary_model` and `auxiliary_detail`, and version 6 dropped each client's authentication: every client takes its provider's Token.[](source:check-schema-version) Version 4 added `clients[].failure.client_report`: the client's own lines behind a failed session, present only with `--verbose`. For such a failure the next step is prose in `next_detail`, and `next_action` is absent.[](source:check-schema)
 
 ## What happens to a provider's models over time? {#p-catalog}
 
@@ -422,7 +442,7 @@ AIGW answers one question of four, and leaves the others to the products built f
 
 ## How did AIGW get here? {#p-history}
 
-AIGW released v0.1.0 on 19 September 2026. Its changelog dates v0.14.1, the version this page describes, 1 December 2026.[](source:changelog-010)[](source:changelog-0141) The timeline shows twenty-six releases that changed what AIGW does for its users, and the last panel lists what is still open.
+AIGW released v0.1.0 on 19 September 2026. Its changelog dates v0.17.0, the version this page describes, 6 December 2026.[](source:changelog-010)[](source:changelog-0170) The timeline shows twenty-nine releases that changed what AIGW does for its users, and the last panel lists what is still open.
 
 @diagram timeline id=history source=history.timeline.json title="How AIGW got here"
 

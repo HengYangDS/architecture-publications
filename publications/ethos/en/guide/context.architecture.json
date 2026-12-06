@@ -9,7 +9,7 @@
     "repository": {
       "url": "https://github.com/HengYangDS/ethos.git",
       "provider": "github",
-      "revision": "cdb51d469930a57771d9729713b7ec979938ce50"
+      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
     }
   },
   "components": [
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 25,
-          "end_line": 30,
+          "line": 29,
+          "end_line": 34,
           "label": "Kernel"
         }
       ]
@@ -152,8 +152,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 119,
-          "end_line": 126,
+          "line": 123,
+          "end_line": 130,
           "label": "Carrier"
         }
       ]

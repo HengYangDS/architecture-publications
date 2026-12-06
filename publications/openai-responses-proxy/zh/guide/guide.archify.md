@@ -7,7 +7,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 - [升级期间继续放行每轮请求](block:p-handoff)：后继进程继承监听套接字，旧进程做完已接受的请求。[](source:readme-handoff)
 - [每个安装步骤都记入事务日志](block:p-install)，因此 `recover` 能完成或撤销中断的安装。[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.1 · 提交 75dff7d · 源代码与项目自有文档"
+@answer scope="OpenAI Responses Proxy v8.0.3 · 提交 ebe03dd · 源代码与项目自有文档"
 @meta locale=zh-CN style=editorial
 @source readme-what title="代理是什么" path="README.md" lines=3:6
 @source readme-portable title="不改动会话存储" path="README.md" lines=11:12
@@ -121,17 +121,19 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source readme-budgets title="全新安装可另选的上限" path="README.md" lines=351:367
 @source code-defaults title="运行时默认值" path="src/openai_responses_proxy/runtime/config.py" lines=66:82
 @source code-platforms title="发布平台" path="src/openai_responses_proxy/product_identity.py" lines=13:20
-@source changelog-100 title="1.0.0 版" path="CHANGELOG.md" lines=2315:2321
-@source changelog-202 title="2.0.2 改名" path="CHANGELOG.md" lines=1710:1720
-@source changelog-500 title="5.0.0 改名" path="CHANGELOG.md" lines=810:817
-@source changelog-5111 title="5.1.11 版" path="CHANGELOG.md" lines=381:394
-@source changelog-5112 title="5.1.12 版" path="CHANGELOG.md" lines=359:379
-@source changelog-600 title="6.0.0 版" path="CHANGELOG.md" lines=303:357
-@source changelog-601 title="6.0.1 版" path="CHANGELOG.md" lines=263:301
-@source changelog-602 title="6.0.2 版" path="CHANGELOG.md" lines=210:261
-@source changelog-603 title="6.0.3 版" path="CHANGELOG.md" lines=180:208
-@source changelog-800 title="8.0.0 版" path="CHANGELOG.md" lines=70:112
-@source changelog-801 title="8.0.1 版" path="CHANGELOG.md" lines=11:68
+@source changelog-100 title="1.0.0 版" path="CHANGELOG.md" lines=2380:2386
+@source changelog-202 title="2.0.2 改名" path="CHANGELOG.md" lines=1775:1785
+@source changelog-500 title="5.0.0 改名" path="CHANGELOG.md" lines=875:882
+@source changelog-5111 title="5.1.11 版" path="CHANGELOG.md" lines=446:459
+@source changelog-5112 title="5.1.12 版" path="CHANGELOG.md" lines=424:444
+@source changelog-600 title="6.0.0 版" path="CHANGELOG.md" lines=368:422
+@source changelog-601 title="6.0.1 版" path="CHANGELOG.md" lines=328:366
+@source changelog-602 title="6.0.2 版" path="CHANGELOG.md" lines=275:326
+@source changelog-603 title="6.0.3 版" path="CHANGELOG.md" lines=245:273
+@source changelog-800 title="8.0.0 版" path="CHANGELOG.md" lines=135:177
+@source changelog-801 title="8.0.1 版" path="CHANGELOG.md" lines=76:133
+@source changelog-802 title="8.0.2 版" path="CHANGELOG.md" lines=54:74
+@source changelog-803 title="8.0.3 版" path="CHANGELOG.md" lines=11:52
 
 ## 谁通过代理发送流量，代理又把哪些事留给别人？ {#p-context}
 
@@ -328,7 +330,9 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 
 ## 这个代理怎样走到今天？ {#p-history}
 
-代理在 2026 年 7 月发布 1.0.0，11 月发布 8.0.1，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-801)下面列出其中二十三个版本，它们改变了客户端或运维方遇到的行为。
+代理在 2026 年 7 月发布 1.0.0，12 月发布 8.0.3，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-803)下面列出其中二十三个版本，它们改变了客户端或运维方遇到的行为。
+
+8.0.2 和 8.0.3 改动了发布流程、仓库工具和依赖的锁定版本。[](source:changelog-802)[](source:changelog-803)8.0.3 还去掉了对 Python 3.12 和 3.13 的支持，发布资产仍内置 Python 3.14.10。[](source:changelog-803)两个版本都没有改变客户端或运维方遇到的行为，所以都不在时间线上。
 
 @diagram timeline id=history source=history.timeline.json title="这个代理怎样走到今天"
 
