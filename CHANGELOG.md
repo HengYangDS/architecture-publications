@@ -2,7 +2,8 @@
 
 All notable changes to this repository are documented in this file.
 
-The format is based on [Keep a Changelog], and this repository adheres to [Semantic Versioning].
+The format follows [Keep a Changelog](https://keepachangelog.com/), and versions follow
+[Semantic Versioning](https://semver.org/).
 Versions below `1.0.0` remain pre-release contracts and may contain incompatible changes.
 
 ## [Unreleased]
@@ -314,5 +315,5 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   GitLab.
 - `VERSION` as the repository's only version source.
 
-[Keep a Changelog]: https://keepachangelog.com/en/1.1.0/
-[Semantic Versioning]: https://semver.org/spec/v2.0.0.html
+[Keep a Changelog]: https://keepachangelog.com/
+[Semantic Versioning]: https://semver.org/
