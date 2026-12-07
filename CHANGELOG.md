@@ -314,6 +314,3 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 - Checks of the works' inputs and formatting, and publication of the repository to GitHub and
   GitLab.
 - `VERSION` as the repository's only version source.
-
-[Keep a Changelog]: https://keepachangelog.com/
-[Semantic Versioning]: https://semver.org/
