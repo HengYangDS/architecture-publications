@@ -6,11 +6,6 @@
     "output": "overview.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    },
     "legend": {
       "entries": {
         "security": {
@@ -41,7 +36,6 @@
     {
       "id": "ov-statement",
       "lane": "ov-lane-typeset",
-      "col": 0,
       "type": "security",
       "label": "写明的总览有效？",
       "sources": [
@@ -56,7 +50,6 @@
     {
       "id": "ov-typst",
       "lane": "ov-lane-typeset",
-      "col": 1,
       "type": "security",
       "label": "Typst 0.15.1 在 PATH 中？",
       "sources": [
@@ -71,7 +64,6 @@
     {
       "id": "ov-stage",
       "lane": "ov-lane-typeset",
-      "col": 2,
       "type": "backend",
       "label": "暂存并绘制",
       "sources": [
@@ -86,7 +78,6 @@
     {
       "id": "ov-boxes",
       "lane": "ov-lane-typeset",
-      "col": 3,
       "type": "backend",
       "label": "读回文本框和线条",
       "sources": [
@@ -101,7 +92,6 @@
     {
       "id": "ov-check",
       "lane": "ov-lane-typeset",
-      "col": 4,
       "type": "security",
       "label": "文字在界内且无遮挡？",
       "sources": [
@@ -116,7 +106,6 @@
     {
       "id": "ov-compile",
       "lane": "ov-lane-typeset",
-      "col": 5,
       "type": "external",
       "label": "排入图册",
       "sources": [
@@ -131,7 +120,6 @@
     {
       "id": "ov-refused",
       "lane": "ov-lane-refused",
-      "col": 2,
       "type": "external",
       "label": "总览被拒绝",
       "sources": [

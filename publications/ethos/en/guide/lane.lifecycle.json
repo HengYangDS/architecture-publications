@@ -5,12 +5,7 @@
     "title": "A Work Lane, from start to retirement",
     "output": "lane.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
+    "locale": "en"
   },
   "mainPath": ["lane-started", "lane-writing", "lane-proven", "lane-accepted"],
   "states": [

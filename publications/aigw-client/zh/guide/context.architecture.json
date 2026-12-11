@@ -5,12 +5,7 @@
     "title": "谁会用到 AIGW，它又牵涉到什么",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/aigw-cli.git",
-      "provider": "github",
-      "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -19,8 +14,6 @@
       "icon": "person",
       "label": "团队维护者",
       "sublabel": "编订团队文件",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/guides/team-rollout.md",
@@ -35,8 +28,6 @@
       "type": "backend",
       "label": "团队文件",
       "sublabel": "审阅过，不含令牌",
-      "pos": [270, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/concepts/product-concepts.md",
@@ -52,8 +43,6 @@
       "icon": "person",
       "label": "团队成员",
       "sublabel": "运行 aigw",
-      "pos": [40, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -68,8 +57,6 @@
       "type": "security",
       "label": "AIGW 控制面",
       "sublabel": "配置与客户端文件",
-      "pos": [270, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -84,8 +71,6 @@
       "type": "frontend",
       "label": "受支持的客户端",
       "sublabel": "Codex、Claude、Hermes",
-      "pos": [500, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -100,8 +85,6 @@
       "type": "cloud",
       "label": "提供商端点",
       "sublabel": "直连或走网关",
-      "pos": [730, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -116,8 +99,6 @@
       "type": "database",
       "label": "凭据存储",
       "sublabel": "一个选定的后端",
-      "pos": [270, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",

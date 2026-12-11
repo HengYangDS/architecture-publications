@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "ethos",
   "locale": "en",
   "title": "ETHOS",
@@ -1956,11 +1956,11 @@
       ]
     }
   ],
-  "edition": { "palette": "indigo" },
   "editors": [
     {
       "name": "Yang HENG"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": "indigo"
 }

@@ -5,12 +5,7 @@
     "title": "One payload transaction, from a verified asset to a serving generation",
     "output": "transaction.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "locale": "en"
   },
   "mainPath": ["tx-prepared", "tx-materialized", "tx-activated", "tx-finalized"],
   "states": [

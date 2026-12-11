@@ -5,24 +5,12 @@
     "title": "What each record binds",
     "locale": "en",
     "output": "records.html",
-    "quality_profile": "showcase",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
-  },
-  "layout": {
-    "mode": "grid",
-    "gapX": 72,
-    "gapY": 38
+    "quality_profile": "showcase"
   },
   "entities": [
     {
       "id": "rec-selection",
       "label": "narration-selected.json",
-      "row": 0,
-      "col": 0,
       "attributes": [
         {
           "name": "script_sha256",
@@ -51,8 +39,6 @@
     {
       "id": "rec-script",
       "label": "film-script.json",
-      "row": 0,
-      "col": 1,
       "attributes": [
         {
           "name": "sha256",
@@ -76,8 +62,6 @@
     {
       "id": "rec-assembly",
       "label": "audio-assembly.json",
-      "row": 0,
-      "col": 2,
       "attributes": [
         {
           "name": "script_sha256",
@@ -107,8 +91,6 @@
     {
       "id": "rec-timeline",
       "label": "timeline.json",
-      "row": 1,
-      "col": 0,
       "attributes": [
         {
           "name": "sha256",
@@ -132,8 +114,6 @@
     {
       "id": "rec-stage",
       "label": "stage.json",
-      "row": 1,
-      "col": 1,
       "attributes": [
         {
           "name": "script_sha256",
@@ -168,8 +148,6 @@
     {
       "id": "rec-package",
       "label": "film-package.json",
-      "row": 1,
-      "col": 2,
       "attributes": [
         {
           "name": "soundtrack_sha256",
@@ -209,14 +187,11 @@
           "end_line": 300,
           "label": "Package"
         }
-      ],
-      "width": 272
+      ]
     },
     {
       "id": "rec-gates",
       "label": "picture-gates.json",
-      "row": 2,
-      "col": 0,
       "attributes": [
         {
           "name": "timeline_sha256",

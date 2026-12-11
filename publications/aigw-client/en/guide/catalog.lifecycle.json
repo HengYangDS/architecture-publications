@@ -5,12 +5,7 @@
     "title": "What happens to a provider's models",
     "output": "catalog.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/aigw-cli.git",
-      "provider": "github",
-      "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
-    }
+    "locale": "en"
   },
   "mainPath": ["cat-available", "cat-added", "cat-deprecated"],
   "states": [

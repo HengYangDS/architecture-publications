@@ -5,12 +5,7 @@
     "title": "谁让监听器持续运行",
     "output": "running.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "frontend",
       "label": "命令行",
       "sublabel": "install、status、reload",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/control.py",
@@ -34,8 +27,6 @@
       "type": "external",
       "label": "系统服务管理器",
       "sublabel": "launchd、systemd",
-      "pos": [300, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/supervision/macos.py",
@@ -50,8 +41,6 @@
       "type": "backend",
       "label": "看门狗",
       "sublabel": "每 15 秒检查端口",
-      "pos": [300, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/supervision/watchdog.py",
@@ -66,8 +55,6 @@
       "type": "database",
       "label": "事务日志",
       "sublabel": "变更执行期间存在",
-      "pos": [560, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/records.py",
@@ -82,8 +69,6 @@
       "type": "frontend",
       "label": "回环监听器",
       "sublabel": "127.0.0.1:8792",
-      "pos": [300, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/openai_responses_proxy/serving/entrypoint.py",
@@ -98,8 +83,6 @@
       "type": "database",
       "label": "runtime-config.json",
       "sublabel": "各角色的设置",
-      "pos": [560, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/runtime_spec.py",

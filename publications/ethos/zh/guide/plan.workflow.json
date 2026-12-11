@@ -6,11 +6,6 @@
     "output": "plan.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    },
     "legend": {
       "entries": {
         "external": {
@@ -44,7 +39,6 @@
     {
       "id": "plan-inputs",
       "lane": "plan-lane-admit",
-      "col": 0,
       "type": "external",
       "label": "正式变更、事实、存证",
       "sources": [
@@ -59,7 +53,6 @@
     {
       "id": "plan-compile",
       "lane": "plan-lane-admit",
-      "col": 1,
       "type": "backend",
       "label": "编译计划",
       "sources": [
@@ -74,7 +67,6 @@
     {
       "id": "plan-judge",
       "lane": "plan-lane-admit",
-      "col": 2,
       "type": "security",
       "label": "判定通过？",
       "sources": [
@@ -89,7 +81,6 @@
     {
       "id": "plan-effect",
       "lane": "plan-lane-admit",
-      "col": 3,
       "type": "backend",
       "label": "执行改动",
       "sources": [
@@ -104,7 +95,6 @@
     {
       "id": "plan-attest",
       "lane": "plan-lane-admit",
-      "col": 4,
       "type": "database",
       "label": "观察并留下存证",
       "sources": [
@@ -119,7 +109,6 @@
     {
       "id": "plan-stop",
       "lane": "plan-lane-refuse",
-      "col": 3,
       "type": "external",
       "label": "block 或 unknown",
       "sources": [

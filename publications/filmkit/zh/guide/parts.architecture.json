@@ -5,12 +5,7 @@
     "title": "撑起一个语言版的部件",
     "output": "parts.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "frontend",
       "label": "旁白命令",
       "sublabel": "合成、对齐",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/narrate.py",
@@ -34,8 +27,6 @@
       "type": "frontend",
       "label": "构建图",
       "sublabel": "逐个运行节点",
-      "pos": [520, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/graph/build.py",
@@ -50,8 +41,6 @@
       "type": "backend",
       "label": "意群录音",
       "sublabel": "朗读、判定、重录",
-      "pos": [40, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/thought_groups.py",
@@ -66,8 +55,6 @@
       "type": "security",
       "label": "录音判定",
       "sublabel": "录音的十个判定项",
-      "pos": [40, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/judgment.py",
@@ -82,8 +69,6 @@
       "type": "backend",
       "label": "音轨拼接",
       "sublabel": "停顿、响度匹配、字幕",
-      "pos": [280, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
@@ -98,8 +83,6 @@
       "type": "security",
       "label": "画面门禁",
       "sublabel": "检测、门禁记录",
-      "pos": [520, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
@@ -114,8 +97,6 @@
       "type": "backend",
       "label": "画面渲染",
       "sublabel": "组装、渲染、校验",
-      "pos": [520, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/rendering.py",
@@ -130,8 +111,6 @@
       "type": "backend",
       "label": "原生渲染器",
       "sublabel": "canvas、x264，不用浏览器",
-      "pos": [760, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
@@ -146,8 +125,6 @@
       "type": "backend",
       "label": "打包",
       "sublabel": "四部成片、观看包",
-      "pos": [760, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
@@ -162,8 +139,6 @@
       "type": "security",
       "label": "核验",
       "sublabel": "读取记录、解码成片",
-      "pos": [760, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/delivery/verification.py",

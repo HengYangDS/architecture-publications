@@ -6,15 +6,7 @@
     "subtitle": "计划绑定各项输入的摘要；只有存证会持久保存。",
     "output": "kernel.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
-  },
-  "layout": {
-    "mode": "grid"
+    "locale": "zh-CN"
   },
   "types": [
     {
@@ -22,8 +14,6 @@
       "label": "Commitment",
       "kind": "record",
       "sublabel": "由一项 OpenSpec 正式变更编译而来",
-      "row": 0,
-      "col": 0,
       "attributes": [
         {
           "name": "id",
@@ -48,8 +38,6 @@
       "label": "Facts",
       "kind": "record",
       "sublabel": "当场观察，不持久保存",
-      "row": 0,
-      "col": 1,
       "attributes": [
         {
           "name": "head",
@@ -78,8 +66,6 @@
       "label": "Attestation",
       "kind": "record",
       "sublabel": "唯一持久保存的记录",
-      "row": 0,
-      "col": 2,
       "attributes": [
         {
           "name": "predicate",
@@ -116,8 +102,6 @@
       "label": "TransitionPlan",
       "kind": "record",
       "sublabel": "一次转换，用摘要命名",
-      "row": 1,
-      "col": 1,
       "attributes": [
         {
           "name": "inputs",
@@ -160,8 +144,6 @@
       "label": "PlanNode",
       "kind": "record",
       "sublabel": "一项检查、决策或改动",
-      "row": 1,
-      "col": 2,
       "attributes": [
         {
           "name": "kind",

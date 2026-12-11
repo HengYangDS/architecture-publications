@@ -6,11 +6,6 @@
     "output": "rollout.html",
     "quality_profile": "showcase",
     "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/aigw-cli.git",
-      "provider": "github",
-      "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
-    },
     "legend": {
       "entries": {
         "backend": {
@@ -46,7 +41,6 @@
     {
       "id": "rollout-curate",
       "lane": "rollout-lane-maintainer",
-      "col": 0,
       "type": "backend",
       "label": "Curate the team file",
       "sources": [
@@ -61,7 +55,6 @@
     {
       "id": "rollout-publish",
       "lane": "rollout-lane-maintainer",
-      "col": 1,
       "type": "backend",
       "label": "Publish at a tag",
       "sources": [
@@ -76,7 +69,6 @@
     {
       "id": "rollout-install",
       "lane": "rollout-lane-member",
-      "col": 1,
       "type": "external",
       "label": "Install AIGW",
       "sources": [
@@ -91,7 +83,6 @@
     {
       "id": "rollout-import",
       "lane": "rollout-lane-member",
-      "col": 2,
       "type": "backend",
       "label": "Apply the team file",
       "sources": [
@@ -106,7 +97,6 @@
     {
       "id": "rollout-connect",
       "lane": "rollout-lane-member",
-      "col": 3,
       "type": "security",
       "label": "Connect one provider",
       "sources": [
@@ -121,7 +111,6 @@
     {
       "id": "rollout-check",
       "lane": "rollout-lane-member",
-      "col": 4,
       "type": "backend",
       "label": "Sync and check",
       "sources": [

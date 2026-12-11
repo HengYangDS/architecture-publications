@@ -6,11 +6,6 @@
     "output": "history.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-      "provider": "github",
-      "revision": "019e53b92b0657061fe2939d20707535d72d5019"
-    },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
   },

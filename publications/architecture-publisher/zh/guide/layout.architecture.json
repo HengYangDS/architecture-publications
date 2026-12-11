@@ -5,12 +5,7 @@
     "title": "两种媒介共用一套网格",
     "output": "layout.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "frontend",
       "label": "图版编排器",
       "sublabel": "自己的字号档",
-      "pos": [250, 30],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/poster/plate.mjs",
@@ -34,8 +27,6 @@
       "type": "frontend",
       "label": "讲解页",
       "sublabel": "Archify 的文字度量",
-      "pos": [630, 30],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/map/archify.mjs",
@@ -50,8 +41,6 @@
       "type": "backend",
       "label": "网格布局",
       "sublabel": "同一套网格",
-      "pos": [440, 170],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/layout/grid.mjs",
@@ -66,8 +55,6 @@
       "type": "backend",
       "label": "行",
       "sublabel": "层级或关系",
-      "pos": [60, 320],
-      "size": [170, 64],
       "sources": [
         {
           "path": "src/layout/rows.mjs",
@@ -82,8 +69,6 @@
       "type": "backend",
       "label": "摆放",
       "sublabel": "代价最小",
-      "pos": [250, 320],
-      "size": [170, 64],
       "sources": [
         {
           "path": "src/layout/placement.mjs",
@@ -98,8 +83,6 @@
       "type": "backend",
       "label": "连线",
       "sublabel": "总线和走廊",
-      "pos": [440, 320],
-      "size": [170, 64],
       "sources": [
         {
           "path": "src/layout/channels.mjs",
@@ -114,8 +97,6 @@
       "type": "backend",
       "label": "通道求解器",
       "sublabel": "逐条通道求解",
-      "pos": [630, 320],
-      "size": [170, 64],
       "sources": [
         {
           "path": "src/layout/channel-solver/search.mjs",
@@ -130,8 +111,6 @@
       "type": "security",
       "label": "整洁度量",
       "sublabel": "拒绝任何重叠",
-      "pos": [820, 320],
-      "size": [170, 64],
       "sources": [
         {
           "path": "src/layout/measure.mjs",

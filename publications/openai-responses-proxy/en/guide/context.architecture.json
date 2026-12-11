@@ -5,12 +5,7 @@
     "title": "Who sends traffic through the proxy, and what it touches",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "locale": "en"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "external",
       "label": "Client control plane",
       "sublabel": "base URL, credentials",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -35,8 +28,6 @@
       "icon": "person",
       "label": "Operator",
       "sublabel": "signed asset, trust anchor",
-      "pos": [270, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -51,8 +42,6 @@
       "type": "frontend",
       "label": "Responses client",
       "sublabel": "Codex, Hermes, an SDK",
-      "pos": [40, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -67,8 +56,6 @@
       "type": "security",
       "label": "OpenAI Responses Proxy",
       "sublabel": "127.0.0.1:8792",
-      "pos": [270, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -83,8 +70,6 @@
       "type": "cloud",
       "label": "Provider endpoints",
       "sublabel": "named in the base URL",
-      "pos": [500, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -99,8 +84,6 @@
       "type": "external",
       "label": "Native service manager",
       "sublabel": "launchd, systemd",
-      "pos": [270, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",

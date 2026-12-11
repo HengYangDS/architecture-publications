@@ -5,7 +5,7 @@ import path from "node:path";
 /** A minimal valid model of one work, in the given locale. */
 export const model = (id, locale = "en") => ({
   format: "architecture-publisher.model",
-  version: 3,
+  version: 4,
   id,
   locale,
   title: "Shop",

@@ -86,7 +86,7 @@ function viewsNamed(value, named = new Set()) {
 export async function verifyModel(directory) {
   const model = await readJson(path.join(directory, "model.json"));
   assert.equal(model.format, MODEL_FORMAT);
-  assert.equal(model.version, 3);
+  assert.equal(model.version, 4);
   assert.ok(typeof model.id === "string" && model.id.length > 0);
   assert.match(model.repository?.revision ?? "", REVISION);
   // The publisher reads each claimed file at the revision and records its digest in the delivery.

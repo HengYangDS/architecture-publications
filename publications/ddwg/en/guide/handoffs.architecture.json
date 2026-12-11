@@ -5,12 +5,7 @@
     "title": "Where the topics hand work on",
     "output": "handoffs.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-      "provider": "github",
-      "revision": "019e53b92b0657061fe2939d20707535d72d5019"
-    }
+    "locale": "en"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "frontend",
       "label": "Human–AI collaboration",
       "sublabel": "delegation, Agent output",
-      "pos": [40, 40],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/human-agent.md",
@@ -34,8 +27,6 @@
       "type": "backend",
       "label": "Analysis and decisions",
       "sublabel": "framing, options",
-      "pos": [310, 40],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/decide.md",
@@ -50,8 +41,6 @@
       "type": "backend",
       "label": "Communication",
       "sublabel": "decision documents",
-      "pos": [580, 40],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/communicate.md",
@@ -66,8 +55,6 @@
       "type": "database",
       "label": "Data quality and adoption",
       "sublabel": "admission, use",
-      "pos": [40, 220],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/data.md",
@@ -82,8 +69,6 @@
       "type": "security",
       "label": "Execution and delivery",
       "sublabel": "completion, states",
-      "pos": [310, 220],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/deliver.md",
@@ -98,8 +83,6 @@
       "type": "backend",
       "label": "Practice and evolution",
       "sublabel": "emergencies",
-      "pos": [580, 220],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/evolve.md",

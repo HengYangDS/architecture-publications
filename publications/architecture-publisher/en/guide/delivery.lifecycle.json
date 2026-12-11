@@ -5,12 +5,7 @@
     "title": "A delivery, from staging to publication",
     "output": "delivery.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    }
+    "locale": "en"
   },
   "mainPath": ["life-delivered", "life-accepted", "life-published"],
   "states": [

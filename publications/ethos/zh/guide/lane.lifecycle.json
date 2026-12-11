@@ -5,12 +5,7 @@
     "title": "工作通道：从开始到退役",
     "output": "lane.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
+    "locale": "zh-CN"
   },
   "mainPath": ["lane-started", "lane-writing", "lane-proven", "lane-accepted"],
   "states": [

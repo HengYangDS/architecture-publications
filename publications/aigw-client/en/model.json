@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "aigw-client",
   "locale": "en",
   "title": "AIGW Client Projection",
@@ -1380,13 +1380,11 @@
       ]
     }
   ],
-  "edition": {
-    "palette": "patina"
-  },
   "editors": [
     {
       "name": "Yang HENG"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": "patina"
 }

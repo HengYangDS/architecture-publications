@@ -5,12 +5,7 @@
     "title": "The parts that carry one edition",
     "output": "parts.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
+    "locale": "en"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "frontend",
       "label": "Narration command",
       "sublabel": "synthesis, alignment",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/narrate.py",
@@ -34,8 +27,6 @@
       "type": "frontend",
       "label": "Build graph",
       "sublabel": "one node at a time",
-      "pos": [520, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/graph/build.py",
@@ -50,8 +41,6 @@
       "type": "backend",
       "label": "Thought takes",
       "sublabel": "narrated, judged, retaken",
-      "pos": [40, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/thought_groups.py",
@@ -66,8 +55,6 @@
       "type": "security",
       "label": "Take judgment",
       "sublabel": "ten lines for a take",
-      "pos": [40, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/judgment.py",
@@ -82,8 +69,6 @@
       "type": "backend",
       "label": "Soundtrack assembly",
       "sublabel": "pauses, levels, captions",
-      "pos": [280, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
@@ -98,8 +83,6 @@
       "type": "security",
       "label": "Picture gate",
       "sublabel": "audits, gate record",
-      "pos": [520, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
@@ -114,8 +97,6 @@
       "type": "backend",
       "label": "Picture rendering",
       "sublabel": "stage, render, validate",
-      "pos": [520, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/rendering.py",
@@ -130,8 +111,6 @@
       "type": "backend",
       "label": "Native renderer",
       "sublabel": "canvas, x264, no browser",
-      "pos": [760, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
@@ -146,8 +125,6 @@
       "type": "backend",
       "label": "Packaging",
       "sublabel": "four films, viewing members",
-      "pos": [760, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
@@ -162,8 +139,6 @@
       "type": "security",
       "label": "Verification",
       "sublabel": "reads records, decodes films",
-      "pos": [760, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/delivery/verification.py",

@@ -5,12 +5,7 @@
     "title": "谁通过代理发送流量，代理又触及什么",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "external",
       "label": "客户端控制面",
       "sublabel": "基础 URL、凭据",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -35,8 +28,6 @@
       "icon": "person",
       "label": "运维方",
       "sublabel": "已签名资产、信任锚",
-      "pos": [270, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -51,8 +42,6 @@
       "type": "frontend",
       "label": "Responses 客户端",
       "sublabel": "Codex、Hermes、某个 SDK",
-      "pos": [40, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -67,8 +56,6 @@
       "type": "security",
       "label": "OpenAI Responses Proxy",
       "sublabel": "127.0.0.1:8792",
-      "pos": [270, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -83,8 +70,6 @@
       "type": "cloud",
       "label": "提供商端点",
       "sublabel": "由基础 URL 指明",
-      "pos": [500, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -99,8 +84,6 @@
       "type": "external",
       "label": "系统服务管理器",
       "sublabel": "launchd、systemd",
-      "pos": [270, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",

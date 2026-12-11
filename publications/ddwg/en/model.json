@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "ddwg",
   "locale": "en",
   "title": "Data Department Work Guidelines",
@@ -1230,11 +1230,11 @@
       ]
     }
   ],
-  "edition": { "palette": "soot" },
   "editors": [
     {
       "name": "Yang HENG"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": "soot"
 }

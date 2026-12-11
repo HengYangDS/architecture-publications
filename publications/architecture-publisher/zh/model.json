@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "architecture-publisher",
   "locale": "zh-CN",
   "title": "Architecture Publisher",
@@ -1117,11 +1117,11 @@
       "members": ["builder", "map", "guide", "presentation", "words", "supplies", "repository"]
     }
   ],
-  "edition": { "palette": "persimmon" },
   "editors": [
     {
       "name": "衡阳"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": "persimmon"
 }

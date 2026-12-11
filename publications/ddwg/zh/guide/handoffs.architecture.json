@@ -5,12 +5,7 @@
     "title": "各主题在哪里交接工作",
     "output": "handoffs.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-      "provider": "github",
-      "revision": "019e53b92b0657061fe2939d20707535d72d5019"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "frontend",
       "label": "人与人工智能的协作",
       "sublabel": "委托、智能体输出",
-      "pos": [40, 40],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/human-agent.md",
@@ -34,8 +27,6 @@
       "type": "backend",
       "label": "分析与决策",
       "sublabel": "界定、方案",
-      "pos": [310, 40],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/decide.md",
@@ -50,8 +41,6 @@
       "type": "backend",
       "label": "沟通",
       "sublabel": "决策文档",
-      "pos": [580, 40],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/communicate.md",
@@ -66,8 +55,6 @@
       "type": "database",
       "label": "数据质量与采用",
       "sublabel": "准入、使用",
-      "pos": [40, 220],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/data.md",
@@ -82,8 +69,6 @@
       "type": "security",
       "label": "执行与交付",
       "sublabel": "完成、状态",
-      "pos": [310, 220],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/deliver.md",
@@ -98,8 +83,6 @@
       "type": "backend",
       "label": "实践与演进",
       "sublabel": "紧急情况",
-      "pos": [580, 220],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/evolve.md",

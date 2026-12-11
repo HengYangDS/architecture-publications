@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "filmkit",
   "locale": "zh-CN",
   "title": "Film Kit",
@@ -1671,18 +1671,16 @@
       ]
     }
   ],
-  "edition": {
-    "palette": {
-      "ground": "#f6f1f1",
-      "ink": "#312124",
-      "dye": ["#e2c5cf", "#b38294", "#76475c"],
-      "accent": "#306751"
-    }
-  },
   "editors": [
     {
       "name": "衡阳"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": {
+    "ground": "#f6f1f1",
+    "ink": "#312124",
+    "dye": ["#e2c5cf", "#b38294", "#76475c", "#392124"],
+    "accent": "#306751"
+  }
 }

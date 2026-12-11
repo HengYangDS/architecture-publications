@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "openai-responses-proxy",
   "locale": "en",
   "title": "OpenAI Responses Proxy",
@@ -1146,18 +1146,16 @@
       ]
     }
   ],
-  "edition": {
-    "palette": {
-      "ground": "#f5efe7",
-      "ink": "#271c19",
-      "dye": ["#d8b5a8", "#a87062", "#673e36"],
-      "accent": "#316354"
-    }
-  },
   "editors": [
     {
       "name": "Yang HENG"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": {
+    "ground": "#f5efe7",
+    "ink": "#271c19",
+    "dye": ["#d8b5a8", "#a87062", "#673e36", "#271c19"],
+    "accent": "#316354"
+  }
 }

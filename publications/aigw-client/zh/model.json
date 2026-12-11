@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "aigw-client",
   "locale": "zh-CN",
   "title": "AIGW 统一客户端配置",
@@ -1375,13 +1375,11 @@
       ]
     }
   ],
-  "edition": {
-    "palette": "patina"
-  },
   "editors": [
     {
       "name": "衡阳"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": "patina"
 }

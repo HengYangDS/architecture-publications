@@ -5,12 +5,7 @@
     "title": "一个意群的录音，从种子到音轨",
     "output": "take.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
+    "locale": "zh-CN"
   },
   "mainPath": ["take-narrated", "take-judged", "take-selected", "take-assembled"],
   "states": [

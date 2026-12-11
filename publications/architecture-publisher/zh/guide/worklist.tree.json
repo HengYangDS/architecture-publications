@@ -5,12 +5,7 @@
     "title": "更换提交的待办清单列出什么",
     "output": "worklist.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    }
+    "locale": "zh-CN"
   },
   "layout": {
     "direction": "right"

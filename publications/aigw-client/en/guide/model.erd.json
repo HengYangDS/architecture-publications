@@ -5,25 +5,13 @@
     "title": "What AIGW's configuration holds",
     "locale": "en",
     "output": "model.html",
-    "quality_profile": "showcase",
-    "repository": {
-      "url": "https://github.com/HengYangDS/aigw-cli.git",
-      "provider": "github",
-      "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
-    }
-  },
-  "layout": {
-    "mode": "grid",
-    "gapX": 72,
-    "gapY": 38
+    "quality_profile": "showcase"
   },
   "entities": [
     {
       "id": "erd-selection",
       "label": "Client selection",
       "tag": "aigw.toml",
-      "row": 0,
-      "col": 0,
       "attributes": [
         {
           "name": "client",
@@ -60,15 +48,12 @@
           "end_line": 272,
           "label": "ClientBinding"
         }
-      ],
-      "width": 244
+      ]
     },
     {
       "id": "erd-model",
       "label": "Model",
       "tag": "aigw.toml",
-      "row": 0,
-      "col": 1,
       "attributes": [
         {
           "name": "provider",
@@ -113,8 +98,6 @@
       "id": "erd-family",
       "label": "Family",
       "tag": "aigw.toml",
-      "row": 1,
-      "col": 0,
       "attributes": [
         {
           "name": "id",
@@ -139,15 +122,12 @@
           "end_line": 97,
           "label": "Family"
         }
-      ],
-      "width": 244
+      ]
     },
     {
       "id": "erd-provider",
       "label": "Provider",
       "tag": "aigw.toml",
-      "row": 1,
-      "col": 1,
       "attributes": [
         {
           "name": "id",
@@ -180,8 +160,6 @@
       "id": "erd-token",
       "label": "Token",
       "tag": "Credential store",
-      "row": 1,
-      "col": 2,
       "attributes": [
         {
           "name": "provider",

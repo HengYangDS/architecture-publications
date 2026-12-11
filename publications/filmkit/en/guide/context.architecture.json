@@ -5,12 +5,7 @@
     "title": "What Film Kit reads, runs and writes",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
+    "locale": "en"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "external",
       "label": "Film author",
       "sublabel": "writes the film",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/film-layout.md",
@@ -35,8 +28,6 @@
       "type": "external",
       "label": "Film repository",
       "sublabel": "declaration, scripts, picture",
-      "pos": [280, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/film-layout.md",
@@ -51,8 +42,6 @@
       "type": "external",
       "label": "Speech models",
       "sublabel": "voice, aligner, recognizer",
-      "pos": [520, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/snapshots.py",
@@ -67,8 +56,6 @@
       "type": "cloud",
       "label": "Supply step",
       "sublabel": "the only network step",
-      "pos": [760, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/supply.py",
@@ -83,8 +70,6 @@
       "type": "security",
       "label": "Film Kit engine",
       "sublabel": "verbs, nodes, run records",
-      "pos": [280, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/graph/cli.py",
@@ -99,8 +84,6 @@
       "type": "external",
       "label": "Canvas, Chrome",
       "sublabel": "the film's npm packages",
-      "pos": [520, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
@@ -115,8 +98,6 @@
       "type": "database",
       "label": "Build folder",
       "sublabel": "media and records",
-      "pos": [40, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/production.py",
@@ -131,8 +112,6 @@
       "type": "external",
       "label": "FFmpeg, ExifTool, rsync",
       "sublabel": "host tools",
-      "pos": [280, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/install.md",
@@ -147,8 +126,6 @@
       "type": "database",
       "label": "Delivery folder",
       "sublabel": "25 delivered members",
-      "pos": [520, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/delivery/folder.py",
