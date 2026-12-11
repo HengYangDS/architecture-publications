@@ -5,12 +5,7 @@
     "title": "Film Kit 读取、运行和写出什么",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "external",
       "label": "影片作者",
       "sublabel": "编写影片",
-      "pos": [40, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/film-layout.md",
@@ -35,8 +28,6 @@
       "type": "external",
       "label": "影片仓库",
       "sublabel": "声明、脚本、画面",
-      "pos": [280, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/film-layout.md",
@@ -51,8 +42,6 @@
       "type": "external",
       "label": "语音模型",
       "sublabel": "合成模型、对齐器、识别器",
-      "pos": [520, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/narration/snapshots.py",
@@ -67,8 +56,6 @@
       "type": "cloud",
       "label": "下载安装步骤",
       "sublabel": "唯一联网的步骤",
-      "pos": [760, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/supply.py",
@@ -83,8 +70,6 @@
       "type": "security",
       "label": "Film Kit 引擎",
       "sublabel": "子命令、节点、运行记录",
-      "pos": [280, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/graph/cli.py",
@@ -99,8 +84,6 @@
       "type": "external",
       "label": "canvas、Chrome",
       "sublabel": "影片的 npm 包",
-      "pos": [520, 190],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
@@ -115,8 +98,6 @@
       "type": "database",
       "label": "构建文件夹",
       "sublabel": "媒体和记录",
-      "pos": [40, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/production.py",
@@ -131,8 +112,6 @@
       "type": "external",
       "label": "FFmpeg、ExifTool、rsync",
       "sublabel": "主机工具",
-      "pos": [280, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/install.md",
@@ -147,8 +126,6 @@
       "type": "database",
       "label": "交付文件夹",
       "sublabel": "25 个交付项",
-      "pos": [520, 340],
-      "size": [180, 64],
       "sources": [
         {
           "path": "src/filmkit/delivery/folder.py",

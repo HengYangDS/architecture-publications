@@ -5,12 +5,7 @@
     "title": "一个请求何时可以再发",
     "output": "exchange.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "locale": "zh-CN"
   },
   "mainPath": ["ex-sending", "ex-sent", "ex-held", "ex-committed"],
   "states": [

@@ -6,11 +6,6 @@
     "output": "plan.html",
     "quality_profile": "showcase",
     "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    },
     "legend": {
       "entries": {
         "security": {
@@ -45,7 +40,6 @@
     {
       "id": "plan-declared",
       "lane": "plan-lane-declared",
-      "col": 0,
       "type": "security",
       "label": "Views declared?",
       "sources": [
@@ -60,7 +54,6 @@
     {
       "id": "plan-admit",
       "lane": "plan-lane-declared",
-      "col": 1,
       "type": "backend",
       "label": "Admit each declared view",
       "sources": [
@@ -75,7 +68,6 @@
     {
       "id": "plan-draw",
       "lane": "plan-lane-declared",
-      "col": 4,
       "type": "external",
       "label": "Views to draw",
       "sources": [
@@ -90,7 +82,6 @@
     {
       "id": "plan-whole",
       "lane": "plan-lane-planned",
-      "col": 1,
       "type": "backend",
       "label": "One view of every component",
       "sources": [
@@ -105,7 +96,6 @@
     {
       "id": "plan-fits",
       "lane": "plan-lane-planned",
-      "col": 2,
       "type": "security",
       "label": "Fits one plate?",
       "sources": [
@@ -120,7 +110,6 @@
     {
       "id": "plan-groups",
       "lane": "plan-lane-planned",
-      "col": 3,
       "type": "security",
       "label": "Groups declared?",
       "sources": [
@@ -135,7 +124,6 @@
     {
       "id": "plan-overview",
       "lane": "plan-lane-planned",
-      "col": 4,
       "type": "backend",
       "label": "Group overview and views",
       "sources": [
@@ -150,7 +138,6 @@
     {
       "id": "plan-refused",
       "lane": "plan-lane-refused",
-      "col": 3,
       "type": "external",
       "label": "Plan refused",
       "sources": [

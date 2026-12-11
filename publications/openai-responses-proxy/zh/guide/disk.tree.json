@@ -5,12 +5,7 @@
     "title": "macOS 上，一次安装写入什么、写在哪里",
     "locale": "zh-CN",
     "output": "disk.html",
-    "quality_profile": "showcase",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "quality_profile": "showcase"
   },
   "layout": {
     "direction": "right"

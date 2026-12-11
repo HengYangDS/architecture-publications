@@ -5,25 +5,13 @@
     "title": "What the manifest binds",
     "output": "manifest.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    }
-  },
-  "layout": {
-    "mode": "grid",
-    "gapX": 72,
-    "gapY": 38
+    "locale": "en"
   },
   "entities": [
     {
       "id": "erd-acceptance",
       "label": "acceptance.json",
       "tag": "acceptance.json",
-      "row": 0,
-      "col": 1,
       "attributes": [
         {
           "name": "manifest.json",
@@ -69,9 +57,6 @@
       "id": "erd-manifest",
       "label": "manifest.json",
       "tag": "manifest.json",
-      "row": 1,
-      "col": 0,
-      "width": 256,
       "attributes": [
         {
           "name": "digest",
@@ -124,8 +109,6 @@
       "id": "erd-evidence",
       "label": "evidence[]",
       "tag": "<model id>.json",
-      "row": 1,
-      "col": 1,
       "attributes": [
         {
           "name": "path",
@@ -174,8 +157,6 @@
       "id": "erd-supplies",
       "label": "supplies{}",
       "tag": "manifest.json",
-      "row": 0,
-      "col": 0,
       "attributes": [
         {
           "name": "name",
@@ -200,8 +181,6 @@
       "id": "erd-artifacts",
       "label": "artifacts[]",
       "tag": "manifest.json",
-      "row": 2,
-      "col": 0,
       "attributes": [
         {
           "name": "path",

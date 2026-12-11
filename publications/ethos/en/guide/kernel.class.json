@@ -6,15 +6,7 @@
     "subtitle": "The plan binds the digests of its inputs; only an Attestation persists.",
     "output": "kernel.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
-  },
-  "layout": {
-    "mode": "grid"
+    "locale": "en"
   },
   "types": [
     {
@@ -22,8 +14,6 @@
       "label": "Commitment",
       "kind": "record",
       "sublabel": "compiled from one OpenSpec Change",
-      "row": 0,
-      "col": 0,
       "attributes": [
         {
           "name": "id",
@@ -48,8 +38,6 @@
       "label": "Facts",
       "kind": "record",
       "sublabel": "observed fresh, never persisted",
-      "row": 0,
-      "col": 1,
       "attributes": [
         {
           "name": "head",
@@ -78,8 +66,6 @@
       "label": "Attestation",
       "kind": "record",
       "sublabel": "the only record that persists",
-      "row": 0,
-      "col": 2,
       "attributes": [
         {
           "name": "predicate",
@@ -116,8 +102,6 @@
       "label": "TransitionPlan",
       "kind": "record",
       "sublabel": "one transition, named by its digest",
-      "row": 1,
-      "col": 1,
       "attributes": [
         {
           "name": "inputs",
@@ -160,8 +144,6 @@
       "label": "PlanNode",
       "kind": "record",
       "sublabel": "one check, decision or effect",
-      "row": 1,
-      "col": 2,
       "attributes": [
         {
           "name": "kind",

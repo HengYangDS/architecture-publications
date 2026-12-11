@@ -5,12 +5,7 @@
     "title": "谁在调用 ETHOS，它又作用于什么",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -19,8 +14,6 @@
       "icon": "person",
       "label": "人",
       "sublabel": "CLI",
-      "pos": [40, 40],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -35,8 +28,6 @@
       "type": "external",
       "label": "AI Agent",
       "sublabel": "MCP 与技能",
-      "pos": [40, 150],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/architecture/mcp-server.md",
@@ -51,8 +42,6 @@
       "type": "external",
       "label": "程序",
       "sublabel": "Python SDK",
-      "pos": [40, 260],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -67,8 +56,6 @@
       "type": "backend",
       "label": "应用服务",
       "sublabel": "一套带类型的操作",
-      "pos": [250, 150],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/plans/terminal-governance-product-design.md",
@@ -83,8 +70,6 @@
       "type": "security",
       "label": "信任内核",
       "sublabel": "编译、放行、留下存证",
-      "pos": [470, 150],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -99,8 +84,6 @@
       "type": "cloud",
       "label": "CI 与代码托管平台",
       "sublabel": "原生投影",
-      "pos": [470, 290],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -115,8 +98,6 @@
       "type": "external",
       "label": "标准与工具",
       "sublabel": "只通过适配器",
-      "pos": [470, 10],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/architecture/protocol-contracts.md",
@@ -131,8 +112,6 @@
       "type": "database",
       "label": "Git",
       "sublabel": "你的仓库",
-      "pos": [690, 90],
-      "size": [160, 64],
       "sources": [
         {
           "path": "README.md",
@@ -147,8 +126,6 @@
       "type": "backend",
       "label": "OpenSpec",
       "sublabel": "正式变更",
-      "pos": [690, 210],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",

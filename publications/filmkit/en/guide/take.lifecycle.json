@@ -5,12 +5,7 @@
     "title": "A thought's take, from seed to soundtrack",
     "output": "take.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    }
+    "locale": "en"
   },
   "mainPath": ["take-narrated", "take-judged", "take-selected", "take-assembled"],
   "states": [

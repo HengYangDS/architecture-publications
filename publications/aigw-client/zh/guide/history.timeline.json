@@ -6,11 +6,6 @@
     "output": "history.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/aigw-cli.git",
-      "provider": "github",
-      "revision": "cae927dd42d94ed234822e15a071ed90ed5cc7c6"
-    },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
   },

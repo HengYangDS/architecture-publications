@@ -5,12 +5,7 @@
     "title": "承载一次改动的组件",
     "output": "parts.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -18,8 +13,6 @@
       "type": "backend",
       "label": "OpenSpec 意图",
       "sublabel": "正式变更",
-      "pos": [40, 40],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/openspec/commitment.py",
@@ -34,8 +27,6 @@
       "type": "backend",
       "label": "TransitionPlan",
       "sublabel": "检查、决策、改动",
-      "pos": [280, 40],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/contracts/plan.py",
@@ -50,8 +41,6 @@
       "type": "database",
       "label": "核验存证",
       "sublabel": "精确到一个 HEAD",
-      "pos": [520, 40],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/proof.py",
@@ -66,8 +55,6 @@
       "type": "backend",
       "label": "落地与验收",
       "sublabel": "先候选分支，再已验收",
-      "pos": [760, 40],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/landing.py",
@@ -82,8 +69,6 @@
       "type": "security",
       "label": "写前准入",
       "sublabel": "每次写受版本管理的文件之前",
-      "pos": [40, 220],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/admission/prewrite.py",
@@ -98,8 +83,6 @@
       "type": "backend",
       "label": "工作通道",
       "sublabel": "分支、工作区、租约",
-      "pos": [280, 220],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/lane_lifecycle/start.py",
@@ -114,8 +97,6 @@
       "type": "security",
       "label": "钩子协议",
       "sublabel": "每个钩子一次准入",
-      "pos": [520, 220],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/repo/hook/protocol.py",
@@ -130,8 +111,6 @@
       "type": "backend",
       "label": "平台发布",
       "sublabel": "GitLab 与 GitHub，精确的 force-with-lease",
-      "pos": [760, 220],
-      "size": [180, 68],
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/publication/execution.py",

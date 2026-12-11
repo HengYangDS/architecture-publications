@@ -6,11 +6,6 @@
     "output": "plan.html",
     "quality_profile": "showcase",
     "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    },
     "legend": {
       "entries": {
         "external": {
@@ -44,7 +39,6 @@
     {
       "id": "plan-inputs",
       "lane": "plan-lane-admit",
-      "col": 0,
       "type": "external",
       "label": "Change, facts, Attestations",
       "sources": [
@@ -59,7 +53,6 @@
     {
       "id": "plan-compile",
       "lane": "plan-lane-admit",
-      "col": 1,
       "type": "backend",
       "label": "Compile the plan",
       "sources": [
@@ -74,7 +67,6 @@
     {
       "id": "plan-judge",
       "lane": "plan-lane-admit",
-      "col": 2,
       "type": "security",
       "label": "Pass?",
       "sources": [
@@ -89,7 +81,6 @@
     {
       "id": "plan-effect",
       "lane": "plan-lane-admit",
-      "col": 3,
       "type": "backend",
       "label": "Run the effects",
       "sources": [
@@ -104,7 +95,6 @@
     {
       "id": "plan-attest",
       "lane": "plan-lane-admit",
-      "col": 4,
       "type": "database",
       "label": "Observe and attest",
       "sources": [
@@ -119,7 +109,6 @@
     {
       "id": "plan-stop",
       "lane": "plan-lane-refuse",
-      "col": 3,
       "type": "external",
       "label": "Block or unknown",
       "sources": [

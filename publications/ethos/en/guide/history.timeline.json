@@ -6,11 +6,6 @@
     "output": "history.html",
     "quality_profile": "showcase",
     "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
   },

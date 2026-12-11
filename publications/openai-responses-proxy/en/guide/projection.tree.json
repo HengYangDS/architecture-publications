@@ -5,12 +5,7 @@
     "title": "What one request keeps, rewrites, removes and refuses",
     "locale": "en",
     "output": "projection.html",
-    "quality_profile": "showcase",
-    "repository": {
-      "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-      "provider": "github",
-      "revision": "ebe03ddda8e6eec48acdaf73dbeb460e89a6ea23"
-    }
+    "quality_profile": "showcase"
   },
   "layout": {
     "direction": "right"

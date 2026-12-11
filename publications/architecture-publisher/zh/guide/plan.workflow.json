@@ -6,11 +6,6 @@
     "output": "plan.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    },
     "legend": {
       "entries": {
         "security": {
@@ -45,7 +40,6 @@
     {
       "id": "plan-declared",
       "lane": "plan-lane-declared",
-      "col": 0,
       "type": "security",
       "label": "声明了视图？",
       "sources": [
@@ -60,7 +54,6 @@
     {
       "id": "plan-admit",
       "lane": "plan-lane-declared",
-      "col": 1,
       "type": "backend",
       "label": "逐一接纳声明的视图",
       "sources": [
@@ -75,7 +68,6 @@
     {
       "id": "plan-draw",
       "lane": "plan-lane-declared",
-      "col": 4,
       "type": "external",
       "label": "要画的视图",
       "sources": [
@@ -90,7 +82,6 @@
     {
       "id": "plan-whole",
       "lane": "plan-lane-planned",
-      "col": 1,
       "type": "backend",
       "label": "涵盖全部组件的视图",
       "sources": [
@@ -105,7 +96,6 @@
     {
       "id": "plan-fits",
       "lane": "plan-lane-planned",
-      "col": 2,
       "type": "security",
       "label": "一幅图版容得下？",
       "sources": [
@@ -120,7 +110,6 @@
     {
       "id": "plan-groups",
       "lane": "plan-lane-planned",
-      "col": 3,
       "type": "security",
       "label": "声明了分组？",
       "sources": [
@@ -135,7 +124,6 @@
     {
       "id": "plan-overview",
       "lane": "plan-lane-planned",
-      "col": 4,
       "type": "backend",
       "label": "分组总览与各组视图",
       "sources": [
@@ -150,7 +138,6 @@
     {
       "id": "plan-refused",
       "lane": "plan-lane-refused",
-      "col": 3,
       "type": "external",
       "label": "规划被拒绝",
       "sources": [

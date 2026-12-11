@@ -5,12 +5,7 @@
     "title": "读者和维护者从哪里开始",
     "output": "readers.html",
     "quality_profile": "showcase",
-    "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-      "provider": "github",
-      "revision": "019e53b92b0657061fe2939d20707535d72d5019"
-    }
+    "locale": "zh-CN"
   },
   "components": [
     {
@@ -19,8 +14,6 @@
       "icon": "person",
       "label": "成员和智能体",
       "sublabel": "阅读，无需安装",
-      "pos": [40, 110],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -35,8 +28,6 @@
       "type": "frontend",
       "label": "仓库入口",
       "sublabel": "README.md",
-      "pos": [330, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "README.md",
@@ -51,8 +42,6 @@
       "type": "frontend",
       "label": "智能体入口",
       "sublabel": "AGENTS.md",
-      "pos": [620, 180],
-      "size": [180, 64],
       "sources": [
         {
           "path": "AGENTS.md",
@@ -67,8 +56,6 @@
       "type": "backend",
       "label": "任务地图",
       "sublabel": "docs/README.md",
-      "pos": [620, 40],
-      "size": [180, 64],
       "sources": [
         {
           "path": "docs/README.md",
@@ -84,8 +71,6 @@
       "icon": "person",
       "label": "维护者",
       "sublabel": "修改、检查、发布",
-      "pos": [40, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "CONTRIBUTING.md",
@@ -100,8 +85,6 @@
       "type": "backend",
       "label": "贡献指南",
       "sublabel": "命令",
-      "pos": [330, 320],
-      "size": [180, 64],
       "sources": [
         {
           "path": "CONTRIBUTING.md",
@@ -116,8 +99,6 @@
       "type": "security",
       "label": "仓库变更与发布",
       "sublabel": "边界",
-      "pos": [620, 320],
-      "size": [190, 64],
       "sources": [
         {
           "path": "docs/governance/change-and-release.md",

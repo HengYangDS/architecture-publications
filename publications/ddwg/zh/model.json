@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 3,
+  "version": 4,
   "id": "ddwg",
   "locale": "zh-CN",
   "title": "数据部门工作指南",
@@ -1206,11 +1206,11 @@
       ]
     }
   ],
-  "edition": { "palette": "soot" },
   "editors": [
     {
       "name": "衡阳"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "palette": "soot"
 }

@@ -60,6 +60,9 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
         copy.version = 2;
       },
       (copy) => {
+        copy.version = 3;
+      },
+      (copy) => {
         copy.repository.revision = "a".repeat(7);
       },
       (copy) => {

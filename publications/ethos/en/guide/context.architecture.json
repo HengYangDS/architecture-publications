@@ -5,12 +5,7 @@
     "title": "Who reaches ETHOS, and what it touches",
     "output": "context.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/ethos.git",
-      "provider": "github",
-      "revision": "67e87340b41c9c1d1de0b9638b3efa3778ff6ce5"
-    }
+    "locale": "en"
   },
   "components": [
     {
@@ -19,8 +14,6 @@
       "icon": "person",
       "label": "People",
       "sublabel": "CLI",
-      "pos": [40, 40],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -35,8 +28,6 @@
       "type": "external",
       "label": "AI agents",
       "sublabel": "MCP and Skills",
-      "pos": [40, 150],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/architecture/mcp-server.md",
@@ -51,8 +42,6 @@
       "type": "external",
       "label": "Programs",
       "sublabel": "Python SDK",
-      "pos": [40, 260],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -67,8 +56,6 @@
       "type": "backend",
       "label": "Application service",
       "sublabel": "one typed operation set",
-      "pos": [250, 150],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/plans/terminal-governance-product-design.md",
@@ -83,8 +70,6 @@
       "type": "security",
       "label": "Trust kernel",
       "sublabel": "compile, admit, attest",
-      "pos": [470, 150],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -99,8 +84,6 @@
       "type": "cloud",
       "label": "CI and forges",
       "sublabel": "native projections",
-      "pos": [470, 290],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
@@ -115,8 +98,6 @@
       "type": "external",
       "label": "Standards and tools",
       "sublabel": "by adapter only",
-      "pos": [470, 10],
-      "size": [170, 64],
       "sources": [
         {
           "path": "docs/architecture/protocol-contracts.md",
@@ -131,8 +112,6 @@
       "type": "database",
       "label": "Git",
       "sublabel": "your repository",
-      "pos": [690, 90],
-      "size": [160, 64],
       "sources": [
         {
           "path": "README.md",
@@ -147,8 +126,6 @@
       "type": "backend",
       "label": "OpenSpec",
       "sublabel": "the official Change",
-      "pos": [690, 210],
-      "size": [160, 64],
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",

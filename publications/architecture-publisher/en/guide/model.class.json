@@ -6,15 +6,7 @@
     "subtitle": "Components claim files, relations cite them, and views choose what to draw.",
     "output": "model.html",
     "quality_profile": "showcase",
-    "locale": "en",
-    "repository": {
-      "url": "https://github.com/HengYangDS/architecture-publisher",
-      "provider": "github",
-      "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
-    }
-  },
-  "layout": {
-    "mode": "grid"
+    "locale": "en"
   },
   "types": [
     {
@@ -22,8 +14,6 @@
       "label": "model.json",
       "kind": "record",
       "sublabel": "one model, one question",
-      "row": 0,
-      "col": 1,
       "attributes": [
         {
           "name": "version",
@@ -68,8 +58,6 @@
       "label": "coverage{}",
       "kind": "record",
       "sublabel": "the paths it describes",
-      "row": 0,
-      "col": 2,
       "attributes": [
         {
           "name": "include",
@@ -94,8 +82,6 @@
       "label": "relations[]",
       "kind": "record",
       "sublabel": "two components, its evidence",
-      "row": 1,
-      "col": 0,
       "attributes": [
         {
           "name": "from",
@@ -128,8 +114,6 @@
       "label": "components[]",
       "kind": "record",
       "sublabel": "what the architecture is",
-      "row": 1,
-      "col": 1,
       "attributes": [
         {
           "name": "id",
@@ -170,8 +154,6 @@
       "label": "views[]",
       "kind": "record",
       "sublabel": "one plate each",
-      "row": 1,
-      "col": 2,
       "attributes": [
         {
           "name": "title",

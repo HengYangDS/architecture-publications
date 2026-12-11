@@ -6,11 +6,6 @@
     "output": "history.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
-    "repository": {
-      "url": "https://github.com/HengYangDS/filmkit.git",
-      "provider": "github",
-      "revision": "3cfaa92515c871564d384ef83d3f83be4db97445"
-    },
     "evidence": "observed",
     "timezone": "Asia/Shanghai"
   },
