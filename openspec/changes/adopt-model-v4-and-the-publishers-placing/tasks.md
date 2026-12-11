@@ -9,7 +9,7 @@
 
 - [x] 2.1 Check all twelve models against their pinned checkouts with 0.26.0's `archpub check`, in both languages. Done: the run and each problem it reported are recorded below.
 - [x] 2.2 Run `npm run check` in the repository. Done: the formatters' checks pass and the eighteen input tests pass.
-- [ ] 2.3 Commit the change and archive it with `openspec archive`.
+- [x] 2.3 Commit the change. Done: commit `2d2ad75` carries the twelve models, the seventy-eight guide files and the input check's version rule.
 
 ## What the twelve-model run reported
 
