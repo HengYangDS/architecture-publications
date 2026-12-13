@@ -25,5 +25,5 @@ in the publisher's ignored `build/runtime/work/pub-panel-off/`.
 
 ## Risks / Trade-offs
 
-- A work built with Architecture Publisher before 0.27.0 is refused for the argument; the changelog names the
-  release to build with.
+- A work built with Architecture Publisher before 0.27.0 is refused for the argument; the README and the changelog
+  name the release to build with.

@@ -10,6 +10,9 @@ under the owner's delegation on 2026-11-24 that no published page shows the pane
 
 - Each of the twelve guides' `@meta` line asks for no panel (`feedback_links=false`).
 - The changelog says so, and that the works are built with Architecture Publisher 0.27.0 or later.
+- The README names 0.27.0 or later as the release to build with, and the changelog's entries that still name 0.17.0
+  to 0.19.0, written before the models moved to format version 4 on 2026-12-11, name it too; the changelog records
+  that move, which had no entry.
 
 ## Capabilities
 
@@ -23,6 +26,6 @@ None: the guides' text changes, not what the publications require of a work.
 
 ## Impact
 
-Changed: the twelve guides (`publications/*/{en,zh}/guide/guide.archify.md`) and `CHANGELOG.md`. Built with
+Changed: the twelve guides (`publications/*/{en,zh}/guide/guide.archify.md`), `README.md` and `CHANGELOG.md`. Built with
 Architecture Publisher 0.27.0, the twelve works build and no page shows the panel; with an earlier publisher a guide
 is refused for the argument.
