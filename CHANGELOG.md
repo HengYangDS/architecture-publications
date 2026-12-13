@@ -10,6 +10,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Added
 
+- `docs/architecture/repository-layout.md`, the first page of the documentation root `docs/`: where each kind of file
+  lives and which document owns its rules.
 - `tests/publication-repository.test.mjs`, the test that a work on GitHub or GitLab states its repository's
   address once.
 - `questions/question-table.json`, the 27 questions a work is checked against, each asking one thing, with
