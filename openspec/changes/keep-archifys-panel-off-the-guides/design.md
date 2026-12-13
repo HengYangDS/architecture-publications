@@ -1,7 +1,8 @@
 ## Context
 
-See [proposal.md](proposal.md). Archify 3.3.0 sets the panel unless a draft's `@meta` says `feedback_links=false`
-(`explainer/render.mjs` in Architecture Publisher's Archify supply). The kit that applies and checks this Change lies
+See [proposal.md](proposal.md). Archify 3.3.5, which Architecture Publisher 0.27.0 takes, sets the panel unless a
+draft's `@meta` says `feedback_links=false` (`explainer/render.mjs` in Architecture Publisher's Archify supply);
+3.3.0 through 3.3.4 refuse the argument. The kit that applies and checks this Change lies
 in the publisher's ignored `build/runtime/work/pub-panel-off/`.
 
 ## Goals / Non-Goals
@@ -24,5 +25,5 @@ in the publisher's ignored `build/runtime/work/pub-panel-off/`.
 
 ## Risks / Trade-offs
 
-- A work built with Architecture Publisher before 0.19.0 is refused for the argument; the changelog names the
+- A work built with Architecture Publisher before 0.27.0 is refused for the argument; the changelog names the
   release to build with.

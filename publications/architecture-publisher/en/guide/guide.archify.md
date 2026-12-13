@@ -8,7 +8,7 @@
 - [Only an accepted delivery is published](block:p-accept), and never over a different one.[](source:contract-acceptance)
 
 @answer scope="Architecture Publisher v0.25.0 · commit 6fe49dc · its source and its own documents · re-pin counts measured on 2026-11-18"
-@meta locale=en style=editorial
+@meta locale=en style=editorial feedback_links=false
 @source contract-product title="The product" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=38:43
 @source contract-processing title="The six steps of a build" path="docs/product-contract.md" lines=73:86

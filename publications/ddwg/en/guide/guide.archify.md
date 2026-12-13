@@ -8,7 +8,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [Passing checks do not show adoption](block:p-open): a readable route and passing checks do not prove that members use the guidance.[](source:map-maintain)
 
 @answer scope="DDWG v10.3.0 · commit 019e53b · its documents, specs and configuration"
-@meta locale=en style=editorial
+@meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:21
 @source agents-scope title="The Agent entry" path="AGENTS.md" lines=3:7

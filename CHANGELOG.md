@@ -34,6 +34,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Each guide's `@meta` line asks Archify for no footer panel (`feedback_links=false`): Architecture Publisher
+  0.27.0 draws pages with Archify 3.3.5, which accepts the argument; 0.19.0's Archify 3.3.0 added a GitHub
+  star prompt and a feedback menu that writes to Archify's maintainer, and every earlier publisher refuses
+  the argument. The works are built with 0.27.0 or later.
 - Film Kit's six view summaries and its longer details, 113 of 131 in Chinese and 116 of 131 in English, say what
   they said in fewer words, so that every view's part notes hold every detail beside the figure on a landscape
   plate: each keeps its subject, its conditions and the numbers and names a reader acts on, and gives up examples,

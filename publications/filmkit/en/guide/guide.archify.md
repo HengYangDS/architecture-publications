@@ -8,7 +8,7 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 - [The picture renders only after its gate passes](block:p-picture) for the current composition, timeline, stylesheet, fonts and engine version.[](source:render-gate)
 
 @answer scope="Film Kit v0.44.1 · commit 3cfaa92 · its source and its own documents"
-@meta locale=en style=editorial
+@meta locale=en style=editorial feedback_links=false
 @source readme-what title="What Film Kit does" path="README.md" lines=3:3
 @source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=46:47
 @source withdrawn-fps title="A script declares no frame rate" path="src/filmkit/withdrawn.py" lines=141:146

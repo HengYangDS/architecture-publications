@@ -8,7 +8,7 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 - [Every installation step is journaled](block:p-install), so `recover` finishes or undoes an interrupted one.[](source:arch-completion)
 
 @answer scope="OpenAI Responses Proxy v8.0.3 · commit ebe03dd · its source and its own documents"
-@meta locale=en style=editorial
+@meta locale=en style=editorial feedback_links=false
 @source readme-what title="What the proxy is" path="README.md" lines=3:6
 @source readme-portable title="No conversation storage is edited" path="README.md" lines=11:12
 @source readme-boundary title="Product boundary" path="README.md" lines=22:34

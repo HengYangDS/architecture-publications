@@ -8,7 +8,7 @@
 - [只出版已验收的交付物](block:p-accept)，也绝不覆盖另一份不同的交付物。[](source:contract-acceptance)
 
 @answer scope="Architecture Publisher v0.25.0 · 提交 6fe49dc · 源码与项目自身的文档 · 更换提交的计数测于 2026-11-18"
-@meta locale=zh-CN style=editorial
+@meta locale=zh-CN style=editorial feedback_links=false
 @source contract-product title="产品" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="含义与形式归谁" path="docs/product-contract.md" lines=38:43
 @source contract-processing title="一次构建的六步" path="docs/product-contract.md" lines=73:86

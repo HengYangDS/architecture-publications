@@ -8,7 +8,7 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 - [每一级检查多证明一件事](block:p-ready)，而客户端文件已同步，不等于请求已得到应答。[](source:experience-readiness)
 
 @answer scope="AIGW v0.17.0 · 提交 cae927d · 源代码及自带文档"
-@meta locale=zh-CN style=editorial
+@meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="AIGW 是什么" path="README.md" lines=3:6
 @source readme-install title="安装" path="README.md" lines=30:43
 @source readme-team title="应用团队文件" path="README.md" lines=122:135

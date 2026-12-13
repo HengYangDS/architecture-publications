@@ -8,7 +8,7 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 - [Each check proves one more thing](block:p-ready), and synchronized client files are not an answered request.[](source:experience-readiness)
 
 @answer scope="AIGW v0.17.0 · commit cae927d · its source and its own documents"
-@meta locale=en style=editorial
+@meta locale=en style=editorial feedback_links=false
 @source readme-what title="What AIGW is" path="README.md" lines=3:6
 @source readme-install title="Install" path="README.md" lines=30:43
 @source readme-team title="Applying a team file" path="README.md" lines=122:135
