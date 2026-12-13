@@ -63,12 +63,16 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 - The OpenAI Responses Proxy work is pinned at v8.0.3. It records that the 8.0.2 and 8.0.3 releases changed the
   release procedure, the repository's tools and the pinned versions of its dependencies, and that neither changed
   what a client or an operator meets, so both stay off its timeline.
-- The repository's README says how to run Architecture Publisher 0.19.0 where a later release is installed:
-  `mise exec github:HengYangDS/architecture-publisher@0.19.0 -- archpub …`.
+- The repository's README says how to run Architecture Publisher 0.27.0 where an earlier release is installed:
+  `mise exec github:HengYangDS/architecture-publisher@0.27.0 -- archpub …`.
+- The twelve models are in format version 4, which Architecture Publisher 0.26.0 is the first to read, converted
+  with `archpub migrate`; the 78 diagram files of the guides no longer state a diagram's repository or layout, a
+  component's position and size, an ERD type's row and column or an entity's width, which the publisher sets. The
+  input check refuses version 3.
 - ETHOS 0.2.0-beta.14 replaces 0.2.0-beta.12, declared and locked for linux-arm64, linux-x64 and macos-arm64.
 - ETHOS 0.2.0-beta.12 replaces 0.2.0-beta.11, declared and locked for linux-arm64, linux-x64 and macos-arm64 only: the Windows declarations and the lock's Windows, musl and Intel macOS entries are gone, and `openspec/config.yaml` no longer names Windows.
 - The works' READMEs leave the publisher releases that check and build them to the repository's README, which names
-  Architecture Publisher 0.17.0 to 0.19.0: 0.20.0 and later refuse the positions and sizes the works' guides state.
+  Architecture Publisher 0.27.0 or later.
 - The GitLab macOS jobs select their runners by the fleet's label, `macos-latest`, and their role, `review` or
   `protected`, instead of the hosts' former tags.
 - The overviews of AIGW Client and of Architecture Publisher, in both languages, say what they said in fewer
