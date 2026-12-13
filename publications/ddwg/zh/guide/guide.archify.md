@@ -8,7 +8,7 @@
 - [检查通过，不等于已经采用](block:p-open)：路线读得通、仓库检查通过，都证明不了成员在用这份指南。[](source:map-maintain)
 
 @answer scope="DDWG v10.3.0 · 提交 019e53b · 文档、规格和配置"
-@meta locale=zh-CN style=editorial
+@meta locale=zh-CN style=editorial feedback_links=false
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:21
 @source agents-scope title="智能体入口" path="AGENTS.md" lines=3:7

@@ -8,7 +8,7 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 - [Each kind of evidence proves only its own plane](block:p-evidence), so local proof is not anti-forgery assurance.[](source:planes)[](source:proof-boundary)
 
 @answer scope="ETHOS v0.2.0-beta.13 · commit 67e8734 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
-@meta locale=en style=editorial
+@meta locale=en style=editorial feedback_links=false
 @source kernel title="The kernel" path="README.md" lines=98:105
 @source native title="What stays native" path="README.md" lines=24:27
 @source visibility title="Visibility is not authority" path="README.md" lines=89:91

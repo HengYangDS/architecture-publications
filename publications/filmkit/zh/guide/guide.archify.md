@@ -8,7 +8,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 - [画面只有通过门禁才会渲染](block:p-picture)，而且门禁针对的必须是当前的画面合成、时间线、样式表、字体和引擎版本。[](source:render-gate)
 
 @answer scope="Film Kit v0.44.1 · 提交 3cfaa92 · 源码及项目自带文档"
-@meta locale=zh-CN style=editorial
+@meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="Film Kit 做什么" path="README.md" lines=3:3
 @source spec-rate title="帧率" path="src/filmkit/film.py" lines=46:47
 @source withdrawn-fps title="脚本不声明帧率" path="src/filmkit/withdrawn.py" lines=141:146
