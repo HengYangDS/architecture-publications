@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-15
+goal: VERSION reaches 0.2.0, the changelog names that release, and the accepted head carries the signed tag v0.2.0 on both Forges.
+skip_specs: true
