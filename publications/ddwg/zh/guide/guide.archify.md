@@ -68,7 +68,7 @@
 @source gd-install title="阅读无需安装" path="openspec/specs/guidance-discovery/spec.md" lines=118:125
 @source verification-proof title="核验只用已安装的检查" path="openspec/specs/verification/spec.md" lines=10:19
 @source verification-isolation title="评审与受保护的 CI 相互隔离" path="openspec/specs/verification/spec.md" lines=43:49
-@source verification-review title="评审读者的理解" path="openspec/specs/verification/spec.md" lines=144:157
+@source verification-review title="评审读者的理解" path="openspec/specs/guidance-discovery/spec.md" lines=144:157
 @source publication-identity title="版本号跟着对外表面走" path="openspec/specs/publication/spec.md" lines=11:17
 @source publication-history title="已发布的历史只按记录的决定改写" path="openspec/specs/publication/spec.md" lines=32:41
 @source profile-sources title="规范来源" path=".ethos/profile.toml" lines=5:14

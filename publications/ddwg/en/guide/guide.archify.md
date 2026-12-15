@@ -68,7 +68,7 @@ The guidelines are a documentation repository that members and Agents read witho
 @source gd-install title="Reading needs no installation" path="openspec/specs/guidance-discovery/spec.md" lines=118:125
 @source verification-proof title="Proof uses only installed checks" path="openspec/specs/verification/spec.md" lines=10:19
 @source verification-isolation title="Review and protected CI are isolated" path="openspec/specs/verification/spec.md" lines=43:49
-@source verification-review title="Reader interpretation is reviewed" path="openspec/specs/verification/spec.md" lines=144:157
+@source verification-review title="Reader interpretation is reviewed" path="openspec/specs/guidance-discovery/spec.md" lines=144:157
 @source publication-identity title="Versions follow the public surface" path="openspec/specs/publication/spec.md" lines=11:17
 @source publication-history title="Published history changes only by the recorded decision" path="openspec/specs/publication/spec.md" lines=32:41
 @source profile-sources title="The normative sources" path=".ethos/profile.toml" lines=5:14
