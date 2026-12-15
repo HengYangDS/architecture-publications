@@ -13,7 +13,7 @@
 
 - [x] 3.1 Check all twelve models against their pinned checkouts with 0.29.0's `archpub check`. Done: all twelve exit 0 with no problem; the run's readings are below.
 - [x] 3.2 Run `mise run check` in the repository. Done: the formatters' checks pass after `mise run fix`, and the eighteen input tests pass.
-- [ ] 3.3 Commit the change. Done: the commit carries the twelve models, the twelve style files, the README sentence and the input check's rule.
+- [x] 3.3 Commit the change. Done: commit `a1e134d` carries the twelve models, the twelve style files, the README sentence and the input check's rule.
 
 ## What the twelve-model run reported
 
