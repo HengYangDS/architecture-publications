@@ -35,6 +35,9 @@ rules:
     - Follow the official proposal template. State why the change is needed, what changes, the
       affected capabilities and the impact; mark breaking changes and name the out-of-scope boundary
       without copying implementation or execution history.
+    - State the bullet this change adds to the `[Unreleased]` section of `CHANGELOG.md`, or why it
+      leaves that file untouched; a change that rewrites the changelog's own claims records itself
+      like any other.
   specs:
     - Use the native delta operations ADDED, MODIFIED, REMOVED and RENAMED at exact capability
       paths. A MODIFIED requirement restates its complete block with every retained scenario; main

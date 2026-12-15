@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-15
+goal: A change's proposal states its own CHANGELOG.md bullet, or why it adds none, before any file is written.
+skip_specs: true
