@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-15
+goal: The changelog names the format the twelve works hold after migrate-to-model-version-5.
+skip_specs: true
