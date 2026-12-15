@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "ethos",
   "locale": "zh-CN",
   "title": "ETHOS",
@@ -269,43 +269,35 @@
   "kinds": {
     "surface": {
       "label": "入口",
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "service": {
       "label": "ETHOS 模块",
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "contract": {
       "label": "契约",
-      "category": "backend",
-      "icon": "file-cog"
+      "category": "backend"
     },
     "admission": {
       "label": "准入",
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "policy": {
       "label": "策略",
-      "category": "security",
-      "icon": "list-checks"
+      "category": "security"
     },
     "store": {
       "label": "Git 公共目录存储",
-      "category": "database",
-      "icon": "database"
+      "category": "database"
     },
     "tool": {
       "label": "外部工具",
-      "category": "external",
-      "icon": "wrench"
+      "category": "external"
     },
     "peer": {
       "label": "代码托管平台",
-      "category": "external",
-      "icon": "cloud"
+      "category": "external"
     }
   },
   "components": [
@@ -1950,5 +1942,5 @@
     }
   ],
   "license": "MIT",
-  "palette": "indigo"
+  "style": "style.json"
 }

@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "openai-responses-proxy",
   "locale": "en",
   "title": "OpenAI Responses Proxy",
@@ -311,78 +311,63 @@
   "kinds": {
     "client": {
       "label": "client",
-      "category": "external",
-      "icon": "app-window"
+      "category": "external"
     },
     "provider": {
       "label": "provider",
-      "category": "external",
-      "icon": "cloud"
+      "category": "external"
     },
     "host": {
       "label": "host service",
-      "category": "external",
-      "icon": "monitor-cog"
+      "category": "external"
     },
     "endpoint": {
       "label": "loopback endpoint",
-      "category": "frontend",
-      "icon": "radio-tower"
+      "category": "frontend"
     },
     "interface": {
       "label": "command line",
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "relay": {
       "label": "relay step",
-      "category": "backend",
-      "icon": "arrow-right-left"
+      "category": "backend"
     },
     "transport": {
       "label": "network transport",
-      "category": "cloud",
-      "icon": "cable"
+      "category": "cloud"
     },
     "grammar": {
       "label": "request grammar",
-      "category": "security",
-      "icon": "file-check"
+      "category": "security"
     },
     "gate": {
       "label": "admission",
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "observer": {
       "label": "telemetry",
-      "category": "cloud",
-      "icon": "gauge"
+      "category": "cloud"
     },
     "identity": {
       "label": "runtime identity",
-      "category": "security",
-      "icon": "fingerprint"
+      "category": "security"
     },
     "coordinator": {
       "label": "lifecycle coordinator",
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "state": {
       "label": "installed state",
-      "category": "database",
-      "icon": "database"
+      "category": "database"
     },
     "supervisor": {
       "label": "supervision",
-      "category": "backend",
-      "icon": "heart-pulse"
+      "category": "backend"
     },
     "foundation": {
       "label": "foundation",
-      "category": "backend",
-      "icon": "package"
+      "category": "backend"
     }
   },
   "components": [
@@ -1152,10 +1137,5 @@
     }
   ],
   "license": "MIT",
-  "palette": {
-    "ground": "#f5efe7",
-    "ink": "#271c19",
-    "dye": ["#d8b5a8", "#a87062", "#673e36", "#271c19"],
-    "accent": "#316354"
-  }
+  "style": "style.json"
 }

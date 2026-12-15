@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "architecture-publisher",
   "locale": "zh-CN",
   "title": "Architecture Publisher",
@@ -212,58 +212,47 @@
   "kinds": {
     "author": {
       "label": "作者",
-      "category": "person",
-      "icon": "user-pen"
+      "category": "person"
     },
     "reviewer": {
       "label": "审阅者",
-      "category": "person",
-      "icon": "user-check"
+      "category": "person"
     },
     "command": {
       "label": "命令行",
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "stage": {
       "label": "阶段",
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "check": {
       "label": "检查",
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "engine": {
       "label": "布局引擎",
-      "category": "backend",
-      "icon": "layout-grid"
+      "category": "backend"
     },
     "medium": {
       "label": "媒介",
-      "category": "frontend",
-      "icon": "image"
+      "category": "frontend"
     },
     "supply": {
       "label": "随附物料",
-      "category": "database",
-      "icon": "package"
+      "category": "database"
     },
     "repository": {
       "label": "仓库",
-      "category": "external",
-      "icon": "git-branch"
+      "category": "external"
     },
     "tool": {
       "label": "外部工具",
-      "category": "external",
-      "icon": "type"
+      "category": "external"
     },
     "store": {
       "label": "交付物存储",
-      "category": "external",
-      "icon": "folder-open"
+      "category": "external"
     }
   },
   "components": [
@@ -1123,5 +1112,5 @@
     }
   ],
   "license": "MIT",
-  "palette": "persimmon"
+  "style": "style.json"
 }

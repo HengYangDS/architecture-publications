@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "aigw-client",
   "locale": "zh-CN",
   "title": "AIGW 统一客户端配置",
@@ -234,43 +234,35 @@
   "kinds": {
     "interface": {
       "label": "交互层",
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "coordinator": {
       "label": "协调者",
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "observer": {
       "label": "观测者",
-      "category": "cloud",
-      "icon": "radar"
+      "category": "cloud"
     },
     "registry": {
       "label": "注册表",
-      "category": "messagebus",
-      "icon": "list-ordered"
+      "category": "messagebus"
     },
     "contract": {
       "label": "契约",
-      "category": "security",
-      "icon": "file-cog"
+      "category": "security"
     },
     "boundary": {
       "label": "边界",
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "authority": {
       "label": "权威来源",
-      "category": "database",
-      "icon": "database"
+      "category": "database"
     },
     "client": {
       "label": "客户端适配器",
-      "category": "external",
-      "icon": "app-window"
+      "category": "external"
     }
   },
   "components": [
@@ -1381,5 +1373,5 @@
     }
   ],
   "license": "MIT",
-  "palette": "patina"
+  "style": "style.json"
 }

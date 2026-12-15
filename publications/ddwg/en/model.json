@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "ddwg",
   "locale": "en",
   "title": "Data Department Work Guidelines",
@@ -244,78 +244,63 @@
   "kinds": {
     "reader": {
       "label": "reader",
-      "category": "person",
-      "icon": "users"
+      "category": "person"
     },
     "entry": {
       "label": "entry",
-      "category": "frontend",
-      "icon": "door-open"
+      "category": "frontend"
     },
     "map": {
       "label": "reading map",
-      "category": "frontend",
-      "icon": "map"
+      "category": "frontend"
     },
     "topic": {
       "label": "normative topic",
-      "category": "backend",
-      "icon": "book-open-text"
+      "category": "backend"
     },
     "record": {
       "label": "decision record",
-      "category": "database",
-      "icon": "scroll-text"
+      "category": "database"
     },
     "policy": {
       "label": "governance page",
-      "category": "security",
-      "icon": "landmark"
+      "category": "security"
     },
     "procedure": {
       "label": "procedure",
-      "category": "backend",
-      "icon": "list-checks"
+      "category": "backend"
     },
     "workspace": {
       "label": "OpenSpec workspace",
-      "category": "messagebus",
-      "icon": "folder-git-2"
+      "category": "messagebus"
     },
     "spec": {
       "label": "capability spec",
-      "category": "security",
-      "icon": "file-check"
+      "category": "security"
     },
     "declaration": {
       "label": "ETHOS declaration",
-      "category": "security",
-      "icon": "file-cog"
+      "category": "security"
     },
     "identity": {
       "label": "release record",
-      "category": "database",
-      "icon": "tag"
+      "category": "database"
     },
     "input": {
       "label": "native input",
-      "category": "backend",
-      "icon": "sliders-horizontal"
+      "category": "backend"
     },
     "projection": {
       "label": "generated CI",
-      "category": "cloud",
-      "icon": "workflow"
+      "category": "cloud"
     },
     "tool": {
       "label": "external tool",
-      "category": "external",
-      "icon": "wrench"
+      "category": "external"
     },
     "peer": {
       "label": "Forge peer",
-      "category": "external",
-      "icon": "cloud"
+      "category": "external"
     }
   },
   "components": [
@@ -1236,5 +1221,5 @@
     }
   ],
   "license": "MIT",
-  "palette": "soot"
+  "style": "style.json"
 }

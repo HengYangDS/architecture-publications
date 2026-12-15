@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "ddwg",
   "locale": "zh-CN",
   "title": "数据部门工作指南",
@@ -220,78 +220,63 @@
   "kinds": {
     "reader": {
       "label": "读者",
-      "category": "person",
-      "icon": "users"
+      "category": "person"
     },
     "entry": {
       "label": "入口",
-      "category": "frontend",
-      "icon": "door-open"
+      "category": "frontend"
     },
     "map": {
       "label": "阅读地图",
-      "category": "frontend",
-      "icon": "map"
+      "category": "frontend"
     },
     "topic": {
       "label": "规范主题",
-      "category": "backend",
-      "icon": "book-open-text"
+      "category": "backend"
     },
     "record": {
       "label": "决策记录",
-      "category": "database",
-      "icon": "scroll-text"
+      "category": "database"
     },
     "policy": {
       "label": "治理页面",
-      "category": "security",
-      "icon": "landmark"
+      "category": "security"
     },
     "procedure": {
       "label": "规程",
-      "category": "backend",
-      "icon": "list-checks"
+      "category": "backend"
     },
     "workspace": {
       "label": "OpenSpec 工作空间",
-      "category": "messagebus",
-      "icon": "folder-git-2"
+      "category": "messagebus"
     },
     "spec": {
       "label": "能力规格",
-      "category": "security",
-      "icon": "file-check"
+      "category": "security"
     },
     "declaration": {
       "label": "ETHOS 声明",
-      "category": "security",
-      "icon": "file-cog"
+      "category": "security"
     },
     "identity": {
       "label": "版本记录",
-      "category": "database",
-      "icon": "tag"
+      "category": "database"
     },
     "input": {
       "label": "原生配置",
-      "category": "backend",
-      "icon": "sliders-horizontal"
+      "category": "backend"
     },
     "projection": {
       "label": "生成的 CI",
-      "category": "cloud",
-      "icon": "workflow"
+      "category": "cloud"
     },
     "tool": {
       "label": "外部工具",
-      "category": "external",
-      "icon": "wrench"
+      "category": "external"
     },
     "peer": {
       "label": "代码托管平台",
-      "category": "external",
-      "icon": "cloud"
+      "category": "external"
     }
   },
   "components": [
@@ -1212,5 +1197,5 @@
     }
   ],
   "license": "MIT",
-  "palette": "soot"
+  "style": "style.json"
 }

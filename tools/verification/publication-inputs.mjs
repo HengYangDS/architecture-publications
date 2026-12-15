@@ -86,7 +86,16 @@ function viewsNamed(value, named = new Set()) {
 export async function verifyModel(directory) {
   const model = await readJson(path.join(directory, "model.json"));
   assert.equal(model.format, MODEL_FORMAT);
-  assert.equal(model.version, 4);
+  assert.equal(model.version, 5);
+  // Version 5 keeps the palette and the kinds' icons in a style file beside the model, which the model names.
+  const style = typeof model.style === "string" ? model.style.trim() : "";
+  assert.ok(style, "the model names no style file");
+  assert.ok(!/[/\\]/u.test(style), `the style ${style} is not a file beside the model`);
+  await readJson(localFile(directory, style)).catch((error) => {
+    assert.fail(
+      `the model names a style file it does not hold: ${style} (${error.code ?? error.message})`,
+    );
+  });
   assert.ok(typeof model.id === "string" && model.id.length > 0);
   assert.match(model.repository?.revision ?? "", REVISION);
   // The publisher reads each claimed file at the revision and records its digest in the delivery.
@@ -147,6 +156,8 @@ async function modelFiles(directory, model, language) {
   );
   const [guideDirectory, draft] = guide ? guide.split("/") : [];
   const allowed = new Set(["model.json"]);
+  // A version 5 model's style, which its own directory holds beside it.
+  if (typeof model.style === "string" && model.style.trim()) allowed.add(model.style.trim());
   const names = [];
   let guideHeld = false;
   for (const entry of await readdir(directory, { withFileTypes: true })) {

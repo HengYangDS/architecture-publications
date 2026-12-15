@@ -1,0 +1,30 @@
+{
+  "$schema": "https://architecture-publisher.local/schemas/style.json",
+  "palette": "indigo",
+  "kinds": {
+    "surface": {
+      "icon": "square-terminal"
+    },
+    "service": {
+      "icon": "workflow"
+    },
+    "contract": {
+      "icon": "file-cog"
+    },
+    "admission": {
+      "icon": "shield-check"
+    },
+    "policy": {
+      "icon": "list-checks"
+    },
+    "store": {
+      "icon": "database"
+    },
+    "tool": {
+      "icon": "wrench"
+    },
+    "peer": {
+      "icon": "cloud"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "filmkit",
   "locale": "zh-CN",
   "title": "Film Kit",
@@ -338,48 +338,39 @@
   "kinds": {
     "command": {
       "label": "命令",
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "contract": {
       "label": "契约",
-      "category": "backend",
-      "icon": "file-cog"
+      "category": "backend"
     },
     "check": {
       "label": "检查",
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "narration": {
       "label": "旁白步骤",
-      "category": "backend",
-      "icon": "mic"
+      "category": "backend"
     },
     "step": {
       "label": "制作步骤",
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "adapter": {
       "label": "适配器",
-      "category": "messagebus",
-      "icon": "plug"
+      "category": "messagebus"
     },
     "film": {
       "label": "影片",
-      "category": "external",
-      "icon": "folder-git-2"
+      "category": "external"
     },
     "tool": {
       "label": "外部工具",
-      "category": "external",
-      "icon": "wrench"
+      "category": "external"
     },
     "reviewer": {
       "label": "评审人",
-      "category": "person",
-      "icon": "user-check"
+      "category": "person"
     }
   },
   "components": [
@@ -1677,10 +1668,5 @@
     }
   ],
   "license": "MIT",
-  "palette": {
-    "ground": "#f6f1f1",
-    "ink": "#312124",
-    "dye": ["#e2c5cf", "#b38294", "#76475c", "#392124"],
-    "accent": "#306751"
-  }
+  "style": "style.json"
 }
