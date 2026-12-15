@@ -8,6 +8,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-15
+
 ### Added
 
 - `docs/architecture/repository-layout.md`, the first page of the documentation root `docs/`: where each kind of file
