@@ -1,0 +1,51 @@
+{
+  "$schema": "https://architecture-publisher.local/schemas/style.json",
+  "palette": "soot",
+  "kinds": {
+    "reader": {
+      "icon": "users"
+    },
+    "entry": {
+      "icon": "door-open"
+    },
+    "map": {
+      "icon": "map"
+    },
+    "topic": {
+      "icon": "book-open-text"
+    },
+    "record": {
+      "icon": "scroll-text"
+    },
+    "policy": {
+      "icon": "landmark"
+    },
+    "procedure": {
+      "icon": "list-checks"
+    },
+    "workspace": {
+      "icon": "folder-git-2"
+    },
+    "spec": {
+      "icon": "file-check"
+    },
+    "declaration": {
+      "icon": "file-cog"
+    },
+    "identity": {
+      "icon": "tag"
+    },
+    "input": {
+      "icon": "sliders-horizontal"
+    },
+    "projection": {
+      "icon": "workflow"
+    },
+    "tool": {
+      "icon": "wrench"
+    },
+    "peer": {
+      "icon": "cloud"
+    }
+  }
+}

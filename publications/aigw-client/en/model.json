@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "aigw-client",
   "locale": "en",
   "title": "AIGW Client Projection",
@@ -245,37 +245,29 @@
   "guide": "guide/guide.archify.md",
   "kinds": {
     "interface": {
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "coordinator": {
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "observer": {
-      "category": "cloud",
-      "icon": "radar"
+      "category": "cloud"
     },
     "registry": {
-      "category": "messagebus",
-      "icon": "list-ordered"
+      "category": "messagebus"
     },
     "contract": {
-      "category": "security",
-      "icon": "file-cog"
+      "category": "security"
     },
     "boundary": {
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "authority": {
-      "category": "database",
-      "icon": "database"
+      "category": "database"
     },
     "client": {
       "label": "client adapter",
-      "category": "external",
-      "icon": "app-window"
+      "category": "external"
     }
   },
   "components": [
@@ -1386,5 +1378,5 @@
     }
   ],
   "license": "MIT",
-  "palette": "patina"
+  "style": "style.json"
 }

@@ -63,6 +63,15 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
         copy.version = 3;
       },
       (copy) => {
+        copy.version = 4;
+      },
+      (copy) => {
+        delete copy.style;
+      },
+      (copy) => {
+        copy.style = " ";
+      },
+      (copy) => {
         copy.repository.revision = "a".repeat(7);
       },
       (copy) => {
@@ -80,6 +89,9 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
       await writeModel(directory, copy);
       await assert.rejects(verifyModel(directory), assert.AssertionError);
     }
+    // A model that names a style file it does not hold is outside the format, even at version 5.
+    await writeModel(directory, { ...model("shop"), style: "missing.json" }, null);
+    await assert.rejects(verifyModel(directory), /names a style file it does not hold/);
   });
 });
 

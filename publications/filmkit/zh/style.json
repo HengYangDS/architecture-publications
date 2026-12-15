@@ -1,0 +1,38 @@
+{
+  "$schema": "https://architecture-publisher.local/schemas/style.json",
+  "palette": {
+    "ground": "#f6f1f1",
+    "ink": "#312124",
+    "dye": ["#e2c5cf", "#b38294", "#76475c", "#392124"],
+    "accent": "#306751"
+  },
+  "kinds": {
+    "command": {
+      "icon": "square-terminal"
+    },
+    "contract": {
+      "icon": "file-cog"
+    },
+    "check": {
+      "icon": "shield-check"
+    },
+    "narration": {
+      "icon": "mic"
+    },
+    "step": {
+      "icon": "workflow"
+    },
+    "adapter": {
+      "icon": "plug"
+    },
+    "film": {
+      "icon": "folder-git-2"
+    },
+    "tool": {
+      "icon": "wrench"
+    },
+    "reviewer": {
+      "icon": "user-check"
+    }
+  }
+}

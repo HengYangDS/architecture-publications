@@ -1,6 +1,6 @@
 {
   "format": "architecture-publisher.model",
-  "version": 4,
+  "version": 5,
   "id": "openai-responses-proxy",
   "locale": "zh-CN",
   "title": "OpenAI Responses Proxy",
@@ -299,78 +299,63 @@
   "kinds": {
     "client": {
       "label": "客户端",
-      "category": "external",
-      "icon": "app-window"
+      "category": "external"
     },
     "provider": {
       "label": "提供商",
-      "category": "external",
-      "icon": "cloud"
+      "category": "external"
     },
     "host": {
       "label": "主机服务",
-      "category": "external",
-      "icon": "monitor-cog"
+      "category": "external"
     },
     "endpoint": {
       "label": "回环端点",
-      "category": "frontend",
-      "icon": "radio-tower"
+      "category": "frontend"
     },
     "interface": {
       "label": "命令行",
-      "category": "frontend",
-      "icon": "square-terminal"
+      "category": "frontend"
     },
     "relay": {
       "label": "转发环节",
-      "category": "backend",
-      "icon": "arrow-right-left"
+      "category": "backend"
     },
     "transport": {
       "label": "网络传输",
-      "category": "cloud",
-      "icon": "cable"
+      "category": "cloud"
     },
     "grammar": {
       "label": "请求语法",
-      "category": "security",
-      "icon": "file-check"
+      "category": "security"
     },
     "gate": {
       "label": "准入",
-      "category": "security",
-      "icon": "shield-check"
+      "category": "security"
     },
     "observer": {
       "label": "遥测",
-      "category": "cloud",
-      "icon": "gauge"
+      "category": "cloud"
     },
     "identity": {
       "label": "运行时身份",
-      "category": "security",
-      "icon": "fingerprint"
+      "category": "security"
     },
     "coordinator": {
       "label": "生命周期协调器",
-      "category": "backend",
-      "icon": "workflow"
+      "category": "backend"
     },
     "state": {
       "label": "安装状态",
-      "category": "database",
-      "icon": "database"
+      "category": "database"
     },
     "supervisor": {
       "label": "监管",
-      "category": "backend",
-      "icon": "heart-pulse"
+      "category": "backend"
     },
     "foundation": {
       "label": "基础层",
-      "category": "backend",
-      "icon": "package"
+      "category": "backend"
     }
   },
   "components": [
@@ -1140,10 +1125,5 @@
     }
   ],
   "license": "MIT",
-  "palette": {
-    "ground": "#f5efe7",
-    "ink": "#271c19",
-    "dye": ["#d8b5a8", "#a87062", "#673e36", "#271c19"],
-    "accent": "#316354"
-  }
+  "style": "style.json"
 }
