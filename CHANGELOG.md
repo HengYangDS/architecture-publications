@@ -71,6 +71,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   with `archpub migrate`; the 78 diagram files of the guides no longer state a diagram's repository or layout, a
   component's position and size, an ERD type's row and column or an entity's width, which the publisher sets. The
   input check refuses version 3.
+- The twelve models are in format version 5, which Architecture Publisher 0.29.0 reads, converted with
+  `archpub migrate`; each model's palette and the icons of its kinds now stand in a `style.json` beside it, which
+  the model names. The input check refuses version 4 and a model whose style file its directory does not hold,
+  and the repository's README builds with 0.29.0.
 - ETHOS 0.2.0-beta.14 replaces 0.2.0-beta.12, declared and locked for linux-arm64, linux-x64 and macos-arm64.
 - ETHOS 0.2.0-beta.12 replaces 0.2.0-beta.11, declared and locked for linux-arm64, linux-x64 and macos-arm64 only: the Windows declarations and the lock's Windows, musl and Intel macOS entries are gone, and `openspec/config.yaml` no longer names Windows.
 - The works' READMEs leave the publisher releases that check and build them to the repository's README, which names
