@@ -1,0 +1,5 @@
+schema: spec-driven
+created: 2026-12-15
+goal: Every published work reads and checks under Architecture Publisher
+  0.29.0's version 5 format without a change to its claims, views or prose.
+skip_specs: true
