@@ -4,9 +4,9 @@
   "id": "architecture-publisher",
   "locale": "en",
   "title": "Architecture Publisher",
-  "question": "How does Architecture Publisher turn an architecture model into a print edition and an HTML page?",
-  "summary": "A build validates the model, gives each file in its scope at the pinned revision to the component that claims it, plans the views and lays each out on one grid. It typesets a print edition: the model's overview and one plate per view, each part a card with a strip whose length is in proportion to the size of its files. It also writes one HTML page, which is the author's guide when the model names one; the edition as data, with a reader file for a reader that works from text; and a manifest of their digests. A named reviewer accepts the delivery before it is published.",
-  "scope": "Architecture Publisher as released at v0.25.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
+  "question": "How does Architecture Publisher turn an architecture model into the plates and an HTML page?",
+  "summary": "A build validates the model, gives each file in its scope at the pinned revision to the component that claims it, plans the views and lays each out on one grid. It typesets the plates: the model's overview and one plate per view, each part a card with a strip whose length is in proportion to the size of its files. It also writes one HTML page, which is the author's guide when the model names one; the edition as data, with a reader file for a reader that works from text; and a manifest of their digests. A named reviewer accepts the delivery before it is published.",
+  "scope": "Architecture Publisher as released at v0.29.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
   "limits": [
     "A component lists only the files under the paths it claims, each file given to its most specific claim; a relation lists only the modules that import or call the other component.",
     "Relations show only imports and process calls in the source, not runtime order; none is drawn for the shared refusal type, the child environment, or the delivery's names and house tokens that many modules read (src/names.mjs, src/house.mjs).",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "architecture-publisher",
     "url": "https://github.com/HengYangDS/architecture-publisher",
-    "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
+    "revision": "762ba7eb2ae0153d776a5c926463748063facdb2"
   },
   "coverage": {
     "include": ["src/", "package.json", "renderers/*/supply/supply.json", "supplies/*/supply.json"]
@@ -316,8 +316,8 @@
       "label": "Model loader",
       "kind": "check",
       "details": {
-        "validates": "version 3, every problem with its JSON path",
-        "admits": "an optional edition object: a built-in palette or the model's own, held to print rules",
+        "validates": "version 5, every problem with its JSON path",
+        "admits": "a style file beside it: the page style, a built-in palette or the model's own held to print rules, and each kind's icon",
         "reads": "the overview the model states, as steps and blocks without positions; a composition's file name is refused"
       },
       "files": ["src/model/"]
@@ -328,11 +328,12 @@
       "kind": "stage",
       "details": {
         "writes": "one delivery, renamed into place when complete",
-        "chooses": "the edition's palette once, before the plan",
-        "gathers": "what the build read, measured and drew, for the data and the reader file"
+        "chooses": "the plates' palette once, before the plan",
+        "gathers": "what the build read, measured and drew, for the data and the reader file, and each file's digest, shared with the delivery's checks"
       },
       "files": [
         "src/build.mjs",
+        "src/digest.mjs",
         "src/delivery.json",
         "src/manifest.mjs",
         "src/names.mjs",
@@ -538,7 +539,7 @@
     },
     {
       "id": "edition",
-      "label": "Print edition",
+      "label": "Plates document",
       "kind": "medium",
       "details": {
         "typesets": "the record, every plate and the overview in one Typst pass, as PDF/A-3a and PDF/UA-1",
@@ -547,7 +548,7 @@
         "titles": "each plate's foot as a drawing sheet's title block: the work and its release, the plate among how many and its title, the commit and its date, the editors, the language and the licence; a field the work does not state is left out",
         "adds": "a colophon page to an accepted delivery: a round mark and an acceptance slip"
       },
-      "files": ["src/edition/"]
+      "files": ["src/plates/"]
     },
     {
       "id": "data",
@@ -721,7 +722,7 @@
       "id": "builder-edition",
       "from": "builder",
       "to": "edition",
-      "label": "typesets the edition",
+      "label": "typesets the plates",
       "files": ["src/build.mjs", "src/manifest.mjs"]
     },
     {
@@ -963,28 +964,28 @@
       "from": "edition",
       "to": "overview",
       "label": "stages the house class",
-      "files": ["src/edition/colophon.mjs", "src/edition/typeset.mjs"]
+      "files": ["src/plates/colophon.mjs", "src/plates/typeset.mjs"]
     },
     {
       "id": "edition-typst",
       "from": "edition",
       "to": "typst",
       "label": "runs Typst",
-      "files": ["src/edition/colophon.mjs", "src/edition/typeset.mjs"]
+      "files": ["src/plates/colophon.mjs", "src/plates/typeset.mjs"]
     },
     {
       "id": "edition-supplies",
       "from": "edition",
       "to": "supplies",
       "label": "sets the house faces",
-      "files": ["src/edition/colophon.mjs", "src/edition/typeset.mjs"]
+      "files": ["src/plates/colophon.mjs", "src/plates/typeset.mjs"]
     },
     {
       "id": "edition-words",
       "from": "edition",
       "to": "words",
       "label": "takes its words",
-      "files": ["src/edition/words.mjs"]
+      "files": ["src/plates/words.mjs"]
     },
     {
       "id": "acceptance-builder",
@@ -1091,9 +1092,9 @@
     },
     {
       "id": "edition",
-      "title": "The print edition",
-      "question": "What turns the planned views into the print edition, and which supplies does it use?",
-      "summary": "The plate composer turns each planned view into one plate and draws each part as one card, with a strip whose length is in proportion to the size of its files. The Print edition part typesets every plate and the overview, which is drawn from what the model states, in one Typst pass; the Supplies part provides the fonts and the icons.",
+      "title": "The plates",
+      "question": "What turns the planned views into the plates a reader receives, and which supplies does it use?",
+      "summary": "The plate composer turns each planned view into one plate and draws each part as one card, with a strip whose length is in proportion to the size of its files. The Plates document part typesets the record, every plate and the overview, which is drawn from what the model states, in one Typst pass; the Supplies part provides the fonts and the icons.",
       "members": [
         "builder",
         "plan",

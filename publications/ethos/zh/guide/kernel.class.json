@@ -27,8 +27,8 @@
       "sources": [
         {
           "path": "src/ethos/contracts/semantic.py",
-          "line": 198,
-          "end_line": 203,
+          "line": 194,
+          "end_line": 199,
           "label": "Commitment"
         }
       ]
@@ -55,8 +55,8 @@
       "sources": [
         {
           "path": "src/ethos/contracts/semantic.py",
-          "line": 399,
-          "end_line": 408,
+          "line": 395,
+          "end_line": 404,
           "label": "Facts"
         }
       ]
@@ -91,8 +91,8 @@
       "sources": [
         {
           "path": "src/ethos/contracts/semantic.py",
-          "line": 248,
-          "end_line": 269,
+          "line": 244,
+          "end_line": 265,
           "label": "Attestation"
         }
       ]

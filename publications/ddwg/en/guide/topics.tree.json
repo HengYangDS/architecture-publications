@@ -46,7 +46,7 @@
         {
           "path": "docs/README.md",
           "line": 17,
-          "end_line": 28,
+          "end_line": 33,
           "label": "Direction"
         }
       ]
@@ -60,7 +60,7 @@
         {
           "path": "docs/README.md",
           "line": 19,
-          "end_line": 21,
+          "end_line": 23,
           "label": "Charter"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 22,
-          "end_line": 28,
+          "line": 24,
+          "end_line": 33,
           "label": "Decide"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 30,
-          "end_line": 46,
+          "line": 35,
+          "end_line": 51,
           "label": "Data and delivery"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 32,
-          "end_line": 43,
+          "line": 37,
+          "end_line": 48,
           "label": "Data"
         }
       ]
@@ -114,8 +114,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 44,
-          "end_line": 46,
+          "line": 49,
+          "end_line": 51,
           "label": "Deliver"
         }
       ]
@@ -127,8 +127,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 48,
-          "end_line": 66,
+          "line": 53,
+          "end_line": 88,
           "label": "Collaboration"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 50,
-          "end_line": 53,
+          "line": 55,
+          "end_line": 62,
           "label": "Communicate"
         }
       ]
@@ -155,8 +155,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 54,
-          "end_line": 58,
+          "line": 63,
+          "end_line": 69,
           "label": "Delegate"
         }
       ]
@@ -169,8 +169,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 59,
-          "end_line": 66,
+          "line": 82,
+          "end_line": 88,
           "label": "Evolve"
         }
       ]
@@ -183,8 +183,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 61,
-          "end_line": 62,
+          "line": 70,
+          "end_line": 81,
           "label": "Grow"
         }
       ]
@@ -196,8 +196,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 80,
-          "end_line": 90,
+          "line": 102,
+          "end_line": 113,
           "label": "Maintain"
         }
       ]
@@ -210,23 +210,23 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 86,
-          "end_line": 88,
+          "line": 111,
+          "end_line": 112,
           "label": "Decisions"
         }
       ]
     },
     {
       "id": "tp-governance",
-      "label": "Repository change and release",
+      "label": "Change authority",
       "sublabel": "OpenSpec and ETHOS",
       "parent": "tp-maintain",
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 86,
-          "end_line": 87,
-          "label": "Governance"
+          "line": 109,
+          "end_line": 110,
+          "label": "Contributing"
         }
       ]
     }

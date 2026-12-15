@@ -1,14 +1,14 @@
 # Architecture Publisher
 
 [`en/model.json`](en/model.json) is an Architecture Model of how Architecture
-Publisher turns an architecture model into a print edition and a page. It pins
-`architecture-publisher` at v0.25.0
-(`6fe49dcba32b69794d05c4c06925a9145c03a997`), and its components own all 128
+Publisher turns an architecture model into the plates and a page. It pins
+`architecture-publisher` at v0.29.0
+(`762ba7eb2ae0153d776a5c926463748063facdb2`), and its components own all 134
 files of its coverage scope: the publisher's source under `src/`, its
 `package.json` and the manifests of its six vendored supplies. Thirty-three
 components, fifty-five relations and six views show one build from the author
 to a published delivery, the files bound at the pinned revision, where a model
-comes from, the grid layout, the print edition and the page.
+comes from, the grid layout, the plates and the page.
 
 The model's `overview` states the work's overview page, and the publisher draws
 it: the four owners of a build, the path one build takes between them to two
@@ -18,13 +18,22 @@ media, and what each step refuses.
 Archify explainer that Architecture Publisher delivers as its page. It follows
 one build: what a model holds, how each file finds its owner at the pinned
 revision, which views are drawn and how one is laid out, how a view becomes a
-page of the print edition and how a plate draws its parts as cards with the
+plate and the plates a PDF, how a plate draws its parts as cards with the
 strips of their files, how the page and the overview are made and checked,
 what the manifest binds and how a delivery is accepted and published. It shows
 the releases that brought the publisher here and ends with what moving the pin
-changes. Each claim about the product cites a line range at v0.25.0, and the
+changes. Each claim about the product cites a line range at v0.29.0, and the
 diagrams the draft names sit beside it. The re-pin counts were measured on
-2026-11-18, when this work moved from v0.14.0 to v0.15.0. Of the moves before
+2026-12-16, when this work moved from v0.25.0 to v0.29.0. The releases moved
+`src/edition/` to `src/plates/`, `src/model/edition.mjs` to
+`src/model/palette.mjs` and `src/facts/edition.mjs` to `src/facts/plates.mjs`,
+and added `src/digest.mjs` outside every claimed directory, so the check first
+refused the `src/edition/` claim and seven relation files and left eight files
+uncovered; the model was corrected before the pin moved. The model's look moved
+into `style.json` beside it: what the work says of a model's palette, page style
+and icons, of the four age bands, of the strip lengths and of the manifest's
+version 10 was rewritten, and the plates document took the print edition's place
+in every label and relation. Of the moves before it, the move to v0.10.1
 it, the move to v0.10.1
 changed no claim, the move to v0.10.2 changed only what a reading too tall for
 the body does, the move to v0.11.0 only where a plate sets its summary, and the

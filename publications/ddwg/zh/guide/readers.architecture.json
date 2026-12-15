@@ -18,7 +18,7 @@
         {
           "path": "README.md",
           "line": 15,
-          "end_line": 16,
+          "end_line": 18,
           "label": "读者"
         }
       ]
@@ -46,7 +46,7 @@
         {
           "path": "AGENTS.md",
           "line": 3,
-          "end_line": 7,
+          "end_line": 9,
           "label": "智能体入口"
         }
       ]
@@ -75,7 +75,7 @@
         {
           "path": "CONTRIBUTING.md",
           "line": 3,
-          "end_line": 4,
+          "end_line": 7,
           "label": "读者对象"
         }
       ]
@@ -88,23 +88,37 @@
       "sources": [
         {
           "path": "CONTRIBUTING.md",
-          "line": 6,
-          "end_line": 11,
-          "label": "编辑之前"
+          "line": 9,
+          "end_line": 17,
+          "label": "唯一负责人"
         }
       ]
     },
     {
-      "id": "rd-governance",
-      "type": "security",
-      "label": "仓库变更与发布",
-      "sublabel": "边界",
+      "id": "rd-skill",
+      "type": "backend",
+      "label": "部门工作技能包",
+      "sublabel": "可选，只负责转引",
       "sources": [
         {
-          "path": "docs/governance/change-and-release.md",
-          "line": 12,
-          "end_line": 14,
-          "label": "边界"
+          "path": ".agents/skills/README.md",
+          "line": 3,
+          "end_line": 5,
+          "label": "可选的 Skill"
+        }
+      ]
+    },
+    {
+      "id": "rd-security",
+      "type": "security",
+      "label": "安全",
+      "sublabel": "私下报告",
+      "sources": [
+        {
+          "path": "SECURITY.md",
+          "line": 3,
+          "end_line": 8,
+          "label": "私下报告"
         }
       ]
     }
@@ -136,10 +150,10 @@
       "label": "从这里读起"
     },
     {
-      "id": "rd-e-agent-gov",
+      "id": "rd-e-agent-contributing",
       "from": "rd-agents",
-      "to": "rd-governance",
-      "label": "改动之前"
+      "to": "rd-contributing",
+      "label": "改动的路线"
     },
     {
       "id": "rd-e-maintain",
@@ -148,10 +162,16 @@
       "label": "先读"
     },
     {
-      "id": "rd-e-bounds",
-      "from": "rd-contributing",
-      "to": "rd-governance",
-      "label": "边界"
+      "id": "rd-e-skill",
+      "from": "rd-agents",
+      "to": "rd-skill",
+      "label": "可选"
+    },
+    {
+      "id": "rd-e-security",
+      "from": "rd-members",
+      "to": "rd-security",
+      "label": "私下报告"
     }
   ]
 }

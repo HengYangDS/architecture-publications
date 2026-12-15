@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "各主题在哪里交接工作",
+    "title": "各主题把工作交给谁",
     "output": "handoffs.html",
     "quality_profile": "showcase",
     "locale": "zh-CN"
@@ -16,8 +16,8 @@
       "sources": [
         {
           "path": "docs/human-agent.md",
-          "line": 112,
-          "end_line": 130,
+          "line": 111,
+          "end_line": 124,
           "label": "智能体执行"
         }
       ]
@@ -30,8 +30,8 @@
       "sources": [
         {
           "path": "docs/decide.md",
-          "line": 157,
-          "end_line": 164,
+          "line": 158,
+          "end_line": 167,
           "label": "记录"
         }
       ]
@@ -44,8 +44,8 @@
       "sources": [
         {
           "path": "docs/communicate.md",
-          "line": 135,
-          "end_line": 153,
+          "line": 138,
+          "end_line": 157,
           "label": "决策文档"
         }
       ]
@@ -54,12 +54,12 @@
       "id": "ho-data",
       "type": "database",
       "label": "数据质量与采用",
-      "sublabel": "准入、使用",
+      "sublabel": "准入、用途",
       "sources": [
         {
           "path": "docs/data.md",
-          "line": 80,
-          "end_line": 100,
+          "line": 76,
+          "end_line": 96,
           "label": "准入"
         }
       ]
@@ -85,10 +85,10 @@
       "sublabel": "紧急情况",
       "sources": [
         {
-          "path": "docs/evolve.md",
-          "line": 226,
-          "end_line": 241,
-          "label": "紧急情况"
+          "path": "docs/deliver.md",
+          "line": 134,
+          "end_line": 143,
+          "label": "紧急情况与例外"
         }
       ]
     }
@@ -98,7 +98,7 @@
       "id": "ho-e-model",
       "from": "ho-agent",
       "to": "ho-decide",
-      "label": "够用的模型"
+      "label": "刚好够用的模型"
     },
     {
       "id": "ho-e-record",
@@ -116,14 +116,14 @@
       "id": "ho-e-act",
       "from": "ho-decide",
       "to": "ho-deliver",
-      "label": "行动开始后",
+      "label": "行动开始",
       "variant": "emphasis"
     },
     {
       "id": "ho-e-claim",
       "from": "ho-data",
       "to": "ho-deliver",
-      "label": "给完成说法收尾"
+      "label": "完成说法收尾"
     },
     {
       "id": "ho-e-report",

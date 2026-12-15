@@ -1,8 +1,8 @@
 # AIGW Client Projection: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `aigw-cli` at v0.17.0 (`cae927d`) that defines or uses the term; the repository defines no Chinese
-renderings of its own, and its glossary is `docs/concepts/product-concepts.md`. Command names, flags, paths, package
+names the file of `aigw-cli` at v0.18.3 (`1fa1477`) that defines or uses the term; the repository defines no Chinese
+renderings of its own, and its glossary is `docs/reference/product-concepts.md`. Command names, flags, paths, package
 names, `aigw check` depths and readiness JSON values stay in Latin type.
 
 | English                                                                                | 中文                                                             | Source                                                                                         |

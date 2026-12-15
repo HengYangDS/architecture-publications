@@ -34,8 +34,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 956,
-          "end_line": 993,
+          "line": 1366,
+          "end_line": 1403,
           "label": "4.0.0"
         }
       ]
@@ -49,8 +49,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 937,
-          "end_line": 947,
+          "line": 1347,
+          "end_line": 1357,
           "label": "4.1.0"
         }
       ]
@@ -65,8 +65,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 890,
-          "end_line": 910,
+          "line": 1300,
+          "end_line": 1320,
           "label": "5.0.0"
         }
       ]
@@ -80,8 +80,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 858,
-          "end_line": 873,
+          "line": 1268,
+          "end_line": 1283,
           "label": "5.0.3"
         }
       ]
@@ -95,8 +95,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 809,
-          "end_line": 830,
+          "line": 1219,
+          "end_line": 1240,
           "label": "5.1.0"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 672,
-          "end_line": 696,
+          "line": 1082,
+          "end_line": 1106,
           "label": "7.0.0"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 656,
-          "end_line": 670,
+          "line": 1066,
+          "end_line": 1080,
           "label": "7.0.1"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 600,
-          "end_line": 629,
+          "line": 1010,
+          "end_line": 1039,
           "label": "7.0.4"
         }
       ]
@@ -156,8 +156,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 567,
-          "end_line": 574,
+          "line": 977,
+          "end_line": 984,
           "label": "7.0.6"
         }
       ]
@@ -171,8 +171,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 442,
-          "end_line": 507,
+          "line": 852,
+          "end_line": 917,
           "label": "7.0.12"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 276,
-          "end_line": 440,
+          "line": 686,
+          "end_line": 850,
           "label": "8.0.0"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 211,
-          "end_line": 274,
+          "line": 621,
+          "end_line": 684,
           "label": "9.0.0"
         }
       ]
@@ -218,8 +218,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 186,
-          "end_line": 209,
+          "line": 596,
+          "end_line": 619,
           "label": "9.1.0"
         }
       ]
@@ -233,8 +233,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 160,
-          "end_line": 172,
+          "line": 570,
+          "end_line": 582,
           "label": "9.3.0"
         }
       ]
@@ -249,8 +249,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 130,
-          "end_line": 158,
+          "line": 540,
+          "end_line": 568,
           "label": "10.0.0"
         }
       ]
@@ -264,8 +264,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 85,
-          "end_line": 93,
+          "line": 495,
+          "end_line": 504,
           "label": "10.1.0"
         }
       ]
@@ -279,8 +279,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 41,
-          "end_line": 51,
+          "line": 451,
+          "end_line": 461,
           "label": "10.2.0"
         }
       ]
@@ -294,9 +294,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 39,
+          "line": 425,
+          "end_line": 449,
           "label": "10.3.0"
+        }
+      ]
+    },
+    {
+      "id": "v1100",
+      "at": "2026-12-11T18:23:02+08:00",
+      "lane": "repository",
+      "kind": "change",
+      "title": "v11.0.0 职责只写在主题里",
+      "detail": "质量规格与仓库治理规格连同另外三份规格的十六条要求撤下；原来的说法分别归已安装的 ETHOS、某项声明、贡献指南、某个主题或某条保留的要求，各带理由。十二月以前归档的 81 项变更离开 `openspec/changes/archive/`，每一项仍留在 Git 历史里。DR-0007 定下工作职责只写在主题里。章程的停止规则列出五种情形，成员同样适用；部门工作技能包只把智能体引向某个发布标签上的任务地图，不写规则；SECURITY.md 给出私下报告问题的途径。工作评分从“职级、绩效档位与成长”撤下。",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 54,
+          "label": "11.0.0"
         }
       ]
     }

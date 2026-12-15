@@ -7,7 +7,7 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 - [An upgrade keeps admitting turns](block:p-handoff): the successor process inherits the listening socket, and the old one finishes what it accepted.[](source:readme-handoff)
 - [Every installation step is journaled](block:p-install), so `recover` finishes or undoes an interrupted one.[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.3 · commit ebe03dd · its source and its own documents"
+@answer scope="OpenAI Responses Proxy v8.0.9 · commit 3720b7f · its source and its own documents"
 @meta locale=en style=editorial feedback_links=false
 @source readme-what title="What the proxy is" path="README.md" lines=3:6
 @source readme-portable title="No conversation storage is edited" path="README.md" lines=11:12
@@ -15,18 +15,18 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source readme-linux title="Supervision on Linux" path="README.md" lines=48:58
 @source readme-macos title="The watchdog on macOS" path="README.md" lines=60:68
 @source readme-install title="Installing a signed asset" path="README.md" lines=82:85
-@source readme-install-tx title="Installation as a transaction" path="README.md" lines=97:105
-@source readme-routes title="A base URL that names the upstream" path="README.md" lines=123:136
-@source readme-status title="What status reports" path="README.md" lines=177:191
-@source readme-purge title="Purging exact files" path="README.md" lines=207:213
-@source readme-generations title="Generations and the selector" path="README.md" lines=215:222
-@source readme-handoff title="Admission-preserving handoff" path="README.md" lines=227:234
-@source readme-compat title="Compatibility behavior" path="README.md" lines=240:260
-@source readme-deadline title="One exchange deadline" path="README.md" lines=262:283
-@source readme-agent title="Collaboration messages as sent" path="README.md" lines=285:288
-@source readme-request title="Request boundary" path="README.md" lines=292:340
-@source readme-body title="Body admission" path="README.md" lines=342:349
-@source readme-evidence title="Runtime evidence" path="README.md" lines=371:381
+@source readme-install-tx title="Installation as a transaction" path="README.md" lines=100:108
+@source readme-routes title="A base URL that names the upstream" path="README.md" lines=126:139
+@source readme-status title="What status reports" path="README.md" lines=180:194
+@source readme-purge title="Purging exact files" path="README.md" lines=210:216
+@source readme-generations title="Generations and the selector" path="README.md" lines=218:225
+@source readme-handoff title="Admission-preserving handoff" path="README.md" lines=230:237
+@source readme-compat title="Compatibility behavior" path="README.md" lines=243:263
+@source readme-deadline title="One exchange deadline" path="README.md" lines=265:286
+@source readme-agent title="Collaboration messages as sent" path="README.md" lines=288:291
+@source readme-request title="Request boundary" path="README.md" lines=295:343
+@source readme-body title="Body admission" path="README.md" lines=345:352
+@source readme-evidence title="Runtime evidence" path="README.md" lines=374:384
 @source arch-authority title="Who owns which state" path="docs/architecture/authority-and-runtime-boundary.md" lines=40:50
 @source arch-projection title="What the projection removes" path="docs/architecture/authority-and-runtime-boundary.md" lines=232:245
 @source arch-agent title="Encrypted agent messages" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:263
@@ -69,14 +69,14 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source code-capacity title="Input-length and media-budget refusals" path="src/openai_responses_proxy/relay/exchange.py" lines=382:393
 @source code-signature title="Verifying the signature" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=295:333
 @source code-artifact title="Admitting the archive" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=223:292
-@source code-begin title="Beginning a transaction" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=393:470
-@source code-downgrade title="Downgrade and replay refused" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=416:421
-@source code-materialize title="Materializing the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=140:201
-@source code-activate title="Activating the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=203:238
+@source code-begin title="Beginning a transaction" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=391:470
+@source code-downgrade title="Downgrade and replay refused" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=414:419
+@source code-materialize title="Materializing the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=138:199
+@source code-activate title="Activating the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=201:236
 @source code-finalize title="Finalizing the installation" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=44:65
-@source code-rollback title="Rolling back" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=257:273
-@source code-recover title="Recovering from the journal" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=25:157
-@source code-close title="Closing an unwritten transaction" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=160:167
+@source code-rollback title="Rolling back" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=255:271
+@source code-recover title="Recovering from the journal" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=28:161
+@source code-close title="Closing an unwritten transaction" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=164:183
 @source code-recover-wait title="Waiting before a restoration" path="src/openai_responses_proxy/lifecycle/control.py" lines=442:488
 @source code-strategy title="Both handoff capabilities" path="src/openai_responses_proxy/lifecycle/deployment/strategy.py" lines=49:59
 @source code-incompatible title="An incompatible runtime is refused" path="src/openai_responses_proxy/lifecycle/deployment/apply.py" lines=117:120
@@ -113,27 +113,28 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source code-activate-carrier title="Each role loads its carrier" path="src/openai_responses_proxy/lifecycle/runtime_spec.py" lines=149:156
 @source code-carrier-schema title="A carrier must hold every field" path="src/openai_responses_proxy/lifecycle/runtime_spec.py" lines=159:166
 @source code-earlier-shape title="A payload of an earlier shape" path="src/openai_responses_proxy/lifecycle/generation.py" lines=98:103
-@source readme-eligibility title="A payload of 7.0.2 or earlier" path="README.md" lines=116:119
+@source readme-eligibility title="A payload of 7.0.2 or earlier" path="README.md" lines=119:122
 @source code-status-next title="One next command per state" path="src/openai_responses_proxy/cli/outcome.py" lines=37:43
 @source code-lock title="One lifecycle writer" path="src/openai_responses_proxy/cli/application.py" lines=67:86
 @source code-options title="What the port and deadline options accept" path="src/openai_responses_proxy/cli/options.py" lines=32:73
-@source readme-port title="The default port" path="README.md" lines=87:95
-@source readme-budgets title="Limits a fresh installation may choose" path="README.md" lines=351:367
+@source readme-port title="The default port" path="README.md" lines=90:98
+@source readme-budgets title="Limits a fresh installation may choose" path="README.md" lines=354:370
 @source code-defaults title="Runtime defaults" path="src/openai_responses_proxy/runtime/config.py" lines=66:82
 @source code-platforms title="Release platforms" path="src/openai_responses_proxy/product_identity.py" lines=13:20
-@source changelog-100 title="The 1.0.0 release" path="CHANGELOG.md" lines=2380:2386
-@source changelog-202 title="Renamed in 2.0.2" path="CHANGELOG.md" lines=1775:1785
-@source changelog-500 title="Renamed in 5.0.0" path="CHANGELOG.md" lines=875:882
-@source changelog-5111 title="The 5.1.11 release" path="CHANGELOG.md" lines=446:459
-@source changelog-5112 title="The 5.1.12 release" path="CHANGELOG.md" lines=424:444
-@source changelog-600 title="The 6.0.0 release" path="CHANGELOG.md" lines=368:422
-@source changelog-601 title="The 6.0.1 release" path="CHANGELOG.md" lines=328:366
-@source changelog-602 title="The 6.0.2 release" path="CHANGELOG.md" lines=275:326
-@source changelog-603 title="The 6.0.3 release" path="CHANGELOG.md" lines=245:273
-@source changelog-800 title="The 8.0.0 release" path="CHANGELOG.md" lines=135:177
-@source changelog-801 title="The 8.0.1 release" path="CHANGELOG.md" lines=76:133
-@source changelog-802 title="The 8.0.2 release" path="CHANGELOG.md" lines=54:74
-@source changelog-803 title="The 8.0.3 release" path="CHANGELOG.md" lines=11:52
+@source changelog-100 title="The 1.0.0 release" path="CHANGELOG.md" lines=2653:2659
+@source changelog-202 title="Renamed in 2.0.2" path="CHANGELOG.md" lines=2048:2058
+@source changelog-500 title="Renamed in 5.0.0" path="CHANGELOG.md" lines=1148:1155
+@source changelog-5111 title="The 5.1.11 release" path="CHANGELOG.md" lines=719:732
+@source changelog-5112 title="The 5.1.12 release" path="CHANGELOG.md" lines=697:717
+@source changelog-600 title="The 6.0.0 release" path="CHANGELOG.md" lines=641:695
+@source changelog-601 title="The 6.0.1 release" path="CHANGELOG.md" lines=601:639
+@source changelog-602 title="The 6.0.2 release" path="CHANGELOG.md" lines=548:599
+@source changelog-603 title="The 6.0.3 release" path="CHANGELOG.md" lines=518:546
+@source changelog-800 title="The 8.0.0 release" path="CHANGELOG.md" lines=408:450
+@source changelog-801 title="The 8.0.1 release" path="CHANGELOG.md" lines=349:406
+@source changelog-802 title="The 8.0.2 release" path="CHANGELOG.md" lines=327:347
+@source changelog-803 title="The 8.0.3 release" path="CHANGELOG.md" lines=284:325
+@source changelog-809 title="The 8.0.9 release" path="CHANGELOG.md" lines=11:34
 
 ## Who sends traffic through the proxy, and what does it leave to others? {#p-context}
 
@@ -263,7 +264,7 @@ Installation never downloads dependencies or reads provider credentials.[](sourc
 | step-tx-finalized | Finalized | Only a listener reporting the candidate's identity finalizes. Older generations are then removed by their recorded bytes.[](source:code-finalize)[](source:arch-selector) | tx-life | tx-finalized |
 | step-tx-recovery | Recovery required | The journal stays, and `recover` reads the running listener's identity to finish or restore. Before it restores an activated upgrade or rollback whose previous release still serves, it waits 121 seconds and reads health again.[](source:code-recover)[](source:code-recover-wait)[](source:arch-completion)[](source:changelog-602) | tx-life | tx-recovery |
 | step-tx-rolled-back | Rolled back | The prior selection and command link return, and only the candidate's recorded files are deleted.[](source:code-rollback)[](source:arch-deletion) | tx-life | tx-rolled-back |
-| step-tx-closed | Closed | A transaction that wrote nothing is closed without any other effect.[](source:code-close) | tx-life | tx-closed |
+| step-tx-closed | Closed | A prepared transaction that selected no candidate is closed after its leftovers are proved to be only its own.[](source:code-close) | tx-life | tx-closed |
 
 @callout level=warning title="An installation from 5.0.6 or earlier is refused"
 | A runtime configuration without the body, catalog and SSE limits is refused, and so is a payload manifest without its receipt digest. On macOS a launch agent without the Aqua and Background session pair is refused too. Each fails with its reason and changes nothing. Remove such an installation with the release that wrote it, then install this one.[](source:code-carrier-schema)[](source:changelog-600) |
@@ -330,9 +331,9 @@ These are the macOS defaults; Linux follows XDG directories.[](source:code-roots
 
 ## How did the proxy get here? {#p-history}
 
-The proxy went from 1.0.0 in July 2026 to 8.0.3 in December, and changed its name twice on the way.[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-803) Below are twenty-three of its releases that changed what a client or an operator meets.
+The proxy went from 1.0.0 in July 2026 to 8.0.9 in December, and changed its name twice on the way.[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-809) Below are twenty-three of its releases that changed what a client or an operator meets.
 
-The 8.0.2 and 8.0.3 releases changed the release procedure, the repository's tools and the pinned versions of its dependencies.[](source:changelog-802)[](source:changelog-803) The 8.0.3 release also dropped support for Python 3.12 and 3.13, and the release assets still bundle Python 3.14.10.[](source:changelog-803) Neither release changed what a client or an operator meets, so the timeline leaves both out.
+The eight releases from 8.0.2 to 8.0.9 changed the release procedure, the repository's tools, its documents and the pinned versions of its dependencies.[](source:changelog-802)[](source:changelog-809) 8.0.3 dropped support for Python 3.12 and 3.13.[](source:changelog-803) None of them changed what a client or an operator meets, so the timeline leaves all eight out.
 
 @diagram timeline id=history source=history.timeline.json title="How the proxy got here"
 

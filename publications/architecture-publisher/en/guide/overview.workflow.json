@@ -107,13 +107,13 @@
       "id": "ov-compile",
       "lane": "ov-lane-typeset",
       "type": "external",
-      "label": "Set in the edition",
+      "label": "Set in the plates",
       "sources": [
         {
-          "path": "src/edition/typeset.mjs",
+          "path": "src/plates/typeset.mjs",
           "line": 80,
           "end_line": 93,
-          "label": "In the edition"
+          "label": "In the plates"
         }
       ]
     },

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "视图如何成为图册中的一页",
+    "title": "视图怎样成为图版，图版怎样成为 PDF",
     "output": "edition.html",
     "quality_profile": "showcase",
     "locale": "zh-CN",
@@ -122,7 +122,7 @@
       "label": "一遍排版",
       "sources": [
         {
-          "path": "src/edition/typeset.mjs",
+          "path": "src/plates/typeset.mjs",
           "line": 23,
           "end_line": 27,
           "label": "Edition"
@@ -150,7 +150,7 @@
       "label": "PDF 与各页图像",
       "sources": [
         {
-          "path": "src/edition/typeset.mjs",
+          "path": "src/plates/typeset.mjs",
           "line": 153,
           "end_line": 174,
           "label": "Images"

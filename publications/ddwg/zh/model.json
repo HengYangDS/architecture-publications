@@ -5,17 +5,17 @@
   "locale": "zh-CN",
   "title": "数据部门工作指南",
   "question": "怎样把读者引到某项工作适用的规则？指南要改，又怎样提出、检查和发布？",
-  "summary": "一张任务地图把每个工作问题引到八个主题之一，章程居首。指南及其维护须满足的要求，写在六份 OpenSpec 能力规格里。每项改动都要由已安装的 ETHOS 准入和核验，已签名的版本再分别发到各个代码托管平台。",
-  "scope": "v10.3.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、维护文档、OpenSpec 工作空间和其中的六份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置和 CI 配置。",
+  "summary": "一张任务地图把每个工作问题引到八个主题之一，章程居首。仓库对读者、引用方和维护者的承诺写在三份 OpenSpec 能力规格里；贡献指南管改动的路径，每项改动都由已安装的 ETHOS 准入、核验并发布，各平台凭各自的证据算发布。",
+  "scope": "v11.0.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出两类文件：一类生成、安装或运行对方组件，另一类用链接、写明的路径或需求把读者引到对方、把职责交给对方或约束对方。",
-    "八个主题之间只画指向章程的链接；指回入口、任务地图或“仓库变更与发布”的链接，以及别的文档已经给出的指引，都不画。",
+    "八个主题之间只画指向章程的链接；指回入口、任务地图或贡献指南的链接，以及别的文档已经给出的指引，都不画。",
     "已归档的正式变更历史不在范围内。这里讲文档和检查本身，不讲部门实际用得怎样。"
   ],
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "019e53b92b0657061fe2939d20707535d72d5019"
+    "revision": "0ca7994313b7998391b816b918f881bb1c3e3f84"
   },
   "coverage": {
     "exclude": [
@@ -103,7 +103,7 @@
     "blocks": [
       {
         "title": "一条规则，只归一处",
-        "text": "每条规则只在一处维护。导航、范例、决策记录和治理页面都链接过去，不另写一遍。"
+        "text": "每条规则只在一处维护。导航、范例、决策记录和贡献指南都链接过去，不另写一遍。"
       },
       {
         "title": "紧急优先",
@@ -184,16 +184,16 @@
         "items": [
           ["OpenSpec 正式变更", "实质改动的意图、需求、设计，以及 tasks.md 里的进度"],
           ["已安装的 ETHOS", "改动归属、租约、准入、核验、验收和发布"],
-          ["仓库变更与发布", "权限、验收、发布和撤下的边界"],
-          ["贡献指南", "编辑、核验、安装 ETHOS、发布各用的具体命令"],
-          ["配置地图", "每项检查背后的原生配置"],
+          ["各个主题", "唯一写明工作职责的文字（DR-0007）"],
+          ["贡献指南", "改动的路径：编辑、检查、核验、落地、发布和撤下"],
+          ["门禁登记表", "每一套核验跑哪些已安装的门禁"],
           ["决策记录", "长期决策的理由和被否决的备选方案，不记任务或日志"]
         ]
       },
       {
         "title": "版本",
         "items": [
-          ["VERSION", "10.3.0，唯一的发布标识；变更日志跟着它走"],
+          ["VERSION", "11.0.0，唯一的发布标识；变更日志跟着它走"],
           ["标签", "已签名的 vX.Y.Z，与 VERSION 和对应的变更日志条目一致"]
         ],
         "view": "release"
@@ -308,6 +308,16 @@
       "files": ["AGENTS.md"]
     },
     {
+      "id": "department-skill",
+      "label": "部门工作 Skill",
+      "kind": "entry",
+      "details": {
+        "routes": "别的仓库里的智能体，按该项目指定的版本找到任务地图",
+        "states": "不写自己的规则、阈值或权限"
+      },
+      "files": [".agents/skills/"]
+    },
+    {
       "id": "task-map",
       "label": "任务地图",
       "kind": "map",
@@ -394,36 +404,29 @@
       "label": "决策记录",
       "kind": "record",
       "details": {
-        "收录": "DR-0001、DR-0004 和 DR-0005，每份五节"
+        "收录": "DR-0001、DR-0004 和 DR-0005，每份五节",
+        "keeps": "DR-0001、DR-0004、DR-0005、DR-0006、DR-0007 和 DR-0008，DR-0002 和 DR-0003 留在 Git 里"
       },
       "files": ["docs/decisions/"]
-    },
-    {
-      "id": "governance",
-      "label": "仓库变更与发布",
-      "kind": "policy",
-      "details": {
-        "负责": "权限、验收、发布和撤下的边界"
-      },
-      "files": ["docs/governance/"]
-    },
-    {
-      "id": "configuration-map",
-      "label": "配置地图",
-      "kind": "map",
-      "details": {
-        "指明": "每项检查背后的原生配置"
-      },
-      "files": ["docs/governance/configuration.md"]
     },
     {
       "id": "contributing",
       "label": "贡献指南",
       "kind": "procedure",
       "details": {
-        "负责": "编辑、核验、安装 ETHOS、发布各用的命令"
+        "负责": "编辑、核验、安装 ETHOS、发布各用的命令",
+        "owns": "改动的路径：编辑、检查、核验、落地、发布和撤下"
       },
       "files": ["CONTRIBUTING.md"]
+    },
+    {
+      "id": "security",
+      "label": "安全上报通道",
+      "kind": "policy",
+      "details": {
+        "routes": "安全或隐私问题走私密上报"
+      },
+      "files": ["SECURITY.md"]
     },
     {
       "id": "openspec-workspace",
@@ -431,7 +434,8 @@
       "kind": "workspace",
       "details": {
         "存放": "每项实质改动对应的一项正式变更",
-        "索引": "六份能力规格"
+        "索引": "六份能力规格",
+        "indexes": "三份能力规格"
       },
       "files": ["openspec/"]
     },
@@ -445,24 +449,6 @@
       "files": ["openspec/specs/guidance-discovery/"]
     },
     {
-      "id": "spec-work-practice",
-      "label": "工作实践",
-      "kind": "spec",
-      "details": {
-        "关注点": "把指南用到实际工作中"
-      },
-      "files": ["openspec/specs/work-practice/"]
-    },
-    {
-      "id": "spec-quality",
-      "label": "文档质量",
-      "kind": "spec",
-      "details": {
-        "关注点": "维护可读的源文件"
-      },
-      "files": ["openspec/specs/quality/"]
-    },
-    {
       "id": "spec-verification",
       "label": "核验",
       "kind": "spec",
@@ -470,15 +456,6 @@
         "关注点": "拿出检查过的结果"
       },
       "files": ["openspec/specs/verification/"]
-    },
-    {
-      "id": "spec-repository-governance",
-      "label": "仓库治理",
-      "kind": "spec",
-      "details": {
-        "关注点": "变更或验收源文件"
-      },
-      "files": ["openspec/specs/repository-governance/"]
     },
     {
       "id": "spec-publication",
@@ -494,7 +471,8 @@
       "label": "ETHOS 治理配置",
       "kind": "declaration",
       "details": {
-        "声明": "八个规范主题，任何路径的改动都算实质改动，本身不设核验门禁"
+        "声明": "八个规范主题，任何路径的改动都算实质改动，本身不设核验门禁",
+        "declares": "八个规范主题、所有路径都算实质改动，以及门禁登记表"
       },
       "files": [".ethos/profile.toml"]
     },
@@ -513,7 +491,8 @@
       "kind": "identity",
       "details": {
         "版本": "10.3.0",
-        "遵循": "SemVer 2.0.0 和 Keep a Changelog 1.1.0"
+        "遵循": "SemVer 2.0.0 和 Keep a Changelog 1.1.0",
+        "release": "11.0.0"
       },
       "files": ["VERSION", "CHANGELOG.md"]
     },
@@ -522,7 +501,8 @@
       "label": "工具安装",
       "kind": "input",
       "details": {
-        "版本": "Mise 和锁文件把 ETHOS 固定在 0.2.0-beta.12"
+        "版本": "Mise 和锁文件把 ETHOS 固定在 0.2.0-beta.12",
+        "pins": "经 Mise 及其锁文件安装 ETHOS 0.2.0-beta.14"
       },
       "files": [".config/mise/"]
     },
@@ -531,7 +511,8 @@
       "label": "检查配置",
       "kind": "input",
       "details": {
-        "存放": "Vale 和 Lychee 的配置，以及 Git 的文本属性和忽略规则"
+        "存放": "Vale 和 Lychee 的配置，以及 Git 的文本属性和忽略规则",
+        "holds": "Vale 风格与临时拼写增量，以及 Git 的文本和忽略规则"
       },
       "files": [".config/checks/", ".editorconfig", ".gitattributes", ".gitignore"]
     },
@@ -543,6 +524,15 @@
         "声明": "Runner、时限和 Mise 版本；本身不定义作业"
       },
       "files": [".config/ci/", ".config/checks/ci-projection/"]
+    },
+    {
+      "id": "gate-registry",
+      "label": "门禁登记表",
+      "kind": "input",
+      "details": {
+        "declares": "每一套核验跑哪些已安装的门禁，哪个要等到发布时才跑"
+      },
+      "files": ["system/gates.toml"]
     },
     {
       "id": "pipelines",
@@ -600,6 +590,20 @@
       "files": ["README.md"]
     },
     {
+      "id": "repository-entry-skill",
+      "from": "repository-entry",
+      "to": "department-skill",
+      "label": "optional for Agents",
+      "files": ["README.md"]
+    },
+    {
+      "id": "repository-entry-security",
+      "from": "repository-entry",
+      "to": "security",
+      "label": "private route",
+      "files": ["README.md"]
+    },
+    {
       "id": "agent-entry-task-map",
       "from": "agent-entry",
       "to": "task-map",
@@ -611,13 +615,6 @@
       "from": "agent-entry",
       "to": "charter",
       "label": "依据、底线",
-      "files": ["AGENTS.md"]
-    },
-    {
-      "id": "agent-entry-governance",
-      "from": "agent-entry",
-      "to": "governance",
-      "label": "改动前先读",
       "files": ["AGENTS.md"]
     },
     {
@@ -681,13 +678,6 @@
       "from": "task-map",
       "to": "decision-records",
       "label": "理由",
-      "files": ["docs/README.md"]
-    },
-    {
-      "id": "task-map-governance",
-      "from": "task-map",
-      "to": "governance",
-      "label": "变更权限",
       "files": ["docs/README.md"]
     },
     {
@@ -758,55 +748,6 @@
       ]
     },
     {
-      "id": "governance-contributing",
-      "from": "governance",
-      "to": "contributing",
-      "label": "规程",
-      "files": ["docs/governance/README.md"]
-    },
-    {
-      "id": "governance-configuration-map",
-      "from": "governance",
-      "to": "configuration-map",
-      "label": "原生配置",
-      "files": ["docs/governance/README.md"]
-    },
-    {
-      "id": "governance-decision-records",
-      "from": "governance",
-      "to": "decision-records",
-      "label": "长期决策的理由",
-      "files": ["docs/governance/change-and-release.md"]
-    },
-    {
-      "id": "governance-openspec-workspace",
-      "from": "governance",
-      "to": "openspec-workspace",
-      "label": "以正式变更为准",
-      "files": ["docs/governance/change-and-release.md"]
-    },
-    {
-      "id": "governance-ethos-profile",
-      "from": "governance",
-      "to": "ethos-profile",
-      "label": "不另设核验门禁",
-      "files": ["docs/governance/checks-and-ci.md"]
-    },
-    {
-      "id": "governance-release-declaration",
-      "from": "governance",
-      "to": "release-declaration",
-      "label": "平台、已验收内容的镜像",
-      "files": ["docs/governance/change-and-release.md"]
-    },
-    {
-      "id": "governance-edition",
-      "from": "governance",
-      "to": "edition",
-      "label": "发布标识",
-      "files": ["docs/governance/change-and-release.md"]
-    },
-    {
       "id": "contributing-tool-supply",
       "from": "contributing",
       "to": "tool-supply",
@@ -835,32 +776,11 @@
       "files": ["CONTRIBUTING.md"]
     },
     {
-      "id": "configuration-map-check-inputs",
-      "from": "configuration-map",
-      "to": "check-inputs",
-      "label": "检查配置",
-      "files": ["docs/governance/configuration.md"]
-    },
-    {
-      "id": "configuration-map-tool-supply",
-      "from": "configuration-map",
-      "to": "tool-supply",
-      "label": "ETHOS 安装",
-      "files": ["docs/governance/configuration.md"]
-    },
-    {
-      "id": "configuration-map-ci-parameters",
-      "from": "configuration-map",
-      "to": "ci-parameters",
-      "label": "CI 参数",
-      "files": ["docs/governance/configuration.md"]
-    },
-    {
       "id": "openspec-workspace-ethos",
       "from": "openspec-workspace",
       "to": "ethos",
       "label": "校验、规划",
-      "files": ["openspec/README.md", "openspec/config.yaml"]
+      "files": ["openspec/config.yaml"]
     },
     {
       "id": "spec-guidance-discovery-repository-entry",
@@ -884,67 +804,11 @@
       "files": ["openspec/specs/guidance-discovery/spec.md"]
     },
     {
-      "id": "spec-work-practice-decide",
-      "from": "spec-work-practice",
-      "to": "decide",
-      "label": "界定、记录",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-work-practice-deliver",
-      "from": "spec-work-practice",
-      "to": "deliver",
-      "label": "计划、状态",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-work-practice-data",
-      "from": "spec-work-practice",
-      "to": "data",
-      "label": "数据角色、用途",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-work-practice-communicate",
-      "from": "spec-work-practice",
-      "to": "communicate",
-      "label": "目的、写作",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-work-practice-human-agent",
-      "from": "spec-work-practice",
-      "to": "human-agent",
-      "label": "智能体边界",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-work-practice-evolve",
-      "from": "spec-work-practice",
-      "to": "evolve",
-      "label": "反馈、节奏",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-work-practice-grow",
-      "from": "spec-work-practice",
-      "to": "grow",
-      "label": "职级、绩效档位、责任委托",
-      "files": ["openspec/specs/work-practice/spec.md"]
-    },
-    {
-      "id": "spec-quality-check-inputs",
-      "from": "spec-quality",
-      "to": "check-inputs",
-      "label": "原生配置",
-      "files": ["openspec/specs/quality/spec.md"]
-    },
-    {
-      "id": "spec-quality-ethos",
-      "from": "spec-quality",
-      "to": "ethos",
-      "label": "内置检查",
-      "files": ["openspec/specs/quality/spec.md"]
+      "id": "spec-guidance-discovery-department-skill",
+      "from": "spec-guidance-discovery",
+      "to": "department-skill",
+      "label": "the Skill only routes",
+      "files": ["openspec/specs/guidance-discovery/spec.md"]
     },
     {
       "id": "spec-verification-ethos-profile",
@@ -968,25 +832,11 @@
       "files": ["openspec/specs/verification/spec.md"]
     },
     {
-      "id": "spec-repository-governance-openspec-workspace",
-      "from": "spec-repository-governance",
-      "to": "openspec-workspace",
-      "label": "意图以工作空间为准",
-      "files": ["openspec/specs/repository-governance/spec.md"]
-    },
-    {
-      "id": "spec-repository-governance-release-declaration",
-      "from": "spec-repository-governance",
-      "to": "release-declaration",
-      "label": "平台、已验收内容的镜像",
-      "files": ["openspec/specs/repository-governance/spec.md"]
-    },
-    {
-      "id": "spec-repository-governance-forges",
-      "from": "spec-repository-governance",
-      "to": "forges",
-      "label": "同一张已签名的提交图",
-      "files": ["openspec/specs/repository-governance/spec.md"]
+      "id": "spec-verification-gate-registry",
+      "from": "spec-verification",
+      "to": "gate-registry",
+      "label": "repository gate registry",
+      "files": ["openspec/specs/verification/spec.md"]
     },
     {
       "id": "spec-publication-edition",
@@ -1024,6 +874,13 @@
       "files": [".ethos/profile.toml"]
     },
     {
+      "id": "ethos-profile-gate-registry",
+      "from": "ethos-profile",
+      "to": "gate-registry",
+      "label": "gate registry",
+      "files": [".ethos/profile.toml"]
+    },
+    {
       "id": "ethos-profile-ethos",
       "from": "ethos-profile",
       "to": "ethos",
@@ -1056,7 +913,7 @@
       "from": "check-inputs",
       "to": "ethos",
       "label": "配置",
-      "files": ["docs/governance/configuration.md"]
+      "files": ["CONTRIBUTING.md", ".config/checks/vale/vale.ini"]
     },
     {
       "id": "ci-parameters-pipelines",
@@ -1085,6 +942,13 @@
       "to": "forges",
       "label": "在平台上运行",
       "files": [".github/workflows/ci.yml", ".gitlab-ci.yml"]
+    },
+    {
+      "id": "department-skill-task-map",
+      "from": "department-skill",
+      "to": "task-map",
+      "label": "same task map",
+      "files": [".agents/skills/data-department-work/SKILL.md"]
     }
   ],
   "views": [
@@ -1110,25 +974,25 @@
       "id": "readers",
       "title": "读者从哪里读起",
       "question": "每个入口把成员、智能体和维护者引向哪里？",
-      "summary": "成员先读仓库入口，由它进入任务地图，维护者则被引到贡献指南。智能体从智能体入口读起，再到任务地图；要改动仓库，先读“仓库变更与发布”。",
+      "summary": "成员先读仓库入口；它引向任务地图，并指出贡献指南和私密的安全上报通道。智能体从智能体入口开始，再到任务地图，改动之前先读贡献指南；可选的 Skill 让别的仓库里的智能体找到同一张地图。",
       "members": [
         "members",
         "repository-entry",
         "agent-entry",
         "task-map",
-        "governance",
-        "decision-records",
+        "department-skill",
+        "security",
         "contributing",
+        "decision-records",
         "spec-guidance-discovery"
       ]
     },
     {
       "id": "practice",
-      "title": "“工作实践”对各主题的要求",
+      "title": "每个主题对工作提出什么",
       "question": "哪项职责落在哪个主题？各主题共用哪些规则？",
-      "summary": "“工作实践”给章程之下的七个主题规定职责，比如要求“分析与决策”主题界定问题、留下记录。其中六个主题引用章程的风险分级，只有“沟通”除外；“实践与演进”和“职级、绩效档位与成长”还引用它的底线。",
+      "summary": "工作职责只由各个主题写明（DR-0007）。七个主题里有六个引用章程的风险分级，只有沟通没有引用；实践与演进、职级与成长还引用它的底线。",
       "members": [
-        "spec-work-practice",
         "decision-records",
         "charter",
         "decide",
@@ -1144,16 +1008,14 @@
       "id": "change",
       "title": "一项改动的提出与准入",
       "question": "一项改动记在哪里？由谁准入？",
-      "summary": "OpenSpec 工作空间为每项实质改动存放一项对应的正式变更，由 ETHOS 校验和规划。ETHOS 治理配置把任何路径的改动都算作实质改动，并把仓库绑定到已安装的 ETHOS，由后者负责准入。",
+      "summary": "OpenSpec 工作空间把每项实质改动承载为一项正式变更，由 ETHOS 校验和规划。ETHOS 配置把所有改动的路径都算作实质改动，把仓库绑到已安装的 ETHOS，其门禁登记表写明每套核验跑什么。",
       "members": [
-        "governance",
         "contributing",
-        "configuration-map",
         "decision-records",
         "openspec-workspace",
         "ethos-profile",
+        "gate-registry",
         "ethos",
-        "spec-repository-governance",
         "spec-verification"
       ]
     },
@@ -1161,15 +1023,14 @@
       "id": "checks",
       "title": "各项检查读什么",
       "question": "每项检查的原生配置放在哪里？CI 里又由什么运行这些检查？",
-      "summary": "配置地图指出每项检查读取的原生配置：ETHOS 的各项检查按“检查配置”运行，ETHOS 本身由“工具安装”负责安装。在 CI 里，由 CI 参数生成流水线，流水线安装锁定版本的 ETHOS，再运行全套检查。",
+      "summary": "门禁登记表写明每套核验跑哪些已安装的门禁；检查配置为 ETHOS 配置检查，工具配置负责安装。CI 流水线由 CI 参数生成，装上锁定版本的 ETHOS，跑全套核验。",
       "members": [
-        "configuration-map",
         "check-inputs",
         "tool-supply",
         "ci-parameters",
         "pipelines",
+        "gate-registry",
         "ethos",
-        "spec-quality",
         "spec-verification",
         "contributing"
       ]
@@ -1178,16 +1039,14 @@
       "id": "release",
       "title": "一个版本，两个平台",
       "question": "一个版本怎样定版，又怎样发布到 GitLab 和 GitHub？",
-      "summary": "维护者按贡献指南准备版本、定版，再在每个平台创建发行版。“发布配置”绑定 GitLab 和 GitHub 两个平台以及受保护的 v* 标签；已签名的版本分别发到每个平台。",
+      "summary": "维护者按贡献指南准备并打出发布，在各平台各建一个 Release。发布声明绑定两个平台和受保护的 v* 标签；每个平台凭自己的证据确认收到这次签名的发布。",
       "members": [
-        "governance",
         "contributing",
         "edition",
         "release-declaration",
         "pipelines",
         "forges",
-        "spec-publication",
-        "spec-repository-governance"
+        "spec-publication"
       ]
     }
   ],

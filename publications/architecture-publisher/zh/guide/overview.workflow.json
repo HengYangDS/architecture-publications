@@ -107,10 +107,10 @@
       "id": "ov-compile",
       "lane": "ov-lane-typeset",
       "type": "external",
-      "label": "排入图册",
+      "label": "排入图册文档",
       "sources": [
         {
-          "path": "src/edition/typeset.mjs",
+          "path": "src/plates/typeset.mjs",
           "line": 80,
           "end_line": 93,
           "label": "In the edition"

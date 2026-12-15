@@ -16,8 +16,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/openspec/commitment.py",
-          "line": 46,
-          "end_line": 58,
+          "line": 42,
+          "end_line": 54,
           "label": "编译"
         }
       ]
@@ -44,8 +44,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/proof.py",
-          "line": 419,
-          "end_line": 424,
+          "line": 411,
+          "end_line": 416,
           "label": "核验"
         }
       ]
@@ -58,8 +58,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/landing.py",
-          "line": 57,
-          "end_line": 70,
+          "line": 53,
+          "end_line": 66,
           "label": "落地"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/admission/prewrite.py",
-          "line": 118,
-          "end_line": 150,
+          "line": 114,
+          "end_line": 146,
           "label": "守卫"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/lane_lifecycle/start.py",
-          "line": 345,
-          "end_line": 355,
+          "line": 341,
+          "end_line": 351,
           "label": "开始"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/repo/hook/protocol.py",
-          "line": 24,
-          "end_line": 37,
+          "line": 20,
+          "end_line": 33,
           "label": "钩子"
         }
       ]
@@ -114,8 +114,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/publication/execution.py",
-          "line": 45,
-          "end_line": 62,
+          "line": 41,
+          "end_line": 58,
           "label": "推送"
         }
       ]

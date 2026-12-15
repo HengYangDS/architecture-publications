@@ -18,7 +18,7 @@
         {
           "path": "README.md",
           "line": 15,
-          "end_line": 16,
+          "end_line": 18,
           "label": "Readers"
         }
       ]
@@ -46,7 +46,7 @@
         {
           "path": "AGENTS.md",
           "line": 3,
-          "end_line": 7,
+          "end_line": 9,
           "label": "Agent entry"
         }
       ]
@@ -75,7 +75,7 @@
         {
           "path": "CONTRIBUTING.md",
           "line": 3,
-          "end_line": 4,
+          "end_line": 7,
           "label": "Audience"
         }
       ]
@@ -88,23 +88,37 @@
       "sources": [
         {
           "path": "CONTRIBUTING.md",
-          "line": 6,
-          "end_line": 11,
-          "label": "Before editing"
+          "line": 9,
+          "end_line": 17,
+          "label": "One owner"
         }
       ]
     },
     {
-      "id": "rd-governance",
-      "type": "security",
-      "label": "Repository change and release",
-      "sublabel": "the boundaries",
+      "id": "rd-skill",
+      "type": "backend",
+      "label": "Department work Skill",
+      "sublabel": "optional, routes only",
       "sources": [
         {
-          "path": "docs/governance/change-and-release.md",
-          "line": 12,
-          "end_line": 14,
-          "label": "Boundaries"
+          "path": ".agents/skills/README.md",
+          "line": 3,
+          "end_line": 5,
+          "label": "Optional Skill"
+        }
+      ]
+    },
+    {
+      "id": "rd-security",
+      "type": "security",
+      "label": "Security",
+      "sublabel": "private report",
+      "sources": [
+        {
+          "path": "SECURITY.md",
+          "line": 3,
+          "end_line": 8,
+          "label": "Private report"
         }
       ]
     }
@@ -136,10 +150,10 @@
       "label": "start at"
     },
     {
-      "id": "rd-e-agent-gov",
+      "id": "rd-e-agent-contributing",
       "from": "rd-agents",
-      "to": "rd-governance",
-      "label": "before a change"
+      "to": "rd-contributing",
+      "label": "change route"
     },
     {
       "id": "rd-e-maintain",
@@ -148,10 +162,16 @@
       "label": "read first"
     },
     {
-      "id": "rd-e-bounds",
-      "from": "rd-contributing",
-      "to": "rd-governance",
-      "label": "boundaries"
+      "id": "rd-e-skill",
+      "from": "rd-agents",
+      "to": "rd-skill",
+      "label": "optional"
+    },
+    {
+      "id": "rd-e-security",
+      "from": "rd-members",
+      "to": "rd-security",
+      "label": "private report"
     }
   ]
 }

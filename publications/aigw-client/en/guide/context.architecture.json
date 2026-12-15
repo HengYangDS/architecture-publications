@@ -30,7 +30,7 @@
       "sublabel": "reviewed, token-free",
       "sources": [
         {
-          "path": "docs/concepts/product-concepts.md",
+          "path": "docs/reference/product-concepts.md",
           "line": 56,
           "end_line": 59,
           "label": "Team file"
