@@ -44,8 +44,8 @@
       "sources": [
         {
           "path": "internal/domain/clients.go",
-          "line": 254,
-          "end_line": 272,
+          "line": 287,
+          "end_line": 305,
           "label": "ClientBinding"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "internal/domain/model.go",
-          "line": 99,
-          "end_line": 113,
+          "line": 97,
+          "end_line": 111,
           "label": "Model"
         }
       ]
@@ -118,8 +118,8 @@
       "sources": [
         {
           "path": "internal/domain/model.go",
-          "line": 88,
-          "end_line": 97,
+          "line": 86,
+          "end_line": 95,
           "label": "Family"
         }
       ]
@@ -150,8 +150,8 @@
       "sources": [
         {
           "path": "internal/domain/model.go",
-          "line": 79,
-          "end_line": 86,
+          "line": 77,
+          "end_line": 84,
           "label": "Provider"
         }
       ]

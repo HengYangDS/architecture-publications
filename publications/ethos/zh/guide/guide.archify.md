@@ -7,7 +7,7 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 - [每次改动都要经过编译和判定，当场放行，再用精确的 compare-and-swap 执行](block:p-plan)。[](source:invariants)
 - [每种证据只证明自己那个层面](block:p-evidence)，所以本地核验不是防伪保证。[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0-beta.13 · 提交 67e8734 · 它的源码和文档 · 核验耗时实测于 2026-11-19，所用版本为 v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0-beta.15 · 提交 9eab17b · 它的源码和文档 · 核验耗时实测于 2026-11-19，所用版本为 v0.2.0-beta.10"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source kernel title="内核" path="README.md" lines=98:105
 @source native title="哪些保持原生" path="README.md" lines=24:27
@@ -15,61 +15,61 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source isomorphic title="同构治理" path="README.md" lines=31:36
 @source status title="范围有限的读取入口" path="README.md" lines=54:56
 @source maturity-readme title="内核与完整的承诺" path="README.md" lines=16:22
-@source product-kernel title="信任内核" path="docs/governance/product-design-contract.md" lines=29:34
-@source promise title="承诺" path="docs/governance/product-design-contract.md" lines=36:40
-@source root-constraint title="根本约束" path="docs/governance/product-design-contract.md" lines=48:55
-@source custom-code title="ETHOS 在哪里自己写代码" path="docs/governance/product-design-contract.md" lines=60:67
-@source carrier title="OpenSpec：唯一的意图载体" path="docs/governance/product-design-contract.md" lines=123:130
-@source continuation title="唯一的下一步" path="docs/governance/product-design-contract.md" lines=189:195
-@source reconcile title="所有通道共用一个协调器" path="docs/governance/product-design-contract.md" lines=275:277
-@source new-entity title="新增实体前的三个问题" path="docs/governance/product-design-contract.md" lines=347:357
-@source surfaces title="公开入口" path="docs/governance/product-design-contract.md" lines=368:378
-@source experience title="体验是内核的属性" path="docs/governance/product-design-contract.md" lines=380:392
-@source planes title="证据层面" path="docs/governance/product-design-contract.md" lines=498:502
-@source independent title="何时采用独立检验" path="docs/governance/product-design-contract.md" lines=504:508
-@source non-authorizing title="只是输入，不构成授权" path="docs/governance/product-design-contract.md" lines=532:537
-@source invariants title="不变量" path="docs/governance/product-design-contract.md" lines=586:603
-@source axioms title="工程公理" path="system/axioms.md" lines=15:31
-@source service title="唯一的应用服务" path="docs/plans/terminal-governance-product-design.md" lines=402:405
-@source recovery title="从仓库证据恢复" path="docs/plans/terminal-governance-product-design.md" lines=420:422
-@source resume title="另一个 Agent 接手" path="docs/plans/terminal-governance-product-design.md" lines=172:176
-@source route title="余下的路线" path="docs/plans/terminal-governance-product-design.md" lines=157:161
-@source acceptance title="按任务验收" path="docs/plans/terminal-governance-product-design.md" lines=424:428
-@source mcp-authority title="标签和先前的检查都不授权" path="docs/architecture/mcp-server.md" lines=28:31
-@source mcp-open title="MCP 符合性仍待鉴定" path="docs/architecture/mcp-server.md" lines=33:40
-@source standards title="外部标准经适配器接入" path="docs/architecture/protocol-contracts.md" lines=18:22
-@source state-home title="状态存放在哪里" path="docs/architecture/local-state.md" lines=19:27
-@source runtime-home title="公共目录中的运行时和钩子" path="docs/architecture/local-state.md" lines=29:34
-@source host-store title="主机存储" path="docs/architecture/local-state.md" lines=53:57
-@source lease-fields title="租约的四个字段" path="docs/architecture/local-state.md" lines=150:155
-@source adopt-writes title="接入写入什么" path="docs/architecture/adoption-profiles.md" lines=18:33
+@source product-kernel title="信任内核" path="docs/governance/product-design-contract.md" lines=35:42
+@source promise title="承诺" path="docs/governance/product-design-contract.md" lines=48:54
+@source root-constraint title="根本约束" path="docs/governance/product-design-contract.md" lines=61:71
+@source custom-code title="ETHOS 在哪里自己写代码" path="docs/governance/product-design-contract.md" lines=74:82
+@source carrier title="OpenSpec：唯一的意图载体" path="docs/governance/product-design-contract.md" lines=130:139
+@source continuation title="唯一的下一步" path="docs/governance/product-design-contract.md" lines=188:194
+@source reconcile title="所有通道共用一个协调器" path="docs/governance/product-design-contract.md" lines=268:270
+@source new-entity title="新增实体前的三个问题" path="docs/governance/product-design-contract.md" lines=315:326
+@source surfaces title="公开入口" path="docs/governance/adoption-contract.md" lines=47:57
+@source experience title="体验是内核的属性" path="docs/governance/adoption-contract.md" lines=59:71
+@source planes title="证据层面" path="docs/governance/product-design-contract.md" lines=359:364
+@source independent title="何时采用独立检验" path="docs/governance/product-design-contract.md" lines=364:369
+@source non-authorizing title="只是输入，不构成授权" path="docs/governance/product-design-contract.md" lines=389:396
+@source invariants title="不变量" path="docs/governance/product-design-contract.md" lines=438:455
+@source axioms title="工程公理" path="system/axioms.md" lines=13:31
+@source service title="唯一的应用服务" path="docs/plans/terminal-governance-product-design.md" lines=401:404
+@source recovery title="从仓库证据恢复" path="docs/plans/terminal-governance-product-design.md" lines=419:421
+@source resume title="另一个 Agent 接手" path="docs/plans/terminal-governance-product-design.md" lines=171:175
+@source route title="余下的路线" path="docs/plans/terminal-governance-product-design.md" lines=156:160
+@source acceptance title="按任务验收" path="docs/plans/terminal-governance-product-design.md" lines=423:427
+@source mcp-authority title="标签和先前的检查都不授权" path="docs/architecture/mcp-server.md" lines=27:30
+@source mcp-open title="MCP 符合性仍待鉴定" path="docs/architecture/mcp-server.md" lines=32:39
+@source standards title="外部标准经适配器接入" path="docs/architecture/protocol-contracts.md" lines=17:21
+@source state-home title="状态存放在哪里" path="docs/architecture/local-state.md" lines=18:26
+@source runtime-home title="公共目录中的运行时和钩子" path="docs/architecture/local-state.md" lines=28:33
+@source host-store title="主机存储" path="docs/architecture/local-state.md" lines=52:56
+@source lease-fields title="租约的四个字段" path="docs/architecture/local-state.md" lines=150:157
+@source adopt-writes title="接入写入什么" path="docs/architecture/adoption-profiles.md" lines=15:28
 @source adopt-keeps title="保留原生配置" path="docs/architecture/adoption-profiles.md" lines=60:67
 @source adopt-pin title="用发布版接入时固定版本" path="docs/architecture/adoption-profiles.md" lines=35:38
 @source adopt-preview title="先预览，再应用" path="docs/architecture/adoption-profiles.md" lines=69:78
-@source first-change title="写受版本管理的文件之前" path="docs/guides/quickstart.md" lines=119:126
-@source plan-contract title="TransitionPlan 契约" path="docs/architecture/transition-plan.md" lines=39:50
-@source plan-steps title="规划代数" path="docs/architecture/transition-plan.md" lines=24:32
-@source authorization title="授权与预期的 HEAD" path="docs/architecture/runner-and-mutation.md" lines=22:25
-@source write-boundary title="写入边界" path="docs/architecture/runner-and-mutation.md" lines=27:36
-@source candidate-train title="候选分支" path="docs/architecture/runner-and-mutation.md" lines=38:43
-@source stale title="候选分支基线过时" path="docs/architecture/runner-and-mutation.md" lines=43:46
-@source coordination title="共用一个仓库的通道" path="docs/architecture/runner-and-mutation.md" lines=60:69
-@source shared-proof title="所有工作区共用一份核验结果" path="docs/architecture/runner-and-mutation.md" lines=76:79
-@source archive title="归档正式变更" path="docs/architecture/runner-and-mutation.md" lines=107:114
-@source compensate title="补偿被拒的归档" path="docs/architecture/runner-and-mutation.md" lines=114:117
-@source closeout title="已验收根目录的收尾" path="docs/architecture/runner-and-mutation.md" lines=139:141
-@source retire title="让已落地的通道退役" path="docs/architecture/runner-and-mutation.md" lines=96:100
-@source runtime title="唯一选定的运行时" path="docs/architecture/runner-and-mutation.md" lines=150:155
-@source publish-preview title="平台发布预览" path="docs/architecture/runner-and-mutation.md" lines=207:210
-@source publish title="发布到每个平台" path="docs/architecture/runner-and-mutation.md" lines=216:222
-@source verdict title="判定只有三种取值" path="docs/architecture/runner-and-mutation.md" lines=243:243
-@source proof-gates title="内置门禁与仓库自有门禁" path="docs/reference/command-plane.md" lines=348:352
-@source load-limit title="先就绪，再看主机负载" path="docs/reference/command-plane.md" lines=381:381
-@source standard-proof title="冻结头提交上的完整核验" path="docs/reference/command-plane.md" lines=354:357
-@source blank-lines title="各种格式的空行" path="docs/reference/configuration.md" lines=199:213
+@source first-change title="写受版本管理的文件之前" path="docs/guides/quickstart.md" lines=118:125
+@source plan-contract title="TransitionPlan 契约" path="docs/architecture/transition-plan.md" lines=38:49
+@source plan-steps title="规划代数" path="docs/architecture/transition-plan.md" lines=23:31
+@source authorization title="授权与预期的 HEAD" path="docs/architecture/runner-and-mutation.md" lines=21:24
+@source write-boundary title="写入边界" path="docs/architecture/runner-and-mutation.md" lines=26:35
+@source candidate-train title="候选分支" path="docs/architecture/runner-and-mutation.md" lines=37:42
+@source stale title="候选分支基线过时" path="docs/architecture/runner-and-mutation.md" lines=42:45
+@source coordination title="共用一个仓库的通道" path="docs/architecture/runner-and-mutation.md" lines=59:68
+@source shared-proof title="所有工作区共用一份核验结果" path="docs/architecture/runner-and-mutation.md" lines=75:78
+@source archive title="归档正式变更" path="docs/architecture/runner-and-mutation.md" lines=106:113
+@source compensate title="补偿被拒的归档" path="docs/architecture/runner-and-mutation.md" lines=113:116
+@source closeout title="已验收根目录的收尾" path="docs/architecture/runner-and-mutation.md" lines=138:140
+@source retire title="让已落地的通道退役" path="docs/architecture/runner-and-mutation.md" lines=95:99
+@source runtime title="唯一选定的运行时" path="docs/architecture/runner-and-mutation.md" lines=149:154
+@source publish-preview title="平台发布预览" path="docs/architecture/runner-and-mutation.md" lines=206:209
+@source publish title="发布到每个平台" path="docs/architecture/runner-and-mutation.md" lines=215:221
+@source verdict title="判定只有三种取值" path="docs/architecture/runner-and-mutation.md" lines=242:247
+@source proof-gates title="内置门禁与仓库自有门禁" path="docs/reference/command-plane.md" lines=364:368
+@source load-limit title="先就绪，再看主机负载" path="docs/reference/command-plane.md" lines=397:397
+@source standard-proof title="冻结头提交上的完整核验" path="docs/reference/command-plane.md" lines=370:373
+@source blank-lines title="各种格式的空行" path="docs/reference/configuration.md" lines=197:213
 @source gates-floor title="内置的核验门禁集" path="system/gates.toml" lines=5:7
-@source preflight title="测试之前的就绪层" path="src/ethos/adapters/gates/runner.py" lines=330:362
-@source ready-set title="数量有限且互相兼容的就绪集" path="src/ethos/adapters/gates/runner.py" lines=365:390
+@source preflight title="测试之前的就绪层" path="src/ethos/adapters/gates/runner.py" lines=334:366
+@source ready-set title="数量有限且互相兼容的就绪集" path="src/ethos/adapters/gates/runner.py" lines=369:394
 @source proof-boundary title="DR-0006：决定" path="docs/decisions/dr-0006-proof-trust-boundary.md" lines=34:44
 @source proof-alternatives title="DR-0006：被否决的方案" path="docs/decisions/dr-0006-proof-trust-boundary.md" lines=46:53
 @source paradigm-context title="DR-0012：发现的漂移" path="docs/decisions/dr-0012-repository-paradigm.md" lines=21:34
@@ -80,40 +80,40 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source list-rule title="Markdown 列表规则" path="src/ethos/repository/paradigm/markdown_spacing.py" lines=1:9
 @source text-layout title="规范文本的版式" path="src/ethos/repository/paradigm/text_layout.py" lines=1:6
 @source package-docstring title="包标记文件的文档字符串" path="src/ethos/repository/paradigm/packages.py" lines=1:5
-@source commitment title="编译 Commitment" path="src/ethos/adapters/openspec/commitment.py" lines=46:58
-@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=198:203
-@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=399:408
-@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=256:269
+@source commitment title="编译 Commitment" path="src/ethos/adapters/openspec/commitment.py" lines=44:56
+@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=196:201
+@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=397:406
+@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=254:267
 @source plan-class title="TransitionPlan" path="src/ethos/contracts/plan.py" lines=181:193
 @source node-class title="PlanNode" path="src/ethos/contracts/plan.py" lines=46:54
 @source plan-inputs title="PlanInputs" path="src/ethos/contracts/plan.py" lines=91:98
-@source prewrite title="写前准入守卫" path="src/ethos/adapters/admission/prewrite.py" lines=118:150
-@source lane title="开始一条工作通道" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=345:355
+@source prewrite title="写前准入守卫" path="src/ethos/adapters/admission/prewrite.py" lines=116:148
+@source lane title="开始一条工作通道" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=343:353
 @source lane-status title="查看通道状态" path="src/ethos/application/lane/lifecycle.py" lines=44:46
-@source worktree-record title="通道状态中的一个工作区" path="src/ethos/adapters/repo/status/workspace.py" lines=394:409
-@source hook title="唯一的钩子入口" path="src/ethos/adapters/repo/hook/protocol.py" lines=24:37
+@source worktree-record title="通道状态中的一个工作区" path="src/ethos/adapters/repo/status/workspace.py" lines=392:407
+@source hook title="唯一的钩子入口" path="src/ethos/adapters/repo/hook/protocol.py" lines=22:35
 @source staged-text title="pre-commit 放行的版式规则" path="src/ethos/adapters/repo/hook/staged_text.py" lines=1:7
-@source proof title="一个 HEAD 的核验" path="src/ethos/adapters/mutation/proof.py" lines=419:424
-@source landing title="落地到候选分支" path="src/ethos/adapters/mutation/landing.py" lines=57:70
-@source push title="向一个平台精确推送" path="src/ethos/adapters/mutation/publication/execution.py" lines=45:56
+@source proof title="一个 HEAD 的核验" path="src/ethos/adapters/mutation/proof.py" lines=415:420
+@source landing title="落地到候选分支" path="src/ethos/adapters/mutation/landing.py" lines=55:68
+@source push title="向一个平台精确推送" path="src/ethos/adapters/mutation/publication/execution.py" lines=43:54
 @source hosted-observe title="观察托管运行" path="src/ethos/application/publication/hosted.py" lines=1:5
 @source hosted-runs title="读取一个平台上的运行" path="src/ethos/adapters/mutation/publication/hosted_runs.py" lines=1:8
 @source peers title="声明过的平台" path=".ethos/release.toml" lines=12:25
 @source profile-declaration title="ETHOS 自己的治理配置" path=".ethos/profile.toml" lines=1:7
-@source python-range title="支持的 Python 版本" path="pyproject.toml" lines=1:6
-@source python-declared title="仓库自己声明的 Python 版本" path="src/ethos/contracts/paradigm/paradigm.toml" lines=460:472
-@source python-bound title="版本声明只写一个下限" path="src/ethos/contracts/paradigm/declaration.py" lines=343:344
-@source python-carrier title="载体自己设定的值" path="src/ethos/contracts/paradigm/declaration.py" lines=134:135
-@source branch-roles title="分支角色" path="src/ethos/contracts/paradigm/paradigm.toml" lines=66:73
-@source parameters title="单个文件的上限与门禁时限" path="src/ethos/contracts/paradigm/paradigm.toml" lines=110:145
-@source reporting title="只报告的义务" path="src/ethos/contracts/paradigm/paradigm.toml" lines=12:21
-@source changelog-first title="第一条记录：0.1.0-alpha.1" path="CHANGELOG.md" lines=3275:3281
-@source changelog-pinned title="本作品锁定的 0.2.0-beta.13" path="CHANGELOG.md" lines=33:48
-@source windows title="移除 Windows" path="CHANGELOG.md" lines=68:76
-@source host-refusal title="拒绝不受支持的主机" path="src/ethos/adapters/host.py" lines=10:13
-@source quiet-host title="主机空闲时省掉一轮等待" path="src/ethos/adapters/gates/proof_slot.py" lines=177:179
-@source structure-kept title="DR-0027：各仓库自留的部分" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=130:133
-@source structure-code title="DR-0027：0.2.0 之前不写代码" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=121:122
+@source python-range title="支持的 Python 版本" path="pyproject.toml" lines=1:7
+@source python-declared title="仓库自己声明的 Python 版本" path="src/ethos/contracts/paradigm/paradigm.toml" lines=613:625
+@source python-bound title="版本声明只写一个下限" path="src/ethos/contracts/paradigm/declaration.py" lines=457:458
+@source python-carrier title="载体自己设定的值" path="src/ethos/contracts/paradigm/declaration.py" lines=141:142
+@source branch-roles title="分支角色" path="src/ethos/contracts/paradigm/paradigm.toml" lines=79:86
+@source parameters title="单个文件的上限与门禁时限" path="src/ethos/contracts/paradigm/paradigm.toml" lines=121:160
+@source reporting title="只报告的义务" path="src/ethos/contracts/paradigm/paradigm.toml" lines=10:20
+@source changelog-first title="第一条记录：0.1.0-alpha.1" path="CHANGELOG.md" lines=3691:3697
+@source changelog-pinned title="本作品锁定的 0.2.0-beta.15" path="CHANGELOG.md" lines=15:270
+@source windows title="移除 Windows" path="CHANGELOG.md" lines=469:477
+@source host-refusal title="拒绝不受支持的主机" path="src/ethos/adapters/host.py" lines=8:11
+@source quiet-host title="主机空闲时省掉一轮等待" path="src/ethos/adapters/gates/proof_slot.py" lines=175:177
+@source structure-kept title="DR-0027：各仓库自留的部分" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=131:134
+@source structure-code title="DR-0027：0.2.0 之前不写代码" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=122:123
 
 ## 谁在使用 ETHOS，它又负责什么？ {#p-context}
 
@@ -332,7 +332,7 @@ xychart-beta horizontal
 
 ## ETHOS 怎样走到今天？ {#p-history}
 
-变更日志从 2026 年 6 月 30 日的 0.1.0-alpha.1 写起，写到 12 月 5 日的 0.2.0-beta.13。[](source:changelog-first)[](source:changelog-pinned)其间有十九个 0.2.0 版本改变了 ETHOS 为受治理的仓库所做的事，图中按预发布名标注。
+变更日志从 2026 年 6 月 30 日的 0.1.0-alpha.1 写起，写到 12 月 13 日的 0.2.0-beta.15。[](source:changelog-first)[](source:changelog-pinned)其间有二十一个 0.2.0 版本改变了 ETHOS 为受治理的仓库所做的事，图中按预发布名标注。
 
 @diagram timeline id=history source=history.timeline.json title="ETHOS 怎样走到今天"
 

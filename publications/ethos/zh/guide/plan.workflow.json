@@ -44,8 +44,8 @@
       "sources": [
         {
           "path": "docs/architecture/transition-plan.md",
-          "line": 39,
-          "end_line": 40,
+          "line": 37,
+          "end_line": 38,
           "label": "显式输入"
         }
       ]
@@ -58,8 +58,8 @@
       "sources": [
         {
           "path": "docs/architecture/transition-plan.md",
-          "line": 24,
-          "end_line": 32,
+          "line": 22,
+          "end_line": 30,
           "label": "代数"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "docs/architecture/transition-plan.md",
-          "line": 47,
-          "end_line": 48,
+          "line": 45,
+          "end_line": 46,
           "label": "存疑即阻止"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "docs/architecture/transition-plan.md",
-          "line": 45,
-          "end_line": 50,
+          "line": 43,
+          "end_line": 48,
           "label": "改动"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "docs/architecture/transition-plan.md",
-          "line": 49,
-          "end_line": 50,
+          "line": 47,
+          "end_line": 48,
           "label": "留下存证"
         }
       ]
@@ -114,8 +114,8 @@
       "sources": [
         {
           "path": "docs/architecture/runner-and-mutation.md",
-          "line": 243,
-          "end_line": 243,
+          "line": 242,
+          "end_line": 247,
           "label": "判定"
         }
       ]

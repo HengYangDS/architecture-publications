@@ -7,7 +7,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 - [升级期间继续放行每轮请求](block:p-handoff)：后继进程继承监听套接字，旧进程做完已接受的请求。[](source:readme-handoff)
 - [每个安装步骤都记入事务日志](block:p-install)，因此 `recover` 能完成或撤销中断的安装。[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.3 · 提交 ebe03dd · 源代码与项目自有文档"
+@answer scope="OpenAI Responses Proxy v8.0.9 · 提交 3720b7f · 源代码与项目自有文档"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="代理是什么" path="README.md" lines=3:6
 @source readme-portable title="不改动会话存储" path="README.md" lines=11:12
@@ -15,18 +15,18 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source readme-linux title="Linux 上的监管" path="README.md" lines=48:58
 @source readme-macos title="macOS 上的看门狗" path="README.md" lines=60:68
 @source readme-install title="安装已签名的资产" path="README.md" lines=82:85
-@source readme-install-tx title="安装即事务" path="README.md" lines=97:105
-@source readme-routes title="指明上游的基础 URL" path="README.md" lines=123:136
-@source readme-status title="status 报告什么" path="README.md" lines=177:191
-@source readme-purge title="只清除记下的文件" path="README.md" lines=207:213
-@source readme-generations title="各代与选择器" path="README.md" lines=215:222
-@source readme-handoff title="保持准入开放的交接" path="README.md" lines=227:234
-@source readme-compat title="兼容行为" path="README.md" lines=240:260
-@source readme-deadline title="同一个交互时限" path="README.md" lines=262:283
-@source readme-agent title="原样转发的协作消息" path="README.md" lines=285:288
-@source readme-request title="请求边界" path="README.md" lines=292:340
-@source readme-body title="请求体准入" path="README.md" lines=342:349
-@source readme-evidence title="运行时证据" path="README.md" lines=371:381
+@source readme-install-tx title="安装即事务" path="README.md" lines=100:108
+@source readme-routes title="指明上游的基础 URL" path="README.md" lines=126:139
+@source readme-status title="status 报告什么" path="README.md" lines=180:194
+@source readme-purge title="只清除记下的文件" path="README.md" lines=210:216
+@source readme-generations title="各代与选择器" path="README.md" lines=218:225
+@source readme-handoff title="保持准入开放的交接" path="README.md" lines=230:237
+@source readme-compat title="兼容行为" path="README.md" lines=243:263
+@source readme-deadline title="同一个交互时限" path="README.md" lines=265:286
+@source readme-agent title="原样转发的协作消息" path="README.md" lines=288:291
+@source readme-request title="请求边界" path="README.md" lines=295:343
+@source readme-body title="请求体准入" path="README.md" lines=345:352
+@source readme-evidence title="运行时证据" path="README.md" lines=374:384
 @source arch-authority title="哪些状态归谁" path="docs/architecture/authority-and-runtime-boundary.md" lines=40:50
 @source arch-projection title="投影去除什么" path="docs/architecture/authority-and-runtime-boundary.md" lines=232:245
 @source arch-agent title="加密的 Agent 消息" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:263
@@ -69,14 +69,14 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source code-capacity title="输入超长或媒体超预算的拒绝" path="src/openai_responses_proxy/relay/exchange.py" lines=382:393
 @source code-signature title="验证签名" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=295:333
 @source code-artifact title="归档包的准入" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=223:292
-@source code-begin title="开始事务" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=393:470
-@source code-downgrade title="拒绝降级与重装" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=416:421
-@source code-materialize title="候选落盘" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=140:201
-@source code-activate title="激活候选" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=203:238
+@source code-begin title="开始事务" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=391:470
+@source code-downgrade title="拒绝降级与重装" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=414:419
+@source code-materialize title="候选落盘" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=138:199
+@source code-activate title="激活候选" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=201:236
 @source code-finalize title="完结安装" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=44:65
-@source code-rollback title="回滚" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=257:273
-@source code-recover title="依据事务日志恢复" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=25:157
-@source code-close title="关闭未写入的事务" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=160:167
+@source code-rollback title="回滚" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=255:271
+@source code-recover title="依据事务日志恢复" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=28:161
+@source code-close title="关闭未写入的事务" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=164:183
 @source code-recover-wait title="还原之前的等待" path="src/openai_responses_proxy/lifecycle/control.py" lines=442:488
 @source code-strategy title="两项交接能力" path="src/openai_responses_proxy/lifecycle/deployment/strategy.py" lines=49:59
 @source code-incompatible title="拒绝不兼容的运行时" path="src/openai_responses_proxy/lifecycle/deployment/apply.py" lines=117:120
@@ -113,27 +113,28 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source code-activate-carrier title="每个角色加载自己的运行配置" path="src/openai_responses_proxy/lifecycle/runtime_spec.py" lines=149:156
 @source code-carrier-schema title="运行配置必须字段齐全" path="src/openai_responses_proxy/lifecycle/runtime_spec.py" lines=159:166
 @source code-earlier-shape title="更早载荷形态的一代" path="src/openai_responses_proxy/lifecycle/generation.py" lines=98:103
-@source readme-eligibility title="7.0.2 及更早版本的载荷" path="README.md" lines=116:119
+@source readme-eligibility title="7.0.2 及更早版本的载荷" path="README.md" lines=119:122
 @source code-status-next title="每种状态一条下一步命令" path="src/openai_responses_proxy/cli/outcome.py" lines=37:43
 @source code-lock title="唯一的生命周期写入者" path="src/openai_responses_proxy/cli/application.py" lines=67:86
 @source code-options title="端口与时限选项接受的取值" path="src/openai_responses_proxy/cli/options.py" lines=32:73
-@source readme-port title="默认端口" path="README.md" lines=87:95
-@source readme-budgets title="全新安装可另选的上限" path="README.md" lines=351:367
+@source readme-port title="默认端口" path="README.md" lines=90:98
+@source readme-budgets title="全新安装可另选的上限" path="README.md" lines=354:370
 @source code-defaults title="运行时默认值" path="src/openai_responses_proxy/runtime/config.py" lines=66:82
 @source code-platforms title="发布平台" path="src/openai_responses_proxy/product_identity.py" lines=13:20
-@source changelog-100 title="1.0.0 版" path="CHANGELOG.md" lines=2380:2386
-@source changelog-202 title="2.0.2 改名" path="CHANGELOG.md" lines=1775:1785
-@source changelog-500 title="5.0.0 改名" path="CHANGELOG.md" lines=875:882
-@source changelog-5111 title="5.1.11 版" path="CHANGELOG.md" lines=446:459
-@source changelog-5112 title="5.1.12 版" path="CHANGELOG.md" lines=424:444
-@source changelog-600 title="6.0.0 版" path="CHANGELOG.md" lines=368:422
-@source changelog-601 title="6.0.1 版" path="CHANGELOG.md" lines=328:366
-@source changelog-602 title="6.0.2 版" path="CHANGELOG.md" lines=275:326
-@source changelog-603 title="6.0.3 版" path="CHANGELOG.md" lines=245:273
-@source changelog-800 title="8.0.0 版" path="CHANGELOG.md" lines=135:177
-@source changelog-801 title="8.0.1 版" path="CHANGELOG.md" lines=76:133
-@source changelog-802 title="8.0.2 版" path="CHANGELOG.md" lines=54:74
-@source changelog-803 title="8.0.3 版" path="CHANGELOG.md" lines=11:52
+@source changelog-100 title="1.0.0 版" path="CHANGELOG.md" lines=2653:2659
+@source changelog-202 title="2.0.2 改名" path="CHANGELOG.md" lines=2048:2058
+@source changelog-500 title="5.0.0 改名" path="CHANGELOG.md" lines=1148:1155
+@source changelog-5111 title="5.1.11 版" path="CHANGELOG.md" lines=719:732
+@source changelog-5112 title="5.1.12 版" path="CHANGELOG.md" lines=697:717
+@source changelog-600 title="6.0.0 版" path="CHANGELOG.md" lines=641:695
+@source changelog-601 title="6.0.1 版" path="CHANGELOG.md" lines=601:639
+@source changelog-602 title="6.0.2 版" path="CHANGELOG.md" lines=548:599
+@source changelog-603 title="6.0.3 版" path="CHANGELOG.md" lines=518:546
+@source changelog-800 title="8.0.0 版" path="CHANGELOG.md" lines=408:450
+@source changelog-801 title="8.0.1 版" path="CHANGELOG.md" lines=349:406
+@source changelog-802 title="8.0.2 版" path="CHANGELOG.md" lines=327:347
+@source changelog-803 title="8.0.3 版" path="CHANGELOG.md" lines=284:325
+@source changelog-809 title="8.0.9 版" path="CHANGELOG.md" lines=11:34
 
 ## 谁通过代理发送流量，代理又把哪些事留给别人？ {#p-context}
 
@@ -263,7 +264,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 | step-tx-finalized | 已完结 | 只有监听器报告了候选的身份，事务才算完结。更早的各代随后按记录下的字节移除。[](source:code-finalize)[](source:arch-selector) | tx-life | tx-finalized |
 | step-tx-recovery | 需要恢复 | 事务日志保留；`recover` 读取运行中监听器的身份，据此完成或还原。已激活的升级或回滚，若此前的发布版本仍在服务，`recover` 先等 121 秒，再读一次健康状态，然后才还原。[](source:code-recover)[](source:code-recover-wait)[](source:arch-completion)[](source:changelog-602) | tx-life | tx-recovery |
 | step-tx-rolled-back | 已回滚 | 先前的选择和命令链接恢复原样，只删除候选中已记录的文件。[](source:code-rollback)[](source:arch-deletion) | tx-life | tx-rolled-back |
-| step-tx-closed | 已关闭 | 未写入任何内容的事务直接关闭，不产生其他影响。[](source:code-close) | tx-life | tx-closed |
+| step-tx-closed | 已关闭 | 已准备但未选中候选的事务，在证明遗留内容都出自它自己之后关闭。[](source:code-close) | tx-life | tx-closed |
 
 @callout level=warning title="5.0.6 及更早版本留下的安装会被拒绝"
 | 运行配置若缺少请求体、模型目录和 SSE 的上限，会被拒绝；载荷清单若没有回执摘要，也一样。在 macOS 上，launchd Agent 若不同时声明 Aqua 和 Background 两种会话类型，同样被拒绝。每种情况都给出原因，不做任何改动。这样的安装要先用当初安装它的那个版本卸载，再安装本版本。[](source:code-carrier-schema)[](source:changelog-600) |
@@ -330,9 +331,9 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 
 ## 这个代理怎样走到今天？ {#p-history}
 
-代理在 2026 年 7 月发布 1.0.0，12 月发布 8.0.3，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-803)下面列出其中二十三个版本，它们改变了客户端或运维方遇到的行为。
+代理在 2026 年 7 月发布 1.0.0，12 月发布 8.0.9，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-809)下面列出其中二十三个版本，它们改变了客户端或运维方遇到的行为。
 
-8.0.2 和 8.0.3 改动了发布流程、仓库工具和依赖的锁定版本。[](source:changelog-802)[](source:changelog-803)8.0.3 还去掉了对 Python 3.12 和 3.13 的支持，发布资产仍内置 Python 3.14.10。[](source:changelog-803)两个版本都没有改变客户端或运维方遇到的行为，所以都不在时间线上。
+8.0.2 到 8.0.9 这八个版本改动了发布流程、仓库工具、文档和依赖的锁定版本。[](source:changelog-802)[](source:changelog-809)8.0.3 还去掉了对 Python 3.12 和 3.13 的支持。[](source:changelog-803)八个版本都没有改变客户端或运维方遇到的行为，所以都不在时间线上。
 
 @diagram timeline id=history source=history.timeline.json title="这个代理怎样走到今天"
 

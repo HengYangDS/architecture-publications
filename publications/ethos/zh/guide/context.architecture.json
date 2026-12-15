@@ -16,9 +16,9 @@
       "sublabel": "CLI",
       "sources": [
         {
-          "path": "docs/governance/product-design-contract.md",
-          "line": 370,
-          "end_line": 372,
+          "path": "docs/governance/adoption-contract.md",
+          "line": 49,
+          "end_line": 51,
           "label": "CLI"
         }
       ]
@@ -31,8 +31,8 @@
       "sources": [
         {
           "path": "docs/architecture/mcp-server.md",
-          "line": 18,
-          "end_line": 21,
+          "line": 16,
+          "end_line": 19,
           "label": "MCP"
         }
       ]
@@ -44,9 +44,9 @@
       "sublabel": "Python SDK",
       "sources": [
         {
-          "path": "docs/governance/product-design-contract.md",
-          "line": 373,
-          "end_line": 374,
+          "path": "docs/governance/adoption-contract.md",
+          "line": 52,
+          "end_line": 53,
           "label": "SDK"
         }
       ]
@@ -59,8 +59,8 @@
       "sources": [
         {
           "path": "docs/plans/terminal-governance-product-design.md",
-          "line": 402,
-          "end_line": 405,
+          "line": 400,
+          "end_line": 403,
           "label": "服务"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 29,
-          "end_line": 34,
+          "line": 37,
+          "end_line": 39,
           "label": "内核"
         }
       ]
@@ -86,9 +86,9 @@
       "sublabel": "原生投影",
       "sources": [
         {
-          "path": "docs/governance/product-design-contract.md",
-          "line": 378,
-          "end_line": 378,
+          "path": "docs/governance/adoption-contract.md",
+          "line": 57,
+          "end_line": 57,
           "label": "CI"
         }
       ]
@@ -101,8 +101,8 @@
       "sources": [
         {
           "path": "docs/architecture/protocol-contracts.md",
-          "line": 18,
-          "end_line": 22,
+          "line": 16,
+          "end_line": 20,
           "label": "适配器"
         }
       ]
@@ -129,8 +129,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 123,
-          "end_line": 130,
+          "line": 132,
+          "end_line": 137,
           "label": "载体"
         }
       ]

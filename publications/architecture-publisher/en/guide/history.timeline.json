@@ -387,6 +387,85 @@
           "label": "0.25.0"
         }
       ]
+    },
+    {
+      "id": "v0260",
+      "at": "2026-12-11T19:49:09+08:00",
+      "lane": "edition",
+      "kind": "change",
+      "title": "0.26.0 The medium is the plates",
+      "detail": "The landscape medium is delivered as `plates`: the media name, the manifest's record, the typed PDF, the staged JSON and the twelve `plates_*` refusals; one of its pages is still a plate. Every position on a page now follows from the page's size, which the house tokens state once. A build warns of each view whose figure stands at the smallest type step, and names the seams its author could split it along.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 82,
+          "end_line": 130,
+          "label": "0.26.0"
+        }
+      ]
+    },
+    {
+      "id": "v0261",
+      "at": "2026-12-12T08:15:07+08:00",
+      "lane": "layout",
+      "title": "0.26.1 No plate refused after it was laid out",
+      "detail": "A build no longer refuses plates it has laid out. The plates draw their largest part at whichever of 320, 264 and 208 px lays out every view and leaves the fewest plates without their notes, the longest of those that tie, and refuse only where no length lays out every view; of twelve published editions, four that drew 208 px now draw 264 px with every plate's notes.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 68,
+          "end_line": 81,
+          "label": "0.26.1"
+        }
+      ]
+    },
+    {
+      "id": "v0270",
+      "at": "2026-12-13T03:23:01+08:00",
+      "lane": "edition",
+      "kind": "change",
+      "title": "0.27.0 Archify 3.3.5 and a checked archive",
+      "detail": "The bundled Archify moves from 3.3.0 to 3.3.5, taken from the official tag and rebuilt byte for byte, and its bundle holds the closure its CLI loads: 214 files. The release tools now refuse a package archive that does not match the checkout and the lock it was packed from.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 48,
+          "end_line": 67,
+          "label": "0.27.0"
+        }
+      ]
+    },
+    {
+      "id": "v0280",
+      "at": "2026-12-14T01:59:02+08:00",
+      "lane": "edition",
+      "kind": "change",
+      "title": "0.28.0 The booklet leaves",
+      "detail": "The portrait booklet leaves: `--media` takes `plates` and `page` alone, and `--media booklet` is refused with `build_media_invalid` before anything is written. With it go its seven `booklet_*` refusals, its house tokens, the branches it added to the shared layout and Poppler; 0.27.0 is the last release that makes the booklet.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 33,
+          "end_line": 47,
+          "label": "0.28.0"
+        }
+      ]
+    },
+    {
+      "id": "v0290",
+      "at": "2026-12-15T09:32:18+08:00",
+      "lane": "model",
+      "kind": "change",
+      "title": "0.29.0 A style file and four palettes",
+      "detail": "A model's look moves beside it into a style file the model names: a version 5 model states the page style, the palette and its kinds' icons there, and a top-level `palette`, an `edition` object or a kind's `icon` is refused with `model_field_unknown`; `archpub migrate` writes a version 4 model's look into `style.json`. Four palettes join the built-in set: 紫根 `gromwell`, 薰衣 `lavender`, 栗壳 `chestnut` and 刈安 `kariyasu`.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 11,
+          "end_line": 32,
+          "label": "0.29.0"
+        }
+      ]
     }
   ]
 }

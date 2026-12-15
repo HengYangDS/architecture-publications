@@ -59,7 +59,7 @@
         {
           "path": "src/filmkit/narration/judgment.py",
           "line": 1,
-          "end_line": 70,
+          "end_line": 78,
           "label": "Judgment"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 522,
-          "end_line": 601,
+          "line": 527,
+          "end_line": 606,
           "label": "Assemble"
         }
       ]

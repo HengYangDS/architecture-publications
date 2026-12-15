@@ -1,7 +1,7 @@
 # Data Department Work Guidelines: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `data-department-work-guidelines` at v10.3.0 (`019e53b`) that defines or uses the term, or
+names the file of `data-department-work-guidelines` at v11.0.0 (`0ca7994`) that defines or uses the term, or
 `concepts.toml` for the owner-approved concept contract of the DDWG film, `content/concepts.toml` of
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`). That contract renders Agent as 智能体 for this work,
 which takes precedence over the brief's shared rendering Agent → Agent. None of the contract's `zh.avoid` words is
@@ -70,27 +70,23 @@ used in this work.
 | obligation; duty                                                              | 义务；职责                                           | `docs/charter.md`; `docs/evolve.md`                                               |
 | decision record (DR)                                                          | 决策记录                                             | `docs/decisions/README.md`                                                        |
 | rationale; durable rationale; rejected alternatives                           | 理由；长期决策的理由；被否决的备选方案               | `docs/decisions/README.md`                                                        |
-| governance page; Repository Change and Release                                | 治理页面；仓库变更与发布                             | `docs/governance/README.md`; `docs/governance/change-and-release.md`              |
-| Source Checks and CI (governance page)                                        | 源文件检查与 CI                                      | `docs/governance/checks-and-ci.md`                                                |
-| change authority                                                              | 变更权限                                             | `docs/governance/change-and-release.md`                                           |
-| retire; retirement                                                            | 撤下；废止（实践）                                   | `docs/governance/change-and-release.md`; `docs/evolve.md`                         |
+| change authority                                                              | 变更权限                                             | `docs/README.md`                                                                  |
+| retire; retirement                                                            | 撤下；废止（实践）                                   | `CONTRIBUTING.md`; `docs/evolve.md`                                               |
 | Contributing                                                                  | 贡献指南                                             | `CONTRIBUTING.md`                                                                 |
-| procedure                                                                     | 规程                                                 | `docs/governance/change-and-release.md`                                           |
-| configuration map                                                             | 配置地图                                             | `docs/governance/configuration.md`                                                |
-| native input; native policy                                                   | 原生配置                                             | `docs/governance/configuration.md`                                                |
-| check; check policy; check inputs                                             | 检查；检查配置；检查输入                             | `docs/governance/configuration.md`                                                |
-| validate (OpenSpec artifacts)                                                 | 校验                                                 | `openspec/README.md`                                                              |
-| (OpenSpec) Change; official Change                                            | 正式变更                                             | brief (approved); `openspec/README.md`                                            |
-| change (generic, to the guidelines or data)                                   | 改动；变更                                           | `docs/governance/change-and-release.md`; `docs/data.md`                           |
-| material (change, intent, path)                                               | 实质改动（意图、路径都说成“实质改动的……”“……的改动”） | `openspec/README.md`; `.ethos/profile.toml`                                       |
-| intent                                                                        | 意图                                                 | `openspec/README.md`                                                              |
-| proposal; design; specification deltas                                        | 提案；设计；规格增量                                 | `openspec/README.md`                                                              |
-| OpenSpec workspace                                                            | OpenSpec 工作空间                                    | `openspec/README.md`                                                              |
-| capability; capability spec                                                   | 能力；能力规格                                       | `openspec/specs/README.md`                                                        |
-| concern                                                                       | 关注点                                               | `openspec/specs/README.md`                                                        |
-| Guidance discovery; Work practice; Document quality                           | 指南查找；工作实践；文档质量                         | `openspec/specs/README.md`                                                        |
-| Verification; Repository governance; Publication                              | 核验；仓库治理；发布                                 | `openspec/specs/README.md`                                                        |
-| archive (a Change); closure                                                   | 归档；关闭                                           | `openspec/README.md`; `docs/decisions/dr-0005-change-closure-scope.md`            |
+| procedure                                                                     | 规程                                                 | `CONTRIBUTING.md`                                                                 |
+| native input; native policy                                                   | 原生输入；原生配置                                   | `CONTRIBUTING.md`; `system/gates.toml`                                            |
+| check; check policy; check inputs                                             | 检查；检查配置；检查输入                             | `CONTRIBUTING.md`; `system/gates.toml`                                            |
+| validate (OpenSpec artifacts)                                                 | 校验                                                 | `openspec/config.yaml`                                                            |
+| (OpenSpec) Change; official Change                                            | 正式变更                                             | brief (approved); `openspec/config.yaml`                                          |
+| change (generic, to the guidelines or data)                                   | 改动；变更                                           | `CONTRIBUTING.md`; `docs/data.md`                                                 |
+| material (change, intent, path)                                               | 实质改动（意图、路径都说成“实质改动的……”“……的改动”） | `openspec/config.yaml`; `.ethos/profile.toml`                                     |
+| intent                                                                        | 意图                                                 | `openspec/config.yaml`                                                            |
+| proposal; design; specification deltas                                        | 提案；设计；规格增量                                 | `openspec/config.yaml`; `CONTRIBUTING.md`                                         |
+| OpenSpec workspace                                                            | OpenSpec 工作空间                                    | `CONTRIBUTING.md`                                                                 |
+| capability; capability spec                                                   | 能力；能力规格                                       | `openspec/specs/`                                                                 |
+| concern                                                                       | 关注点                                               | `openspec/specs/`                                                                 |
+| Guidance discovery; Verification; Publication                                 | 指南查找；核验；发布                                 | `openspec/specs/`                                                                 |
+| archive (a Change); closure                                                   | 归档；关闭                                           | `CONTRIBUTING.md`; `docs/decisions/dr-0005-change-closure-scope.md`               |
 | lifecycle                                                                     | 生命周期                                             | `docs/decisions/dr-0004-official-lifecycle.md`                                    |
 | Work Lane                                                                     | 工作通道                                             | brief (approved); `AGENTS.md`                                                     |
 | Lease; leased                                                                 | 租约                                                 | brief (approved); `AGENTS.md`                                                     |

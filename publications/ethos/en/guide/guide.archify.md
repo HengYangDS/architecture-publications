@@ -7,7 +7,7 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 - [Every effect is compiled, judged, freshly admitted and applied by exact compare-and-swap](block:p-plan).[](source:invariants)
 - [Each kind of evidence proves only its own plane](block:p-evidence), so local proof is not anti-forgery assurance.[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0-beta.13 · commit 67e8734 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0-beta.15 · commit 9eab17b · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
 @meta locale=en style=editorial feedback_links=false
 @source kernel title="The kernel" path="README.md" lines=98:105
 @source native title="What stays native" path="README.md" lines=24:27
@@ -15,61 +15,61 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source isomorphic title="Isomorphic governance" path="README.md" lines=31:36
 @source status title="The bounded reader" path="README.md" lines=54:56
 @source maturity-readme title="The kernel and the complete promise" path="README.md" lines=16:22
-@source product-kernel title="The trust kernel" path="docs/governance/product-design-contract.md" lines=29:34
-@source promise title="The promise" path="docs/governance/product-design-contract.md" lines=36:40
-@source root-constraint title="Root constraint" path="docs/governance/product-design-contract.md" lines=48:55
-@source custom-code title="Where ETHOS writes its own code" path="docs/governance/product-design-contract.md" lines=60:67
-@source carrier title="OpenSpec, the only intent carrier" path="docs/governance/product-design-contract.md" lines=123:130
-@source continuation title="One next action" path="docs/governance/product-design-contract.md" lines=189:195
-@source reconcile title="One reconciler for every lane" path="docs/governance/product-design-contract.md" lines=275:277
-@source new-entity title="Three questions before a new entity" path="docs/governance/product-design-contract.md" lines=347:357
-@source surfaces title="The public surfaces" path="docs/governance/product-design-contract.md" lines=368:378
-@source experience title="Experience as a kernel property" path="docs/governance/product-design-contract.md" lines=380:392
-@source planes title="Evidence planes" path="docs/governance/product-design-contract.md" lines=498:502
-@source independent title="When independent verification applies" path="docs/governance/product-design-contract.md" lines=504:508
-@source non-authorizing title="Inputs, not authority" path="docs/governance/product-design-contract.md" lines=532:537
-@source invariants title="Invariants" path="docs/governance/product-design-contract.md" lines=586:603
-@source axioms title="Engineering axioms" path="system/axioms.md" lines=15:31
-@source service title="One application service" path="docs/plans/terminal-governance-product-design.md" lines=402:405
-@source recovery title="Recovery from repository evidence" path="docs/plans/terminal-governance-product-design.md" lines=420:422
-@source resume title="Another agent resumes" path="docs/plans/terminal-governance-product-design.md" lines=172:176
-@source route title="The remaining route" path="docs/plans/terminal-governance-product-design.md" lines=157:161
-@source acceptance title="Task-based acceptance" path="docs/plans/terminal-governance-product-design.md" lines=424:428
-@source mcp-authority title="Labels and earlier checks grant nothing" path="docs/architecture/mcp-server.md" lines=28:31
-@source mcp-open title="MCP conformance still open" path="docs/architecture/mcp-server.md" lines=33:40
-@source standards title="Standards enter by adapter" path="docs/architecture/protocol-contracts.md" lines=18:22
-@source state-home title="Where state lives" path="docs/architecture/local-state.md" lines=19:27
-@source runtime-home title="Runtime and hooks in the common directory" path="docs/architecture/local-state.md" lines=29:34
-@source host-store title="The host store" path="docs/architecture/local-state.md" lines=53:57
-@source lease-fields title="A Lease's four fields" path="docs/architecture/local-state.md" lines=150:155
-@source adopt-writes title="What adoption writes" path="docs/architecture/adoption-profiles.md" lines=18:33
+@source product-kernel title="The trust kernel" path="docs/governance/product-design-contract.md" lines=35:42
+@source promise title="The promise" path="docs/governance/product-design-contract.md" lines=48:54
+@source root-constraint title="Root constraint" path="docs/governance/product-design-contract.md" lines=61:71
+@source custom-code title="Where ETHOS writes its own code" path="docs/governance/product-design-contract.md" lines=74:82
+@source carrier title="OpenSpec, the only intent carrier" path="docs/governance/product-design-contract.md" lines=130:139
+@source continuation title="One next action" path="docs/governance/product-design-contract.md" lines=188:194
+@source reconcile title="One reconciler for every lane" path="docs/governance/product-design-contract.md" lines=268:270
+@source new-entity title="Three questions before a new entity" path="docs/governance/product-design-contract.md" lines=315:326
+@source surfaces title="The public surfaces" path="docs/governance/adoption-contract.md" lines=47:57
+@source experience title="Experience as a kernel property" path="docs/governance/adoption-contract.md" lines=59:71
+@source planes title="Evidence planes" path="docs/governance/product-design-contract.md" lines=359:364
+@source independent title="When independent verification applies" path="docs/governance/product-design-contract.md" lines=364:369
+@source non-authorizing title="Inputs, not authority" path="docs/governance/product-design-contract.md" lines=389:396
+@source invariants title="Invariants" path="docs/governance/product-design-contract.md" lines=438:455
+@source axioms title="Engineering axioms" path="system/axioms.md" lines=13:31
+@source service title="One application service" path="docs/plans/terminal-governance-product-design.md" lines=401:404
+@source recovery title="Recovery from repository evidence" path="docs/plans/terminal-governance-product-design.md" lines=419:421
+@source resume title="Another agent resumes" path="docs/plans/terminal-governance-product-design.md" lines=171:175
+@source route title="The remaining route" path="docs/plans/terminal-governance-product-design.md" lines=156:160
+@source acceptance title="Task-based acceptance" path="docs/plans/terminal-governance-product-design.md" lines=423:427
+@source mcp-authority title="Labels and earlier checks grant nothing" path="docs/architecture/mcp-server.md" lines=27:30
+@source mcp-open title="MCP conformance still open" path="docs/architecture/mcp-server.md" lines=32:39
+@source standards title="Standards enter by adapter" path="docs/architecture/protocol-contracts.md" lines=17:21
+@source state-home title="Where state lives" path="docs/architecture/local-state.md" lines=18:26
+@source runtime-home title="Runtime and hooks in the common directory" path="docs/architecture/local-state.md" lines=28:33
+@source host-store title="The host store" path="docs/architecture/local-state.md" lines=52:56
+@source lease-fields title="A Lease's four fields" path="docs/architecture/local-state.md" lines=150:157
+@source adopt-writes title="What adoption writes" path="docs/architecture/adoption-profiles.md" lines=15:28
 @source adopt-keeps title="Native configuration kept" path="docs/architecture/adoption-profiles.md" lines=60:67
 @source adopt-pin title="A release build plans its own pin" path="docs/architecture/adoption-profiles.md" lines=35:38
 @source adopt-preview title="Preview, then apply" path="docs/architecture/adoption-profiles.md" lines=69:78
-@source first-change title="Before a tracked write" path="docs/guides/quickstart.md" lines=119:126
-@source plan-contract title="The TransitionPlan contract" path="docs/architecture/transition-plan.md" lines=39:50
-@source plan-steps title="The planning algebra" path="docs/architecture/transition-plan.md" lines=24:32
-@source authorization title="Authorization and the expected HEAD" path="docs/architecture/runner-and-mutation.md" lines=22:25
-@source write-boundary title="The write boundary" path="docs/architecture/runner-and-mutation.md" lines=27:36
-@source candidate-train title="The candidate train" path="docs/architecture/runner-and-mutation.md" lines=38:43
-@source stale title="A stale candidate base" path="docs/architecture/runner-and-mutation.md" lines=43:46
-@source coordination title="Lanes that share a repository" path="docs/architecture/runner-and-mutation.md" lines=60:69
-@source shared-proof title="One proof for every worktree" path="docs/architecture/runner-and-mutation.md" lines=76:79
-@source archive title="Archiving the Change" path="docs/architecture/runner-and-mutation.md" lines=107:114
-@source compensate title="Compensating a refused archive" path="docs/architecture/runner-and-mutation.md" lines=114:117
-@source closeout title="Accepted-root closeout" path="docs/architecture/runner-and-mutation.md" lines=139:141
-@source retire title="Retiring a landed lane" path="docs/architecture/runner-and-mutation.md" lines=96:100
-@source runtime title="One selected runtime" path="docs/architecture/runner-and-mutation.md" lines=150:155
-@source publish-preview title="The publication preview" path="docs/architecture/runner-and-mutation.md" lines=207:210
-@source publish title="Publication to each peer" path="docs/architecture/runner-and-mutation.md" lines=216:222
-@source verdict title="The closed verdict" path="docs/architecture/runner-and-mutation.md" lines=243:243
-@source proof-gates title="Packaged gates and a repository's own" path="docs/reference/command-plane.md" lines=348:352
-@source load-limit title="Readiness, then the host load" path="docs/reference/command-plane.md" lines=381:381
-@source standard-proof title="Full proof of a frozen head" path="docs/reference/command-plane.md" lines=354:357
-@source blank-lines title="Blank lines by format" path="docs/reference/configuration.md" lines=199:213
+@source first-change title="Before a tracked write" path="docs/guides/quickstart.md" lines=118:125
+@source plan-contract title="The TransitionPlan contract" path="docs/architecture/transition-plan.md" lines=38:49
+@source plan-steps title="The planning algebra" path="docs/architecture/transition-plan.md" lines=23:31
+@source authorization title="Authorization and the expected HEAD" path="docs/architecture/runner-and-mutation.md" lines=21:24
+@source write-boundary title="The write boundary" path="docs/architecture/runner-and-mutation.md" lines=26:35
+@source candidate-train title="The candidate train" path="docs/architecture/runner-and-mutation.md" lines=37:42
+@source stale title="A stale candidate base" path="docs/architecture/runner-and-mutation.md" lines=42:45
+@source coordination title="Lanes that share a repository" path="docs/architecture/runner-and-mutation.md" lines=59:68
+@source shared-proof title="One proof for every worktree" path="docs/architecture/runner-and-mutation.md" lines=75:78
+@source archive title="Archiving the Change" path="docs/architecture/runner-and-mutation.md" lines=106:113
+@source compensate title="Compensating a refused archive" path="docs/architecture/runner-and-mutation.md" lines=113:116
+@source closeout title="Accepted-root closeout" path="docs/architecture/runner-and-mutation.md" lines=138:140
+@source retire title="Retiring a landed lane" path="docs/architecture/runner-and-mutation.md" lines=95:99
+@source runtime title="One selected runtime" path="docs/architecture/runner-and-mutation.md" lines=149:154
+@source publish-preview title="The publication preview" path="docs/architecture/runner-and-mutation.md" lines=206:209
+@source publish title="Publication to each peer" path="docs/architecture/runner-and-mutation.md" lines=215:221
+@source verdict title="The closed verdict" path="docs/architecture/runner-and-mutation.md" lines=242:247
+@source proof-gates title="Packaged gates and a repository's own" path="docs/reference/command-plane.md" lines=364:368
+@source load-limit title="Readiness, then the host load" path="docs/reference/command-plane.md" lines=397:397
+@source standard-proof title="Full proof of a frozen head" path="docs/reference/command-plane.md" lines=370:373
+@source blank-lines title="Blank lines by format" path="docs/reference/configuration.md" lines=197:213
 @source gates-floor title="The packaged proof sets" path="system/gates.toml" lines=5:7
-@source preflight title="The readiness tier before the tests" path="src/ethos/adapters/gates/runner.py" lines=330:362
-@source ready-set title="A bounded compatible ready set" path="src/ethos/adapters/gates/runner.py" lines=365:390
+@source preflight title="The readiness tier before the tests" path="src/ethos/adapters/gates/runner.py" lines=334:366
+@source ready-set title="A bounded compatible ready set" path="src/ethos/adapters/gates/runner.py" lines=369:394
 @source proof-boundary title="DR-0006: the decision" path="docs/decisions/dr-0006-proof-trust-boundary.md" lines=34:44
 @source proof-alternatives title="DR-0006: rejected alternatives" path="docs/decisions/dr-0006-proof-trust-boundary.md" lines=46:53
 @source paradigm-context title="DR-0012: the drift that was found" path="docs/decisions/dr-0012-repository-paradigm.md" lines=21:34
@@ -80,40 +80,40 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source list-rule title="The Markdown list rule" path="src/ethos/repository/paradigm/markdown_spacing.py" lines=1:9
 @source text-layout title="The canonical text layout" path="src/ethos/repository/paradigm/text_layout.py" lines=1:6
 @source package-docstring title="A package marker's docstring" path="src/ethos/repository/paradigm/packages.py" lines=1:5
-@source commitment title="Compiling the Commitment" path="src/ethos/adapters/openspec/commitment.py" lines=46:58
-@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=198:203
-@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=399:408
-@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=256:269
+@source commitment title="Compiling the Commitment" path="src/ethos/adapters/openspec/commitment.py" lines=44:56
+@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=196:201
+@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=397:406
+@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=254:267
 @source plan-class title="TransitionPlan" path="src/ethos/contracts/plan.py" lines=181:193
 @source node-class title="PlanNode" path="src/ethos/contracts/plan.py" lines=46:54
 @source plan-inputs title="PlanInputs" path="src/ethos/contracts/plan.py" lines=91:98
-@source prewrite title="The prewrite guard" path="src/ethos/adapters/admission/prewrite.py" lines=118:150
-@source lane title="Starting a Work Lane" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=345:355
+@source prewrite title="The prewrite guard" path="src/ethos/adapters/admission/prewrite.py" lines=116:148
+@source lane title="Starting a Work Lane" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=343:353
 @source lane-status title="Inspecting a lane's status" path="src/ethos/application/lane/lifecycle.py" lines=44:46
-@source worktree-record title="One worktree in a lane's status" path="src/ethos/adapters/repo/status/workspace.py" lines=394:409
-@source hook title="One hook entry point" path="src/ethos/adapters/repo/hook/protocol.py" lines=24:37
+@source worktree-record title="One worktree in a lane's status" path="src/ethos/adapters/repo/status/workspace.py" lines=392:407
+@source hook title="One hook entry point" path="src/ethos/adapters/repo/hook/protocol.py" lines=22:35
 @source staged-text title="The layout rules pre-commit admits" path="src/ethos/adapters/repo/hook/staged_text.py" lines=1:7
-@source proof title="The proof of one HEAD" path="src/ethos/adapters/mutation/proof.py" lines=419:424
-@source landing title="Landing on the candidate" path="src/ethos/adapters/mutation/landing.py" lines=57:70
-@source push title="An exact push to one peer" path="src/ethos/adapters/mutation/publication/execution.py" lines=45:56
+@source proof title="The proof of one HEAD" path="src/ethos/adapters/mutation/proof.py" lines=415:420
+@source landing title="Landing on the candidate" path="src/ethos/adapters/mutation/landing.py" lines=55:68
+@source push title="An exact push to one peer" path="src/ethos/adapters/mutation/publication/execution.py" lines=43:54
 @source hosted-observe title="Observing hosted runs" path="src/ethos/application/publication/hosted.py" lines=1:5
 @source hosted-runs title="One read of a peer's runs" path="src/ethos/adapters/mutation/publication/hosted_runs.py" lines=1:8
 @source peers title="The declared peers" path=".ethos/release.toml" lines=12:25
 @source profile-declaration title="ETHOS's own profile" path=".ethos/profile.toml" lines=1:7
-@source python-range title="The supported Python versions" path="pyproject.toml" lines=1:6
-@source python-declared title="A repository's own Python version" path="src/ethos/contracts/paradigm/paradigm.toml" lines=460:472
-@source python-bound title="One lower bound in the version key" path="src/ethos/contracts/paradigm/declaration.py" lines=343:344
-@source python-carrier title="A value the carrier sets itself" path="src/ethos/contracts/paradigm/declaration.py" lines=134:135
-@source branch-roles title="The branch roles" path="src/ethos/contracts/paradigm/paradigm.toml" lines=66:73
-@source parameters title="Per-file ceilings and the gate deadline" path="src/ethos/contracts/paradigm/paradigm.toml" lines=110:145
-@source reporting title="Obligations that only report" path="src/ethos/contracts/paradigm/paradigm.toml" lines=12:21
-@source changelog-first title="0.1.0-alpha.1, the first entry" path="CHANGELOG.md" lines=3275:3281
-@source changelog-pinned title="0.2.0-beta.13, the pinned release" path="CHANGELOG.md" lines=33:48
-@source windows title="Windows removed" path="CHANGELOG.md" lines=68:76
-@source host-refusal title="Refusing an unsupported host" path="src/ethos/adapters/host.py" lines=10:13
-@source quiet-host title="A quiet host skips an interval" path="src/ethos/adapters/gates/proof_slot.py" lines=177:179
-@source structure-kept title="DR-0027: what each repository keeps" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=130:133
-@source structure-code title="DR-0027: no code before 0.2.0" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=121:122
+@source python-range title="The supported Python versions" path="pyproject.toml" lines=1:7
+@source python-declared title="A repository's own Python version" path="src/ethos/contracts/paradigm/paradigm.toml" lines=613:625
+@source python-bound title="One lower bound in the version key" path="src/ethos/contracts/paradigm/declaration.py" lines=457:458
+@source python-carrier title="A value the carrier sets itself" path="src/ethos/contracts/paradigm/declaration.py" lines=141:142
+@source branch-roles title="The branch roles" path="src/ethos/contracts/paradigm/paradigm.toml" lines=79:86
+@source parameters title="Per-file ceilings and the gate deadline" path="src/ethos/contracts/paradigm/paradigm.toml" lines=121:160
+@source reporting title="Obligations that only report" path="src/ethos/contracts/paradigm/paradigm.toml" lines=10:20
+@source changelog-first title="0.1.0-alpha.1, the first entry" path="CHANGELOG.md" lines=3691:3697
+@source changelog-pinned title="0.2.0-beta.15, the pinned release" path="CHANGELOG.md" lines=15:270
+@source windows title="Windows removed" path="CHANGELOG.md" lines=469:477
+@source host-refusal title="Refusing an unsupported host" path="src/ethos/adapters/host.py" lines=8:11
+@source quiet-host title="A quiet host skips an interval" path="src/ethos/adapters/gates/proof_slot.py" lines=175:177
+@source structure-kept title="DR-0027: what each repository keeps" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=131:134
+@source structure-code title="DR-0027: no code before 0.2.0" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=122:123
 
 ## Who uses ETHOS, and what does it own? {#p-context}
 
@@ -332,7 +332,7 @@ Four authored verses constrain its design.[](source:root-constraint) They ask to
 
 ## How did ETHOS get here? {#p-history}
 
-ETHOS's changelog opens with 0.1.0-alpha.1 on 2026-06-30 and reaches 0.2.0-beta.13 on 2026-12-05.[](source:changelog-first)[](source:changelog-pinned) Nineteen 0.2.0 releases along the way changed what ETHOS does for the repositories it governs; each is labelled by its pre-release name.
+ETHOS's changelog opens with 0.1.0-alpha.1 on 2026-06-30 and reaches 0.2.0-beta.15 on 2026-12-13.[](source:changelog-first)[](source:changelog-pinned) Twenty-one 0.2.0 releases along the way changed what ETHOS does for the repositories it governs; each is labelled by its pre-release name.
 
 @diagram timeline id=history source=history.timeline.json title="How ETHOS got here"
 

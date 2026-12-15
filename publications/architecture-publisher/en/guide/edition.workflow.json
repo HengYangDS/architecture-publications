@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "How a view becomes a page of the print edition",
+    "title": "How a view becomes a plate, and the plates a PDF",
     "output": "edition.html",
     "quality_profile": "showcase",
     "locale": "en",
@@ -122,10 +122,10 @@
       "label": "Typeset in one pass",
       "sources": [
         {
-          "path": "src/edition/typeset.mjs",
+          "path": "src/plates/typeset.mjs",
           "line": 23,
           "end_line": 27,
-          "label": "Edition"
+          "label": "Plates"
         }
       ]
     },
@@ -150,7 +150,7 @@
       "label": "PDF and page images",
       "sources": [
         {
-          "path": "src/edition/typeset.mjs",
+          "path": "src/plates/typeset.mjs",
           "line": 153,
           "end_line": 174,
           "label": "Images"
@@ -161,7 +161,7 @@
       "id": "ed-refused",
       "lane": "ed-lane-refused",
       "type": "external",
-      "label": "Edition refused",
+      "label": "Plates refused",
       "sources": [
         {
           "path": "docs/reference/refusals.md",

@@ -3,14 +3,14 @@
 [`en/model.json`](en/model.json) is an Architecture Model of how the Data Department
 work guidelines lead a reader to the rule that owns a task, and how a change to
 them is proposed, checked and released. It pins
-`data-department-work-guidelines` at v10.3.0
-(`019e53b92b0657061fe2939d20707535d72d5019`), and its components own all 48
+`data-department-work-guidelines` at v11.0.0
+(`0ca7994313b7998391b816b918f881bb1c3e3f84`), and its components own all 51
 files of its coverage scope: the two entries, the task map, the eight topics,
 the decision records, the maintenance documents, the OpenSpec workspace with
-its six capability specs, and the ETHOS, tool, check and CI configuration.
-Thirty-two components and seventy-three relations are drawn in six views: eight
-topics led by the charter, where readers start, what Work practice asks of
-each topic, one change from proposal to admission, what the checks read, and a
+its three capability specs, and the ETHOS, tool, check and CI configuration.
+Thirty components and fifty-five relations are drawn in six views: eight
+topics led by the charter, where readers start, what each topic asks of the
+work, one change from proposal to admission, what the checks read, and a
 release on two Forges.
 
 [`en/model.json`](en/model.json) also states the work's overview, which Architecture Publisher draws on one page: the route from two entries through the
@@ -24,7 +24,7 @@ work question, what the charter holds every topic to and how the topics hand
 work to each other. It then shows which specs state what the guidelines must
 do, how a change is proposed, checked and admitted, what the checks read and
 how a release reaches two Forges. It ends with the decisions behind
-the lifecycle and what is still open. Each claim cites a line range at v10.3.0,
+the lifecycle and what is still open. Each claim cites a line range at v11.0.0,
 and the diagrams the draft names sit beside it.
 
 Each component claims the directories and files its path rules name, and each

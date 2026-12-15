@@ -6,7 +6,7 @@
   "title": "Architecture Publisher",
   "question": "怎样把架构模型变成图册和 HTML 页面？",
   "summary": "构建时先校验模型，按固定的提交把范围内的每个文件交给认领它的组件，再规划视图，把每个视图都排在同一套网格上。随后排出一部图册，收入模型写明的总览，每个视图各占一幅图版；图版上每个组件画成一张卡片，卡片上条带的长度与名下文件的大小成正比。此外写出一个 HTML 页面，模型指定了导读时，页面就是作者写的导读；写出图册的数据，另附一份读者文件，供靠文本工作的读者使用；并写出一份清单，记录这些产物的哈希摘要。交付物须经一位具名审阅者验收，才能出版。",
-  "scope": "v0.25.0 发布版的 Architecture Publisher：src/ 下的源码、包清单，以及各项随附物料的清单。",
+  "scope": "v0.29.0 发布版的 Architecture Publisher：src/ 下的源码、包清单，以及各项随附物料的清单。",
   "limits": [
     "组件只列出它认领的路径下的文件，每个文件只归最具体的那条认领规则；关系只列出导入或调用对方组件的模块。",
     "关系只表示源码中的导入和进程调用，不表示运行顺序；共用的拒绝错误类型、子进程环境，以及许多模块读取的交付物名称和版式设计令牌（src/names.mjs、src/house.mjs），都不画成关系。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "architecture-publisher",
     "url": "https://github.com/HengYangDS/architecture-publisher",
-    "revision": "6fe49dcba32b69794d05c4c06925a9145c03a997"
+    "revision": "762ba7eb2ae0153d776a5c926463748063facdb2"
   },
   "coverage": {
     "include": ["src/", "package.json", "renderers/*/supply/supply.json", "supplies/*/supply.json"]
@@ -307,8 +307,8 @@
       "label": "模型加载器",
       "kind": "check",
       "details": {
-        "校验": "第 3 版模型，每处错误都给出 JSON 路径",
-        "接受": "可选的 edition 对象：配色用内置的，或自带一套合乎印刷规则的",
+        "校验": "第 5 版模型，每处错误都给出 JSON 路径",
+        "接受": "模型旁边的样式文件：页面样式，配色用内置的或自带一套合乎印刷规则的，以及各类图标的画法",
         "读取": "模型写明的总览，由步骤和区块组成，都不写位置；总览写成 Typst 文件名的，一律拒绝"
       },
       "files": ["src/model/"]
@@ -320,10 +320,11 @@
       "details": {
         "写出": "一份交付物，写完才重命名就位",
         "选定": "图册的配色，在规划之前定一次",
-        "汇集": "构建读到、测得和画出的内容，供数据和读者文件取用"
+        "汇集": "构建读到、测得和画出的内容，供数据和读者文件取用；另有每个文件的摘要，交付物的检查也用这一份"
       },
       "files": [
         "src/build.mjs",
+        "src/digest.mjs",
         "src/delivery.json",
         "src/manifest.mjs",
         "src/names.mjs",
@@ -529,7 +530,7 @@
     },
     {
       "id": "edition",
-      "label": "图册",
+      "label": "图册文档",
       "kind": "medium",
       "details": {
         "排版": "图册记录、各幅图版和总览，由 Typst 一遍排出，符合 PDF/A-3a 与 PDF/UA-1",
@@ -538,7 +539,7 @@
         "标题栏": "每幅图版的页脚排成图纸式的标题栏：作品与发布版本、图版序号与总数及标题、提交及其日期、编辑、语言和许可证；作品没写明的栏目略去",
         "加排": "已验收交付物的验收页，上有圆形印记和签条"
       },
-      "files": ["src/edition/"]
+      "files": ["src/plates/"]
     },
     {
       "id": "data",
@@ -954,28 +955,28 @@
       "from": "edition",
       "to": "overview",
       "label": "暂存版式类",
-      "files": ["src/edition/colophon.mjs", "src/edition/typeset.mjs"]
+      "files": ["src/plates/colophon.mjs", "src/plates/typeset.mjs"]
     },
     {
       "id": "edition-typst",
       "from": "edition",
       "to": "typst",
       "label": "运行 Typst",
-      "files": ["src/edition/colophon.mjs", "src/edition/typeset.mjs"]
+      "files": ["src/plates/colophon.mjs", "src/plates/typeset.mjs"]
     },
     {
       "id": "edition-supplies",
       "from": "edition",
       "to": "supplies",
       "label": "用专用字体排版",
-      "files": ["src/edition/colophon.mjs", "src/edition/typeset.mjs"]
+      "files": ["src/plates/colophon.mjs", "src/plates/typeset.mjs"]
     },
     {
       "id": "edition-words",
       "from": "edition",
       "to": "words",
       "label": "选取用语",
-      "files": ["src/edition/words.mjs"]
+      "files": ["src/plates/words.mjs"]
     },
     {
       "id": "acceptance-builder",
@@ -1084,7 +1085,7 @@
       "id": "edition",
       "title": "图册",
       "question": "规划好的视图由谁排成图册？这一步用到哪些物料？",
-      "summary": "图版编排器把每个规划好的视图排成一幅图版，每个组件画成一张卡片，卡片上条带的长度与名下文件的大小成正比。“图册”用 Typst 一遍排出全部图版和总览，总览按模型写明的内容画出；字体和图标都由“物料”提供。",
+      "summary": "图版编排器把每个规划好的视图排成一幅图版，每个组件画成一张卡片，卡片上条带的长度与名下文件的大小成正比。“图册文档”用 Typst 一遍排出记录、全部图版和总览，总览按模型写明的内容画出；字体和图标都由“物料”提供。",
       "members": [
         "builder",
         "plan",

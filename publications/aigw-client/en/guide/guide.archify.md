@@ -7,7 +7,7 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 - [No client file holds a Token](block:p-token): a helper reads it from one selected store when the client asks.[](source:helper-projection)
 - [Each check proves one more thing](block:p-ready), and synchronized client files are not an answered request.[](source:experience-readiness)
 
-@answer scope="AIGW v0.17.0 · commit cae927d · its source and its own documents"
+@answer scope="AIGW v0.18.3 · commit 1fa1477 · its source and its own documents"
 @meta locale=en style=editorial feedback_links=false
 @source readme-what title="What AIGW is" path="README.md" lines=3:6
 @source readme-install title="Install" path="README.md" lines=30:43
@@ -25,26 +25,26 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source readme-uninstall title="Uninstall" path="README.md" lines=381:386
 @source readme-update-trust title="Signed updates" path="README.md" lines=392:399
 @source readme-check title="Checking without inference" path="README.md" lines=24:26
-@source concepts title="Three nouns" path="docs/concepts/product-concepts.md" lines=11:14
-@source provider-concept title="Provider" path="docs/concepts/product-concepts.md" lines=46:59
-@source model-concept title="Model" path="docs/concepts/product-concepts.md" lines=63:82
-@source family-concept title="Family" path="docs/concepts/product-concepts.md" lines=91:95
-@source selection-concept title="Client selection" path="docs/concepts/product-concepts.md" lines=97:123
-@source client-files-concept title="Client files" path="docs/concepts/product-concepts.md" lines=125:144
-@source catalog-states title="The provider catalog lifecycle" path="docs/concepts/product-concepts.md" lines=184:197
-@source catalog-qualify title="Qualification and removal" path="docs/concepts/product-concepts.md" lines=199:205
-@source provider-struct title="Provider in configuration" path="internal/domain/model.go" lines=79:86
-@source family-struct title="Family in configuration" path="internal/domain/model.go" lines=88:97
-@source model-struct title="Model in configuration" path="internal/domain/model.go" lines=99:113
-@source selection-struct title="A client's selection in configuration" path="internal/domain/clients.go" lines=254:272
+@source concepts title="Three nouns" path="docs/reference/product-concepts.md" lines=11:14
+@source provider-concept title="Provider" path="docs/reference/product-concepts.md" lines=46:59
+@source model-concept title="Model" path="docs/reference/product-concepts.md" lines=63:82
+@source family-concept title="Family" path="docs/reference/product-concepts.md" lines=91:95
+@source selection-concept title="Client selection" path="docs/reference/product-concepts.md" lines=97:123
+@source client-files-concept title="Client files" path="docs/reference/product-concepts.md" lines=125:144
+@source catalog-states title="The provider catalog lifecycle" path="docs/reference/product-concepts.md" lines=184:197
+@source catalog-qualify title="Qualification and removal" path="docs/reference/product-concepts.md" lines=199:205
+@source provider-struct title="Provider in configuration" path="internal/domain/model.go" lines=77:84
+@source family-struct title="Family in configuration" path="internal/domain/model.go" lines=86:95
+@source model-struct title="Model in configuration" path="internal/domain/model.go" lines=97:111
+@source selection-struct title="A client's selection in configuration" path="internal/domain/clients.go" lines=287:305
 @source research-responsibilities title="Four responsibilities" path="docs/research/provider-tooling-assessment.md" lines=48:57
 @source research-boundary title="A narrower boundary" path="docs/research/provider-tooling-assessment.md" lines=204:207
 @source research-restraint title="Not another workbench" path="docs/research/provider-tooling-assessment.md" lines=211:219
 @source research-value title="AIGW's value hypothesis" path="docs/research/provider-tooling-assessment.md" lines=231:235
-@source experience-questions title="Three questions" path="docs/experience/terminal-experience.md" lines=11:15
-@source experience-readiness title="Readiness, decomposed" path="docs/experience/terminal-experience.md" lines=17:27
+@source experience-questions title="Three questions" path="docs/architecture/terminal-experience.md" lines=11:15
+@source experience-readiness title="Readiness, decomposed" path="docs/architecture/terminal-experience.md" lines=17:27
 @source adapter-admission title="Two admissions" path="docs/governance/adapter-admission.md" lines=13:23
-@source acceptance-journey title="Real-client release journey" path="docs/operations/real-client-acceptance.md" lines=72:82
+@source acceptance-journey title="Real-client release journey" path="docs/guides/real-client-acceptance.md" lines=72:82
 @source rollout-intro title="Team rollout" path="docs/guides/team-rollout.md" lines=11:13
 @source rollout-maintainer title="The maintainer's steps" path="docs/guides/team-rollout.md" lines=15:29
 @source boundary title="Authority and projection boundary" path="docs/architecture/authority-and-projection-boundary.md" lines=38:41
@@ -74,38 +74,38 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source readme-for title="The clients aigw takes" path="README.md" lines=166:166
 @source readme-environment title="Environment Tokens" path="README.md" lines=185:187
 @source manifest-provider title="A provider in the team file" path="manifests/team.toml" lines=1:18
-@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1805:1813
-@source changelog-0120 title="The 0.12.0 release" path="CHANGELOG.md" lines=179:271
-@source changelog-0130 title="The 0.13.0 release" path="CHANGELOG.md" lines=152:177
-@source setup-model-kept title="A model preference kept at the first setup" path="CHANGELOG.md" lines=803:807
-@source team-labels title="The labels a team file replaces" path="CHANGELOG.md" lines=808:810
-@source check-parent-session title="A client check inside an agent session" path="CHANGELOG.md" lines=811:815
-@source check-client-report title="A client's own warning or error" path="CHANGELOG.md" lines=765:776
-@source check-codex-memory title="Codex's memory work in a client check" path="CHANGELOG.md" lines=777:778
-@source redaction-forms title="The credential forms that redaction covers" path="CHANGELOG.md" lines=779:783
-@source check-schema title="The JSON document of aigw check" path="CHANGELOG.md" lines=787:791
-@source team-lines title="The newest model of every line" path="CHANGELOG.md" lines=792:794
-@source keychain-foreign title="A Keychain item that another program stored" path="CHANGELOG.md" lines=698:723
-@source rollback-credentials title="A program rollback moves no credential" path="CHANGELOG.md" lines=730:734
-@source keychain-migration title="No command migrates a Keychain item" path="CHANGELOG.md" lines=735:741
-@source token-empty title="A stored Token that is empty" path="CHANGELOG.md" lines=748:755
-@source team-per-provider title="Models chosen per provider" path="CHANGELOG.md" lines=624:628
+@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1906:1914
+@source changelog-0120 title="The 0.12.0 release" path="CHANGELOG.md" lines=280:372
+@source changelog-0130 title="The 0.13.0 release" path="CHANGELOG.md" lines=253:278
+@source setup-model-kept title="A model preference kept at the first setup" path="CHANGELOG.md" lines=904:908
+@source team-labels title="The labels a team file replaces" path="CHANGELOG.md" lines=909:911
+@source check-parent-session title="A client check inside an agent session" path="CHANGELOG.md" lines=912:916
+@source check-client-report title="A client's own warning or error" path="CHANGELOG.md" lines=866:877
+@source check-codex-memory title="Codex's memory work in a client check" path="CHANGELOG.md" lines=878:879
+@source redaction-forms title="The credential forms that redaction covers" path="CHANGELOG.md" lines=880:884
+@source check-schema title="The JSON document of aigw check" path="CHANGELOG.md" lines=888:892
+@source team-lines title="The newest model of every line" path="CHANGELOG.md" lines=893:895
+@source keychain-foreign title="A Keychain item that another program stored" path="CHANGELOG.md" lines=799:824
+@source rollback-credentials title="A program rollback moves no credential" path="CHANGELOG.md" lines=831:835
+@source keychain-migration title="No command migrates a Keychain item" path="CHANGELOG.md" lines=836:842
+@source token-empty title="A stored Token that is empty" path="CHANGELOG.md" lines=849:856
+@source team-per-provider title="Models chosen per provider" path="CHANGELOG.md" lines=725:729
 @source team-selection title="What applying a team file selects" path="internal/cli/setup/team.go" lines=74:79
-@source model-label title="The label a model derives" path="internal/domain/model.go" lines=652:691
+@source model-label title="The label a model derives" path="internal/domain/model.go" lines=560:599
 @source label-shared title="Two models of one provider with one label" path="internal/domain/model_validation.go" lines=90:103
 @source label-refusal title="What the refusal of a shared label names" path="internal/domain/model_errors.go" lines=135:146
 @source team-label-refusal title="A team file refused for a shared label" path="internal/cli/setup/team.go" lines=199:212
 @source family-created title="A family that model add creates" path="internal/cli/model/add.go" lines=210:224
-@source family-edited title="A family that model edit creates" path="internal/cli/model/edit.go" lines=108:111
-@source model-name title="A model's name without its provider" path="internal/domain/model.go" lines=200:230
+@source family-edited title="A family that model edit creates" path="internal/cli/model/edit.go" lines=106:109
+@source model-name title="A model's name without its provider" path="internal/domain/runtime.go" lines=46:61
 @source codex-alias title="The alias in Codex's model catalog" path="internal/adapter/codex/modelcatalog/document.go" lines=90:146
 @source codex-alias-name title="The name that Codex's alias is given" path="internal/adapter/codex/catalog.go" lines=273:273
 @source codex-listing title="What Codex's model catalog lists" path="internal/adapter/codex/catalog.go" lines=208:215
-@source family-models title="The models a client lists for a provider" path="internal/domain/model.go" lines=613:634
+@source family-models title="The models a client lists for a provider" path="internal/domain/model.go" lines=523:544
 @source hermes-yaml title="The YAML library" path="go.mod" lines=22:22
 @source hermes-encode title="How Hermes's configuration is written" path="internal/adapter/hermes/document.go" lines=131:136
-@source hermes-blocks title="Literal blocks in Hermes's configuration" path="CHANGELOG.md" lines=646:651
-@source hermes-folded title="Folded block scalars in Hermes's configuration" path="CHANGELOG.md" lines=668:670
+@source hermes-blocks title="Literal blocks in Hermes's configuration" path="CHANGELOG.md" lines=747:752
+@source hermes-folded title="Folded block scalars in Hermes's configuration" path="CHANGELOG.md" lines=769:771
 @source team-apply title="Applying a team file whatever becomes of each Token" path="internal/cli/setup/team.go" lines=214:218
 @source team-acquire title="The Tokens that setup asks for" path="internal/cli/setup/team_tokens.go" lines=14:21
 @source team-choose title="The question of which providers' Tokens you hold" path="internal/cli/setup/team_tokens.go" lines=60:62
@@ -116,12 +116,12 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source team-schema title="The JSON document of aigw setup --from" path="internal/cli/setup/team.go" lines=25:29
 @source team-token-states title="The states of a provider's Token after team setup" path="internal/cli/setup/team.go" lines=31:45
 @source team-token-item title="A Token's state and reason in the document" path="internal/cli/setup/team_report.go" lines=137:145
-@source token-refusal title="A provider's refusal of a Token" path="CHANGELOG.md" lines=590:593
+@source token-refusal title="A provider's refusal of a Token" path="CHANGELOG.md" lines=691:694
 @source token-validate title="How setup validates a Token" path="internal/cli/setup/team.go" lines=411:417
 @source token-catalog-request title="The provider catalog request" path="internal/domain/probe.go" lines=34:36
-@source token-limit title="The known limit of Token validation" path="CHANGELOG.md" lines=605:613
-@source team-suheai title="Suhe.AI in the team file" path="manifests/team.toml" lines=523:526
-@source team-recommendations title="The team file's recommendations" path="manifests/team.toml" lines=798:828
+@source token-limit title="The known limit of Token validation" path="CHANGELOG.md" lines=706:714
+@source team-suheai title="Suhe.AI in the team file" path="manifests/team.toml" lines=498:501
+@source team-recommendations title="The team file's recommendations" path="manifests/team.toml" lines=770:800
 @source team-export-arrays title="Wide arrays in an exported team file" path="internal/store/file.go" lines=345:364
 @source team-prune title="What an import keeps of the local configuration" path="internal/domain/team_merge.go" lines=96:103
 @source team-keep-local title="The --keep-local flag" path="internal/cli/setup/setup.go" lines=84:84
@@ -130,15 +130,15 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source follow-hermes title="Hermes's own choice of model" path="internal/adapter/hermes/adapter.go" lines=236:243
 @source claude-overrides title="Claude Code's modelOverrides" path="internal/adapter/claude/model_overrides.go" lines=12:17
 @source desktop-behaves title="behavesAs in Claude Desktop's model entries" path="internal/adapter/claudedesktop/adapter.go" lines=257:260
-@source token-deadline title="Where a credential operation stood at its deadline" path="CHANGELOG.md" lines=558:561
+@source token-deadline title="Where a credential operation stood at its deadline" path="CHANGELOG.md" lines=659:662
 @source token-unobserved title="A store that cannot tell whether a Token is there" path="internal/app/activation/activation.go" lines=70:73
 @source token-unobserved-action title="The next step when a store cannot tell" path="internal/app/activation/activation.go" lines=140:149
 @source waiting-checked title="The files of a client that waits for its Token" path="internal/app/synchronization/record.go" lines=62:68
 @source check-schema-version title="The version of aigw check's JSON document" path="internal/cli/check/report.go" lines=14:20
-@source changelog-0140 title="The 0.14.0 release" path="CHANGELOG.md" lines=109:137
-@source changelog-0141 title="The 0.14.1 release" path="CHANGELOG.md" lines=94:107
+@source changelog-0140 title="The 0.14.0 release" path="CHANGELOG.md" lines=210:238
+@source changelog-0141 title="The 0.14.1 release" path="CHANGELOG.md" lines=195:208
 @source auxiliary-model title="A selection's auxiliary model" path="internal/domain/auxiliary_model.go" lines=18:34
-@source team-auxiliary title="Auxiliary families in the team file" path="manifests/team.toml" lines=637:716
+@source team-auxiliary title="Auxiliary families in the team file" path="manifests/team.toml" lines=612:788
 @source claude-auxiliary title="Claude Code's auxiliary model" path="internal/adapter/claude/owned_keys.go" lines=15:39
 @source claude-auxiliary-check title="Checking Claude Code's haiku alias" path="internal/adapter/claude/adapter_verify.go" lines=88:138
 @source hermes-auxiliary title="Hermes's auxiliary slots" path="internal/adapter/hermes/auxiliary.go" lines=13:25
@@ -149,9 +149,9 @@ AIGW is a local-first control plane for a team's AI clients.[](source:readme-wha
 @source hermes-verification-refusal title="What a refused Hermes verification names" path="internal/adapter/hermes/verification_runtime.go" lines=21:31
 @source hermes-environment-refusal title="A selected environment that is missing or incomplete" path="internal/adapter/hermes/verification_runtime.go" lines=124:138
 @source clone-tree title="Copying a folder tree" path="internal/platform/clone.go" lines=13:20
-@source changelog-0150 title="The 0.15.0 release" path="CHANGELOG.md" lines=80:92
-@source changelog-0160 title="The 0.16.0 release" path="CHANGELOG.md" lines=30:60
-@source changelog-0170 title="The 0.17.0 release" path="CHANGELOG.md" lines=14:28
+@source changelog-0150 title="The 0.15.0 release" path="CHANGELOG.md" lines=181:193
+@source changelog-0160 title="The 0.16.0 release" path="CHANGELOG.md" lines=131:161
+@source changelog-0170 title="The 0.17.0 release" path="CHANGELOG.md" lines=115:129
 @source codex-approval title="The approval policy of a Codex check" path="internal/adapter/codex/client.go" lines=93:95
 @source hermes-diagnostic title="Hermes's own warnings in a check" path="internal/adapter/hermes/adapter_verification.go" lines=131:137
 @source client-report-answer title="An answer that AIGW does not accept" path="internal/adapter/verification/verify.go" lines=135:139
@@ -232,7 +232,9 @@ A client selects one model, named `provider/model`. The provider holds the endpo
 
 A model with no `label` of its own derives one from its provider's label and its family's. For a model whose ID begins or ends with its family's ID and adds more, that label also carries the rest of the ID.[](source:model-label) AIGW refuses a configuration or a team file in which two models of one provider have one label, derived or explicit, ignoring case.[](source:label-shared)[](source:team-label-refusal) The refusal names both models and the label.[](source:label-refusal)
 
-A family may name an auxiliary family, for a client's auxiliary work such as background requests and titles.[](source:family-struct) Claude Code and Hermes take as their auxiliary model the selected provider's first model of that family on the selected protocol, in configuration order.[](source:auxiliary-model)[](source:claude-auxiliary)[](source:hermes-auxiliary) In AIGW's own team file, Claude Haiku 5.5, GPT-6 Luna and Gemini 4 Hydrogen are the auxiliary families of the other Claude, GPT and Gemini families.[](source:team-auxiliary)
+A family may name an auxiliary family, for a client's auxiliary work such as background requests and titles.[](source:family-struct) Claude Code and Hermes take as their auxiliary model the selected provider's model of that family on the selected protocol.[](source:auxiliary-model)[](source:claude-auxiliary)[](source:hermes-auxiliary) The model whose ID is the family's own wins over a channel of that family, however the two are declared; where the provider lists only channels, the first in configuration order is taken.
+
+In AIGW's own team file, Claude Haiku 5.5, GPT-6 Luna and Gemini 4 Hydrogen are the auxiliary families of the other Claude, GPT and Gemini families.[](source:team-auxiliary)
 
 Client files are the part of one client's own configuration that AIGW owns. AIGW writes and withdraws only its settings there, and missing and unselected clients stay untouched.[](source:client-files-concept)
 
@@ -442,7 +444,7 @@ AIGW answers one question of four, and leaves the others to the products built f
 
 ## How did AIGW get here? {#p-history}
 
-AIGW released v0.1.0 on 19 September 2026. Its changelog dates v0.17.0, the version this page describes, 6 December 2026.[](source:changelog-010)[](source:changelog-0170) The timeline shows twenty-nine releases that changed what AIGW does for its users, and the last panel lists what is still open.
+AIGW released v0.1.0 on 19 September 2026. Its changelog dates v0.18.3, the version this page describes, 15 December 2026.[](source:changelog-010)[](source:changelog-0170) The timeline shows thirty-one releases that changed what AIGW does for its users, and the last panel lists what is still open.
 
 @diagram timeline id=history source=history.timeline.json title="How AIGW got here"
 

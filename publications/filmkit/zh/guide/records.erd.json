@@ -30,8 +30,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/selection.py",
-          "line": 125,
-          "end_line": 135,
+          "line": 165,
+          "end_line": 175,
           "label": "Selection"
         }
       ]
@@ -105,8 +105,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 573,
-          "end_line": 589,
+          "line": 578,
+          "end_line": 594,
           "label": "Timeline"
         }
       ]

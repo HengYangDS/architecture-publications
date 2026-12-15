@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-15
+goal: Each work describes its repository at that repository's newest release, with every citation moved or reread.
+skip_specs: true

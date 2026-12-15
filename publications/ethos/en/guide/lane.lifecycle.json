@@ -17,8 +17,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/lane_lifecycle/start.py",
-          "line": 345,
-          "end_line": 355,
+          "line": 341,
+          "end_line": 351,
           "label": "Start"
         }
       ]
@@ -31,8 +31,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/admission/prewrite.py",
-          "line": 118,
-          "end_line": 150,
+          "line": 114,
+          "end_line": 146,
           "label": "Prewrite"
         }
       ]
@@ -45,14 +45,14 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/proof.py",
-          "line": 419,
-          "end_line": 424,
+          "line": 411,
+          "end_line": 416,
           "label": "Proof"
         },
         {
           "path": "docs/architecture/runner-and-mutation.md",
-          "line": 107,
-          "end_line": 114,
+          "line": 105,
+          "end_line": 112,
           "label": "Archive"
         }
       ]
@@ -65,20 +65,20 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/landing.py",
-          "line": 57,
-          "end_line": 70,
+          "line": 53,
+          "end_line": 66,
           "label": "Land"
         },
         {
           "path": "docs/architecture/runner-and-mutation.md",
-          "line": 139,
-          "end_line": 141,
+          "line": 137,
+          "end_line": 139,
           "label": "Closeout"
         },
         {
           "path": "docs/architecture/runner-and-mutation.md",
-          "line": 96,
-          "end_line": 100,
+          "line": 94,
+          "end_line": 98,
           "label": "Retire"
         }
       ]
@@ -91,8 +91,8 @@
       "sources": [
         {
           "path": "docs/architecture/runner-and-mutation.md",
-          "line": 43,
-          "end_line": 46,
+          "line": 41,
+          "end_line": 44,
           "label": "Stale"
         }
       ]
@@ -105,8 +105,8 @@
       "sources": [
         {
           "path": "docs/architecture/runner-and-mutation.md",
-          "line": 114,
-          "end_line": 117,
+          "line": 112,
+          "end_line": 115,
           "label": "Compensate"
         }
       ]
@@ -119,8 +119,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 275,
-          "end_line": 277,
+          "line": 261,
+          "end_line": 263,
           "label": "Reconcile"
         }
       ]
