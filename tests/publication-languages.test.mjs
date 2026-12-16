@@ -58,11 +58,16 @@ test("a work holds each language in a directory named by its model's language, w
   await withDirectory(async (directory) => {
     const [english, zh] = [path.join(directory, "en"), path.join(directory, "zh")];
     const guided = (body) => ({ ...body, guide: "guide/guide.archify.md" });
+    // Each figure names its language's locale.
+    const figure = (locale) => JSON.stringify({ meta: { locale } });
     await writeWork(directory, { en: guided(model("shop")), zh: guided(chinese) });
     for (const language of [english, zh]) {
       await mkdir(path.join(language, "guide"));
       await writeFile(path.join(language, "guide", "guide.archify.md"), "# Shop {#shop}\n");
-      await writeFile(path.join(language, "guide", "parts.architecture.json"), "{}\n");
+      await writeFile(
+        path.join(language, "guide", "parts.architecture.json"),
+        figure(language === zh ? "zh-CN" : "en"),
+      );
     }
     await assert.rejects(
       verifyWork(directory, directory),
@@ -75,7 +80,7 @@ test("a work holds each language in a directory named by its model's language, w
       verifyWork(directory, directory),
       /zh lacks guide\/parts\.architecture\.json, which en holds/,
     );
-    await writeFile(path.join(zh, "guide", "parts.architecture.json"), "{}\n");
+    await writeFile(path.join(zh, "guide", "parts.architecture.json"), figure("zh-CN"));
     await writeFile(path.join(zh, "guide", "steps.workflow.json"), "{}\n");
     await assert.rejects(
       verifyWork(directory, directory),
@@ -134,6 +139,10 @@ test("the languages of a work state each guide figure alike, in other words", as
     const linked = structuredClone(chineseFigure);
     linked.transitions[0].from = "shipped";
     const keyed = { ...structuredClone(chineseFigure), layout: {} };
+    const laned = structuredClone(chineseFigure);
+    laned.states[1].lane = "warehouse";
+    const untranslated = structuredClone(chineseFigure);
+    untranslated.meta.locale = "en";
     for (const [body, refusal] of [
       [
         cited,
@@ -144,10 +153,30 @@ test("the languages of a work state each guide figure alike, in other words", as
         /zh states guide\/order\.lifecycle\.json otherwise than en at \/transitions\/0\/from/,
       ],
       [keyed, /zh states guide\/order\.lifecycle\.json otherwise than en at \/layout/],
+      [laned, /zh states guide\/order\.lifecycle\.json otherwise than en at \/states\/1\/lane/],
+      [untranslated, /zh\/guide\/order\.lifecycle\.json is in en, not its model's zh-CN/],
     ]) {
       await writeFigure("zh", body);
       await assert.rejects(verifyWork(directory, directory), refusal);
     }
+    // An attribute's name is a name in the code and agrees across languages; a span's name is a text.
+    const attributed = (body, name) => ({
+      ...body,
+      states: [{ ...body.states[0], attributes: [{ name }] }, body.states[1]],
+    });
+    await writeFigure("en", attributed(english, "order_id"));
+    await writeFigure("zh", attributed(chineseFigure, "order_ref"));
+    await assert.rejects(
+      verifyWork(directory, directory),
+      /zh states guide\/order\.lifecycle\.json otherwise than en at \/states\/0\/attributes\/0\/name/,
+    );
+    const spanned = (body, words) => ({
+      ...body,
+      spans: [{ id: "s", name: words, service: words }],
+    });
+    await writeFigure("en", spanned(english, "ship it"));
+    await writeFigure("zh", spanned(chineseFigure, "发货"));
+    assert.equal(await verifyWork(directory, directory), "shop");
   });
 });
 

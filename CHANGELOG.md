@@ -12,8 +12,9 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 - The input check holds each guide figure of a work's languages against the first language's figure of the same name:
   every value but the texts a reader reads must agree, so a figure that cites another line range or links another
-  state is refused. The data department guide's English timeline drops an empty `layout` that its Chinese twin
-  lacks, and two lists the check filled but never read are gone.
+  state is refused, and each figure's locale must be its model's. The data department guide's English timeline drops
+  an empty `layout` that its Chinese twin lacks, and two lists of file names go: one the check never read, the other
+  read only to test for one name.
 - `.config/mise/config.toml` selects ETHOS through `"github:HengYangDS/ethos" = "0.2.0-beta.14"` in place of the
   `http:ethos` tables, and `locked_verify_provenance = true` makes every `mise install` verify the archive's GitHub
   artifact attestation again. The lock entries keep their checksums and record `provenance = "github-attestations"`.
