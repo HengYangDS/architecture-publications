@@ -404,7 +404,6 @@
       "label": "决策记录",
       "kind": "record",
       "details": {
-        "收录": "DR-0001、DR-0004 和 DR-0005，每份五节",
         "keeps": "DR-0001、DR-0004、DR-0005、DR-0006、DR-0007 和 DR-0008，DR-0002 和 DR-0003 留在 Git 里"
       },
       "files": ["docs/decisions/"]
@@ -414,7 +413,6 @@
       "label": "贡献指南",
       "kind": "procedure",
       "details": {
-        "负责": "编辑、核验、安装 ETHOS、发布各用的命令",
         "owns": "改动的路径：编辑、检查、核验、落地、发布和撤下"
       },
       "files": ["CONTRIBUTING.md"]
@@ -433,8 +431,7 @@
       "label": "OpenSpec 工作空间",
       "kind": "workspace",
       "details": {
-        "存放": "每项实质改动对应的一项正式变更",
-        "索引": "六份能力规格",
+        "carries": "每项实质改动对应的一项正式变更",
         "indexes": "三份能力规格"
       },
       "files": ["openspec/"]
@@ -471,7 +468,6 @@
       "label": "ETHOS 治理配置",
       "kind": "declaration",
       "details": {
-        "声明": "八个规范主题，任何路径的改动都算实质改动，本身不设核验门禁",
         "declares": "八个规范主题、所有路径都算实质改动，以及门禁登记表"
       },
       "files": [".ethos/profile.toml"]
@@ -490,9 +486,8 @@
       "label": "版本号与变更日志",
       "kind": "identity",
       "details": {
-        "版本": "10.3.0",
-        "遵循": "SemVer 2.0.0 和 Keep a Changelog 1.1.0",
-        "release": "11.0.0"
+        "release": "11.0.0",
+        "follows": "SemVer 2.0.0 和 Keep a Changelog 1.1.0"
       },
       "files": ["VERSION", "CHANGELOG.md"]
     },
@@ -501,7 +496,6 @@
       "label": "工具安装",
       "kind": "input",
       "details": {
-        "版本": "Mise 和锁文件把 ETHOS 固定在 0.2.0-beta.12",
         "pins": "经 Mise 及其锁文件安装 ETHOS 0.2.0-beta.14"
       },
       "files": [".config/mise/"]
@@ -511,7 +505,6 @@
       "label": "检查配置",
       "kind": "input",
       "details": {
-        "存放": "Vale 和 Lychee 的配置，以及 Git 的文本属性和忽略规则",
         "holds": "Vale 风格与临时拼写增量，以及 Git 的文本和忽略规则"
       },
       "files": [".config/checks/", ".editorconfig", ".gitattributes", ".gitignore"]

@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-16
+goal: The works state what their pinned sources state, and the repository's own
+  documents point at files that exist and describe what it does.

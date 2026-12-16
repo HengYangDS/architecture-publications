@@ -57,8 +57,8 @@ Every change follows an ETHOS Work Lane and an OpenSpec Change:
    OpenSpec CLI.
 2. Obtain `ethos lane prewrite` admission for the exact paths before editing.
 3. Commit the change; the Change's `tasks.md` is its only progress record.
-4. Archive the Change, run `ethos prove --full --execute --json` on the archived head, then
-   `ethos land` and close out.
+4. Archive the Change with `ethos lane archive-change`, which archives and commits it in one step, run
+   `ethos prove --full --execute --json` on the archived head, then `ethos land` and close out.
 5. `ethos publish` sends the accepted head to GitHub and GitLab, whose CI runs the same proof.
 
 Write new prose in English, and keep each document within 500 lines that are not blank.

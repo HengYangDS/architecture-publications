@@ -3,7 +3,7 @@
 - Work id: `filmkit` (Chinese edition, `publications/filmkit/zh/`, model version 3, locale `zh-CN`)
 - Pin: commit `382424720002fad853029306d697d6ea978b8880`, tag `v0.21.2`
 - Date: 2026-11-14
-- Question table: `question-table-2.json`, version 2, 27 entries
+- Question table: `question-table.json`, version 2, 27 entries
 - Counts: CITED 21, NOT APPLICABLE 3, SILENT 3
 - SILENT: `changing-it`, `release`, `direction`
 - Reused from the first pass: the reading of `model.json`, `overview.typ`, the guide and its five diagram files,
