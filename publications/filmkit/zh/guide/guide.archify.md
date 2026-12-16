@@ -7,56 +7,57 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 - [录音只有自然收尾才能进入音轨](block:p-takes)，除非影片为它的衔接声明了尾音淡出。[](source:abrupt)
 - [画面只有通过门禁才会渲染](block:p-picture)，而且门禁针对的必须是当前的画面合成、时间线、样式表、字体和引擎版本。[](source:render-gate)
 
-@answer scope="Film Kit v0.47.0 · 提交 68dfddc · 源码及项目自带文档"
+@answer scope="Film Kit v0.47.1 · 提交 08525c9 · 源码及项目自带文档"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="Film Kit 做什么" path="README.md" lines=3:3
 @source spec-rate title="帧率" path="src/filmkit/film.py" lines=46:47
 @source withdrawn-fps title="脚本不声明帧率" path="src/filmkit/withdrawn.py" lines=141:146
 @source spec-sound title="采样率与节目响度" path="src/filmkit/specification.py" lines=29:41
 @source sample-declaration title="样例影片的声明" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1124:1128
-@source changelog-019 title="0.19.0 的改动" path="CHANGELOG.md" lines=837:852
-@source changelog-020 title="0.20.0 的改动" path="CHANGELOG.md" lines=820:836
-@source changelog-0211 title="0.21.1 的改动" path="CHANGELOG.md" lines=789:795
-@source changelog-0212 title="0.21.2 的发布" path="CHANGELOG.md" lines=783:787
-@source changelog-0213 title="0.21.3 的发布" path="CHANGELOG.md" lines=770:781
-@source changelog-0220 title="0.22.0 的改动" path="CHANGELOG.md" lines=748:768
-@source changelog-0221 title="0.22.1 的发布" path="CHANGELOG.md" lines=723:746
-@source changelog-0222 title="0.22.2 的修复" path="CHANGELOG.md" lines=715:721
-@source changelog-0223 title="0.22.3 的新增" path="CHANGELOG.md" lines=709:713
-@source changelog-0230 title="0.23.0 的改动" path="CHANGELOG.md" lines=657:707
-@source changelog-0231 title="0.23.1 的发布" path="CHANGELOG.md" lines=649:655
-@source changelog-0240 title="0.24.0 的改动" path="CHANGELOG.md" lines=616:647
-@source changelog-0250 title="0.25.0 的改动" path="CHANGELOG.md" lines=585:608
-@source changelog-0260 title="0.26.0 的改动" path="CHANGELOG.md" lines=563:583
-@source changelog-0261 title="0.26.1 的发布" path="CHANGELOG.md" lines=556:561
-@source changelog-0270 title="0.27.0 的改动" path="CHANGELOG.md" lines=534:554
-@source changelog-0280 title="0.28.0 的改动" path="CHANGELOG.md" lines=521:532
-@source changelog-0290 title="0.29.0 的改动" path="CHANGELOG.md" lines=502:519
-@source changelog-0300 title="0.30.0 的改动" path="CHANGELOG.md" lines=487:500
-@source changelog-0310 title="0.31.0 的改动" path="CHANGELOG.md" lines=461:485
-@source changelog-0320 title="0.32.0 的改动" path="CHANGELOG.md" lines=446:459
-@source changelog-0330 title="0.33.0 的改动" path="CHANGELOG.md" lines=429:444
-@source changelog-0340 title="0.34.0 的改动" path="CHANGELOG.md" lines=399:427
-@source changelog-0341 title="0.34.1 的发布" path="CHANGELOG.md" lines=384:397
-@source changelog-0342 title="0.34.2 的发布" path="CHANGELOG.md" lines=378:382
-@source changelog-0350 title="0.35.0 的改动" path="CHANGELOG.md" lines=366:376
-@source changelog-0360 title="0.36.0 的改动" path="CHANGELOG.md" lines=358:364
-@source changelog-0370 title="0.37.0 的改动" path="CHANGELOG.md" lines=329:356
-@source changelog-0371 title="0.37.1 的修复" path="CHANGELOG.md" lines=323:327
-@source changelog-0380 title="0.38.0 的改动" path="CHANGELOG.md" lines=303:321
-@source changelog-0390 title="0.39.0 的改动" path="CHANGELOG.md" lines=264:301
-@source changelog-0400 title="0.40.0 的改动" path="CHANGELOG.md" lines=241:262
-@source changelog-0410 title="0.41.0 的改动" path="CHANGELOG.md" lines=205:239
-@source changelog-0420 title="0.42.0 的改动" path="CHANGELOG.md" lines=183:203
-@source changelog-0430 title="0.43.0 的改动" path="CHANGELOG.md" lines=175:181
-@source changelog-0440 title="0.44.0 的改动" path="CHANGELOG.md" lines=161:173
-@source changelog-0441 title="0.44.1 的修复" path="CHANGELOG.md" lines=141:159
-@source changelog-0442 title="0.44.2 的供应链更新" path="CHANGELOG.md" lines=130:139
-@source changelog-0450 title="0.45.0 的改动" path="CHANGELOG.md" lines=90:128
-@source changelog-0460 title="0.46.0 的改动" path="CHANGELOG.md" lines=77:88
-@source changelog-0470 title="0.47.0 的改动" path="CHANGELOG.md" lines=7:75
-@source changelog-050 title="0.5.0 关于收尾的说明" path="CHANGELOG.md" lines=1064:1064
+@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1141:1145
+@source changelog-019 title="0.19.0 的改动" path="CHANGELOG.md" lines=854:869
+@source changelog-020 title="0.20.0 的改动" path="CHANGELOG.md" lines=837:853
+@source changelog-0211 title="0.21.1 的改动" path="CHANGELOG.md" lines=806:812
+@source changelog-0212 title="0.21.2 的发布" path="CHANGELOG.md" lines=800:804
+@source changelog-0213 title="0.21.3 的发布" path="CHANGELOG.md" lines=787:798
+@source changelog-0220 title="0.22.0 的改动" path="CHANGELOG.md" lines=765:785
+@source changelog-0221 title="0.22.1 的发布" path="CHANGELOG.md" lines=740:763
+@source changelog-0222 title="0.22.2 的修复" path="CHANGELOG.md" lines=732:738
+@source changelog-0223 title="0.22.3 的新增" path="CHANGELOG.md" lines=726:730
+@source changelog-0230 title="0.23.0 的改动" path="CHANGELOG.md" lines=674:724
+@source changelog-0231 title="0.23.1 的发布" path="CHANGELOG.md" lines=666:672
+@source changelog-0240 title="0.24.0 的改动" path="CHANGELOG.md" lines=633:664
+@source changelog-0250 title="0.25.0 的改动" path="CHANGELOG.md" lines=602:625
+@source changelog-0260 title="0.26.0 的改动" path="CHANGELOG.md" lines=580:600
+@source changelog-0261 title="0.26.1 的发布" path="CHANGELOG.md" lines=573:578
+@source changelog-0270 title="0.27.0 的改动" path="CHANGELOG.md" lines=551:571
+@source changelog-0280 title="0.28.0 的改动" path="CHANGELOG.md" lines=538:549
+@source changelog-0290 title="0.29.0 的改动" path="CHANGELOG.md" lines=519:536
+@source changelog-0300 title="0.30.0 的改动" path="CHANGELOG.md" lines=504:517
+@source changelog-0310 title="0.31.0 的改动" path="CHANGELOG.md" lines=478:502
+@source changelog-0320 title="0.32.0 的改动" path="CHANGELOG.md" lines=463:476
+@source changelog-0330 title="0.33.0 的改动" path="CHANGELOG.md" lines=446:461
+@source changelog-0340 title="0.34.0 的改动" path="CHANGELOG.md" lines=416:444
+@source changelog-0341 title="0.34.1 的发布" path="CHANGELOG.md" lines=401:414
+@source changelog-0342 title="0.34.2 的发布" path="CHANGELOG.md" lines=395:399
+@source changelog-0350 title="0.35.0 的改动" path="CHANGELOG.md" lines=383:393
+@source changelog-0360 title="0.36.0 的改动" path="CHANGELOG.md" lines=375:381
+@source changelog-0370 title="0.37.0 的改动" path="CHANGELOG.md" lines=346:373
+@source changelog-0371 title="0.37.1 的修复" path="CHANGELOG.md" lines=340:344
+@source changelog-0380 title="0.38.0 的改动" path="CHANGELOG.md" lines=320:338
+@source changelog-0390 title="0.39.0 的改动" path="CHANGELOG.md" lines=281:318
+@source changelog-0400 title="0.40.0 的改动" path="CHANGELOG.md" lines=258:279
+@source changelog-0410 title="0.41.0 的改动" path="CHANGELOG.md" lines=222:256
+@source changelog-0420 title="0.42.0 的改动" path="CHANGELOG.md" lines=200:220
+@source changelog-0430 title="0.43.0 的改动" path="CHANGELOG.md" lines=192:198
+@source changelog-0440 title="0.44.0 的改动" path="CHANGELOG.md" lines=178:190
+@source changelog-0441 title="0.44.1 的修复" path="CHANGELOG.md" lines=158:176
+@source changelog-0442 title="0.44.2 的供应链更新" path="CHANGELOG.md" lines=147:156
+@source changelog-0450 title="0.45.0 的改动" path="CHANGELOG.md" lines=107:145
+@source changelog-0460 title="0.46.0 的改动" path="CHANGELOG.md" lines=94:105
+@source changelog-0470 title="0.47.0 的改动" path="CHANGELOG.md" lines=24:92
+@source changelog-0471 title="0.47.1 的修复" path="CHANGELOG.md" lines=7:22
+@source changelog-050 title="0.5.0 关于收尾的说明" path="CHANGELOG.md" lines=1081:1081
 @source readme-engine title="引擎不带任何影片的内容" path="README.md" lines=3:3
 @source readme-requirements title="准备主机" path="docs/install.md" lines=15:18
 @source readme-layout title="影片的目录结构" path="docs/film-layout.md" lines=11:29
@@ -70,8 +71,8 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source docs-supply-first title="先下载安装" path="docs/build-a-film.md" lines=17:17
 @source readme-dev title="开发" path="CONTRIBUTING.md" lines=50:52
 @source agents-contract title="引擎契约" path="AGENTS.md" lines=13:20
-@source changelog-pin title="影片保留原有的锁定版本" path="CHANGELOG.md" lines=1024:1024
-@source film-root title="查找影片" path="src/filmkit/repository.py" lines=46:68
+@source changelog-pin title="影片保留原有的锁定版本" path="CHANGELOG.md" lines=1041:1041
+@source film-root title="查找影片" path="src/filmkit/repository.py" lines=47:69
 @source film-load title="检查声明" path="src/filmkit/film.py" lines=607:618
 @source languages-doc title="每种语言一份声明" path="src/filmkit/languages/en.toml" lines=1:3
 @source film-editions title="影片的语言版" path="src/filmkit/film.py" lines=482:486
@@ -124,7 +125,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source snapshots title="锁定版本的语音模型" path="src/filmkit/narration/snapshots.py" lines=93:126
 @source mlx-audio-pin title="锁定的 mlx-audio" path="pyproject.toml" lines=10:10
 @source supply-doc title="下载安装" path="src/filmkit/supply.py" lines=1:26
-@source supply-parts title="下载安装的各项" path="src/filmkit/supply.py" lines=274:294
+@source supply-parts title="下载安装的各项" path="src/filmkit/supply.py" lines=273:293
 @source assembly-doc title="拼接" path="src/filmkit/soundtrack/assembly.py" lines=1:15
 @source abrupt title="拒绝收尾突兀的录音" path="src/filmkit/soundtrack/assembly.py" lines=160:183
 @source program-gain title="用一次增益达到节目响度" path="src/filmkit/soundtrack/assembly.py" lines=466:487
@@ -408,7 +409,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 
 ## Film Kit 怎样走到今天？ {#p-history}
 
-Film Kit 在 2026 年 10 月 30 日发布 v0.1.0，12 月 14 日发布 v0.47.0。[](source:changelog-010)[](source:changelog-0470)时间线列出改变影片制作方式的四十四个版本，时间线上最近三个是 v0.45.0、v0.46.0 和 v0.47.0。[](source:changelog-0450)[](source:changelog-0460)[](source:changelog-0470)时间线上还有补丁版本 v0.21.1 和 v0.21.2，它们只更新了仓库工具链和锁定的依赖包。[](source:changelog-0211)[](source:changelog-0212)v0.21.3 也是如此，没有列入时间线。[](source:changelog-0213)
+Film Kit 在 2026 年 10 月 30 日发布 v0.1.0，12 月 16 日发布 v0.47.1。[](source:changelog-010)[](source:changelog-0471)时间线列出改变影片制作方式的四十五个版本，时间线上最近三个是 v0.46.0、v0.47.0 和 v0.47.1。[](source:changelog-0460)[](source:changelog-0470)[](source:changelog-0471)时间线上还有补丁版本 v0.21.1 和 v0.21.2，它们只更新了仓库工具链和锁定的依赖包。[](source:changelog-0211)[](source:changelog-0212)v0.21.3 也是如此，没有列入时间线。[](source:changelog-0213)
 
 v0.26.1、v0.34.1、v0.34.2 和 v0.44.2 只改了仓库的工具链、CI 和锁文件，也没有列入时间线。[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)[](source:changelog-0442)v0.36.0 把 README 的大部分内容移到 `docs/` 下的页面，并让仓库改用新版 ETHOS。它没有改动引擎代码，也不改变任何影片的产出，所以没有列入时间线。[](source:changelog-0360)
 

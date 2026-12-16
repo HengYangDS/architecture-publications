@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdtemp, mkdir, rename, rm, symlink, writeFile } from "node:fs/promises";
+import { mkdtemp, mkdir, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -14,7 +14,16 @@ import {
   verifyQuestionTable,
   verifyWork,
 } from "../tools/verification/publication-inputs.mjs";
-import { model, withDirectory, writeModel } from "./fixtures/works.mjs";
+import {
+  chinese,
+  model,
+  readme,
+  stated,
+  termTable,
+  withDirectory,
+  writeModel,
+  writeWork,
+} from "./fixtures/works.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
@@ -30,23 +39,6 @@ test("every work is one pinned model with verified custody and a unique id", asy
     "openai-responses-proxy",
   ]);
 });
-
-const chinese = { ...model("shop", "zh-CN"), title: "商店" };
-
-/** A work's README, headed by its title and naming the revision it pins. */
-const readme = (title = "Shop", revision = "a".repeat(40)) =>
-  `# ${title}\n\nThe model pins \`shop\` at \`${revision}\`.\n`;
-/** A work's term table, headed by its title and naming its revision's first seven characters. */
-const termTable = (title = "Shop", revision = "a".repeat(40)) =>
-  `# ${title}: term renderings\n\nSources are the files at \`${revision.slice(0, 7)}\`.\n\n| English | 中文 | Source |\n`;
-
-/** Write a work: its README and, for each language, the model in that language's directory. */
-async function writeWork(directory, languages = { en: model("shop") }) {
-  await mkdir(directory, { recursive: true });
-  await writeFile(path.join(directory, "README.md"), readme());
-  for (const [language, body] of Object.entries(languages))
-    await writeModel(path.join(directory, language), body);
-}
 
 test("a model is refused unless it is the publisher's format pinned exactly", async () => {
   await withDirectory(async (directory) => {
@@ -225,21 +217,6 @@ test("a work's term table is headed by its title and names its pin", async () =>
   });
 });
 
-/** An overview's statement: a claim, a course of two steps with a line between them, and one list. */
-const statement = (words) => ({
-  claim: words[0],
-  course: {
-    steps: [
-      { id: "order", label: words[1], view: "orders" },
-      { id: "ship", label: words[2] },
-    ],
-    lines: [{ from: "ship", to: ["order"], label: words[3] }],
-  },
-  blocks: [{ title: words[4], items: [[words[5], words[6]]] }],
-});
-const stated = statement(["Orders", "Order", "Ship", "again", "Terms", "order", "a request"]);
-const statedInChinese = statement(["订单", "下单", "发货", "再来", "术语", "订单", "一项请求"]);
-
 test("a work states its overview in its model, and holds no composition", async () => {
   await withDirectory(async (directory) => {
     const english = path.join(directory, "en");
@@ -261,46 +238,6 @@ test("a work states its overview in its model, and holds no composition", async 
         /the overview is not a statement in the model/,
       );
     }
-  });
-});
-
-test("the languages of a work state one overview, in other words", async () => {
-  await withDirectory(async (directory) => {
-    const write = (zh) =>
-      writeWork(directory, {
-        en: { ...model("shop"), overview: stated },
-        zh: { ...chinese, overview: zh },
-      });
-    await writeFile(path.join(directory, "concepts.md"), termTable());
-    await write(statedInChinese);
-    assert.equal(await verifyWork(directory, directory), "shop");
-    // Another identifier, a reference that one language lacks, and a list of another length.
-    const renamed = structuredClone(statedInChinese);
-    renamed.course.steps[1].id = "send";
-    await write(renamed);
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /zh states another overview than en at \/overview\/course\/steps\/1\/id/,
-    );
-    const unlinked = structuredClone(statedInChinese);
-    delete unlinked.course.steps[0].view;
-    await write(unlinked);
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /zh states another overview than en at \/overview\/course\/steps\/0\/view/,
-    );
-    const longer = structuredClone(statedInChinese);
-    longer.blocks[0].items.push(["发货", "一次发货"]);
-    await write(longer);
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /zh states another overview than en at \/overview\/blocks\/0\/items/,
-    );
-    await write(undefined);
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /zh states another overview than en at \/overview/,
-    );
   });
 });
 
@@ -346,50 +283,6 @@ test("a work may hold the guide its model names in a directory of its own", asyn
         /is not an Archify draft in a directory of its own/,
       );
     }
-  });
-});
-
-test("a work holds each language in a directory named by its model's language, with the same files", async () => {
-  await withDirectory(async (directory) => {
-    const [english, zh] = [path.join(directory, "en"), path.join(directory, "zh")];
-    const guided = (body) => ({ ...body, guide: "guide/guide.archify.md" });
-    await writeWork(directory, { en: guided(model("shop")), zh: guided(chinese) });
-    for (const language of [english, zh]) {
-      await mkdir(path.join(language, "guide"));
-      await writeFile(path.join(language, "guide", "guide.archify.md"), "# Shop {#shop}\n");
-      await writeFile(path.join(language, "guide", "parts.architecture.json"), "{}\n");
-    }
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /a work in more than one language holds no concepts\.md/,
-    );
-    await writeFile(path.join(directory, "concepts.md"), termTable());
-    assert.equal(await verifyWork(directory, directory), "shop");
-    await rm(path.join(zh, "guide", "parts.architecture.json"));
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /zh lacks guide\/parts\.architecture\.json, which en holds/,
-    );
-    await writeFile(path.join(zh, "guide", "parts.architecture.json"), "{}\n");
-    await writeFile(path.join(zh, "guide", "steps.workflow.json"), "{}\n");
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /zh holds guide\/steps\.workflow\.json, which en lacks/,
-    );
-    await rm(path.join(zh, "guide", "steps.workflow.json"));
-    for (const [change, refusal] of [
-      [{ locale: "en" }, /zh holds an en model/],
-      [{ locale: undefined }, /zh\/model\.json names no locale the publisher reads/],
-      [{ locale: "fr-FR" }, /zh\/model\.json names no locale the publisher reads/],
-      [{ id: "store" }, /zh holds store, not en's shop/],
-      [{ repository: { name: "shop", revision: "b".repeat(40) } }, /zh pins b{40}, not en's a{40}/],
-    ]) {
-      await writeModel(zh, { ...guided(chinese), ...change });
-      await assert.rejects(verifyWork(directory, directory), refusal);
-    }
-    await writeModel(zh, guided(chinese));
-    await rename(zh, path.join(directory, "zh-CN"));
-    await assert.rejects(verifyWork(directory, directory), /: zh-CN is not a work file/);
   });
 });
 

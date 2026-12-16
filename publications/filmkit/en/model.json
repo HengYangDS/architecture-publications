@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.47.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.47.1: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "68dfddc57f1397e119e5811282d0550b0d88986e"
+    "revision": "08525c930dc19f65ed8f99baf6ec68c2a61368d5"
   },
   "coverage": {
     "exclude": [
@@ -864,7 +864,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.47.0, from VERSION",
+        "version": "0.47.1, from VERSION",
         "depends": "fontTools 4.69.1, mlx-audio 0.6.8, NumPy and four more",
         "records": "npm, Python and Vale versions in released.json",
         "offers": "filmkit.api and picture/testing.mjs to a film's tests"

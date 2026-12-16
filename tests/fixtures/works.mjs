@@ -40,3 +40,51 @@ export async function writeModel(directory, body, styleBody = style) {
   if (typeof body.style === "string" && body.style.trim() && styleBody !== null)
     await writeFile(path.join(directory, body.style), JSON.stringify(styleBody));
 }
+
+export const chinese = { ...model("shop", "zh-CN"), title: "商店" };
+
+/** A work's README, headed by its title and naming the revision it pins. */
+export const readme = (title = "Shop", revision = "a".repeat(40)) =>
+  `# ${title}\n\nThe model pins \`shop\` at \`${revision}\`.\n`;
+/** A work's term table, headed by its title and naming its revision's first seven characters. */
+export const termTable = (title = "Shop", revision = "a".repeat(40)) =>
+  `# ${title}: term renderings\n\nSources are the files at \`${revision.slice(0, 7)}\`.\n\n| English | 中文 | Source |\n`;
+
+/** Write a work: its README and, for each language, the model in that language's directory. */
+export async function writeWork(directory, languages = { en: model("shop") }) {
+  await mkdir(directory, { recursive: true });
+  await writeFile(path.join(directory, "README.md"), readme());
+  for (const [language, body] of Object.entries(languages))
+    await writeModel(path.join(directory, language), body);
+}
+
+/** An overview's statement: a claim, a course of two steps with a line between them, and one list. */
+const statement = (words) => ({
+  claim: words[0],
+  course: {
+    steps: [
+      { id: "order", label: words[1], view: "orders" },
+      { id: "ship", label: words[2] },
+    ],
+    lines: [{ from: "ship", to: ["order"], label: words[3] }],
+  },
+  blocks: [{ title: words[4], items: [[words[5], words[6]]] }],
+});
+export const stated = statement([
+  "Orders",
+  "Order",
+  "Ship",
+  "again",
+  "Terms",
+  "order",
+  "a request",
+]);
+export const statedInChinese = statement([
+  "订单",
+  "下单",
+  "发货",
+  "再来",
+  "术语",
+  "订单",
+  "一项请求",
+]);

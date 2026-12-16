@@ -15,7 +15,7 @@ All three graders found the same defect independently: ten of the thirteen quest
 one answered clause made the whole entry count. The roadmap's rule for this case applies: the table is too loose,
 so it is split.
 
-## Second pass: twenty-seven entries, one clause each
+## Second pass: twenty-seven entries
 
 | Work     | Cited | Not applicable | Silent | Silent entries (the repository's own answer)                                                                                                                           |
 | -------- | ----- | -------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -40,7 +40,7 @@ A stricter grader, who asks for a sentence whose subject is the question, gives 
 6. Thin answers pass. One diagram node or one table row makes an entry cited. The state says a cited statement
    exists, never that the question is well answered; that judgement is the reviewer's.
 
-## Still to settle before the table is committed
+## Still to settle
 
 - Entries that still join two clauses: `goals` (what it must achieve; who answers for it), `installed-and-run`,
   `what-it-is-not`, `interfaces`, `decisions`, `owned-by`. Split `goals` and `owned-by`; the graders differed on the

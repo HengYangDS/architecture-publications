@@ -7,56 +7,57 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 - [A take reaches the soundtrack only if it ends naturally](block:p-takes), or if the film declares a tail release for its join.[](source:abrupt)
 - [The picture renders only after its gate passes](block:p-picture) for the current composition, timeline, stylesheet, fonts and engine version.[](source:render-gate)
 
-@answer scope="Film Kit v0.47.0 · commit 68dfddc · its source and its own documents"
+@answer scope="Film Kit v0.47.1 · commit 08525c9 · its source and its own documents"
 @meta locale=en style=editorial feedback_links=false
 @source readme-what title="What Film Kit does" path="README.md" lines=3:3
 @source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=46:47
 @source withdrawn-fps title="A script declares no frame rate" path="src/filmkit/withdrawn.py" lines=141:146
 @source spec-sound title="Sample rate and program level" path="src/filmkit/specification.py" lines=29:41
 @source sample-declaration title="The sample film's declaration" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1124:1128
-@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=837:852
-@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=820:836
-@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=789:795
-@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=783:787
-@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=770:781
-@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=748:768
-@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=723:746
-@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=715:721
-@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=709:713
-@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=657:707
-@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=649:655
-@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=616:647
-@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=585:608
-@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=563:583
-@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=556:561
-@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=534:554
-@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=521:532
-@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=502:519
-@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=487:500
-@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=461:485
-@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=446:459
-@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=429:444
-@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=399:427
-@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=384:397
-@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=378:382
-@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=366:376
-@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=358:364
-@source changelog-0370 title="The 0.37.0 changes" path="CHANGELOG.md" lines=329:356
-@source changelog-0371 title="The 0.37.1 fix" path="CHANGELOG.md" lines=323:327
-@source changelog-0380 title="The 0.38.0 changes" path="CHANGELOG.md" lines=303:321
-@source changelog-0390 title="The 0.39.0 changes" path="CHANGELOG.md" lines=264:301
-@source changelog-0400 title="The 0.40.0 changes" path="CHANGELOG.md" lines=241:262
-@source changelog-0410 title="The 0.41.0 changes" path="CHANGELOG.md" lines=205:239
-@source changelog-0420 title="The 0.42.0 changes" path="CHANGELOG.md" lines=183:203
-@source changelog-0430 title="The 0.43.0 changes" path="CHANGELOG.md" lines=175:181
-@source changelog-0440 title="The 0.44.0 changes" path="CHANGELOG.md" lines=161:173
-@source changelog-0441 title="The 0.44.1 fix" path="CHANGELOG.md" lines=141:159
-@source changelog-0442 title="The 0.44.2 supply" path="CHANGELOG.md" lines=130:139
-@source changelog-0450 title="The 0.45.0 release" path="CHANGELOG.md" lines=90:128
-@source changelog-0460 title="The 0.46.0 release" path="CHANGELOG.md" lines=77:88
-@source changelog-0470 title="The 0.47.0 release" path="CHANGELOG.md" lines=7:75
-@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=1064:1064
+@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1141:1145
+@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=854:869
+@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=837:853
+@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=806:812
+@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=800:804
+@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=787:798
+@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=765:785
+@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=740:763
+@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=732:738
+@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=726:730
+@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=674:724
+@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=666:672
+@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=633:664
+@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=602:625
+@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=580:600
+@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=573:578
+@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=551:571
+@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=538:549
+@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=519:536
+@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=504:517
+@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=478:502
+@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=463:476
+@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=446:461
+@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=416:444
+@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=401:414
+@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=395:399
+@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=383:393
+@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=375:381
+@source changelog-0370 title="The 0.37.0 changes" path="CHANGELOG.md" lines=346:373
+@source changelog-0371 title="The 0.37.1 fix" path="CHANGELOG.md" lines=340:344
+@source changelog-0380 title="The 0.38.0 changes" path="CHANGELOG.md" lines=320:338
+@source changelog-0390 title="The 0.39.0 changes" path="CHANGELOG.md" lines=281:318
+@source changelog-0400 title="The 0.40.0 changes" path="CHANGELOG.md" lines=258:279
+@source changelog-0410 title="The 0.41.0 changes" path="CHANGELOG.md" lines=222:256
+@source changelog-0420 title="The 0.42.0 changes" path="CHANGELOG.md" lines=200:220
+@source changelog-0430 title="The 0.43.0 changes" path="CHANGELOG.md" lines=192:198
+@source changelog-0440 title="The 0.44.0 changes" path="CHANGELOG.md" lines=178:190
+@source changelog-0441 title="The 0.44.1 fix" path="CHANGELOG.md" lines=158:176
+@source changelog-0442 title="The 0.44.2 supply" path="CHANGELOG.md" lines=147:156
+@source changelog-0450 title="The 0.45.0 release" path="CHANGELOG.md" lines=107:145
+@source changelog-0460 title="The 0.46.0 release" path="CHANGELOG.md" lines=94:105
+@source changelog-0470 title="The 0.47.0 release" path="CHANGELOG.md" lines=24:92
+@source changelog-0471 title="The 0.47.1 fix" path="CHANGELOG.md" lines=7:22
+@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=1081:1081
 @source readme-engine title="The engine carries no film's content" path="README.md" lines=3:3
 @source readme-requirements title="Prepare the host" path="docs/install.md" lines=15:18
 @source readme-layout title="A film's layout" path="docs/film-layout.md" lines=11:29
@@ -70,8 +71,8 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source docs-supply-first title="Supply runs first" path="docs/build-a-film.md" lines=17:17
 @source readme-dev title="Development" path="CONTRIBUTING.md" lines=50:52
 @source agents-contract title="The engine contract" path="AGENTS.md" lines=13:20
-@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=1024:1024
-@source film-root title="Finding the film" path="src/filmkit/repository.py" lines=46:68
+@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=1041:1041
+@source film-root title="Finding the film" path="src/filmkit/repository.py" lines=47:69
 @source film-load title="Checking the declaration" path="src/filmkit/film.py" lines=607:618
 @source languages-doc title="One declaration per language" path="src/filmkit/languages/en.toml" lines=1:3
 @source film-editions title="A film's editions" path="src/filmkit/film.py" lines=482:486
@@ -124,7 +125,7 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source snapshots title="The pinned speech models" path="src/filmkit/narration/snapshots.py" lines=93:126
 @source mlx-audio-pin title="The pinned mlx-audio" path="pyproject.toml" lines=10:10
 @source supply-doc title="The supply" path="src/filmkit/supply.py" lines=1:26
-@source supply-parts title="The parts of the supply" path="src/filmkit/supply.py" lines=274:294
+@source supply-parts title="The parts of the supply" path="src/filmkit/supply.py" lines=273:293
 @source assembly-doc title="The assembly" path="src/filmkit/soundtrack/assembly.py" lines=1:15
 @source abrupt title="Abrupt takes refused" path="src/filmkit/soundtrack/assembly.py" lines=160:183
 @source program-gain title="One gain to the program level" path="src/filmkit/soundtrack/assembly.py" lines=466:487
@@ -408,7 +409,7 @@ For a film of two editions, delivery fills the film's delivery folder with exact
 
 ## How did Film Kit get here? {#p-history}
 
-Film Kit released v0.1.0 on 30 October 2026 and v0.47.0 on 14 December.[](source:changelog-010)[](source:changelog-0470) The timeline shows the forty-four releases that changed how a film is made, v0.45.0, v0.46.0 and v0.47.0 the latest of them.[](source:changelog-0450)[](source:changelog-0460)[](source:changelog-0470) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
+Film Kit released v0.1.0 on 30 October 2026 and v0.47.1 on 16 December.[](source:changelog-010)[](source:changelog-0471) The timeline shows the forty-five releases that changed how a film is made, v0.46.0, v0.47.0 and v0.47.1 the latest of them.[](source:changelog-0460)[](source:changelog-0470)[](source:changelog-0471) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
 
 The v0.26.1, v0.34.1, v0.34.2 and v0.44.2 releases changed only the repository's tools, CI and locks, and are not on the timeline either.[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)[](source:changelog-0442) The v0.36.0 release moved most of the README to pages under `docs/` and moved the repository to a newer ETHOS. It changed no engine code and no film's output, so it is not on the timeline.[](source:changelog-0360)
 

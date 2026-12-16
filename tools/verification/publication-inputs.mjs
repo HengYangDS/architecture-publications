@@ -189,6 +189,17 @@ function overviewShape(value, key) {
   return typeof value === "string" && !REFERENCES.has(key ?? "") ? "" : value;
 }
 
+const VERSION = /\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?/g;
+
+/**
+ * What a component's details state that does not translate: how many there are, and their version numbers.
+ * @param {{ details?: Record<string, string> } | undefined} component
+ */
+function detailsShape(component) {
+  const values = Object.values(component?.details ?? {});
+  return `${values.length} [${values.join("\n").match(VERSION)?.sort().join(", ") ?? ""}]`;
+}
+
 /**
  * Where two shapes first differ, as a path into the statement, or null when they are one shape.
  * @param {unknown} one @param {unknown} other @param {string} at
@@ -314,6 +325,16 @@ export async function verifyWork(directory, repositoryRoot) {
       overviewShape(model.overview ?? null),
     );
     assert.ok(!differs, `${language} states another overview than ${first} at ${differs}`);
+    // Each component's details likewise: the same count and the same version numbers, in other words.
+    const stated = new Map(model.components?.map((component) => [component.id, component]));
+    for (const component of reference.model.components ?? []) {
+      const [theirs, ours] = [detailsShape(component), detailsShape(stated.get(component.id))];
+      assert.equal(
+        ours,
+        theirs,
+        `${language} states the details of ${component.id} as ${ours}, not ${first}'s ${theirs}`,
+      );
+    }
   }
   // The README and the term table are written in English, which sorts first among the languages, so they name the
   // first language's title: the English one whenever the work has it.

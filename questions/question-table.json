@@ -1,7 +1,7 @@
 {
   "format": "architecture-publications.question-table",
   "version": 2,
-  "note": "Revised after the first three matrices (ETHOS 13 cited of 13, Film Kit 12, DDWG 12): ten of thirteen questions joined two or three clauses, and one answered clause made the whole entry count. Each entry now asks one thing. Entries marked for a genre apply to that genre only.",
+  "note": "Revised after the first three matrices (ETHOS 13 cited of 13, Film Kit 12, DDWG 12): ten of thirteen questions joined two or three clauses, and one answered clause made the whole entry count. Six entries still join two clauses (goals, installed-and-run, what-it-is-not, interfaces, decisions, owned-by); the questions README says which are to be split. Entries marked for a genre apply to that genre only.",
   "entries": [
     {
       "id": "what-it-is",
