@@ -71,7 +71,8 @@ and one directory for each language, named by the language of its model's
 locale. Every language directory holds its model, which states the overview, and the guide the model names, the same files as every other, and a model of the
 work's id and revision. It checks that each model is in the publisher's format
 with a full revision, claims at least one file and titles and summarises every
-view, that the languages of a work state one overview in the same shape, and that no two works share a model id. It does not run the publisher or a described
+view, that the languages of a work state one overview in the same shape and each guide figure alike, apart from
+the texts a reader reads, and that no two works share a model id. It does not run the publisher or a described
 product; `archpub check --repo` is the full validation.
 
 A `source.json` records originals preserved from a described repository: its

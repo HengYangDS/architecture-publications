@@ -98,6 +98,59 @@ test("a work holds each language in a directory named by its model's language, w
   });
 });
 
+test("the languages of a work state each guide figure alike, in other words", async () => {
+  await withDirectory(async (directory) => {
+    const guided = (body) => ({ ...body, guide: "guide/guide.archify.md" });
+    const figure = (locale, words) => ({
+      diagram_type: "lifecycle",
+      meta: { title: words[0], locale },
+      states: [
+        { id: "open", label: words[1], sources: [{ path: "orders.go", line: 4, end_line: 9 }] },
+        { id: "shipped", label: words[2] },
+      ],
+      transitions: [{ from: "open", to: "shipped", label: words[3] }],
+    });
+    const english = figure("en", ["An order's life", "open", "shipped", "ship"]);
+    const chineseFigure = figure("zh-CN", ["订单的一生", "已下单", "已发货", "发货"]);
+    const writeFigure = (language, body) =>
+      writeFile(
+        path.join(directory, language, "guide", "order.lifecycle.json"),
+        JSON.stringify(body),
+      );
+    await writeWork(directory, { en: guided(model("shop")), zh: guided(chinese) });
+    await writeFile(path.join(directory, "concepts.md"), termTable());
+    for (const language of ["en", "zh"]) {
+      await mkdir(path.join(directory, language, "guide"));
+      await writeFile(
+        path.join(directory, language, "guide", "guide.archify.md"),
+        "# Shop {#shop}\n",
+      );
+    }
+    await writeFigure("en", english);
+    await writeFigure("zh", chineseFigure);
+    assert.equal(await verifyWork(directory, directory), "shop");
+    const cited = structuredClone(chineseFigure);
+    cited.states[0].sources[0].line = 5;
+    const linked = structuredClone(chineseFigure);
+    linked.transitions[0].from = "shipped";
+    const keyed = { ...structuredClone(chineseFigure), layout: {} };
+    for (const [body, refusal] of [
+      [
+        cited,
+        /zh states guide\/order\.lifecycle\.json otherwise than en at \/states\/0\/sources\/0\/line/,
+      ],
+      [
+        linked,
+        /zh states guide\/order\.lifecycle\.json otherwise than en at \/transitions\/0\/from/,
+      ],
+      [keyed, /zh states guide\/order\.lifecycle\.json otherwise than en at \/layout/],
+    ]) {
+      await writeFigure("zh", body);
+      await assert.rejects(verifyWork(directory, directory), refusal);
+    }
+  });
+});
+
 test("the languages of a work state each component's details alike, in other words", async () => {
   await withDirectory(async (directory) => {
     const detailed = (body, details, more = []) => ({
