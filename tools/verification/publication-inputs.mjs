@@ -125,12 +125,12 @@ export async function verifyModel(directory) {
 
 /** Whether a guide's directory, which may hold regular files only, holds its draft. */
 async function holdsDraft(directory, draft) {
-  const names = [];
+  let held = false;
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     assert.ok(entry.isFile(), `${entry.name} in the guide's directory is not a regular file`);
-    names.push(entry.name);
+    held ||= entry.name === draft;
   }
-  return names.includes(draft);
+  return held;
 }
 
 /**
@@ -158,7 +158,6 @@ async function modelFiles(directory, model, language) {
   const allowed = new Set(["model.json"]);
   // A version 5 model's style, which its own directory holds beside it.
   if (typeof model.style === "string" && model.style.trim()) allowed.add(model.style.trim());
-  const names = [];
   let guideHeld = false;
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     if (entry.isDirectory() && entry.name === guideDirectory) {
@@ -169,24 +168,41 @@ async function modelFiles(directory, model, language) {
       entry.isFile() && allowed.has(entry.name),
       `${language}/${entry.name} is not a work file`,
     );
-    names.push(entry.name);
   }
   assert.ok(!guide || guideHeld, `${language}: the guide ${guide} is missing`);
 }
 
+/** In a guide figure, the keys whose texts a reader reads, which each language words in its own way. */
+const FIGURE_TEXTS = new Set([
+  "title",
+  "subtitle",
+  "label",
+  "sublabel",
+  "detail",
+  "items",
+  "name",
+  "service",
+  "tag",
+  "locale",
+]);
+/** In an overview's statement every text is the reader's but those under a reference key. */
+const overviewText = (key) => !REFERENCES.has(key);
+const figureText = (key) => FIGURE_TEXTS.has(key);
+
 /**
- * The shape of an overview's statement: the statement with every text emptied and every identifier and reference
- * kept, so that two languages of one work can be held against each other.
+ * The shape of a statement or a guide figure: every text the reader reads emptied and every other value kept, so
+ * that two languages of one work can be held against each other.
  * @param {unknown} value
+ * @param {(key: string) => boolean} translated whether a text under this key is the reader's
  * @param {string} [key] the key the value stands under
  */
-function overviewShape(value, key) {
-  if (Array.isArray(value)) return value.map((member) => overviewShape(member, key));
+function shapeOf(value, translated, key = "") {
+  if (Array.isArray(value)) return value.map((member) => shapeOf(member, translated, key));
   if (value && typeof value === "object")
     return Object.fromEntries(
-      Object.entries(value).map(([name, member]) => [name, overviewShape(member, name)]),
+      Object.entries(value).map(([name, member]) => [name, shapeOf(member, translated, name)]),
     );
-  return typeof value === "string" && !REFERENCES.has(key ?? "") ? "" : value;
+  return typeof value === "string" && translated(key) ? "" : value;
 }
 
 const VERSION = /\d+(?:\.\d+){2,}(?:-[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*)?/g;
@@ -321,10 +337,25 @@ export async function verifyWork(directory, repositoryRoot) {
     assert.ok(!extra, `${language} holds ${extra}, which ${first} lacks`);
     // The languages of a work state one overview: the same blocks, points and references, in other words.
     const differs = firstDifference(
-      overviewShape(reference.model.overview ?? null),
-      overviewShape(model.overview ?? null),
+      shapeOf(reference.model.overview ?? null, overviewText),
+      shapeOf(model.overview ?? null, overviewText),
     );
     assert.ok(!differs, `${language} states another overview than ${first} at ${differs}`);
+    // Each guide figure likewise: the same structure and values, its readers' texts in other words.
+    const guideDirectory = reference.model.guide?.split("/")[0];
+    const figures = reference.files.filter(
+      (file) => guideDirectory && file.startsWith(`${guideDirectory}/`) && file.endsWith(".json"),
+    );
+    for (const file of figures) {
+      const [mine, theirs] = await Promise.all(
+        [language, first].map((name) => readJson(path.join(directory, name, file))),
+      );
+      const place = firstDifference(shapeOf(theirs, figureText), shapeOf(mine, figureText), "");
+      assert.ok(
+        place === null,
+        `${language} states ${file} otherwise than ${first} at ${place || "/"}`,
+      );
+    }
     // Each component's details likewise: the same count and the same version numbers, in other words.
     const stated = new Map(model.components?.map((component) => [component.id, component]));
     const theirs = new Map(
