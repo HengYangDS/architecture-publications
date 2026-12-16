@@ -10,6 +10,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- `.config/mise/config.toml` selects ETHOS through `"github:HengYangDS/ethos" = "0.2.0-beta.14"` in place of the
+  `http:ethos` tables, and `locked_verify_provenance = true` makes every `mise install` verify the archive's GitHub
+  artifact attestation again. The lock entries keep their checksums and record `provenance = "github-attestations"`.
+  The ETHOS version is unchanged.
 - The repository publishes to GitHub alone; its GitLab peer, pipeline and runner declarations are
   removed.
 - Each work follows its repository's newest release — aigw-client v0.18.3, Architecture Publisher v0.29.0, the
