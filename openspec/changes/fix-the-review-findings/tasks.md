@@ -28,5 +28,5 @@
 
 ## 5. Record
 
-- [ ] 5.1 Record the change in `CHANGELOG.md` as [proposal.md](proposal.md) states; verify
+- [x] 5.1 Record the change in `CHANGELOG.md` as [proposal.md](proposal.md) states; verify
       `npm run check` passes and the four affected models build their pages with Architecture Publisher 0.29.0.
