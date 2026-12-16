@@ -172,7 +172,10 @@ async function modelFiles(directory, model, language) {
   assert.ok(!guide || guideHeld, `${language}: the guide ${guide} is missing`);
 }
 
-/** In a guide figure, the keys whose texts a reader reads, which each language words in its own way. */
+/**
+ * In a guide figure, the keys whose texts each language words in its own way: the texts a reader reads, a span's
+ * `name` among them though an attribute's `name` is a name in the code, and the locale, held against the model's.
+ */
 const FIGURE_TEXTS = new Set([
   "title",
   "subtitle",
@@ -180,29 +183,30 @@ const FIGURE_TEXTS = new Set([
   "sublabel",
   "detail",
   "items",
-  "name",
   "service",
   "tag",
   "locale",
 ]);
 /** In an overview's statement every text is the reader's but those under a reference key. */
 const overviewText = (key) => !REFERENCES.has(key);
-const figureText = (key) => FIGURE_TEXTS.has(key);
+const figureText = (key, parent) => FIGURE_TEXTS.has(key) || (key === "name" && parent === "spans");
 
 /**
  * The shape of a statement or a guide figure: every text the reader reads emptied and every other value kept, so
  * that two languages of one work can be held against each other.
  * @param {unknown} value
- * @param {(key: string) => boolean} translated whether a text under this key is the reader's
+ * @param {(key: string, parent: string) => boolean} translated whether a text under this key, in an object under
+ *   that one, is the reader's
  * @param {string} [key] the key the value stands under
+ * @param {string} [parent] the key its object stands under
  */
-function shapeOf(value, translated, key = "") {
-  if (Array.isArray(value)) return value.map((member) => shapeOf(member, translated, key));
+function shapeOf(value, translated, key = "", parent = "") {
+  if (Array.isArray(value)) return value.map((member) => shapeOf(member, translated, key, parent));
   if (value && typeof value === "object")
     return Object.fromEntries(
-      Object.entries(value).map(([name, member]) => [name, shapeOf(member, translated, name)]),
+      Object.entries(value).map(([name, member]) => [name, shapeOf(member, translated, name, key)]),
     );
-  return typeof value === "string" && translated(key) ? "" : value;
+  return typeof value === "string" && translated(key, parent) ? "" : value;
 }
 
 const VERSION = /\d+(?:\.\d+){2,}(?:-[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*)?/g;
@@ -222,6 +226,7 @@ function detailsShape(component) {
  * @returns {string | null}
  */
 function firstDifference(one, other, at = "/overview") {
+  if (Array.isArray(one) !== Array.isArray(other)) return at;
   if (Array.isArray(one) && Array.isArray(other)) {
     if (one.length !== other.length) return at;
     for (const [index, member] of one.entries()) {
@@ -348,8 +353,21 @@ export async function verifyWork(directory, repositoryRoot) {
     );
     for (const file of figures) {
       const [mine, theirs] = await Promise.all(
-        [language, first].map((name) => readJson(path.join(directory, name, file))),
+        [language, first].map((name) =>
+          readJson(path.join(directory, name, file)).catch((error) =>
+            assert.fail(`${name}/${file} is not JSON: ${error.message}`),
+          ),
+        ),
       );
+      for (const [name, figure, owner] of [
+        [language, mine, model],
+        [first, theirs, reference.model],
+      ])
+        assert.equal(
+          figure.meta?.locale ?? "en",
+          owner.locale,
+          `${name}/${file} is in ${figure.meta?.locale ?? "en"}, not its model's ${owner.locale}`,
+        );
       const place = firstDifference(shapeOf(theirs, figureText), shapeOf(mine, figureText), "");
       assert.ok(
         place === null,
