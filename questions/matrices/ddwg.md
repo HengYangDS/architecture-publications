@@ -2,7 +2,7 @@
 
 - Work id: `ddwg` (Data Department Work Guidelines), Chinese edition, model version 3.
 - Pin: commit `b9da15d3a57ed2a056af64d6c8adc3684a7b4f42`, tag `v8.0.0`, committed 2026-11-01T15:23:12+08:00.
-- Date of this matrix: 2026-11-14. Filled by hand, read-only. Question table: `question-table.json`, version 2,
+- Date of this matrix: 2026-11-14. Filled by hand, read-only. Question table: `../question-table.json`, version 2,
   27 entries.
 - Counts: CITED 24, NOT APPLICABLE 1, SILENT 2.
 - Evidence rule as in the first pass: a component or relation counts when its cited file exists at the pin; a

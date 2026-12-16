@@ -189,7 +189,7 @@ function overviewShape(value, key) {
   return typeof value === "string" && !REFERENCES.has(key ?? "") ? "" : value;
 }
 
-const VERSION = /\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?/g;
+const VERSION = /\d+(?:\.\d+){2,}(?:-[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*)?/g;
 
 /**
  * What a component's details state that does not translate: how many there are, and their version numbers.
@@ -327,12 +327,17 @@ export async function verifyWork(directory, repositoryRoot) {
     assert.ok(!differs, `${language} states another overview than ${first} at ${differs}`);
     // Each component's details likewise: the same count and the same version numbers, in other words.
     const stated = new Map(model.components?.map((component) => [component.id, component]));
-    for (const component of reference.model.components ?? []) {
-      const [theirs, ours] = [detailsShape(component), detailsShape(stated.get(component.id))];
+    const theirs = new Map(
+      reference.model.components?.map((component) => [component.id, component]),
+    );
+    for (const id of new Set([...theirs.keys(), ...stated.keys()])) {
+      assert.ok(stated.has(id), `${language} lacks the component ${id}, which ${first} states`);
+      assert.ok(theirs.has(id), `${language} states the component ${id}, which ${first} lacks`);
+      const [want, got] = [detailsShape(theirs.get(id)), detailsShape(stated.get(id))];
       assert.equal(
-        ours,
-        theirs,
-        `${language} states the details of ${component.id} as ${ours}, not ${first}'s ${theirs}`,
+        got,
+        want,
+        `${language} states the details of ${id} as ${got}, not ${first}'s ${want}`,
       );
     }
   }

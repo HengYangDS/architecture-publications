@@ -100,30 +100,42 @@ test("a work holds each language in a directory named by its model's language, w
 
 test("the languages of a work state each component's details alike, in other words", async () => {
   await withDirectory(async (directory) => {
-    const detailed = (body, details) => ({
+    const detailed = (body, details, more = []) => ({
       ...body,
-      components: [{ ...body.components[0], details }],
+      components: [{ ...body.components[0], details }, ...more],
     });
-    const english = { release: "11.0.0", follows: "SemVer 2.0.0" };
+    const english = { release: "11.0.0", follows: "SemVer 2.0.0.", browser: "158.0.8127.88" };
+    const zh = path.join(directory, "zh");
     await writeWork(directory, {
       en: detailed(model("shop"), english),
-      zh: detailed(chinese, { release: "11.0.0", follows: "遵循 SemVer 2.0.0" }),
+      zh: detailed(chinese, {
+        版本: "11.0.0",
+        遵循: "遵循 SemVer 2.0.0。",
+        浏览器: "158.0.8127.88",
+      }),
     });
     await writeFile(path.join(directory, "concepts.md"), termTable());
     assert.equal(await verifyWork(directory, directory), "shop");
+    const shown = "3 [11.0.0, 158.0.8127.88, 2.0.0]".replace(/[.[\]]/g, "\\$&");
     for (const [details, refusal] of [
-      [
-        { ...english, 版本: "11.0.0" },
-        /zh states the details of orders as 3 \[11\.0\.0, 11\.0\.0, 2\.0\.0\], not en's 2 \[11\.0\.0, 2\.0\.0\]/,
-      ],
-      [
-        { release: "10.3.0", follows: "SemVer 2.0.0" },
-        /zh states the details of orders as 2 \[10\.3\.0, 2\.0\.0\]/,
-      ],
-      [{ release: "0.2.0-beta.12", follows: "SemVer 2.0.0" }, /\[0\.2\.0-beta\.12, 2\.0\.0\]/],
+      [{ ...english, 收录: "三份记录" }, new RegExp(`orders as 4 \\[.*\\], not en's ${shown}`)],
+      [{ ...english, release: "10.3.0" }, /zh states the details of orders as 3 \[10\.3\.0, /],
+      [{ ...english, release: "0.2.0-beta.12" }, /\[0\.2\.0-beta\.12, /],
+      [{ ...english, browser: "158.0.8127.89" }, /158\.0\.8127\.89/],
     ]) {
-      await writeModel(path.join(directory, "zh"), detailed(chinese, details));
+      await writeModel(zh, detailed(chinese, details));
       await assert.rejects(verifyWork(directory, directory), refusal);
     }
+    const ship = { id: "ship", label: "发货", files: ["ship.go"] };
+    await writeModel(zh, detailed(chinese, english, [ship]));
+    await assert.rejects(
+      verifyWork(directory, directory),
+      /zh states the component ship, which en lacks/,
+    );
+    await writeModel(zh, { ...chinese, components: [ship] });
+    await assert.rejects(
+      verifyWork(directory, directory),
+      /zh lacks the component orders, which en states/,
+    );
   });
 });
