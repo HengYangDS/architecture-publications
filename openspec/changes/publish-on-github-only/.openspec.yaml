@@ -1,0 +1,5 @@
+schema: spec-driven
+created: 2026-12-16
+goal: The repository publishes to GitHub alone, and nothing in it names a GitLab
+  peer, runner or pipeline.
+skip_specs: true
