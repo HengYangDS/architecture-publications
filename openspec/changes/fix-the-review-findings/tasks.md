@@ -6,8 +6,9 @@
 
 ## 2. The Data Department Work Guidelines
 
-- [x] 2.1 State each detail of the Chinese model once, under the English model's key, with what the guidelines
-      state at `0ca7994`; drop `edition.版本` and `tool-supply.版本`. Done when the input check passes the work
+- [x] 2.1 State each detail of the Chinese model once, under a Chinese key, with what the guidelines state at
+      `0ca7994`; drop the stale `10.3.0` and `0.2.0-beta.12`, and the format versions the pinned changelog does
+      not name, in both languages. Done when the input check passes the work
       and `archpub check --repo` at `0ca7994` reports nothing refused.
 
 ## 3. Film Kit
@@ -27,5 +28,5 @@
 
 ## 5. Record
 
-- [ ] 5.1 Add the two bullets [proposal.md](proposal.md) states under `Unreleased` in `CHANGELOG.md`; verify
+- [ ] 5.1 Record the change in `CHANGELOG.md` as [proposal.md](proposal.md) states; verify
       `npm run check` passes and the four affected models build their pages with Architecture Publisher 0.29.0.

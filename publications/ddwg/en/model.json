@@ -508,7 +508,7 @@
       "kind": "identity",
       "details": {
         "release": "11.0.0",
-        "follows": "SemVer 2.0.0 and Keep a Changelog 1.1.0"
+        "follows": "Semantic Versioning and Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
     },

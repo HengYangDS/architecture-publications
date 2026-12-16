@@ -11,9 +11,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 ### Changed
 
 - Each work follows its repository's newest release — aigw-client v0.18.3, Architecture Publisher v0.29.0, the
-  Data Department Work Guidelines v11.0.0, ETHOS v0.2.0-beta.15, Film Kit v0.47.0 and the OpenAI Responses
+  Data Department Work Guidelines v11.0.0, ETHOS v0.2.0-beta.15, Film Kit v0.47.1 and the OpenAI Responses
   Proxy v8.0.9 — with every citation moved or reread.
-- Film Kit's work follows its v0.47.1 release.
 
 ### Fixed
 

@@ -30,10 +30,11 @@ models and left the older Chinese keys standing.
   and every version number in them, each as often. Both defects the review found are caught by one of these, and
   none of the six works fails it for any other reason. Comparing the detail keys instead would refuse every
   Chinese model that writes its keys in Chinese.
-- **Keep the English key, drop the Chinese one, and read the source before choosing the text.** Where the two
-  keys of one fact disagree, the English key's text was written at the current pin and the Chinese key's was not,
-  but each pair is read against the guidelines at `0ca79943` before the older one is dropped, because two of them
-  (`decision-records`, `check-inputs`) differ in more than wording.
+- **Keep the text written at the current pin, under a Chinese key, and read the source before choosing it.**
+  Where the two keys of one fact disagree, the English key's text was written at the current pin and the Chinese
+  key's was not; each pair is read against the guidelines at `0ca79943` before the older one is dropped, because
+  two of them (`decision-records`, `check-inputs`) differ in more than wording. The publisher prints a detail's
+  key as its label, so a Chinese page takes Chinese keys, as the other works' Chinese models do.
 - **Read the version from `VERSION`, not from an example in prose.** The stale `10.3.0` matches the example in the
   guidelines' README at the pin, which still read `v10.3.0` there. A component that names `VERSION` among its
   files takes its version from that file.
@@ -51,7 +52,8 @@ tools listed by `tool-survey` for this capability do not read these models.
 
 ## Risks / Trade-offs
 
-- A language that states a version as words, such as "eleven", is not compared. The works state versions in
-  digits today; the check would need to learn the other form only if one adopts it.
+- A version of two parts, such as Python 3.14, and a version written as words are not compared; a date written
+  with dots, such as 2026.12.4, is compared as a version, so one language cannot write it as a date in words.
+  The works state versions of three or more parts in digits today.
 - A detail that one language splits into two keys for readability now fails. That is the defect this change
   removes, so it is intended.

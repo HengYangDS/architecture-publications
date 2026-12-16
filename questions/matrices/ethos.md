@@ -2,7 +2,7 @@
 
 - Work id: `ethos` (Chinese edition, `publications/ethos/zh/`, model version 3)
 - Pin: `999784081fa3de9a97879ac17862f425b8120437`, tag `v0.2.0-beta.9`
-- Question table: `question-table.json`, version 2, 27 entries
+- Question table: `../question-table.json`, version 2, 27 entries
 - Date filled: 2026-11-14, by hand, read-only; evidence reused from the first pass (`first-pass/ethos.md`)
 - States: 21 cited, 3 not applicable, 3 silent
 

@@ -9,8 +9,9 @@ the repository's own documents found four of them describing files or rules that
 
 ## What Changes
 
-- The Chinese model of the Data Department Work Guidelines states each of its components' details once, under the
-  keys its English model uses, with what the guidelines state at the pinned v11.0.0.
+- The Chinese model of the Data Department Work Guidelines states each of its components' details once, under
+  Chinese keys, with what the guidelines state at the pinned v11.0.0; both languages stop naming versions of
+  Semantic Versioning and Keep a Changelog that the pinned changelog does not name.
 - The input check fails a work whose languages state a different number of details for one component, or a
   different version number in them, and names the component.
 - Film Kit is re-pinned at v0.47.1, `08525c930dc19f65ed8f99baf6ec68c2a61368d5`, in both languages, with every
@@ -18,9 +19,8 @@ the repository's own documents found four of them describing files or rules that
 - The question table's note, the questions README and the three second-pass matrices name the files and entries
   that exist; `CONTRIBUTING.md` names the command that archives a Change; `trials/README.md` says which records
   were corrected after their run.
-- `CHANGELOG.md` records the change under `Unreleased` in two bullets:
-  - under `Changed`: `Film Kit's work follows its v0.47.1 release.`
-  - under `Fixed`: `The Chinese model of the Data Department Work Guidelines states the edition and ETHOS
+- `CHANGELOG.md` names Film Kit v0.47.1 in the `Changed` bullet that lists each work's release, in place of
+  v0.47.0, and adds one bullet under `Fixed`: `The Chinese model of the Data Department Work Guidelines states the edition and ETHOS
 version its pin states, and the input check refuses two languages that state a component's details differently;
 the question table, its matrices, the contributing guide and the trials' index describe the files and rules that
 exist.`

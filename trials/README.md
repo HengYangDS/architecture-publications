@@ -3,7 +3,7 @@
 The trials of the first step of Architecture Publisher's roadmap. Each trial's rules stand here in a commit
 dated before its first run, and each run's record follows in a dated file. Three records changed after their
 first commit, each in a commit of its own that Git keeps: the outcome took the page-only timing, the reader's
-record a correction it dates itself, and the defects of form a change of type only. Two sets of rules are the
+record a correction it dates itself, and the defects of form its work ids set as code, nothing else. Two sets of rules are the
 exception and say so themselves: the author's timing protocol and the items of the figure-reading
 check were fixed in working files before their runs and are committed here with their records, as are the
 protocol of the page-only timing, the list of the reading of rebuilt plates, and the protocol and tasks of the review

@@ -312,8 +312,8 @@
       "label": "部门工作 Skill",
       "kind": "entry",
       "details": {
-        "routes": "别的仓库里的智能体，按该项目指定的版本找到任务地图",
-        "states": "不写自己的规则、阈值或权限"
+        "指路": "别的仓库里的智能体，按该项目指定的版本找到任务地图",
+        "说明": "不写自己的规则、阈值或权限"
       },
       "files": [".agents/skills/"]
     },
@@ -404,7 +404,7 @@
       "label": "决策记录",
       "kind": "record",
       "details": {
-        "keeps": "DR-0001、DR-0004、DR-0005、DR-0006、DR-0007 和 DR-0008，DR-0002 和 DR-0003 留在 Git 里"
+        "收录": "DR-0001、DR-0004、DR-0005、DR-0006、DR-0007 和 DR-0008，DR-0002 和 DR-0003 留在 Git 里"
       },
       "files": ["docs/decisions/"]
     },
@@ -413,7 +413,7 @@
       "label": "贡献指南",
       "kind": "procedure",
       "details": {
-        "owns": "改动的路径：编辑、检查、核验、落地、发布和撤下"
+        "负责": "改动的路径：编辑、检查、核验、落地、发布和撤下"
       },
       "files": ["CONTRIBUTING.md"]
     },
@@ -422,7 +422,7 @@
       "label": "安全上报通道",
       "kind": "policy",
       "details": {
-        "routes": "安全或隐私问题走私密上报"
+        "指路": "安全或隐私问题走私密上报"
       },
       "files": ["SECURITY.md"]
     },
@@ -431,8 +431,8 @@
       "label": "OpenSpec 工作空间",
       "kind": "workspace",
       "details": {
-        "carries": "每项实质改动对应的一项正式变更",
-        "indexes": "三份能力规格"
+        "存放": "每项实质改动对应的一项正式变更",
+        "索引": "三份能力规格"
       },
       "files": ["openspec/"]
     },
@@ -468,7 +468,7 @@
       "label": "ETHOS 治理配置",
       "kind": "declaration",
       "details": {
-        "declares": "八个规范主题、所有路径都算实质改动，以及门禁登记表"
+        "声明": "八个规范主题、所有路径都算实质改动，以及门禁登记表"
       },
       "files": [".ethos/profile.toml"]
     },
@@ -486,8 +486,8 @@
       "label": "版本号与变更日志",
       "kind": "identity",
       "details": {
-        "release": "11.0.0",
-        "follows": "SemVer 2.0.0 和 Keep a Changelog 1.1.0"
+        "版本": "11.0.0",
+        "遵循": "语义化版本和 Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
     },
@@ -496,7 +496,7 @@
       "label": "工具安装",
       "kind": "input",
       "details": {
-        "pins": "经 Mise 及其锁文件安装 ETHOS 0.2.0-beta.14"
+        "锁定": "经 Mise 及其锁文件锁定 ETHOS 0.2.0-beta.14"
       },
       "files": [".config/mise/"]
     },
@@ -505,7 +505,7 @@
       "label": "检查配置",
       "kind": "input",
       "details": {
-        "holds": "Vale 风格与临时拼写增量，以及 Git 的文本和忽略规则"
+        "存放": "Vale 风格与临时拼写增量，以及 Git 的文本和忽略规则"
       },
       "files": [".config/checks/", ".editorconfig", ".gitattributes", ".gitignore"]
     },
@@ -523,7 +523,7 @@
       "label": "门禁登记表",
       "kind": "input",
       "details": {
-        "declares": "每一套核验跑哪些已安装的门禁，哪个要等到发布时才跑"
+        "声明": "每一套核验跑哪些已安装的门禁，哪个要等到发布时才跑"
       },
       "files": ["system/gates.toml"]
     },

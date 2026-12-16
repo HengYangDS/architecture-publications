@@ -3,7 +3,7 @@
 - Work id: `filmkit` (Chinese edition, `publications/filmkit/zh/`, model version 3, locale `zh-CN`)
 - Pin: commit `382424720002fad853029306d697d6ea978b8880`, tag `v0.21.2`
 - Date: 2026-11-14
-- Question table: `question-table.json`, version 2, 27 entries
+- Question table: `../question-table.json`, version 2, 27 entries
 - Counts: CITED 21, NOT APPLICABLE 3, SILENT 3
 - SILENT: `changing-it`, `release`, `direction`
 - Reused from the first pass: the reading of `model.json`, `overview.typ`, the guide and its five diagram files,
@@ -87,7 +87,7 @@ Leaving out the guidance entries: newcomer 15 cited and 3 silent of 18; evaluato
 
 ## Unverified
 
-- Everything listed as unverified in `filmkit.md` still holds: no cited range was checked for support beyond the
+- Everything listed as unverified in `first-pass/filmkit.md` still holds: no cited range was checked for support beyond the
   spot reads named there, diagram line ranges were not checked against file lengths, the English edition was not
   read, and no build or check was run.
 - New in this pass: I read `LICENSE` lines 1 to 4 and grepped `pyproject.toml` for author, maintainer and name
