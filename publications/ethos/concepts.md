@@ -1,7 +1,7 @@
 # ETHOS: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `ethos` at v0.2.0-beta.15 (`9eab17b`) that defines or uses the term; "film" is the owner-approved
+names the file of `ethos` at v0.2.0-beta.16 (`22693c1`) that defines or uses the term; "film" is the owner-approved
 Chinese narration, `content/narration.md` of `ethos-film` at v1.0.1 (`c33e60f`). Product names, command names and
 their options, verdict values (`pass`, `block`, `unknown`), file and ref names, and the kernel names Commitment, Facts
 and TransitionPlan stay in Latin type.
@@ -17,7 +17,7 @@ narration; profile and checkout are the owner's choices of that day.
 | Attestation set                               | 存证集                                                                               | `src/ethos/adapters/repo/attestation_set.py`                                                             |
 | attest                                        | 留下存证                                                                             | `src/ethos/adapters/repo/git_effect_attestation.py`; film                                                |
 | Commitment, Facts, TransitionPlan             | Commitment、Facts、TransitionPlan（不译）                                            | `docs/reference/glossary.md`; film                                                                       |
-| kernel                                        | 内核                                                                                 | `docs/concepts/kernel-model.md`; film                                                                    |
+| kernel                                        | 内核                                                                                 | `docs/architecture/kernel-model.md`; film                                                                |
 | Change (OpenSpec)                             | 正式变更                                                                             | `docs/reference/glossary.md`; film                                                                       |
 | official (intent, Change)                     | 正式                                                                                 | `src/ethos/adapters/openspec/commitment.py`; film                                                        |
 | official (tool, archive)                      | 官方                                                                                 | `src/ethos/adapters/openspec/cli.py`; film                                                               |

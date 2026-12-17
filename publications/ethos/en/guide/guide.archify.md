@@ -7,7 +7,7 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 - [Every effect is compiled, judged, freshly admitted and applied by exact compare-and-swap](block:p-plan).[](source:invariants)
 - [Each kind of evidence proves only its own plane](block:p-evidence), so local proof is not anti-forgery assurance.[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0-beta.15 · commit 9eab17b · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0-beta.16 · commit 22693c1 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
 @meta locale=en style=editorial feedback_links=false
 @source kernel title="The kernel" path="README.md" lines=98:105
 @source native title="What stays native" path="README.md" lines=24:27
@@ -19,22 +19,22 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source promise title="The promise" path="docs/governance/product-design-contract.md" lines=48:54
 @source root-constraint title="Root constraint" path="docs/governance/product-design-contract.md" lines=61:71
 @source custom-code title="Where ETHOS writes its own code" path="docs/governance/product-design-contract.md" lines=74:82
-@source carrier title="OpenSpec, the only intent carrier" path="docs/governance/product-design-contract.md" lines=130:139
-@source continuation title="One next action" path="docs/governance/product-design-contract.md" lines=188:194
-@source reconcile title="One reconciler for every lane" path="docs/governance/product-design-contract.md" lines=268:270
-@source new-entity title="Three questions before a new entity" path="docs/governance/product-design-contract.md" lines=315:326
+@source carrier title="OpenSpec, the only intent carrier" path="docs/governance/product-design-contract.md" lines=137:146
+@source continuation title="One next action" path="docs/governance/product-design-contract.md" lines=195:201
+@source reconcile title="One reconciler for every lane" path="docs/governance/product-design-contract.md" lines=275:277
+@source new-entity title="Three questions before a new entity" path="docs/governance/product-design-contract.md" lines=322:333
 @source surfaces title="The public surfaces" path="docs/governance/adoption-contract.md" lines=47:57
 @source experience title="Experience as a kernel property" path="docs/governance/adoption-contract.md" lines=59:71
-@source planes title="Evidence planes" path="docs/governance/product-design-contract.md" lines=359:364
-@source independent title="When independent verification applies" path="docs/governance/product-design-contract.md" lines=364:369
-@source non-authorizing title="Inputs, not authority" path="docs/governance/product-design-contract.md" lines=389:396
-@source invariants title="Invariants" path="docs/governance/product-design-contract.md" lines=438:455
+@source planes title="Evidence planes" path="docs/governance/product-design-contract.md" lines=366:371
+@source independent title="When independent verification applies" path="docs/governance/product-design-contract.md" lines=371:376
+@source non-authorizing title="Inputs, not authority" path="docs/governance/product-design-contract.md" lines=396:403
+@source invariants title="Invariants" path="docs/governance/product-design-contract.md" lines=445:462
 @source axioms title="Engineering axioms" path="system/axioms.md" lines=13:31
-@source service title="One application service" path="docs/plans/terminal-governance-product-design.md" lines=401:404
-@source recovery title="Recovery from repository evidence" path="docs/plans/terminal-governance-product-design.md" lines=419:421
+@source service title="One application service" path="docs/plans/terminal-governance-product-design.md" lines=402:405
+@source recovery title="Recovery from repository evidence" path="docs/plans/terminal-governance-product-design.md" lines=420:422
 @source resume title="Another agent resumes" path="docs/plans/terminal-governance-product-design.md" lines=171:175
 @source route title="The remaining route" path="docs/plans/terminal-governance-product-design.md" lines=156:160
-@source acceptance title="Task-based acceptance" path="docs/plans/terminal-governance-product-design.md" lines=423:427
+@source acceptance title="Task-based acceptance" path="docs/plans/terminal-governance-product-design.md" lines=424:428
 @source mcp-authority title="Labels and earlier checks grant nothing" path="docs/architecture/mcp-server.md" lines=27:30
 @source mcp-open title="MCP conformance still open" path="docs/architecture/mcp-server.md" lines=32:39
 @source standards title="Standards enter by adapter" path="docs/architecture/protocol-contracts.md" lines=17:21
@@ -63,9 +63,9 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source publish-preview title="The publication preview" path="docs/architecture/runner-and-mutation.md" lines=206:209
 @source publish title="Publication to each peer" path="docs/architecture/runner-and-mutation.md" lines=215:221
 @source verdict title="The closed verdict" path="docs/architecture/runner-and-mutation.md" lines=242:247
-@source proof-gates title="Packaged gates and a repository's own" path="docs/reference/command-plane.md" lines=364:368
-@source load-limit title="Readiness, then the host load" path="docs/reference/command-plane.md" lines=397:397
-@source standard-proof title="Full proof of a frozen head" path="docs/reference/command-plane.md" lines=370:373
+@source proof-gates title="Packaged gates and a repository's own" path="docs/reference/command-plane.md" lines=366:370
+@source load-limit title="Readiness, then the host load" path="docs/reference/command-plane.md" lines=399:399
+@source standard-proof title="Full proof of a frozen head" path="docs/reference/command-plane.md" lines=372:375
 @source blank-lines title="Blank lines by format" path="docs/reference/configuration.md" lines=197:213
 @source gates-floor title="The packaged proof sets" path="system/gates.toml" lines=5:7
 @source preflight title="The readiness tier before the tests" path="src/ethos/adapters/gates/runner.py" lines=334:366
@@ -75,8 +75,8 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source paradigm-context title="DR-0012: the drift that was found" path="docs/decisions/dr-0012-repository-paradigm.md" lines=21:34
 @source paradigm title="DR-0012: what the paradigm fixes" path="docs/decisions/dr-0012-repository-paradigm.md" lines=45:61
 @source paradigm-gap title="DR-0012: what a gap blocks" path="docs/decisions/dr-0012-repository-paradigm.md" lines=72:72
-@source paradigm-preview title="The paradigm repair's preview" path="src/ethos/repository/paradigm/repair.py" lines=66:67
-@source paradigm-next title="The next action of a paradigm report" path="src/ethos/repository/paradigm/repair.py" lines=137:142
+@source paradigm-preview title="The paradigm repair's preview" path="src/ethos/repository/paradigm/repair.py" lines=70:71
+@source paradigm-next title="The next action of a paradigm report" path="src/ethos/repository/paradigm/repair.py" lines=144:149
 @source list-rule title="The Markdown list rule" path="src/ethos/repository/paradigm/markdown_spacing.py" lines=1:9
 @source text-layout title="The canonical text layout" path="src/ethos/repository/paradigm/text_layout.py" lines=1:6
 @source package-docstring title="A package marker's docstring" path="src/ethos/repository/paradigm/packages.py" lines=1:5
@@ -101,19 +101,19 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source peers title="The declared peers" path=".ethos/release.toml" lines=12:25
 @source profile-declaration title="ETHOS's own profile" path=".ethos/profile.toml" lines=1:7
 @source python-range title="The supported Python versions" path="pyproject.toml" lines=1:7
-@source python-declared title="A repository's own Python version" path="src/ethos/contracts/paradigm/paradigm.toml" lines=613:625
-@source python-bound title="One lower bound in the version key" path="src/ethos/contracts/paradigm/declaration.py" lines=457:458
-@source python-carrier title="A value the carrier sets itself" path="src/ethos/contracts/paradigm/declaration.py" lines=141:142
-@source branch-roles title="The branch roles" path="src/ethos/contracts/paradigm/paradigm.toml" lines=79:86
-@source parameters title="Per-file ceilings and the gate deadline" path="src/ethos/contracts/paradigm/paradigm.toml" lines=121:160
+@source python-declared title="A repository's own Python version" path="src/ethos/contracts/paradigm/paradigm.toml" lines=675:687
+@source python-bound title="One lower bound in the version key" path="src/ethos/contracts/paradigm/declaration.py" lines=521:522
+@source python-carrier title="A value the carrier sets itself" path="src/ethos/contracts/paradigm/declaration.py" lines=150:151
+@source branch-roles title="The branch roles" path="src/ethos/contracts/paradigm/paradigm.toml" lines=81:88
+@source parameters title="Per-file ceilings and the gate deadline" path="src/ethos/contracts/paradigm/paradigm.toml" lines=123:162
 @source reporting title="Obligations that only report" path="src/ethos/contracts/paradigm/paradigm.toml" lines=10:20
-@source changelog-first title="0.1.0-alpha.1, the first entry" path="CHANGELOG.md" lines=3691:3697
-@source changelog-pinned title="0.2.0-beta.15, the pinned release" path="CHANGELOG.md" lines=15:270
-@source windows title="Windows removed" path="CHANGELOG.md" lines=469:477
+@source changelog-first title="0.1.0-alpha.1, the first entry" path="CHANGELOG.md" lines=3857:3863
+@source changelog-pinned title="0.2.0-beta.16, the pinned release" path="CHANGELOG.md" lines=15:179
+@source windows title="Windows removed" path="CHANGELOG.md" lines=635:643
 @source host-refusal title="Refusing an unsupported host" path="src/ethos/adapters/host.py" lines=8:11
 @source quiet-host title="A quiet host skips an interval" path="src/ethos/adapters/gates/proof_slot.py" lines=175:177
-@source structure-kept title="DR-0027: what each repository keeps" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=131:134
-@source structure-code title="DR-0027: no code before 0.2.0" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=122:123
+@source structure-kept title="DR-0027: what each repository keeps" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=135:138
+@source structure-code title="DR-0027: no code before 0.2.0" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=126:127
 
 ## Who uses ETHOS, and what does it own? {#p-context}
 
@@ -332,7 +332,7 @@ Four authored verses constrain its design.[](source:root-constraint) They ask to
 
 ## How did ETHOS get here? {#p-history}
 
-ETHOS's changelog opens with 0.1.0-alpha.1 on 2026-06-30 and reaches 0.2.0-beta.15 on 2026-12-13.[](source:changelog-first)[](source:changelog-pinned) Twenty-one 0.2.0 releases along the way changed what ETHOS does for the repositories it governs; each is labelled by its pre-release name.
+ETHOS's changelog opens with 0.1.0-alpha.1 on 2026-06-30 and reaches 0.2.0-beta.16 on 2026-12-17.[](source:changelog-first)[](source:changelog-pinned) Twenty-two 0.2.0 releases along the way changed what ETHOS does for the repositories it governs; each is labelled by its pre-release name.
 
 @diagram timeline id=history source=history.timeline.json title="How ETHOS got here"
 

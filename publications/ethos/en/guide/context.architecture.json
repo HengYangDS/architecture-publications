@@ -59,8 +59,8 @@
       "sources": [
         {
           "path": "docs/plans/terminal-governance-product-design.md",
-          "line": 400,
-          "end_line": 403,
+          "line": 401,
+          "end_line": 404,
           "label": "Service"
         }
       ]
@@ -129,8 +129,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 132,
-          "end_line": 137,
+          "line": 139,
+          "end_line": 144,
           "label": "Carrier"
         }
       ]
