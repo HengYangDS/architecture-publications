@@ -34,8 +34,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1366,
-          "end_line": 1403,
+          "line": 1457,
+          "end_line": 1494,
           "label": "4.0.0"
         }
       ]
@@ -49,8 +49,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1347,
-          "end_line": 1357,
+          "line": 1438,
+          "end_line": 1448,
           "label": "4.1.0"
         }
       ]
@@ -65,8 +65,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1300,
-          "end_line": 1320,
+          "line": 1391,
+          "end_line": 1411,
           "label": "5.0.0"
         }
       ]
@@ -80,8 +80,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1268,
-          "end_line": 1283,
+          "line": 1359,
+          "end_line": 1374,
           "label": "5.0.3"
         }
       ]
@@ -95,8 +95,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1219,
-          "end_line": 1240,
+          "line": 1310,
+          "end_line": 1331,
           "label": "5.1.0"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1082,
-          "end_line": 1106,
+          "line": 1173,
+          "end_line": 1197,
           "label": "7.0.0"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1066,
-          "end_line": 1080,
+          "line": 1157,
+          "end_line": 1171,
           "label": "7.0.1"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1010,
-          "end_line": 1039,
+          "line": 1101,
+          "end_line": 1130,
           "label": "7.0.4"
         }
       ]
@@ -156,8 +156,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 977,
-          "end_line": 984,
+          "line": 1068,
+          "end_line": 1075,
           "label": "7.0.6"
         }
       ]
@@ -171,8 +171,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 852,
-          "end_line": 917,
+          "line": 943,
+          "end_line": 1008,
           "label": "7.0.12"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 686,
-          "end_line": 850,
+          "line": 777,
+          "end_line": 941,
           "label": "8.0.0"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 621,
-          "end_line": 684,
+          "line": 712,
+          "end_line": 775,
           "label": "9.0.0"
         }
       ]
@@ -218,8 +218,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 596,
-          "end_line": 619,
+          "line": 687,
+          "end_line": 710,
           "label": "9.1.0"
         }
       ]
@@ -233,8 +233,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 570,
-          "end_line": 582,
+          "line": 661,
+          "end_line": 673,
           "label": "9.3.0"
         }
       ]
@@ -249,8 +249,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 540,
-          "end_line": 568,
+          "line": 631,
+          "end_line": 659,
           "label": "10.0.0"
         }
       ]
@@ -264,8 +264,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 495,
-          "end_line": 503,
+          "line": 586,
+          "end_line": 594,
           "label": "10.1.0"
         }
       ]
@@ -279,8 +279,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 451,
-          "end_line": 461,
+          "line": 542,
+          "end_line": 552,
           "label": "10.2.0"
         }
       ]
@@ -294,8 +294,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 425,
-          "end_line": 449,
+          "line": 516,
+          "end_line": 540,
           "label": "10.3.0"
         }
       ]
@@ -310,9 +310,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 54,
+          "line": 106,
+          "end_line": 145,
           "label": "11.0.0"
+        }
+      ]
+    },
+    {
+      "id": "v1110",
+      "at": "2026-12-17T18:10:04+08:00",
+      "lane": "repository",
+      "kind": "change",
+      "title": "v11.1.0 CC BY 4.0 and signed release tags",
+      "detail": "The repository's source and documents are licensed under CC BY 4.0 in place of MIT, and the release declaration states it. Mise installs ETHOS 0.2.0-beta.16 from its GitHub pin and attested lock, and hosted verification installs Mise 2026.12.7. Step 3 of publishing a release signs the annotated tag through `ethos land --release` and passes no tag name; step 4 opens the Release notes with a `History:` line and titles the Release. Step 4 of making a change states the width at which wrapped text is kept, the decision-record link points to ETHOS's registry, and `.gitignore` and `.gitattributes` treat editor directories and binary files.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 104,
+          "label": "11.1.0"
         }
       ]
     }

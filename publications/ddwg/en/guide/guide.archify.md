@@ -7,7 +7,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
 - [Passing checks do not show adoption](block:p-open): a readable route and passing checks do not prove that members use the guidance.[](source:map-maintain)
 
-@answer scope="DDWG v11.0.0 · commit 0ca7994 · its documents, specs and configuration"
+@answer scope="DDWG v11.1.0 · commit 0d873cf7 · its documents, specs and configuration"
 @meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:18
@@ -37,29 +37,29 @@ The guidelines are a documentation repository that members and Agents read witho
 @source agent-model title="Agent execution" path="docs/human-agent.md" lines=111:124
 @source agent-uses title="Decisions owned by others" path="docs/human-agent.md" lines=61:64
 @source evolve-governance title="Rule changes follow Contributing" path="docs/evolve.md" lines=78:80
-@source records-register title="The register of decisions" path="docs/decisions/README.md" lines=18:31
+@source records-register title="The register of decisions" path="docs/decisions/README.md" lines=19:32
 @source dr4-decision title="DR-0004: the official lifecycle" path="docs/decisions/dr-0004-official-lifecycle.md" lines=21:35
 @source dr5-decision title="DR-0005: close on delivered scope" path="docs/decisions/dr-0005-change-closure-scope.md" lines=29:50
 @source dr5-alternatives title="DR-0005: rejected alternatives" path="docs/decisions/dr-0005-change-closure-scope.md" lines=52:60
 @source dr7-decision title="DR-0007: the topics are the normative text" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="The official Change and what ETHOS owns" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="What ETHOS owns" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="The archive still owes delivery" path="CONTRIBUTING.md" lines=129:137
+@source gov-archive title="The archive still owes delivery" path="CONTRIBUTING.md" lines=135:143
 @source gov-planes title="Two publication planes" path="docs/decisions/dr-0004-official-lifecycle.md" lines=43:45
 @source gov-peers title="Each Forge's own evidence" path="openspec/specs/publication/spec.md" lines=102:110
 @source gov-version title="Citations name a signed release tag" path="openspec/specs/publication/spec.md" lines=149:157
-@source gov-checks title="Each check and its gate" path="CONTRIBUTING.md" lines=83:94
+@source gov-checks title="Each check and its gate" path="CONTRIBUTING.md" lines=87:100
 @source gov-no-code title="A maintenance duty as repository code" path="openspec/specs/verification/spec.md" lines=27:35
 @source contrib-audience title="Who Contributing is for" path="CONTRIBUTING.md" lines=3:7
 @source contrib-owners title="One owner for every statement" path="CONTRIBUTING.md" lines=9:17
-@source contrib-check title="What check and proof run" path="CONTRIBUTING.md" lines=70:82
-@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=88:90
+@source contrib-check title="What check and proof run" path="CONTRIBUTING.md" lines=74:86
+@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=94:96
 @source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=19:35
-@source contrib-prepare title="Prepare the edition" path="CONTRIBUTING.md" lines=150:152
-@source contrib-prove title="Prove, land and publish" path="CONTRIBUTING.md" lines=96:100
-@source contrib-cut title="Cut and tag the release" path="CONTRIBUTING.md" lines=154:164
-@source contrib-publish title="Create the Release" path="CONTRIBUTING.md" lines=165:170
-@source contrib-verify title="Verify the release" path="CONTRIBUTING.md" lines=171:178
+@source contrib-prepare title="Prepare the edition" path="CONTRIBUTING.md" lines=156:158
+@source contrib-prove title="Prove, land and publish" path="CONTRIBUTING.md" lines=102:106
+@source contrib-cut title="Cut and tag the release" path="CONTRIBUTING.md" lines=160:174
+@source contrib-publish title="Create the Release" path="CONTRIBUTING.md" lines=175:184
+@source contrib-verify title="Verify the release" path="CONTRIBUTING.md" lines=185:192
 @source change-record title="A change's intent" path="CONTRIBUTING.md" lines=11:13
 @source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=39:43
 @source specs-index title="Where a promise lives" path="CONTRIBUTING.md" lines=11:12
@@ -73,7 +73,7 @@ The guidelines are a documentation repository that members and Agents read witho
 @source publication-history title="Published history changes only by the recorded decision" path="openspec/specs/publication/spec.md" lines=32:41
 @source profile-sources title="The normative sources" path=".ethos/profile.toml" lines=5:14
 @source release-peers title="The release declaration" path=".ethos/release.toml" lines=1:21
-@source mise-supply title="The locked ETHOS supply" path=".config/mise/config.toml" lines=3:7
+@source mise-supply title="The locked ETHOS supply" path=".config/mise/config.toml" lines=3:8
 @source gates-registry title="The proof sets" path="system/gates.toml" lines=5:12
 @source ci-projection title="Generated pipelines" path=".config/checks/ci-projection/policy.toml" lines=1:16
 @source ci-platform title="One platform, ARM macOS" path=".config/ci/verification.toml" lines=9:13
@@ -82,8 +82,9 @@ The guidelines are a documentation repository that members and Agents read witho
 @source skill-readme title="The optional Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="Earlier editions had no release tags" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1366:1403
-@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=15:54
+@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1457:1494
+@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=106:145
+@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=15:104
 
 ## Who reads the guidelines, and where do they start? {#p-readers}
 
@@ -232,8 +233,8 @@ Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 @steps id=release-steps
 | step-rl-prepare | Prepare the release | Update `VERSION` under the official Change and keep notes under Unreleased, with no date before the cut.[](source:contrib-prepare) | release-flow | rl-prepare |
 | step-rl-prove | Prove and accept | Commit with a trusted SSH signature and prove the exact OID; archive only when every declared obligation has evidence.[](source:contrib-prove)[](source:gov-archive) | release-flow | rl-prove |
-| step-rl-cut | Cut and tag | Date the section, prove again, and sign the tag only after the selected Forge's source jobs pass.[](source:contrib-cut) | release-flow | rl-cut |
-| step-rl-publish | Create the Release | The same reviewed notes go to that Forge; a release attaches no download.[](source:contrib-publish) | release-flow | rl-publish |
+| step-rl-cut | Cut and tag | Date the section, prove again, and after the selected Forge's source jobs pass, sign the annotated tag through `ethos land --release`.[](source:contrib-cut) | release-flow | rl-cut |
+| step-rl-publish | Create the Release | The notes open with a `History:` line linking the comparison, the Release carries a title, and no download is attached.[](source:contrib-publish) | release-flow | rl-publish |
 | step-rl-verify | Verify the release | Check that Forge's refs, Release and source jobs at the tag; keep the other peer's delivery open until its own checks pass.[](source:contrib-verify) | release-flow | rl-verify |
 
 @facts
@@ -256,7 +257,7 @@ A withdrawn task keeps its line and identity without a checkbox, so the archived
 
 ## How did the guidelines get here? {#p-history}
 
-Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks nineteen releases that changed what members, Agents or maintainers read. The latest release, v11.0.0 of 2026-12-11, is the last of them.[](source:changelog-1100)
+Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty releases that changed what members, Agents or maintainers read. The latest release, v11.1.0 of 2026-12-17, is the last of them.[](source:changelog-1110)
 
 @diagram timeline id=history source=history.timeline.json title="How the guidelines got here"
 

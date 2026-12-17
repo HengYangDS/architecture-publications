@@ -6,7 +6,7 @@
   "title": "Data Department Work Guidelines",
   "question": "How do the Data Department work guidelines lead a reader to the rule that governs a task, and how is a change to them proposed, checked and released?",
   "summary": "One task map routes each work question to one of eight topics led by the charter. Three OpenSpec capability specs state what the repository promises its readers, the projects that cite it and its maintainers; Contributing holds the change path, and installed ETHOS admits, proves and publishes every change, each Forge by its own evidence.",
-  "scope": "The guidelines as released at v11.0.0: the entries, the task map, the eight topics, the decision records, the optional department work Skill, the private security route, the OpenSpec workspace with its three capability specs, and the configuration of ETHOS, tools, checks, CI and the gate registry that maintains them.",
+  "scope": "The guidelines as released at v11.1.0: the entries, the task map, the eight topics, the decision records, the optional department work Skill, the private security route, the OpenSpec workspace with its three capability specs, and the configuration of ETHOS, tools, checks, CI and the gate registry that maintains them.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only those that generate, install or run the other component, or whose link, named path or requirement routes a reader to it, places a duty on it or constrains it.",
     "Between the eight topics, only links to the charter are drawn. Links back to an entry, the task map or Contributing, and pointers that another document already holds, are not.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "0ca7994313b7998391b816b918f881bb1c3e3f84"
+    "revision": "0d873cf7ec6a9da371328d8bf1810e953eb0cc0b"
   },
   "coverage": {
     "exclude": [
@@ -39,7 +39,7 @@
               "branches": [
                 {
                   "part": "repository-entry",
-                  "note": "README.md: the purpose, then the task map and the MIT License"
+                  "note": "README.md: the purpose, then the task map and the CC BY 4.0 License"
                 },
                 {
                   "part": "agent-entry",
@@ -214,7 +214,7 @@
       {
         "title": "The release",
         "items": [
-          ["VERSION", "11.0.0, the one release identity; the Changelog follows it"],
+          ["VERSION", "11.1.0, the one release identity; the Changelog follows it"],
           ["Tag", "a signed vX.Y.Z that matches VERSION and its Changelog entry"]
         ],
         "view": "release"
@@ -315,7 +315,7 @@
       "kind": "entry",
       "details": {
         "leads": "from purpose to the task map",
-        "grants": "reuse under the MIT License"
+        "grants": "reuse under the CC BY 4.0 License"
       },
       "files": ["README.md", "LICENSE"]
     },
@@ -507,7 +507,7 @@
       "label": "Version and Changelog",
       "kind": "identity",
       "details": {
-        "release": "11.0.0",
+        "release": "11.1.0",
         "follows": "Semantic Versioning and Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -517,7 +517,7 @@
       "label": "Tool supply",
       "kind": "input",
       "details": {
-        "pins": "ETHOS 0.2.0-beta.14 through Mise and its lock"
+        "pins": "ETHOS 0.2.0-beta.16 through Mise and its lock"
       },
       "files": [".config/mise/"]
     },
