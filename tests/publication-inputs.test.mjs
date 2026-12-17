@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdtemp, mkdir, rm, symlink, writeFile } from "node:fs/promises";
+import { mkdtemp, mkdir, readdir, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,7 +30,7 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
 test("every work is one pinned model with verified custody and a unique id", async () => {
   const works = await verifyPublications(path.join(root, "publications"), root);
-  assert.deepEqual([...works.values()].sort(), [
+  assert.deepEqual([...works.keys()].sort(), [
     "aigw-client",
     "architecture-publisher",
     "ddwg",
@@ -44,42 +44,48 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
   await withDirectory(async (directory) => {
     await writeModel(directory, model("shop"));
     assert.equal(await verifyModel(directory), "shop");
-    for (const mutate of [
-      (copy) => {
-        copy.format = "architecture.claim-model/v2";
-      },
-      (copy) => {
-        copy.version = 2;
-      },
-      (copy) => {
-        copy.version = 3;
-      },
-      (copy) => {
-        copy.version = 4;
-      },
-      (copy) => {
-        delete copy.style;
-      },
-      (copy) => {
-        copy.style = " ";
-      },
-      (copy) => {
-        copy.repository.revision = "a".repeat(7);
-      },
-      (copy) => {
-        delete copy.repository;
-      },
-      (copy) => {
-        copy.components[0].files = [];
-      },
-      (copy) => {
-        delete copy.components[0].files;
-      },
+    for (const [mutate, refusal] of [
+      [(copy) => (copy.format = "architecture.claim-model/v2"), assert.AssertionError],
+      [(copy) => (copy.version = 2), assert.AssertionError],
+      [(copy) => (copy.version = 3), assert.AssertionError],
+      [(copy) => (copy.version = 4), assert.AssertionError],
+      [(copy) => delete copy.style, assert.AssertionError],
+      [(copy) => (copy.style = " "), assert.AssertionError],
+      [(copy) => (copy.repository.revision = "a".repeat(7)), assert.AssertionError],
+      [(copy) => delete copy.repository, assert.AssertionError],
+      [(copy) => (copy.components[0].files = []), /the model claims no files/],
+      [(copy) => delete copy.components[0].files, /the model claims no files/],
+      [
+        (copy) => (copy.components[0].files = "orders.go"),
+        /the component orders lists its files as something other than a list/,
+      ],
+      [(copy) => delete copy.title, /the model has no title/],
+      [(copy) => (copy.title = " "), /the model has no title/],
+      [(copy) => (copy.components = {}), /the model's components are not a list/],
+      [(copy) => (copy.components[0] = null), /a component is not an object/],
+      [(copy) => (copy.components[0].files = [""]), /a claimed file is not a path/],
+      [(copy) => (copy.components[0].files = [7]), /a claimed file is not a path/],
+      [(copy) => (copy.views = {}), /the model's views are not a list/],
+      [(copy) => (copy.views = [null]), /a view is not an object/],
+      [
+        (copy) => (copy.views = [{ id: 7, title: "Overview", summary: "Orders." }]),
+        /a view has no id/,
+      ],
+      [
+        (copy) => {
+          copy.overview = { blocks: [{ view: "a" }] };
+          copy.views = [
+            { id: "a", title: "Overview", summary: "Orders." },
+            { id: "a", title: "Flow", summary: "Orders." },
+          ];
+        },
+        /the view a is declared twice/,
+      ],
     ]) {
       const copy = structuredClone(model("shop"));
       mutate(copy);
       await writeModel(directory, copy);
-      await assert.rejects(verifyModel(directory), assert.AssertionError);
+      await assert.rejects(verifyModel(directory), refusal);
     }
     // A model that names a style file it does not hold is outside the format, even at version 5.
     await writeModel(directory, { ...model("shop"), style: "missing.json" }, null);
@@ -109,6 +115,14 @@ test("every view is named by a title of its own", async () => {
       await writeModel(directory, copy);
       await assert.rejects(verifyModel(directory), /view overview has no title of its own/);
     }
+    // The model's title and the view's are compared once both are trimmed.
+    await writeModel(directory, { ...titled, title: " Shop " });
+    assert.equal(await verifyModel(directory), "shop");
+    const spaced = structuredClone(titled);
+    spaced.title = " Shop ";
+    spaced.views[0].title = "Shop ";
+    await writeModel(directory, spaced);
+    await assert.rejects(verifyModel(directory), /view overview has no title of its own/);
   });
 });
 
@@ -341,33 +355,19 @@ test("custody refuses corrupt identity, escaping paths and unsupported storage",
     source.members[0].storage = "git";
     await writeFile(path.join(directory, "source.json"), JSON.stringify(source));
     await verifyCustody(directory, directory);
-    for (const mutate of [
-      (copy) => {
-        copy.sourceCommit = "unbound";
-      },
-      (copy) => {
-        copy.members.push({ ...copy.members[0] });
-      },
-      (copy) => {
-        copy.members[0].target = "../outside.json";
-      },
-      (copy) => {
-        copy.members[0].storage = "runtime";
-      },
-      (copy) => {
-        copy.members[0].bytes += 1;
-      },
-      (copy) => {
-        copy.members[0].sha256 = "0".repeat(64);
-      },
-      (copy) => {
-        delete copy.members[0].storage;
-      },
+    for (const [mutate, refusal] of [
+      [(copy) => (copy.sourceCommit = "unbound"), /sourceCommit is not a full commit/],
+      [(copy) => copy.members.push({ ...copy.members[0] }), /original\.json is listed twice/],
+      [(copy) => (copy.members[0].target = "../outside.json"), /\.\.\/outside\.json is outside/],
+      [(copy) => (copy.members[0].storage = "runtime"), /the storage runtime is not supported/],
+      [(copy) => (copy.members[0].bytes += 1), /original\.json holds \d+ bytes, not \d+/],
+      [(copy) => (copy.members[0].sha256 = "0".repeat(64)), /original\.json has another digest/],
+      [(copy) => delete copy.members[0].storage, { code: "ENOENT" }],
     ]) {
       const copy = structuredClone(source);
       mutate(copy);
       await writeFile(path.join(directory, "source.json"), JSON.stringify(copy));
-      await assert.rejects(verifyCustody(directory, directory));
+      await assert.rejects(verifyCustody(directory, directory), refusal);
     }
   });
 });
@@ -376,11 +376,15 @@ test("the question table holds entries with a unique id, a lens, the roles that 
   const table = path.join(root, "questions/question-table.json");
   const entries = await verifyQuestionTable(table);
   assert.ok(entries.length > 0);
-  const source = JSON.parse(await (await import("node:fs/promises")).readFile(table, "utf8"));
+  const source = JSON.parse(await readFile(table, "utf8"));
   const directory = await mkdtemp(path.join(os.tmpdir(), "publications-questions-"));
   t.after(() => rm(directory, { recursive: true, force: true }));
   for (const [mutate, message] of [
     [(copy) => copy.entries.push({ ...copy.entries[0] }), /named twice/u],
+    [(copy) => copy.entries.push("plain"), /not an object/u],
+    [(copy) => copy.entries.push(null), /not an object/u],
+    [(copy) => (copy.entries[0].id = ["a"]), /lower-case slug/u],
+    [(copy) => (copy.entries[0].id = 7), /lower-case slug/u],
     [(copy) => (copy.entries[0].asks = []), /no role asks/u],
     [(copy) => (copy.entries[0].lens = "style"), /lens/u],
     [(copy) => (copy.entries[0].question = " "), /question/u],
@@ -395,7 +399,6 @@ test("the question table holds entries with a unique id, a lens, the roles that 
 });
 
 test("a work's Chinese text names roles, not kinds of holder", async () => {
-  const { readdir, readFile } = await import("node:fs/promises");
   const presumes = /人员|审阅人/u;
   const found = [];
   const works = path.join(root, "publications");
@@ -403,12 +406,22 @@ test("a work's Chinese text names roles, not kinds of holder", async () => {
     if (!work.isDirectory()) continue;
     const files = [path.join(works, work.name, "concepts.md")];
     const chinese = path.join(works, work.name, "zh");
-    for (const entry of await readdir(chinese, { withFileTypes: true, recursive: true }).catch(
-      () => [],
-    ))
+    let entries = [];
+    try {
+      entries = await readdir(chinese, { withFileTypes: true, recursive: true });
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+    for (const entry of entries)
       if (entry.isFile()) files.push(path.join(entry.parentPath, entry.name));
     for (const file of files) {
-      const text = await readFile(file, "utf8").catch(() => "");
+      let text;
+      try {
+        text = await readFile(file, "utf8");
+      } catch (error) {
+        if (error.code !== "ENOENT") throw error;
+        continue;
+      }
       for (const [index, line] of text.split("\n").entries())
         if (presumes.test(line)) found.push(`${path.relative(root, file)}:${index + 1}`);
     }

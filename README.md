@@ -61,7 +61,8 @@ archpub publish build/ethos --to <root>
 ```
 
 Only the person reviewing the delivery accepts it, and only an accepted
-delivery is published. Deliveries are not committed here.
+delivery is published. Deliveries are not committed here. A re-pin is complete
+once the deliveries rebuilt at its pin are accepted and published.
 
 ## Input checks
 
@@ -74,6 +75,10 @@ with a full revision, claims at least one file and titles and summarises every
 view, that the languages of a work state one overview in the same shape and each guide figure alike, apart from
 the texts a reader reads, and that no two works share a model id. It does not run the publisher or a described
 product; `archpub check --repo` is the full validation.
+
+`npm run check:concepts -- publications/<work> --repo <checkout>` checks the term table against
+a checkout: every code span in its Source column is a path the pinned revision holds, and any
+other source is written without code spans.
 
 A `source.json` records originals preserved from a described repository: its
 source revision and tree, the preservation commit and each member's digest.

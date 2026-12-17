@@ -23,25 +23,39 @@ const LANGUAGES = new Set([...LOCALES].map(languageOf));
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const readJson = async (file) => JSON.parse(await readFile(file, "utf8"));
 const localFile = (directory, relative) => {
-  assert.ok(typeof relative === "string" && relative.length > 0);
-  const file = path.resolve(directory, relative);
-  assert.ok(file.startsWith(`${directory}${path.sep}`));
+  assert.ok(typeof relative === "string" && relative.length > 0, "a member names no target path");
+  const base = path.resolve(directory);
+  const file = path.resolve(base, relative);
+  assert.ok(file.startsWith(`${base}${path.sep}`), `${relative} is outside ${base}`);
   return file;
 };
 
 export async function verifyCustody(directory, repositoryRoot) {
   const source = await readJson(path.join(directory, "source.json"));
-  assert.match(source.sourceCommit, /^[a-f0-9]{40}$/);
-  assert.match(source.sourceTree, /^[a-f0-9]{40}$/);
-  assert.match(source.preservationCommit, /^[a-f0-9]{40}$/);
-  assert.ok(Array.isArray(source.members) && source.members.length > 0);
+  assert.match(source.sourceCommit, /^[a-f0-9]{40}$/, "sourceCommit is not a full commit");
+  assert.match(source.sourceTree, /^[a-f0-9]{40}$/, "sourceTree is not a full tree");
+  assert.match(
+    source.preservationCommit,
+    /^[a-f0-9]{40}$/,
+    "preservationCommit is not a full commit",
+  );
+  assert.ok(
+    Array.isArray(source.members) && source.members.length > 0,
+    "the custody record lists no members",
+  );
   const targets = new Set();
   for (const member of source.members) {
-    assert.ok(typeof member.source === "string" && member.source.length > 0);
+    assert.ok(
+      typeof member.source === "string" && member.source.length > 0,
+      "a member names no source",
+    );
     const file = localFile(directory, member.target);
-    assert.ok(!targets.has(file));
+    assert.ok(!targets.has(file), `${member.target} is listed twice`);
     targets.add(file);
-    assert.ok(member.storage === undefined || member.storage === "git");
+    assert.ok(
+      member.storage === undefined || member.storage === "git",
+      `the storage ${member.storage} is not supported`,
+    );
     const bytes =
       member.storage === "git"
         ? execFileSync(
@@ -58,8 +72,12 @@ export async function verifyCustody(directory, repositoryRoot) {
             },
           )
         : await readFile(file);
-    assert.equal(bytes.length, member.bytes);
-    assert.equal(sha256(bytes), member.sha256);
+    assert.equal(
+      bytes.length,
+      member.bytes,
+      `${member.target} holds ${bytes.length} bytes, not ${member.bytes}`,
+    );
+    assert.equal(sha256(bytes), member.sha256, `${member.target} has another digest`);
     if (file.endsWith(".json")) JSON.parse(bytes.toString("utf8"));
   }
 }
@@ -98,15 +116,41 @@ export async function verifyModel(directory) {
   });
   assert.ok(typeof model.id === "string" && model.id.length > 0);
   assert.match(model.repository?.revision ?? "", REVISION);
+  const title = typeof model.title === "string" ? model.title.trim() : "";
+  assert.ok(title, "the model has no title");
   // The publisher reads each claimed file at the revision and records its digest in the delivery.
-  const claims = (model.components ?? []).flatMap((component) => component.files ?? []);
+  assert.ok(Array.isArray(model.components), "the model's components are not a list");
+  for (const component of model.components) {
+    assert.ok(
+      component && typeof component === "object" && !Array.isArray(component),
+      "a component is not an object",
+    );
+    assert.ok(
+      component.files === undefined || Array.isArray(component.files),
+      `the component ${component.id} lists its files as something other than a list`,
+    );
+  }
+  const claims = model.components.flatMap((component) => component.files ?? []);
   assert.ok(claims.length > 0, "the model claims no files");
+  assert.ok(
+    claims.every((file) => typeof file === "string" && file.trim()),
+    "a claimed file is not a path",
+  );
   // The publisher names a view's plate, panel and viewer by its own title, and sets its summary beside its figure.
   // The overview is the edition's map: every view is reached from it.
+  assert.ok(
+    model.views === undefined || Array.isArray(model.views),
+    "the model's views are not a list",
+  );
   const named = viewsNamed(model.overview);
+  const seen = new Set();
   for (const view of model.views ?? []) {
-    const title = typeof view.title === "string" ? view.title.trim() : "";
-    assert.ok(title && title !== model.title, `view ${view.id} has no title of its own`);
+    assert.ok(view && typeof view === "object" && !Array.isArray(view), "a view is not an object");
+    assert.ok(typeof view.id === "string" && view.id.trim(), "a view has no id");
+    assert.ok(!seen.has(view.id), `the view ${view.id} is declared twice`);
+    seen.add(view.id);
+    const viewTitle = typeof view.title === "string" ? view.title.trim() : "";
+    assert.ok(viewTitle && viewTitle !== title, `view ${view.id} has no title of its own`);
     const summary = typeof view.summary === "string" ? view.summary.trim() : "";
     assert.ok(summary, `view ${view.id} has no summary`);
     assert.ok(named.has(view.id), `the overview names no element for view ${view.id}`);
@@ -327,6 +371,31 @@ export async function verifyWork(directory, repositoryRoot) {
   if (names.includes("source.json")) await verifyCustody(directory, repositoryRoot);
   const [first, ...others] = languages.sort();
   const reference = await verifyLanguage(path.join(directory, first), first);
+  // Each guide figure of every language, the first included, is a JSON object in its model's locale.
+  const guideDirectory = reference.model.guide?.split("/")[0];
+  const figures = reference.files.filter(
+    (file) => guideDirectory && file.startsWith(`${guideDirectory}/`) && file.endsWith(".json"),
+  );
+  const readFigure = async (language, file) => {
+    const figure = await readJson(path.join(directory, language, file)).catch((error) =>
+      assert.fail(`${language}/${file} is not JSON: ${error.message}`),
+    );
+    assert.ok(
+      figure !== null && typeof figure === "object" && !Array.isArray(figure),
+      `${language}/${file} is not a guide figure`,
+    );
+    return figure;
+  };
+  const figuresOf = new Map();
+  for (const file of figures) {
+    const figure = await readFigure(first, file);
+    assert.equal(
+      figure.meta?.locale ?? "en",
+      reference.model.locale,
+      `${first}/${file} is in ${figure.meta?.locale ?? "en"}, not its model's ${reference.model.locale}`,
+    );
+    figuresOf.set(file, figure);
+  }
   for (const language of others) {
     const { model, files } = await verifyLanguage(path.join(directory, language), language);
     assert.equal(
@@ -347,28 +416,18 @@ export async function verifyWork(directory, repositoryRoot) {
     );
     assert.ok(!differs, `${language} states another overview than ${first} at ${differs}`);
     // Each guide figure likewise: the same structure and values, its readers' texts in other words.
-    const guideDirectory = reference.model.guide?.split("/")[0];
-    const figures = reference.files.filter(
-      (file) => guideDirectory && file.startsWith(`${guideDirectory}/`) && file.endsWith(".json"),
-    );
     for (const file of figures) {
-      const [mine, theirs] = await Promise.all(
-        [language, first].map((name) =>
-          readJson(path.join(directory, name, file)).catch((error) =>
-            assert.fail(`${name}/${file} is not JSON: ${error.message}`),
-          ),
-        ),
+      const figure = await readFigure(language, file);
+      assert.equal(
+        figure.meta?.locale ?? "en",
+        model.locale,
+        `${language}/${file} is in ${figure.meta?.locale ?? "en"}, not its model's ${model.locale}`,
       );
-      for (const [name, figure, owner] of [
-        [language, mine, model],
-        [first, theirs, reference.model],
-      ])
-        assert.equal(
-          figure.meta?.locale ?? "en",
-          owner.locale,
-          `${name}/${file} is in ${figure.meta?.locale ?? "en"}, not its model's ${owner.locale}`,
-        );
-      const place = firstDifference(shapeOf(theirs, figureText), shapeOf(mine, figureText), "");
+      const place = firstDifference(
+        shapeOf(figuresOf.get(file), figureText),
+        shapeOf(figure, figureText),
+        "",
+      );
       assert.ok(
         place === null,
         `${language} states ${file} otherwise than ${first} at ${place || "/"}`,
@@ -398,7 +457,10 @@ export async function verifyWork(directory, repositoryRoot) {
 
 export async function verifyPublications(publications, repositoryRoot) {
   const works = new Map();
-  for (const entry of await readdir(publications, { withFileTypes: true })) {
+  const entries = (await readdir(publications, { withFileTypes: true })).sort((one, other) =>
+    one.name < other.name ? -1 : one.name > other.name ? 1 : 0,
+  );
+  for (const entry of entries) {
     assert.ok(entry.isDirectory(), `${entry.name} is not a work directory`);
     const id = await verifyWork(path.join(publications, entry.name), repositoryRoot);
     assert.ok(!works.has(id), `${entry.name} and ${works.get(id)} both publish ${id}`);
@@ -427,9 +489,12 @@ export async function verifyQuestionTable(file) {
   );
   const seen = new Set();
   for (const entry of table.entries) {
-    assert.match(
-      String(entry.id),
-      /^[a-z][a-z0-9-]*$/u,
+    assert.ok(
+      entry && typeof entry === "object" && !Array.isArray(entry),
+      "an entry of the question table is not an object",
+    );
+    assert.ok(
+      typeof entry.id === "string" && /^[a-z][a-z0-9-]*$/u.test(entry.id),
       `the entry id ${entry.id} is not a lower-case slug`,
     );
     assert.ok(!seen.has(entry.id), `the entry ${entry.id} is named twice`);
