@@ -15,7 +15,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | the films (packaged, delivered); finished film                | 成片                                 | `examples/sample-film/content/zh/film-script.json`; `src/filmkit/delivery/packaging.py`                        |
 | UHD master                                                    | 超高清母版                           | `src/filmkit/production.py`; `src/filmkit/delivery/player.py` (超高清 4K)                                      |
 | 1080p film, viewing film                                      | 1080p 观看版                         | `src/filmkit/delivery/player.py` (观看版 1080p)                                                                |
-| tracked sources; sources                                      | 受版本管理的源文件；源文件           | `examples/sample-film/content/zh/film-script.json`; `ethos-film` `picture/film.js` (受版本管理)                |
+| tracked sources; sources                                      | 受版本管理的源文件；源文件           | `examples/sample-film/content/zh/film-script.json`; ethos-film picture/film.js (受版本管理)                    |
 | rebuild                                                       | 重建                                 | `examples/sample-film/content/concepts.toml` (rebuild)                                                         |
 | offline                                                       | 不联网                               | `examples/sample-film/content/concepts.toml` (offline)                                                         |
 | engine                                                        | 引擎                                 | `README.md`                                                                                                    |
@@ -27,7 +27,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | script                                                        | 脚本                                 | `examples/sample-film/content/zh/film-script.json`; `docs/film-layout.md`                                      |
 | segment                                                       | 段落                                 | `src/filmkit/concepts.py`                                                                                      |
 | thought (utterance group)                                     | 意群                                 | `src/filmkit/narration/thought_groups.py`; `src/filmkit/narration/spoken_units.py`                             |
-| narration; narrator                                           | 旁白                                 | `examples/sample-film/content/zh/film-script.json`; `ethos-film` `content/film-script.json` (中文旁白)         |
+| narration; narrator                                           | 旁白                                 | `examples/sample-film/content/zh/film-script.json`; ethos-film content/film-script.json (中文旁白)             |
 | narrate                                                       | 朗读                                 | `src/filmkit/narration/narrate.py`; `src/filmkit/narration/synthesis.py`                                       |
 | voice (the narrator's)                                        | 嗓音                                 | `examples/sample-film/content/zh/film-script.json`                                                             |
 | reference recording; narrator reference                       | 参考录音；旁白参考录音               | `examples/sample-film/content/zh/film-script.json`; `README.md`                                                |
@@ -55,7 +55,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | spoken text                                                   | 朗读文本                             | `src/filmkit/narration/pronunciation.py`                                                                       |
 | spoken units                                                  | 朗读单元                             | `src/filmkit/narration/spoken_units.py`                                                                        |
 | punctuation roles; thought spans                              | 标点的作用；意群跨度                 | `src/filmkit/narration/spoken_units.py`                                                                        |
-| contract                                                      | 契约                                 | `ddwg-film` `content/concepts.toml` (contract)                                                                 |
+| contract                                                      | 契约                                 | ddwg-film content/concepts.toml (contract)                                                                     |
 | pronunciation (an edition's); pronunciation contract          | 读音契约                             | `src/filmkit/narration/pronunciation.py`                                                                       |
 | concept contract; concept                                     | 概念契约；概念                       | `src/filmkit/concepts.py`                                                                                      |
 | approved words; counterexample                                | 认可的说法；反例                     | `src/filmkit/concepts.py`                                                                                      |
@@ -90,9 +90,9 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | transcript                                                    | 讲稿                                 | `src/filmkit/delivery/player.py` (讲稿, 完整讲稿)                                                              |
 | chapters; chapter track                                       | 章节；章节轨                         | `src/filmkit/delivery/player.py`; `src/filmkit/delivery/track_language.py`                                     |
 | cover                                                         | 封面                                 | `src/filmkit/delivery/player.py` (封面)                                                                        |
-| player                                                        | 播放器                               | `src/filmkit/delivery/player.py`; `ddwg-film` `content/player.html`                                            |
+| player                                                        | 播放器                               | `src/filmkit/delivery/player.py`; ddwg-film content/player.html                                                |
 | entry page; language page                                     | 入口页；语言选择页                   | `src/filmkit/delivery/player.py` (选择语言); `src/filmkit/delivery/folder.py`                                  |
-| picture                                                       | 画面                                 | `src/filmkit/picture/gates.py`; `ethos-film` `content/film-script.json` (画面)                                 |
+| picture                                                       | 画面                                 | `src/filmkit/picture/gates.py`; ethos-film content/film-script.json (画面)                                     |
 | composition (picture composition)                             | 画面合成                             | `examples/sample-film/picture/film.js` (画面合成); `docs/film-layout.md`                                       |
 | gate; gate record                                             | 门禁；门禁记录                       | `src/filmkit/picture/gates.py`                                                                                 |
 | audit; frame, sync, motion audit                              | 检测；逐帧、同步、动效检测           | `src/filmkit/picture/gates.py`; `src/filmkit/picture/sync_audit.py`                                            |
@@ -117,7 +117,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | film package; viewing package                                 | 成片包；观看包                       | `src/filmkit/delivery/packaging.py`; `src/filmkit/delivery/verification.py`                                    |
 | release metadata, release tags                                | 发布元数据标签                       | `src/filmkit/delivery/packaging.py`                                                                            |
 | published release                                             | 已发布版本                           | `src/filmkit/delivery/reproduction.py`; brief (release → 发布版本)                                             |
-| verify; verification                                          | 核验                                 | `src/filmkit/delivery/verification.py`; `ddwg-film` `content/concepts.toml` (verification)                     |
+| verify; verification                                          | 核验                                 | `src/filmkit/delivery/verification.py`; ddwg-film content/concepts.toml (verification)                         |
 | narration custody                                             | 旁白溯源链                           | `src/filmkit/delivery/verification.py`                                                                         |
 | reproduction; reproduce (the course step)                     | 复现                                 | `src/filmkit/delivery/reproduction.py`                                                                         |
 | deliver; delivery                                             | 交付                                 | `src/filmkit/delivery/folder.py`                                                                               |
@@ -136,7 +136,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | console command; verb                                         | 控制台命令；子命令                   | `pyproject.toml`; `src/filmkit/graph/cli.py`                                                                   |
 | retired module command                                        | 已退役的模块命令                     | `src/filmkit/retired.py`                                                                                       |
 | narration command                                             | 旁白命令                             | `src/filmkit/narration/narrate.py`                                                                             |
-| adapter                                                       | 适配器                               | `ethos-film` `content/narration.md`                                                                            |
+| adapter                                                       | 适配器                               | ethos-film content/narration.md                                                                                |
 | film author                                                   | 影片作者                             | `src/filmkit/film.py`                                                                                          |
 | credits                                                       | 片尾字幕                             | `src/filmkit/specification.py`; `src/filmkit/soundtrack/assembly.py`                                           |
 | build folder (`build/`); delivery folder                      | 构建文件夹；交付文件夹               | `docs/film-layout.md`; `src/filmkit/delivery/folder.py`                                                        |

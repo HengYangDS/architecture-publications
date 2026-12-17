@@ -16,7 +16,9 @@ Each work is a folder under `publications/` with exactly:
   commit, claims the files that support each component and relation, and titles and summarises every
   view, and states the work's overview; and the guide that model names.
 - `concepts.md`, when the work is written in more than one language: the table that fixes each
-  term's rendering across them, beside the file that defines it.
+  term's rendering across them, beside the file that defines it. In its Source column a code span
+  is a path of the described repository at the pin; any other source is written without code
+  spans.
 - An optional `source.json`, which records originals preserved from the described repository by
   their digests.
 
@@ -33,14 +35,22 @@ change, also check it with a checkout of the described repository:
 archpub check publications/<work>/<language>/model.json --repo <checkout>
 ```
 
-`check` verifies every cited source at the pinned revision without changing the checkout.
+`check` verifies every cited source at the pinned revision without changing the checkout. The term
+table's sources are checked the same way:
+
+```sh
+npm run check:concepts -- publications/<work> --repo <checkout>
+```
+
+Every code span in a Source cell must be a file or directory the pinned revision holds.
 
 ## Deliveries stay outside
 
 `archpub build` writes a delivery under the ignored `build/` directory, and deliveries are never
 committed here. Only the person reviewing a delivery accepts it with `archpub accept`, and only an
 accepted delivery is published with `archpub publish`. An agent prepares builds; it does not accept
-them.
+them. A re-pin is complete once the deliveries rebuilt at its pin are accepted and published; until
+then the published editions stand at the old pin.
 
 ## Local checks
 

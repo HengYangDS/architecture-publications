@@ -5,6 +5,7 @@
   "scripts": {
     "bootstrap": "npm ci --ignore-scripts",
     "check": "npm run format:check && npm test",
+    "check:concepts": "node tools/verification/concepts-sources.mjs",
     "fix": "npm run format:fix",
     "test": "node --test \"tests/*.test.mjs\"",
     "format:check": "prettier --config .config/checks/prettier/prettier.toml --ignore-path .config/checks/prettier/prettierignore --check . && taplo fmt --config .config/checks/taplo/taplo.toml --check .ethos/*.toml .config/checks/*/*.toml",

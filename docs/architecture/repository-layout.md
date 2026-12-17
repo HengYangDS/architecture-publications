@@ -41,7 +41,9 @@ person reviewing it accepts it.
 
 `tests/` holds the input checks that `npm test` runs, and `tools/verification/`
 the code they share. They check the inputs alone and run neither the publisher
-nor a described product; `archpub check` is the full validation.
+nor a described product; `archpub check` is the full validation, and
+`npm run check:concepts -- publications/<work> --repo <checkout>` checks a term
+table's Source column against a checkout.
 `.config/` holds the formatters', the CI pipeline's and the toolchain's
 configuration, and `.ethos/` the ETHOS profile, whose proof runs the same
 tests, and the release declaration.

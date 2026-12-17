@@ -49,8 +49,32 @@ test("the languages of a work state one overview, in other words", async () => {
     await write(undefined);
     await assert.rejects(
       verifyWork(directory, directory),
-      /zh states another overview than en at \/overview/,
+      /zh states another overview than en at \/overview$/,
     );
+  });
+});
+
+test("a work in one language holds its guide figure in its model's locale", async () => {
+  await withDirectory(async (directory) => {
+    const guided = { ...model("shop"), guide: "guide/guide.archify.md" };
+    await writeWork(directory, { en: guided });
+    await mkdir(path.join(directory, "en", "guide"), { recursive: true });
+    await writeFile(path.join(directory, "en", "guide", "guide.archify.md"), "# Shop {#shop}\n");
+    const figure = path.join(directory, "en", "guide", "parts.architecture.json");
+    await writeFile(figure, JSON.stringify({ meta: { locale: "en" } }));
+    assert.equal(await verifyWork(directory, directory), "shop");
+    await writeFile(figure, JSON.stringify({ meta: { locale: "zh-CN" } }));
+    await assert.rejects(
+      verifyWork(directory, directory),
+      /en\/guide\/parts\.architecture\.json is in zh-CN, not its model's en/,
+    );
+    for (const body of ["null", "[]", "7"]) {
+      await writeFile(figure, body);
+      await assert.rejects(
+        verifyWork(directory, directory),
+        /en\/guide\/parts\.architecture\.json is not a guide figure/,
+      );
+    }
   });
 });
 
