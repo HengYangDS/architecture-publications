@@ -7,7 +7,7 @@
 - [有重叠的布局绝不画出](block:p-layout)；任何布局都画不出的视图会被拒绝，不会缩小。[](source:contract-layout-floor)
 - [只出版已验收的交付物](block:p-accept)，也绝不覆盖另一份不同的交付物。[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.29.0 · 提交 762ba7e · 源码与项目自身的文档 · 更换提交的计数测于 2026-12-16"
+@answer scope="Architecture Publisher v0.30.0 · 提交 6163167a · 源码与项目自身的文档 · 更换提交的计数测于 2026-12-17"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source contract-product title="产品" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="含义与形式归谁" path="docs/product-contract.md" lines=38:43
@@ -133,9 +133,10 @@
 @source worklist-repin title="待办清单" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="最小模型" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="最小的模型" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=1844:1850
-@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1264:1269
-@source changelog-0250 title="0.29.0 版本" path="CHANGELOG.md" lines=131:171
+@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=1869:1875
+@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1289:1294
+@source changelog-0250 title="0.29.0 版本" path="CHANGELOG.md" lines=156:196
+@source changelog-0300 title="0.30.0 版本" path="CHANGELOG.md" lines=11:35
 @source model-cards title="每个组件一张卡片" path="docs/reference/model.md" lines=359:371
 @source model-ages title="新旧四档" path="docs/reference/model.md" lines=392:396
 @source model-count title="连线上的引用文件数" path="docs/reference/model.md" lines=402:409
@@ -333,7 +334,7 @@
 | page-archify | page-guide | 全部检查结果 | return |
 
 @steps id=page-steps
-| step-page-read | 导读 | 读取草稿，以及草稿中 `@diagram`、`@chart` 和 `@image` 行指定的每个文件；符号链接、其他路径或缺失的文件都会被拒绝。[](source:guide-read)[](source:ops-guide)不论构建哪些媒介，都会读取导读。带 `--repo` 时，导读引用的路径在固定的提交上不是文件，就以 `guide_file_missing` 拒绝。[](source:guide-pinned)Archify 读取草稿前，出版工具先为每张图布局；图文件写了应由出版工具设定的字段，一律拒绝。[](source:guide-read)[](source:ops-guide) | page-flow | page-guide |
+| step-page-read | 导读 | 读取草稿，以及草稿中 `@diagram`、`@chart` 和 `@image` 行指定的每个文件；符号链接、其他路径或缺失的文件都会被拒绝。[](source:guide-read)[](source:ops-guide)不论构建哪些媒介，都会读取导读。带 `--repo` 时，导读引用的路径在固定的提交上不是文件，就以 `guide_file_missing` 拒绝；引用的区间不在该提交上该文件的行内，就以 `guide_range_missing` 拒绝。[](source:guide-pinned)Archify 读取草稿前，出版工具先为每张图布局；图文件写了应由出版工具设定的字段，一律拒绝。[](source:guide-read)[](source:ops-guide) | page-flow | page-guide |
 | step-page-repo | 导读 | 草稿指定的仓库 URL 或提交与模型不同，就会被拒绝。[](source:guide-page) | page-flow | page-guide |
 | step-page-clone | 临时克隆 | 与检出目录共享对象，`origin` 指向模型的 URL，`HEAD` 指向模型的提交；用完即删除。[](source:guide-clone)[](source:ops-guide-clone) | page-flow | page-clone | | page-guide-to-page-clone-1 |
 | step-page-validate | 随附 Archify | 按本次构建的质量校验草稿，质量为 showcase 时加做严格写作检查，并按该提交核验每个引用区间。[](source:guide-page)[](source:ops-guide-clone) | page-flow | page-archify | | page-guide-to-page-archify-1,page-archify-to-page-clone-1 |
@@ -401,7 +402,7 @@
 
 ## Architecture Publisher 怎样走到今天？ {#p-history}
 
-Architecture Publisher 的变更日志始于 2026 年 9 月 18 日的 0.1.0-alpha.0。[](source:changelog-first)10 月 30 日发布的 0.4.0 让它成为通用的出版工具，能把模型出版成多种媒介。[](source:changelog-040)下图从这一版起，列出其中二十八个版本，至 12 月 15 日的 0.29.0 为止；除 0.13.1 外，每版都改变了作者或审阅者看到的东西。[](source:changelog-0250)
+Architecture Publisher 的变更日志始于 2026 年 9 月 18 日的 0.1.0-alpha.0。[](source:changelog-first)10 月 30 日发布的 0.4.0 让它成为通用的出版工具，能把模型出版成多种媒介。[](source:changelog-040)下图从这一版起，列出其中二十九个版本，至 12 月 17 日的 0.30.0 为止；除 0.13.1 外，每版都改变了作者或审阅者看到的东西。[](source:changelog-0300)
 
 @diagram timeline id=history source=history.timeline.json title="Architecture Publisher 怎样走到今天"
 
@@ -418,20 +419,20 @@ Architecture Publisher 的变更日志始于 2026 年 9 月 18 日的 0.1.0-alph
 | step-wl-uncovered | 新增未覆盖文件 | 在更晚的提交上，范围内任何认领规则都覆盖不到的文件。[](source:model-repin) | worklist-tree | wl-uncovered |
 | step-wl-citations | 引用区间 | 草稿和其中的图所引用的每个区间：不变、偏移、随文件移动、被改动触及，或消失。[](source:worklist-citation)[](source:model-repin) | worklist-tree | wl-citations |
 
-| 本作品从 6fe49dc 换到 762ba7e   | 数量 |
+| 本作品从 762ba7e 换到 6163167a  | 数量 |
 | ------------------------------- | ---- |
-| 固定之后的提交                  | 130  |
-| 被修改的已归属文件（共 128 个） | 57   |
-| 被移动的已归属文件              | 9    |
+| 固定之后的提交                  | 13   |
+| 被修改的已归属文件（共 134 个） | 5    |
+| 被移动的已归属文件              | 0    |
 | 被删除的已归属文件              | 0    |
-| 有文件被修改的组件              | 17   |
-| 被引用文件有变化的关系          | 36   |
-| 被拒绝的认领规则或关系文件      | 8    |
-| 新增未覆盖文件                  | 8    |
+| 有文件被修改的组件              | 4    |
+| 被引用文件有变化的关系          | 9    |
+| 被拒绝的认领规则或关系文件      | 0    |
+| 新增未覆盖文件                  | 0    |
 
-`src/edition/` 这条认领规则名下已无文件，七份关系引用的文件也移到了 `src/plates/`；模型在换提交之前先改好，上表是改之前那次检查报出的计数。八个文件不在任何认领之下：`src/digest.mjs`，以及图册文档接手的七个。摘要归交付物构建器，那七个归原先是「印刷版」、现在叫「图册文档」的组件。
+没有任何认领规则或关系文件被拒绝，也没有新增未覆盖文件。这个版本修改了范围内 134 个文件中的 5 个：`package.json`、`src/refusal.json`、`src/projection.mjs`、`src/sources/bind.mjs` 和 `src/pinned/evidence.mjs`。它新增了 `guide_range_missing` 拒绝，并记录每个文件的行数。
 
-@callout level=warning title="Archify 只检查区间是否存在"
+@callout level=warning title="构建只检查引用区间是否落在文件内"
 | 更换固定的提交后，引用一旦偏移，就会指向其他文字。要把它移到新区间，并重读每个被触及的引用。[](source:model-shifted) |
 
 - [ ] 修改 `repository.revision` 之前，先运行 `archpub check --against <commit>`。[](source:model-repin)

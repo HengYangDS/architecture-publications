@@ -7,7 +7,7 @@
 - [A layout with an overlap is never drawn](block:p-layout), and a view that no layout draws is refused, not shrunk.[](source:contract-layout-floor)
 - [Only an accepted delivery is published](block:p-accept), and never over a different one.[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.29.0 · commit 762ba7e · its source and its own documents · re-pin counts measured on 2026-12-16"
+@answer scope="Architecture Publisher v0.30.0 · commit 6163167a · its source and its own documents · re-pin counts measured on 2026-12-17"
 @meta locale=en style=editorial feedback_links=false
 @source contract-product title="The product" path="docs/product-contract.md" lines=13:21
 @source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=38:43
@@ -133,9 +133,10 @@
 @source worklist-repin title="The worklist" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="A minimal model" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="The smallest model" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="The first release" path="CHANGELOG.md" lines=1844:1850
-@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1264:1269
-@source changelog-0250 title="The 0.29.0 release" path="CHANGELOG.md" lines=131:171
+@source changelog-first title="The first release" path="CHANGELOG.md" lines=1869:1875
+@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1289:1294
+@source changelog-0250 title="The 0.29.0 release" path="CHANGELOG.md" lines=156:196
+@source changelog-0300 title="The 0.30.0 release" path="CHANGELOG.md" lines=11:35
 @source model-cards title="Every part is one card" path="docs/reference/model.md" lines=359:371
 @source model-ages title="The four age bands" path="docs/reference/model.md" lines=392:396
 @source model-count title="The number of cited files" path="docs/reference/model.md" lines=402:409
@@ -333,7 +334,7 @@ The page is one standalone `<model id>.html`, delivered by the vendored Archify 
 | page-archify | page-guide | every finding | return |
 
 @steps id=page-steps
-| step-page-read | Guide | Reads the draft and each file its `@diagram`, `@chart` and `@image` lines name; a link, another path or a missing file is refused.[](source:guide-read)[](source:ops-guide) The guide is read whichever media are built. With `--repo`, a path it cites that is no file at the pin is refused with `guide_file_missing`.[](source:guide-pinned) Before Archify reads the draft, the publisher lays out each of its diagrams, and refuses a diagram file that states a field it sets.[](source:guide-read)[](source:ops-guide) | page-flow | page-guide |
+| step-page-read | Guide | Reads the draft and each file its `@diagram`, `@chart` and `@image` lines name; a link, another path or a missing file is refused.[](source:guide-read)[](source:ops-guide) The guide is read whichever media are built. With `--repo`, a path it cites that is no file at the pin is refused with `guide_file_missing`, and a cited range that is not lines of its file there with `guide_range_missing`.[](source:guide-pinned) Before Archify reads the draft, the publisher lays out each of its diagrams, and refuses a diagram file that states a field it sets.[](source:guide-read)[](source:ops-guide) | page-flow | page-guide |
 | step-page-repo | Guide | A draft that names another repository URL or revision than the model is refused.[](source:guide-page) | page-flow | page-guide |
 | step-page-clone | Temporary clone | Shares the checkout's objects, with `origin` at the model's URL and `HEAD` at its revision, and is removed after use.[](source:guide-clone)[](source:ops-guide-clone) | page-flow | page-clone | | page-guide-to-page-clone-1 |
 | step-page-validate | Vendored Archify | Validates the draft at the build's quality, with strict writing at showcase, and verifies every cited line range at the revision.[](source:guide-page)[](source:ops-guide-clone) | page-flow | page-archify | | page-guide-to-page-archify-1,page-archify-to-page-clone-1 |
@@ -401,7 +402,7 @@ A build shows only that the delivery came from its inputs. A named reviewer acce
 
 ## How did Architecture Publisher get here? {#p-history}
 
-Architecture Publisher's changelog opens with 0.1.0-alpha.0 on 2026-09-18.[](source:changelog-first) Its 0.4.0, on 2026-10-30, made it a general model-to-media publisher.[](source:changelog-040) The timeline starts there and shows twenty-eight of its releases, up to 0.29.0 on 2026-12-15; all but 0.13.1 changed what an author or a reviewer meets.[](source:changelog-0250)
+Architecture Publisher's changelog opens with 0.1.0-alpha.0 on 2026-09-18.[](source:changelog-first) Its 0.4.0, on 2026-10-30, made it a general model-to-media publisher.[](source:changelog-040) The timeline starts there and shows twenty-nine of its releases, up to 0.30.0 on 2026-12-17; all but 0.13.1 changed what an author or a reviewer meets.[](source:changelog-0300)
 
 @diagram timeline id=history source=history.timeline.json title="How Architecture Publisher got here"
 
@@ -418,20 +419,20 @@ Before moving `repository.revision` to a later commit, run `archpub check --agai
 | step-wl-uncovered | Newly uncovered files | Files of the scope that fall under no claim at the later commit.[](source:model-repin) | worklist-tree | wl-uncovered |
 | step-wl-citations | Cited line ranges | Each range the draft and its diagrams cite: the same, shifted, moved with its file, touched by a change, or gone.[](source:worklist-citation)[](source:model-repin) | worklist-tree | wl-citations |
 
-| Moving this work from 6fe49dc to 762ba7e | Count |
-| ---------------------------------------- | ----- |
-| Commits since the pin                    | 130   |
-| Owned files modified, of 128             | 57    |
-| Owned files moved                        | 9     |
-| Owned files deleted                      | 0     |
-| Components with modified files           | 17    |
-| Relations whose cited files changed      | 36    |
-| Claims or relation files refused         | 8     |
-| Newly uncovered files                    | 8     |
+| Moving this work from 762ba7e to 6163167a | Count |
+| ----------------------------------------- | ----- |
+| Commits since the pin                     | 13    |
+| Owned files modified, of 134              | 5     |
+| Owned files moved                         | 0     |
+| Owned files deleted                       | 0     |
+| Components with modified files            | 4     |
+| Relations whose cited files changed       | 9     |
+| Claims or relation files refused          | 0     |
+| Newly uncovered files                     | 0     |
 
-The `src/edition/` claim owned no file and seven relation files had moved to `src/plates/`; the model was corrected before the pin moved, and these are the counts it reported first. Eight files fell under no claim: `src/digest.mjs` and the seven the plates document took over. The digest falls to the delivery builder, and the seven belong to the component that was the print edition, now the plates document.
+No claim and no relation file was refused, and no file fell under no claim. The release modified 5 of the 134 files in scope: `package.json`, `src/refusal.json`, `src/projection.mjs`, `src/sources/bind.mjs` and `src/pinned/evidence.mjs`. It adds the `guide_range_missing` refusal and records each file's line count.
 
-@callout level=warning title="Archify checks only that a range exists"
+@callout level=warning title="The build checks only that a cited range lies within its file"
 | After a re-pin, a shifted citation would cite other text. Move it to its new range, and reread every touched one.[](source:model-shifted) |
 
 - [ ] Run `archpub check --against <commit>` before you change `repository.revision`.[](source:model-repin)

@@ -2,8 +2,8 @@
 
 [`en/model.json`](en/model.json) is an Architecture Model of how Architecture
 Publisher turns an architecture model into the plates and a page. It pins
-`architecture-publisher` at v0.29.0
-(`762ba7eb2ae0153d776a5c926463748063facdb2`), and its components own all 134
+`architecture-publisher` at v0.30.0
+(`6163167a995162f3e3c13e8547a915264f3d8f02`), and its components own all 134
 files of its coverage scope: the publisher's source under `src/`, its
 `package.json` and the manifests of its six vendored supplies. Thirty-three
 components, fifty-five relations and six views show one build from the author
@@ -22,19 +22,24 @@ plate and the plates a PDF, how a plate draws its parts as cards with the
 strips of their files, how the page and the overview are made and checked,
 what the manifest binds and how a delivery is accepted and published. It shows
 the releases that brought the publisher here and ends with what moving the pin
-changes. Each claim about the product cites a line range at v0.29.0, and the
+changes. Each claim about the product cites a line range at v0.30.0, and the
 diagrams the draft names sit beside it. The re-pin counts were measured on
-2026-12-16, when this work moved from v0.25.0 to v0.29.0. The releases moved
-`src/edition/` to `src/plates/`, `src/model/edition.mjs` to
+2026-12-17, when this work moved from v0.29.0 to v0.30.0. The release modified
+5 of the 134 files in scope: `package.json`, `src/refusal.json`,
+`src/projection.mjs`, `src/sources/bind.mjs` and `src/pinned/evidence.mjs`. With
+`--repo`, a guide's cited range that is not lines of its file at the pin is now
+refused with `guide_range_missing`, and the worklist binds each file's line
+count. No claim and no relation file was refused, no file fell under no claim,
+and the two citations the release touched were reread. The move to v0.29.0
+moved `src/edition/` to `src/plates/`, `src/model/edition.mjs` to
 `src/model/palette.mjs` and `src/facts/edition.mjs` to `src/facts/plates.mjs`,
 and added `src/digest.mjs` outside every claimed directory, so the check first
 refused the `src/edition/` claim and seven relation files and left eight files
-uncovered; the model was corrected before the pin moved. The model's look moved
+uncovered; the model was corrected before that pin moved. The model's look moved
 into `style.json` beside it: what the work says of a model's palette, page style
 and icons, of the four age bands, of the strip lengths and of the manifest's
 version 10 was rewritten, and the plates document took the print edition's place
 in every label and relation. Of the moves before it, the move to v0.10.1
-it, the move to v0.10.1
 changed no claim, the move to v0.10.2 changed only what a reading too tall for
 the body does, the move to v0.11.0 only where a plate sets its summary, and the
 move to v0.12.0 only the command list and line ranges. The move to v0.13.1
