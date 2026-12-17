@@ -11,19 +11,23 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 ### Changed
 
 - The repository's ETHOS toolchain moves from 0.2.0-beta.14 to 0.2.0-beta.16: `.config/mise/config.toml` declares
-  `"github:HengYangDS/ethos" = "0.2.0-beta.16"` and `.config/mise/mise.lock` pins that release's three platform archives.
+  `"github:HengYangDS/ethos" = "0.2.0-beta.16"` and keeps `locked_verify_provenance = true`, so every `mise install`
+  verifies the archive's GitHub artifact attestation again; `.config/mise/mise.lock` pins that release's three
+  platform archives with their checksums and `provenance = "github-attestations"`.
 - The input check holds each guide figure of a work's languages against the first language's figure of the same name:
   every value but the texts a reader reads must agree, so a figure that cites another line range or links another
   state is refused, and each figure's locale must be its model's. The data department guide's English timeline drops
   an empty `layout` that its Chinese twin lacks, and two lists of file names go: one the check never read, the other
   read only to test for one name.
-- The term tables of aigw-client and the Data Department Work Guidelines cite the paths their pins hold: in a
-  Source cell a code span is a path at the pin, and any other source is written without code spans.
-  `npm run check:concepts -- publications/<work> --repo <checkout>` checks every code span against a checkout.
-  A re-pin is complete once the deliveries rebuilt at its pin are accepted and published; until then the
-  published editions stand at the old pin.
+- The term tables of aigw-client, Architecture Publisher, the Data Department Work Guidelines, ETHOS and Film Kit
+  cite the paths their pins hold: in a Source cell a code span is a path at the pin, and any other source is
+  written without code spans. `npm run check:concepts -- publications/<work> --repo <checkout>` checks every code
+  span against a checkout. A re-pin is complete once the deliveries rebuilt at its pin are accepted and published;
+  until then the published editions stand at the old pin.
 - The repository publishes to GitHub alone; its GitLab peer, pipeline and runner declarations are
   removed.
+- Each work follows its repository's newest release — aigw-client v0.18.3, Architecture Publisher v0.30.0, ETHOS
+  v0.2.0-beta.16, Film Kit v0.47.1 and the OpenAI Responses Proxy v8.0.11 — with every citation moved or reread.
 - The Data Department Work Guidelines work follows v11.1.0 (`0d873cf7ec`): the release states CC BY 4.0 in
   place of MIT, locks ETHOS 0.2.0-beta.16 through the GitHub pin, and changes the two release steps, so the
   models, the term table and both guides say so, the 28 shifted and five touched citations in each language
@@ -32,9 +36,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 ### Fixed
 
 - The input check refuses a model without a title or claiming no file, a component that is not an object or lists
-  its files as something other than a list of paths, a view without an id or declared twice, a question-table
-  entry that is not an object or has no lower-case slug id, and a custody record that repeats a member or names
-  a target outside its directory; it checks publications in name order.
+  its files as something other than a list of paths, a view without an id or declared twice, a guide figure that
+  is not an object, and a question-table entry that is not an object or has no lower-case slug id. It checks
+  publications in name order, resolves a relative work directory, and names the member, component or path in its
+  custody and claim messages.
 - The root README names Architecture Publisher 0.30.0 as the release the works are built with, where it still said 0.29.0.
 - The Chinese model of the Data Department Work Guidelines states the edition and ETHOS version its pin states,
   and the input check refuses two languages that state a component's details differently; the question table,

@@ -1,11 +1,11 @@
 ## Context
 
 See [proposal.md](proposal.md). Each of the six term tables was read against its pin with `git cat-file -e
-<revision>:<path>` on 2026-12-18. Every code span in a Source cell is a file or directory of the described
-repository at the pin except: a parenthesised symbol in `publications/aigw-client/concepts.md` and
+<revision>:<path>` on 2026-12-18. At that reading every code span in a Source cell was a file or directory of the
+described repository at the pin except: a parenthesised symbol in `publications/aigw-client/concepts.md` and
 `publications/architecture-publisher/concepts.md`, the work's own `model.json` and guide, the film contract
 `concepts.toml` in `publications/ddwg/concepts.md`, and the film files written after `ethos-film` or `ddwg-film` in
-`publications/ethos/concepts.md` and `publications/filmkit/concepts.md`. The paths a pin lacks are the three moved
+`publications/ethos/concepts.md` and `publications/filmkit/concepts.md`. The paths a pin lacked were the three moved
 files in `aigw-cli` and the four files `data-department-work-guidelines` commit `5dbcc709c7` deleted.
 
 ## Goals / Non-Goals
@@ -29,15 +29,20 @@ the input check closes the review's gaps with a counter-example test each; a re-
    declaration → `.ethos/release.toml`; `CONTRIBUTING.md`; accepted mirror → `.ethos/release.toml`;
    ref → `CONTRIBUTING.md`; Forge → `CONTRIBUTING.md`; edition → `CONTRIBUTING.md`;
    `openspec/specs/publication/spec.md`; version → `CONTRIBUTING.md`; `VERSION`; cut → `CONTRIBUTING.md`;
-   release identity → `openspec/specs/publication/spec.md`; `VERSION`; publication plane →
+   release identity → `VERSION`; `docs/charter.md`; publication plane →
    `docs/decisions/dr-0004-official-lifecycle.md`; distribution → `.ethos/release.toml`;
    `docs/decisions/dr-0004-official-lifecycle.md`; tool supply → `CONTRIBUTING.md`; `.config/mise/config.toml`;
    lock → `.config/mise/mise.lock`; `CONTRIBUTING.md`; CI parameters → `.config/ci/verification.toml`;
    `CONTRIBUTING.md`; job → `CONTRIBUTING.md`; `.config/mise/config.toml`; pipeline → `CONTRIBUTING.md`;
    `.config/checks/ci-projection/policy.toml`; consumer → `CONTRIBUTING.md`; prose → `CONTRIBUTING.md`;
    verification parameters → `CONTRIBUTING.md`; `.config/ci/verification.toml`; `.config/ci/runners.toml`.
-   - Rests on: each named file exists at `0d873cf7ec` and uses the term; the guide's own citations for the related
-     statements point at the same files.
+   - Rests on: each named file exists at `0d873cf7ec`. Six rows state the concept in the pin's own wording instead
+     of the row's term: fast-forward at `.ethos/release.toml` (its `accepted_ff` mirror), raw push at
+     `CONTRIBUTING.md` (never push around a refusal), release identity at `VERSION` and `docs/charter.md`
+     (`VERSION` identifies the edition), publication plane at `docs/decisions/dr-0004-official-lifecycle.md` (its
+     release plane), tool supply at `CONTRIBUTING.md` and `.config/mise/config.toml` (its set-up step and locked
+     `mise install`), and CI parameters at `.config/ci/verification.toml` and `CONTRIBUTING.md` (its verification
+     parameters). The existing `view; plate; guide` row names Architecture Publisher, whose edition uses those terms.
 3. The `outage` row is removed: `data-department-work-guidelines` at v11.1.0 has no file that uses the word, and
    the work's English and Chinese files do not use it.
    - Rests on: a search of the pin and of `publications/ddwg/en` and `publications/ddwg/zh`.
@@ -59,7 +64,7 @@ the input check closes the review's gaps with a counter-example test each; a re-
 
 ## Risks / Trade-offs
 
-- [A remapped ddwg row names a file that uses the term but is not its best owner] → the check proves the path exists
-  at the pin, not that it defines the term; the reviewer reads the 26 rows.
+- [A remapped ddwg row names a file that states the concept but is not its best owner] → the check proves the path
+  exists at the pin, not that it defines the term; the reviewer reads the 26 rows.
 - [The Source-column form change loses code formatting for non-path sources] → the header notes carry the films and
   the contract; the spec states the rule once.

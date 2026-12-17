@@ -42,7 +42,8 @@ table's sources are checked the same way:
 npm run check:concepts -- publications/<work> --repo <checkout>
 ```
 
-Every code span in a Source cell must be a file or directory the pinned revision holds.
+Every code span in a Source cell must be a file or directory the pinned revision holds; the check
+reads the code spans alone.
 
 ## Deliveries stay outside
 

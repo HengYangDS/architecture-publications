@@ -76,9 +76,9 @@ view, that the languages of a work state one overview in the same shape and each
 the texts a reader reads, and that no two works share a model id. It does not run the publisher or a described
 product; `archpub check --repo` is the full validation.
 
-`npm run check:concepts -- publications/<work> --repo <checkout>` checks the term table against
-a checkout: every code span in its Source column is a path the pinned revision holds, and any
-other source is written without code spans.
+In a term table's Source column a code span is a path of the described repository at the pin, and
+every other source is written without code spans. `npm run check:concepts -- publications/<work> --repo <checkout>`
+checks the code spans against a checkout: each must be a path the pinned revision holds.
 
 A `source.json` records originals preserved from a described repository: its
 source revision and tree, the preservation commit and each member's digest.
