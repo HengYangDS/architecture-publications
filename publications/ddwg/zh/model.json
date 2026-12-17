@@ -6,7 +6,7 @@
   "title": "数据部门工作指南",
   "question": "怎样把读者引到某项工作适用的规则？指南要改，又怎样提出、检查和发布？",
   "summary": "一张任务地图把每个工作问题引到八个主题之一，章程居首。仓库对读者、引用方和维护者的承诺写在三份 OpenSpec 能力规格里；贡献指南管改动的路径，每项改动都由已安装的 ETHOS 准入、核验并发布，各平台凭各自的证据算发布。",
-  "scope": "v11.0.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
+  "scope": "v11.1.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出两类文件：一类生成、安装或运行对方组件，另一类用链接、写明的路径或需求把读者引到对方、把职责交给对方或约束对方。",
     "八个主题之间只画指向章程的链接；指回入口、任务地图或贡献指南的链接，以及别的文档已经给出的指引，都不画。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "0ca7994313b7998391b816b918f881bb1c3e3f84"
+    "revision": "0d873cf7ec6a9da371328d8bf1810e953eb0cc0b"
   },
   "coverage": {
     "exclude": [
@@ -39,7 +39,7 @@
               "branches": [
                 {
                   "part": "repository-entry",
-                  "note": "README.md：先讲宗旨，再引向任务地图，并写明 MIT License 授权"
+                  "note": "README.md：先讲宗旨，再引向任务地图，并写明 CC BY 4.0 授权"
                 },
                 {
                   "part": "agent-entry",
@@ -193,7 +193,7 @@
       {
         "title": "版本",
         "items": [
-          ["VERSION", "11.0.0，唯一的发布标识；变更日志跟着它走"],
+          ["VERSION", "11.1.0，唯一的发布标识；变更日志跟着它走"],
           ["标签", "已签名的 vX.Y.Z，与 VERSION 和对应的变更日志条目一致"]
         ],
         "view": "release"
@@ -294,7 +294,7 @@
       "kind": "entry",
       "details": {
         "引导": "从宗旨讲到任务地图",
-        "复用": "按 MIT License 授权"
+        "复用": "按 CC BY 4.0 授权"
       },
       "files": ["README.md", "LICENSE"]
     },
@@ -486,7 +486,7 @@
       "label": "版本号与变更日志",
       "kind": "identity",
       "details": {
-        "版本": "11.0.0",
+        "版本": "11.1.0",
         "遵循": "语义化版本和 Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -496,7 +496,7 @@
       "label": "工具安装",
       "kind": "input",
       "details": {
-        "锁定": "经 Mise 及其锁文件锁定 ETHOS 0.2.0-beta.14"
+        "锁定": "经 Mise 及其锁文件锁定 ETHOS 0.2.0-beta.16"
       },
       "files": [".config/mise/"]
     },

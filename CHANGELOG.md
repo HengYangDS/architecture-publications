@@ -26,6 +26,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 - Each work follows its repository's newest release — aigw-client v0.18.3, Architecture Publisher v0.30.0, the
   Data Department Work Guidelines v11.0.0, ETHOS v0.2.0-beta.16, Film Kit v0.47.1 and the OpenAI Responses
   Proxy v8.0.11 — with every citation moved or reread.
+- The Data Department Work Guidelines work follows v11.1.0 (`0d873cf7ec`): the release states CC BY 4.0 in
+  place of MIT, locks ETHOS 0.2.0-beta.16 through the GitHub pin, and changes the two release steps, so the
+  models, the term table and both guides say so, the 28 shifted and five touched citations in each language
+  are moved or reread, and the timeline gains its v11.1.0 event.
 
 ### Fixed
 
