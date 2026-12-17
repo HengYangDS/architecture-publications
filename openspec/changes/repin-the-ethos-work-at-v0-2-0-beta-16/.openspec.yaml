@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-17
+goal: The work describes v0.2.0-beta.16 with every citation at it
+skip_specs: true

@@ -7,7 +7,7 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 - [每次改动都要经过编译和判定，当场放行，再用精确的 compare-and-swap 执行](block:p-plan)。[](source:invariants)
 - [每种证据只证明自己那个层面](block:p-evidence)，所以本地核验不是防伪保证。[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0-beta.15 · 提交 9eab17b · 它的源码和文档 · 核验耗时实测于 2026-11-19，所用版本为 v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0-beta.16 · 提交 22693c1 · 它的源码和文档 · 核验耗时实测于 2026-11-19，所用版本为 v0.2.0-beta.10"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source kernel title="内核" path="README.md" lines=98:105
 @source native title="哪些保持原生" path="README.md" lines=24:27
@@ -19,22 +19,22 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source promise title="承诺" path="docs/governance/product-design-contract.md" lines=48:54
 @source root-constraint title="根本约束" path="docs/governance/product-design-contract.md" lines=61:71
 @source custom-code title="ETHOS 在哪里自己写代码" path="docs/governance/product-design-contract.md" lines=74:82
-@source carrier title="OpenSpec：唯一的意图载体" path="docs/governance/product-design-contract.md" lines=130:139
-@source continuation title="唯一的下一步" path="docs/governance/product-design-contract.md" lines=188:194
-@source reconcile title="所有通道共用一个协调器" path="docs/governance/product-design-contract.md" lines=268:270
-@source new-entity title="新增实体前的三个问题" path="docs/governance/product-design-contract.md" lines=315:326
+@source carrier title="OpenSpec：唯一的意图载体" path="docs/governance/product-design-contract.md" lines=137:146
+@source continuation title="唯一的下一步" path="docs/governance/product-design-contract.md" lines=195:201
+@source reconcile title="所有通道共用一个协调器" path="docs/governance/product-design-contract.md" lines=275:277
+@source new-entity title="新增实体前的三个问题" path="docs/governance/product-design-contract.md" lines=322:333
 @source surfaces title="公开入口" path="docs/governance/adoption-contract.md" lines=47:57
 @source experience title="体验是内核的属性" path="docs/governance/adoption-contract.md" lines=59:71
-@source planes title="证据层面" path="docs/governance/product-design-contract.md" lines=359:364
-@source independent title="何时采用独立检验" path="docs/governance/product-design-contract.md" lines=364:369
-@source non-authorizing title="只是输入，不构成授权" path="docs/governance/product-design-contract.md" lines=389:396
-@source invariants title="不变量" path="docs/governance/product-design-contract.md" lines=438:455
+@source planes title="证据层面" path="docs/governance/product-design-contract.md" lines=366:371
+@source independent title="何时采用独立检验" path="docs/governance/product-design-contract.md" lines=371:376
+@source non-authorizing title="只是输入，不构成授权" path="docs/governance/product-design-contract.md" lines=396:403
+@source invariants title="不变量" path="docs/governance/product-design-contract.md" lines=445:462
 @source axioms title="工程公理" path="system/axioms.md" lines=13:31
-@source service title="唯一的应用服务" path="docs/plans/terminal-governance-product-design.md" lines=401:404
-@source recovery title="从仓库证据恢复" path="docs/plans/terminal-governance-product-design.md" lines=419:421
+@source service title="唯一的应用服务" path="docs/plans/terminal-governance-product-design.md" lines=402:405
+@source recovery title="从仓库证据恢复" path="docs/plans/terminal-governance-product-design.md" lines=420:422
 @source resume title="另一个 Agent 接手" path="docs/plans/terminal-governance-product-design.md" lines=171:175
 @source route title="余下的路线" path="docs/plans/terminal-governance-product-design.md" lines=156:160
-@source acceptance title="按任务验收" path="docs/plans/terminal-governance-product-design.md" lines=423:427
+@source acceptance title="按任务验收" path="docs/plans/terminal-governance-product-design.md" lines=424:428
 @source mcp-authority title="标签和先前的检查都不授权" path="docs/architecture/mcp-server.md" lines=27:30
 @source mcp-open title="MCP 符合性仍待鉴定" path="docs/architecture/mcp-server.md" lines=32:39
 @source standards title="外部标准经适配器接入" path="docs/architecture/protocol-contracts.md" lines=17:21
@@ -63,9 +63,9 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source publish-preview title="平台发布预览" path="docs/architecture/runner-and-mutation.md" lines=206:209
 @source publish title="发布到每个平台" path="docs/architecture/runner-and-mutation.md" lines=215:221
 @source verdict title="判定只有三种取值" path="docs/architecture/runner-and-mutation.md" lines=242:247
-@source proof-gates title="内置门禁与仓库自有门禁" path="docs/reference/command-plane.md" lines=364:368
-@source load-limit title="先就绪，再看主机负载" path="docs/reference/command-plane.md" lines=397:397
-@source standard-proof title="冻结头提交上的完整核验" path="docs/reference/command-plane.md" lines=370:373
+@source proof-gates title="内置门禁与仓库自有门禁" path="docs/reference/command-plane.md" lines=366:370
+@source load-limit title="先就绪，再看主机负载" path="docs/reference/command-plane.md" lines=399:399
+@source standard-proof title="冻结头提交上的完整核验" path="docs/reference/command-plane.md" lines=372:375
 @source blank-lines title="各种格式的空行" path="docs/reference/configuration.md" lines=197:213
 @source gates-floor title="内置的核验门禁集" path="system/gates.toml" lines=5:7
 @source preflight title="测试之前的就绪层" path="src/ethos/adapters/gates/runner.py" lines=334:366
@@ -75,8 +75,8 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source paradigm-context title="DR-0012：发现的漂移" path="docs/decisions/dr-0012-repository-paradigm.md" lines=21:34
 @source paradigm title="DR-0012：范式规定什么" path="docs/decisions/dr-0012-repository-paradigm.md" lines=45:61
 @source paradigm-gap title="DR-0012：缺口阻止什么" path="docs/decisions/dr-0012-repository-paradigm.md" lines=72:72
-@source paradigm-preview title="范式修复的预览命令" path="src/ethos/repository/paradigm/repair.py" lines=66:67
-@source paradigm-next title="范式报告给出的下一步" path="src/ethos/repository/paradigm/repair.py" lines=137:142
+@source paradigm-preview title="范式修复的预览命令" path="src/ethos/repository/paradigm/repair.py" lines=70:71
+@source paradigm-next title="范式报告给出的下一步" path="src/ethos/repository/paradigm/repair.py" lines=144:149
 @source list-rule title="Markdown 列表规则" path="src/ethos/repository/paradigm/markdown_spacing.py" lines=1:9
 @source text-layout title="规范文本的版式" path="src/ethos/repository/paradigm/text_layout.py" lines=1:6
 @source package-docstring title="包标记文件的文档字符串" path="src/ethos/repository/paradigm/packages.py" lines=1:5
@@ -101,19 +101,19 @@ ETHOS 放行改动只看证据：OpenSpec 正式变更说明意图，当场观�
 @source peers title="声明过的平台" path=".ethos/release.toml" lines=12:25
 @source profile-declaration title="ETHOS 自己的治理配置" path=".ethos/profile.toml" lines=1:7
 @source python-range title="支持的 Python 版本" path="pyproject.toml" lines=1:7
-@source python-declared title="仓库自己声明的 Python 版本" path="src/ethos/contracts/paradigm/paradigm.toml" lines=613:625
-@source python-bound title="版本声明只写一个下限" path="src/ethos/contracts/paradigm/declaration.py" lines=457:458
-@source python-carrier title="载体自己设定的值" path="src/ethos/contracts/paradigm/declaration.py" lines=141:142
-@source branch-roles title="分支角色" path="src/ethos/contracts/paradigm/paradigm.toml" lines=79:86
-@source parameters title="单个文件的上限与门禁时限" path="src/ethos/contracts/paradigm/paradigm.toml" lines=121:160
+@source python-declared title="仓库自己声明的 Python 版本" path="src/ethos/contracts/paradigm/paradigm.toml" lines=675:687
+@source python-bound title="版本声明只写一个下限" path="src/ethos/contracts/paradigm/declaration.py" lines=521:522
+@source python-carrier title="载体自己设定的值" path="src/ethos/contracts/paradigm/declaration.py" lines=150:151
+@source branch-roles title="分支角色" path="src/ethos/contracts/paradigm/paradigm.toml" lines=81:88
+@source parameters title="单个文件的上限与门禁时限" path="src/ethos/contracts/paradigm/paradigm.toml" lines=123:162
 @source reporting title="只报告的义务" path="src/ethos/contracts/paradigm/paradigm.toml" lines=10:20
-@source changelog-first title="第一条记录：0.1.0-alpha.1" path="CHANGELOG.md" lines=3691:3697
-@source changelog-pinned title="本作品锁定的 0.2.0-beta.15" path="CHANGELOG.md" lines=15:270
-@source windows title="移除 Windows" path="CHANGELOG.md" lines=469:477
+@source changelog-first title="第一条记录：0.1.0-alpha.1" path="CHANGELOG.md" lines=3857:3863
+@source changelog-pinned title="本作品锁定的 0.2.0-beta.16" path="CHANGELOG.md" lines=15:179
+@source windows title="移除 Windows" path="CHANGELOG.md" lines=635:643
 @source host-refusal title="拒绝不受支持的主机" path="src/ethos/adapters/host.py" lines=8:11
 @source quiet-host title="主机空闲时省掉一轮等待" path="src/ethos/adapters/gates/proof_slot.py" lines=175:177
-@source structure-kept title="DR-0027：各仓库自留的部分" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=131:134
-@source structure-code title="DR-0027：0.2.0 之前不写代码" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=122:123
+@source structure-kept title="DR-0027：各仓库自留的部分" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=135:138
+@source structure-code title="DR-0027：0.2.0 之前不写代码" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=126:127
 
 ## 谁在使用 ETHOS，它又负责什么？ {#p-context}
 
@@ -332,7 +332,7 @@ xychart-beta horizontal
 
 ## ETHOS 怎样走到今天？ {#p-history}
 
-变更日志从 2026 年 6 月 30 日的 0.1.0-alpha.1 写起，写到 12 月 13 日的 0.2.0-beta.15。[](source:changelog-first)[](source:changelog-pinned)其间有二十一个 0.2.0 版本改变了 ETHOS 为受治理的仓库所做的事，图中按预发布名标注。
+变更日志从 2026 年 6 月 30 日的 0.1.0-alpha.1 写起，写到 12 月 17 日的 0.2.0-beta.16。[](source:changelog-first)[](source:changelog-pinned)其间有二十二个 0.2.0 版本改变了 ETHOS 为受治理的仓库所做的事，图中按预发布名标注。
 
 @diagram timeline id=history source=history.timeline.json title="ETHOS 怎样走到今天"
 
