@@ -1,0 +1,5 @@
+schema: spec-driven
+created: 2026-12-18
+goal: In a term table's Source column the ETHOS film is written ETHOS film in
+  plain text
+skip_specs: true
