@@ -10,6 +10,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The repository's ETHOS toolchain moves from 0.2.0-beta.14 to 0.2.0-beta.16: `.config/mise/config.toml` declares
+  `"github:HengYangDS/ethos" = "0.2.0-beta.16"` and `.config/mise/mise.lock` pins that release's three platform archives.
 - The input check holds each guide figure of a work's languages against the first language's figure of the same name:
   every value but the texts a reader reads must agree, so a figure that cites another line range or links another
   state is refused, and each figure's locale must be its model's. The data department guide's English timeline drops

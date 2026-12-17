@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-17
+goal: The repository toolchain names and installs ETHOS v0.2.0-beta.16
+skip_specs: true
