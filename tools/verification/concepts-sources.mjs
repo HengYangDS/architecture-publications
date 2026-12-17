@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
+import { realpathSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 
 const REVISION = /^[0-9a-f]{40}$/u;
 const CODE_SPAN = /`([^`]+)`/gu;
@@ -59,7 +60,17 @@ export async function verifyConceptsSources(workDirectory, checkout) {
   try {
     git(checkout, "cat-file", "-e", `${revision}^{commit}`);
   } catch {
-    assert.fail(`the checkout does not hold the pinned commit ${revision}`);
+    let repository = true;
+    try {
+      git(checkout, "rev-parse", "--git-dir");
+    } catch {
+      repository = false;
+    }
+    assert.fail(
+      repository
+        ? `the checkout does not hold the pinned commit ${revision}`
+        : `${checkout} is not a Git checkout`,
+    );
   }
   let table;
   try {
@@ -86,11 +97,14 @@ export async function verifyConceptsSources(workDirectory, checkout) {
   return sources;
 }
 
+// Both sides resolve symbolic links: /tmp is one on macOS, and Node reports this file by its real path.
 const isMain =
-  process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+  process.argv[1] &&
+  realpathSync(fileURLToPath(import.meta.url)) === realpathSync(path.resolve(process.argv[1]));
 if (isMain) {
-  const [work, flag, checkout] = process.argv.slice(2);
-  if (!work || flag !== "--repo" || !checkout) {
+  const args = process.argv.slice(2);
+  const [work, flag, checkout] = args;
+  if (args.length !== 3 || !work || flag !== "--repo" || !checkout) {
     console.error(
       "usage: node tools/verification/concepts-sources.mjs <work-directory> --repo <checkout>",
     );

@@ -59,6 +59,13 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
         (copy) => (copy.components[0].files = "orders.go"),
         /the component orders lists its files as something other than a list/,
       ],
+      [
+        (copy) => {
+          delete copy.components[0].id;
+          copy.components[0].files = "orders.go";
+        },
+        /the component at index 0 lists its files as something other than a list/,
+      ],
       [(copy) => delete copy.title, /the model has no title/],
       [(copy) => (copy.title = " "), /the model has no title/],
       [(copy) => (copy.components = {}), /the model's components are not a list/],
@@ -206,6 +213,9 @@ test("a work's README is headed by its title and names its pin", async () => {
       await writeFile(path.join(directory, "README.md"), body);
       await assert.rejects(verifyWork(directory, directory), refusal);
     }
+    // The model's title is trimmed before it is set against the heading.
+    await writeWork(directory, { en: { ...model("shop"), title: " Shop " } });
+    assert.equal(await verifyWork(directory, directory), "shop");
   });
 });
 
@@ -363,12 +373,21 @@ test("custody refuses corrupt identity, escaping paths and unsupported storage",
       [(copy) => (copy.members[0].bytes += 1), /original\.json holds \d+ bytes, not \d+/],
       [(copy) => (copy.members[0].sha256 = "0".repeat(64)), /original\.json has another digest/],
       [(copy) => delete copy.members[0].storage, { code: "ENOENT" }],
+      [(copy) => copy.members.push(null), /a member is not an object/],
     ]) {
       const copy = structuredClone(source);
       mutate(copy);
       await writeFile(path.join(directory, "source.json"), JSON.stringify(copy));
       await assert.rejects(verifyCustody(directory, directory), refusal);
     }
+    await writeFile(path.join(directory, "source.json"), "[]");
+    await assert.rejects(
+      verifyCustody(directory, directory),
+      /the custody record is not an object/,
+    );
+    // A relative work directory names its members from the process directory.
+    await writeFile(path.join(directory, "source.json"), JSON.stringify(source));
+    await verifyCustody(path.relative(process.cwd(), directory), directory);
   });
 });
 

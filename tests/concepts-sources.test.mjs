@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -80,12 +80,16 @@ test("every code span of a Source cell is a path at the pinned revision", async 
     sources.map(({ source }) => source),
     ["docs/a.md", "src/", "README.md"],
   );
-  const run = (...args) =>
-    execFileSync(process.execPath, [script, ...args], {
+  const run = (file, ...args) =>
+    execFileSync(process.execPath, [file, ...args], {
       encoding: "utf8",
       stdio: ["ignore", "pipe", "pipe"],
     });
-  assert.match(run(work, "--repo", checkout), /3 sources exist at the pin/);
+  assert.match(run(script, work, "--repo", checkout), /3 sources exist at the pin/);
+  // The command also runs through a symbolic link, as a checkout under /tmp on macOS is reached.
+  const link = path.join(work, "concepts-sources.mjs");
+  await symlink(script, link);
+  assert.match(run(link, work, "--repo", checkout), /3 sources exist at the pin/);
   // A path the revision lacks, and a source that is not a path, are named with their line.
   await writeFile(
     path.join(work, "concepts.md"),
@@ -96,13 +100,17 @@ test("every code span of a Source cell is a path at the pinned revision", async 
     /cites at [0-9a-f]{7} paths the checkout lacks: docs\/missing\.md \(line 6\), model\.json \(line 6\)/,
   );
   assert.throws(
-    () => run(work, "--repo", checkout),
+    () => run(script, work, "--repo", checkout),
     (error) =>
       error.status === 1 && /paths the checkout lacks: docs\/missing\.md/.test(error.stderr),
   );
   assert.throws(
-    () => run(work),
+    () => run(script, work),
     (error) => error.status === 2 && /--repo <checkout>/.test(error.stderr),
+  );
+  assert.throws(
+    () => run(script, work, "--repo", checkout, "extra"),
+    (error) => error.status === 2,
   );
   // A checkout that does not hold the pinned commit cannot vouch for its paths.
   const unpinned = (body) => ({ ...body, repository: { name: "shop", revision: "b".repeat(40) } });
@@ -112,4 +120,8 @@ test("every code span of a Source cell is a path at the pinned revision", async 
     verifyConceptsSources(work, checkout),
     /the checkout does not hold the pinned commit b{40}/,
   );
+  // A directory that is not a checkout is named as such.
+  const plain = await mkdtemp(path.join(os.tmpdir(), "concepts-plain-"));
+  t.after(() => rm(plain, { recursive: true, force: true }));
+  await assert.rejects(verifyConceptsSources(work, plain), /is not a Git checkout/);
 });
