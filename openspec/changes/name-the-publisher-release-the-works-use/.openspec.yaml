@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-17
+goal: The root README names the release the works are built with
+skip_specs: true

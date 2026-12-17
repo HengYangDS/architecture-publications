@@ -29,6 +29,7 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Fixed
 
+- The root README names Architecture Publisher 0.30.0 as the release the works are built with, where it still said 0.29.0.
 - The Chinese model of the Data Department Work Guidelines states the edition and ETHOS version its pin states,
   and the input check refuses two languages that state a component's details differently; the question table,
   its matrices, the contributing guide and the trials' index describe the files and rules that exist.

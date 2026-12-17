@@ -47,9 +47,9 @@ checkout; `build` writes a new delivery under the ignored `build/` directory.
 Every model states its overview and leaves its files' addresses to its repository's. The models are in format
 version 5, and each puts its palette and its kinds' icons in a `style.json` beside it. The guides state no position,
 size or repository, which the publisher sets; each guide asks Archify for no footer panel, which Architecture
-Publisher 0.27.0 is the first to accept. The works are built with 0.29.0, the release that reads this format; where
-another release is installed, Mise runs 0.29.0 by name: `mise exec
-github:HengYangDS/architecture-publisher@0.29.0 -- archpub …`. The print edition needs Typst 0.15.1 on the path. The publisher draws the overview a model states on one page of its edition, after the contents. A work whose model names a guide gets
+Publisher 0.27.0 is the first to accept. The works are built with 0.30.0, the release that reads this format; where
+another release is installed, Mise runs 0.30.0 by name: `mise exec
+github:HengYangDS/architecture-publisher@0.30.0 -- archpub …`. The print edition needs Typst 0.15.1 on the path. The publisher draws the overview a model states on one page of its edition, after the contents. A work whose model names a guide gets
 that guide as its page, with every line range it cites checked at the pinned
 revision.
 
