@@ -13,15 +13,17 @@ of a git-held member by a 64-hex id had not been exercised.
 
 - `tools/verification/publication-inputs.mjs`:
   - `verifyCustody` reports a git-held member it cannot read from the preservation commit as a refusal naming
-    the member and the commit;
-  - `localFile` resolves the work directory and, where the target exists, the target itself, and refuses a
-    path that leaves the work directory lexically or through a symbolic link, naming the path;
+    the member, the commit and the reason git gave;
+  - `localFile` resolves the work directory and, where the target exists, returns the real path it resolves to,
+    refusing a path that leaves the work directory lexically or through a symbolic link and naming the path;
+    a custody member named directly and through a link are one file;
   - `verifyModel` names the style file it refuses.
 - `tests/publication-custody.test.mjs` holds the custody tests moved from `tests/publication-inputs.test.mjs`,
   which with them would pass the repository's 500-line limit, and adds:
   - a custody member whose preservation commit is unknown is refused naming the member;
   - a custody member that is a symbolic link leading outside the work is refused, and one that is a symbolic
     link to a file inside the work passes;
+  - two custody members naming one file directly and through a link are refused as one member listed twice;
   - a style file that is a symbolic link leading outside the work is refused;
   - a custody record of a SHA-256 repository passes with a git-held member as well as a local one.
 - In `tests/publication-inputs.test.mjs`, the Chinese-text test counts the files it read and fails when it read

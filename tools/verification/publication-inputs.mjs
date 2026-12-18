@@ -31,22 +31,21 @@ const below = (directory, file) => {
     !path.isAbsolute(relation)
   );
 };
-// A file a work names: lexically below the directory, and, where it exists, resolving below it too.
+// A file a work names: lexically below the real directory, returned as the real path it resolves to when it
+// exists, so the caller reads what the check saw.
 const localFile = async (directory, relative) => {
   assert.ok(typeof relative === "string" && relative.length > 0, "a member names no target path");
-  const root = path.resolve(directory);
-  const base = await realpath(root);
+  const root = await realpath(directory);
   const file = path.resolve(root, relative);
   assert.ok(below(root, file), `${relative} is outside ${root}`);
-  let resolved;
   try {
-    resolved = await realpath(file);
+    const resolved = await realpath(file);
+    assert.ok(below(root, resolved), `${relative} is outside ${root}`);
+    return resolved;
   } catch (error) {
     if (error.code === "ENOENT") return file;
     throw error;
   }
-  assert.ok(below(base, resolved), `${relative} is outside ${base}`);
-  return file;
 };
 
 export async function verifyCustody(directory, repositoryRoot) {
@@ -63,6 +62,7 @@ export async function verifyCustody(directory, repositoryRoot) {
     "the custody record lists no members",
   );
   const targets = new Set();
+  const repository = await realpath(repositoryRoot);
   for (const member of source.members) {
     assert.ok(
       member && typeof member === "object" && !Array.isArray(member),
@@ -86,18 +86,19 @@ export async function verifyCustody(directory, repositoryRoot) {
           "git",
           [
             "show",
-            `${source.preservationCommit}:${path.relative(repositoryRoot, file).split(path.sep).join("/")}`,
+            `${source.preservationCommit}:${path.relative(repository, file).split(path.sep).join("/")}`,
           ],
           {
-            cwd: repositoryRoot,
+            cwd: repository,
             timeout: 10000,
             maxBuffer: 8 * 1024 * 1024,
             stdio: ["ignore", "pipe", "pipe"],
           },
         );
-      } catch {
+      } catch (error) {
+        const reason = (error.stderr?.toString("utf8").trim() || error.message).split("\n")[0];
         assert.fail(
-          `${member.target} cannot be read from the preservation commit ${source.preservationCommit}`,
+          `${member.target} cannot be read from the preservation commit ${source.preservationCommit}: ${reason}`,
         );
       }
     } else {
@@ -109,7 +110,7 @@ export async function verifyCustody(directory, repositoryRoot) {
       `${member.target} holds ${bytes.length} bytes, not ${member.bytes}`,
     );
     assert.equal(sha256(bytes), member.sha256, `${member.target} has another digest`);
-    if (file.endsWith(".json")) {
+    if (member.target.endsWith(".json")) {
       try {
         JSON.parse(bytes.toString("utf8"));
       } catch (error) {

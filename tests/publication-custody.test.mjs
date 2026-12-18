@@ -183,6 +183,11 @@ test("custody and a model's style file resolve inside the work directory, links 
       JSON.stringify(record("outside-link.json")),
     );
     await assert.rejects(verifyCustody(directory, directory), /outside-link\.json is outside/);
+    // A member reached through a link is the same file as the member it names.
+    const twice = record("original.json");
+    twice.members.push({ ...twice.members[0], target: "inside-link.json" });
+    await writeFile(path.join(directory, "source.json"), JSON.stringify(twice));
+    await assert.rejects(verifyCustody(directory, directory), /inside-link\.json is listed twice/);
     await symlink(path.join(elsewhere, "style.json"), path.join(directory, "linked-style.json"));
     await writeModel(directory, { ...model("shop"), style: "linked-style.json" }, null);
     await assert.rejects(verifyModel(directory), /linked-style\.json is outside/);
