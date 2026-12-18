@@ -7,11 +7,13 @@ package ci
 // The repository adds what the common model leaves open; CUE unifies this definition into the
 // model before `ethos lane project` compiles the workflow.
 #Verification: providers: github: {
-	// A newer commit of a pull request or a newer push to a proposal branch supersedes the run
-	// before it. The accepted and release branches and tags are never cancelled.
+	// A pull request and a proposal branch share a group across their runs so a newer run cancels the
+	// one before it. Every other run has a group of its own, because GitHub cancels a pending run when
+	// a newer run enters the same group even with cancellation off: dev, main, tags and manual runs
+	// keep every run.
 	concurrency: {
-		group:                "${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}"
-		"cancel-in-progress": "${{ github.event_name == 'pull_request' || startsWith(github.ref, 'refs/heads/proposal/') }}"
+		group:                "${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/proposal/') && github.ref) || github.run_id }}"
+		"cancel-in-progress": "${{ github.event_name == 'pull_request' || (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/proposal/')) }}"
 	}
 	jobs: verify: steps: [
 		// The checkout's ref is the submitted head, not the merge commit GitHub builds for a pull

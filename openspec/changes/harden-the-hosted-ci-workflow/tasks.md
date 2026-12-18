@@ -12,8 +12,8 @@
       when `ethos lane project --check` reports drift against the committed workflow and the generated patch
       changes only the matrix, the concurrency block and the checkout's `with` map.
       — Done: `ethos lane project --check` reported `generated_projection_drift:.github/workflows/ci.yml`; the
-      patch adds the `concurrency` block, the third runner in the matrix and `persist-credentials: false`, and
-      changes nothing else; `cue fmt` left the file as written.
+      patch adds the `concurrency` block, replaces `macos-latest` with the three runners and adds
+      `persist-credentials: false`, and changes nothing else; `cue fmt` left the file as written.
 
 ## 2. Projection and checks
 

@@ -1,9 +1,9 @@
 schema: spec-driven
 created: 2026-12-18
 goal: "Hosted GitHub verification covers every locked platform (Linux x64, Linux
-  arm64, macOS arm64) on explicit runner images, and closes the workflow review
-  findings: a concurrency group cancels superseded proposal and pull-request
-  runs only, the checkout keeps GITHUB_TOKEN out of the work tree, and the
-  source declaration records why the checkout ref is the submitted head and why
-  the locked supply is acquired without a cache"
+  arm64, macOS arm64) on explicit runner images, and closes the hosted-workflow
+  review findings the repository owns: a concurrency group cancels superseded
+  proposal and pull-request runs only, the checkout keeps GITHUB_TOKEN out of
+  the work tree, and the source declaration records why the checkout ref is
+  the submitted head and why the locked supply is acquired without a cache"
 skip_specs: true

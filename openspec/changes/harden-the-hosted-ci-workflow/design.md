@@ -33,10 +33,13 @@ key in a step's `with` map) and cannot change a concrete scalar the model alread
   documents `macos-latest` as macOS 26 arm64 and `ubuntu-latest` as Ubuntu 24.04 x64, and lists the arm64 Ubuntu
   labels for public repositories; the repository is public. A floating `-latest` label moves when GitHub repoints
   it, while an explicit image changes only by a commit here.
-- **Concurrency cancels only superseded work.** The group is `github.workflow` and the pull-request number or
-  ref, so each pull request and each branch queues against itself. `cancel-in-progress` is true for
-  `pull_request` events and for pushes to `proposal/**`, and false for `dev`, `main` and tags, because each
-  accepted or release head keeps its own proof record.
+- **Concurrency cancels only superseded work.** GitHub keeps one pending run per concurrency group, and a new
+  run in the group cancels a run already pending there even when `cancel-in-progress` is false; a group
+  shared by pushes to `dev` would therefore drop an accepted head's run. The group is `github.workflow` and
+  the pull-request number for a pull request, the ref for a push to `proposal/**`, and `github.run_id` for
+  every other run, so `dev`, `main`, tags and manual runs each have a group of their own. `cancel-in-progress`
+  is true for `pull_request` events and for pushes to `proposal/**` only, because each accepted or release
+  head keeps its own proof record.
 - **The checkout stays on the submitted head, without persisted credentials.** `ref` is the common model's
   `github.event.pull_request.head.sha || github.sha`: a pull request's evidence is bound to the commit that was
   submitted, not to the synthetic merge commit GitHub builds for the event. `persist-credentials: false` adds one
