@@ -42,6 +42,13 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   place of MIT, locks ETHOS 0.2.0-beta.16 through the GitHub pin, and changes the two release steps, so the
   models, the term table and both guides say so, the 28 shifted and five touched citations in each language
   are moved or reread, and the timeline gains its v11.1.0 event.
+- The Film Kit work follows v0.48.0 (`cf4af95b52`): the release declares a film's chapters and segments once
+  in `content/film.toml` and keys each edition's script to them, moves each edition's clarity floor,
+  speaking-rate line and uncaptioned-picture way into its own table and the sound gate's lines into `[sound]`,
+  judges placed files by their inode's last change in the clean-clone check, holds a run's work against a
+  second run, and removes GitLab as a forge. The 130 shifted and one moved citation in each language are moved
+  and the 18 touched ones reread, the uncaptioned-picture claims say the per-edition way, and the timeline
+  gains its v0.48.0 event.
 
 ### Fixed
 

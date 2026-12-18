@@ -1,7 +1,7 @@
 # Film Kit: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `filmkit` at v0.47.1 (`08525c9`) that defines or uses the term. Film Kit's own Chinese words come
+names the file of `filmkit` at v0.48.0 (`cf4af95`) that defines or uses the term. Film Kit's own Chinese words come
 from its player (`src/filmkit/delivery/player.py`) and its sample film (`examples/sample-film/`); the owner-approved
 film editions are cited as `ethos-film` at v1.0.1 (`c33e60f`) or `ddwg-film`, the repository
 `data-department-work-guidelines-film` at v1.2.0 (`f286c43`), with their file. An edition is one language version of
@@ -81,7 +81,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | level (thought, segment, chapter); tolerance                  | 响度匹配；容差                       | `src/filmkit/soundtrack/level.py`; `src/filmkit/soundtrack/policy.py`                                          |
 | static gain; median loudness; peak                            | 静态增益；响度中位数；峰值           | `src/filmkit/soundtrack/level.py`                                                                              |
 | sound gate; clarity floor                                     | 声音门禁；清晰度下限                 | `src/filmkit/soundtrack/gates.py`                                                                              |
-| voice clarity; kept frames                                    | 人声清晰度；保留帧                   | `src/filmkit/review/clarity.py`                                                                                |
+| voice clarity; kept frames                                    | 人声清晰度；保留帧                   | `src/filmkit/soundtrack/clarity.py`                                                                            |
 | timeline                                                      | 时间线                               | `src/filmkit/picture/rendering.py`                                                                             |
 | caption                                                       | 字幕                                 | `src/filmkit/delivery/player.py` (字幕)                                                                        |
 | cue                                                           | 字幕条                               | `src/filmkit/captions/timing.py`                                                                               |
@@ -176,7 +176,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | spacing floor (around a label at rest)                        | 间距下限                             | `src/filmkit/picture/spacing_gates.py`; `src/filmkit/picture/frame-audit/spacing.mjs`                          |
 | derive; derivation; derivation's receipt                      | 派生；派生记录                       | `src/filmkit/picture/derivation.py`                                                                            |
 | ground (the picture holds in its caption band)                | 底色                                 | `src/filmkit/picture/ground.py`                                                                                |
-| capture; software capture                                     | 捕获方式；软件捕获                   | `src/filmkit/film.py`; `src/filmkit/picture/derivation.py`                                                     |
+| capture; software capture                                     | 捕获方式；软件捕获                   | `src/filmkit/withdrawn.py`; `src/filmkit/picture/derivation.py`                                                |
 | qualify (the renderer); qualification                         | 鉴定                                 | `src/filmkit/picture/qualification.py`                                                                         |
 | geometry check; geometry record                               | 几何检查；几何检查记录               | `src/filmkit/picture/geometry-check.mjs`; `src/filmkit/graph/chain.py`                                         |
 | draft (an edition's 10 fps draft)                             | 草稿                                 | `src/filmkit/picture/draft.py`                                                                                 |
@@ -201,7 +201,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | sound after the last word (the line `tail`)                   | 最后一个词之后的声音                 | `src/filmkit/narration/take_edges.py`; `src/filmkit/narration/judgment.py`                                     |
 | differ by reading (a unit of a transcript)                    | 读音不同                             | `src/filmkit/narration/recognition.py`                                                                         |
 | margin (a take's, from a line)                                | 余量                                 | `src/filmkit/narration/judgment.py`                                                                            |
-| clarity line (a single thought's)                             | 清晰度合格线                         | `src/filmkit/review/clarity.py`                                                                                |
+| clarity line (a single thought's)                             | 清晰度合格线                         | `src/filmkit/soundtrack/clarity.py`                                                                            |
 | candidate (take)                                              | 候选录音                             | `src/filmkit/narration/candidates.py`                                                                          |
 | targets file (the audition's)                                 | 试音目标文件                         | `src/filmkit/narration/audition.py`                                                                            |
 | converge (settle an edition's narration)                      | 收敛                                 | `src/filmkit/narration/converge.py`                                                                            |

@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-18
+goal: The work describes v0.48.0 with every citation at it
+skip_specs: true
