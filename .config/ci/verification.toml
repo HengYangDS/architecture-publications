@@ -10,4 +10,5 @@ mise_version = "2026.12.4"
 github = ["mise run bootstrap"]
 
 [github]
-runners = ["macos-latest"]
+# One leg per platform .config/mise/mise.lock pins, on an explicit image.
+runners = ["ubuntu-24.04", "ubuntu-24.04-arm", "macos-26"]
