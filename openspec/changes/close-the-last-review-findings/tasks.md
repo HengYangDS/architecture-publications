@@ -35,6 +35,16 @@
 - [x] 3.1 Add the `[Unreleased]` bullet in `CHANGELOG.md`. Done when `npm run check` passes.
       — Done: `npm run check` passes.
 
+## 4. Review
+
+- [x] 4.1 Answer the first ocr review of `e92a857`: the git refusal keeps the reason git gave; `localFile`
+      returns the real path of an existing target so the caller reads what the check saw, and `verifyCustody`
+      resolves the repository root before computing the member's path; the duplicate-target set keys on that
+      path. Done when the duplicate-via-link case failed before the change and passes after, and
+      `npm run check` passes.
+      — Done: the duplicate-via-link case failed with "Missing expected rejection" before; `npm run check`
+      passes (26 tests).
+
 ## Workflow follow-up
 
 - The full ETHOS proof runs on the archived head under one host ticket.
