@@ -40,6 +40,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   is not an object, and a question-table entry that is not an object or has no lower-case slug id. It checks
   publications in name order, resolves a relative work directory, and names the member, component or path in its
   custody and claim messages.
+- The input check refuses an overview that names a view its model does not declare, and a model that declares one
+  component id twice. It counts a Latin title followed directly by Chinese or Korean text as opening a question or
+  summary with the work's name, reads a README or term table with a byte-order mark and CRLF line endings, accepts
+  the 40- or 64-character object ids of SHA-1 and SHA-256 repositories in a custody record, and names a JSON
+  member that does not parse.
 - The root README names Architecture Publisher 0.30.0 as the release the works are built with, where it still said 0.29.0.
 - The Chinese model of the Data Department Work Guidelines states the edition and ETHOS version its pin states,
   and the input check refuses two languages that state a component's details differently; the question table,

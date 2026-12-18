@@ -36,13 +36,9 @@ export async function verifyCustody(directory, repositoryRoot) {
     source && typeof source === "object" && !Array.isArray(source),
     "the custody record is not an object",
   );
-  assert.match(source.sourceCommit, /^[a-f0-9]{40}$/, "sourceCommit is not a full commit");
-  assert.match(source.sourceTree, /^[a-f0-9]{40}$/, "sourceTree is not a full tree");
-  assert.match(
-    source.preservationCommit,
-    /^[a-f0-9]{40}$/,
-    "preservationCommit is not a full commit",
-  );
+  assert.match(source.sourceCommit, REVISION, "sourceCommit is not a full commit");
+  assert.match(source.sourceTree, REVISION, "sourceTree is not a full tree");
+  assert.match(source.preservationCommit, REVISION, "preservationCommit is not a full commit");
   assert.ok(
     Array.isArray(source.members) && source.members.length > 0,
     "the custody record lists no members",
@@ -86,7 +82,13 @@ export async function verifyCustody(directory, repositoryRoot) {
       `${member.target} holds ${bytes.length} bytes, not ${member.bytes}`,
     );
     assert.equal(sha256(bytes), member.sha256, `${member.target} has another digest`);
-    if (file.endsWith(".json")) JSON.parse(bytes.toString("utf8"));
+    if (file.endsWith(".json")) {
+      try {
+        JSON.parse(bytes.toString("utf8"));
+      } catch (error) {
+        assert.fail(`${member.target} is not valid JSON: ${error.message}`);
+      }
+    }
   }
 }
 
@@ -96,7 +98,12 @@ export function opensWithName(text, title) {
   const body = typeof text === "string" ? text.trim() : "";
   if (!lead || !body.startsWith(lead)) return false;
   const after = body.slice(lead.length);
-  return after === "" || /^[\s\p{P}]/u.test(after) || /\p{Script=Han}$/u.test(lead);
+  return (
+    after === "" ||
+    /^[\s\p{P}]/u.test(after) ||
+    /\p{Script=Han}$/u.test(lead) ||
+    /^[\p{Script=Han}\p{Script=Hangul}]/u.test(after)
+  );
 }
 
 /** The views an overview statement names: every `view` of its steps, stations, blocks and further courses. */
@@ -128,6 +135,7 @@ export async function verifyModel(directory) {
   assert.ok(title, "the model has no title");
   // The publisher reads each claimed file at the revision and records its digest in the delivery.
   assert.ok(Array.isArray(model.components), "the model's components are not a list");
+  const componentIds = new Set();
   for (const [index, component] of model.components.entries()) {
     assert.ok(
       component && typeof component === "object" && !Array.isArray(component),
@@ -135,6 +143,10 @@ export async function verifyModel(directory) {
     );
     const name =
       typeof component.id === "string" && component.id ? component.id : `at index ${index}`;
+    if (typeof component.id === "string" && component.id) {
+      assert.ok(!componentIds.has(component.id), `the component ${component.id} is declared twice`);
+      componentIds.add(component.id);
+    }
     assert.ok(
       component.files === undefined || Array.isArray(component.files),
       `the component ${name} lists its files as something other than a list`,
@@ -165,6 +177,11 @@ export async function verifyModel(directory) {
     assert.ok(summary, `view ${view.id} has no summary`);
     assert.ok(named.has(view.id), `the overview names no element for view ${view.id}`);
   }
+  const undeclared = [...named].find((id) => !seen.has(id));
+  assert.ok(
+    !undeclared,
+    `the overview names the view ${undeclared}, which the model does not declare`,
+  );
   // The cover sets the title above the question and the summary: either one opening with the work's name says
   // it twice.
   assert.ok(!opensWithName(model.question, model.title), "the question opens with the work's name");
@@ -337,7 +354,8 @@ async function verifyLanguage(directory, language) {
 async function verifyNaming(directory, model, concepts) {
   const title = model.title.trim();
   const revision = model.repository.revision;
-  const opening = async (name) => (await readFile(path.join(directory, name), "utf8")).split("\n");
+  const opening = async (name) =>
+    (await readFile(path.join(directory, name), "utf8")).replace(/^﻿/u, "").split(/\r?\n/u);
   const [readmeHeading, ...readme] = await opening("README.md");
   assert.equal(readmeHeading, `# ${title}`, `README.md is not headed "# ${title}"`);
   assert.ok(
@@ -445,13 +463,16 @@ export async function verifyWork(directory, repositoryRoot) {
     }
     // Each component's details likewise: the same count and the same version numbers, in other words.
     const stated = new Map(model.components?.map((component) => [component.id, component]));
-    const theirs = new Map(
+    const referenceComponents = new Map(
       reference.model.components?.map((component) => [component.id, component]),
     );
-    for (const id of new Set([...theirs.keys(), ...stated.keys()])) {
+    for (const id of new Set([...referenceComponents.keys(), ...stated.keys()])) {
       assert.ok(stated.has(id), `${language} lacks the component ${id}, which ${first} states`);
-      assert.ok(theirs.has(id), `${language} states the component ${id}, which ${first} lacks`);
-      const [want, got] = [detailsShape(theirs.get(id)), detailsShape(stated.get(id))];
+      assert.ok(
+        referenceComponents.has(id),
+        `${language} states the component ${id}, which ${first} lacks`,
+      );
+      const [want, got] = [detailsShape(referenceComponents.get(id)), detailsShape(stated.get(id))];
       assert.equal(
         got,
         want,
