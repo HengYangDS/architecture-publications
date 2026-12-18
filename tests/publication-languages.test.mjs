@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { rename, rm, writeFile, mkdir } from "node:fs/promises";
+import { rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { test } from "node:test";
 import { verifyWork } from "../tools/verification/publication-inputs.mjs";
@@ -86,10 +86,7 @@ test("a work in one language holds its guide figure in its model's locale", asyn
 
 test("a work holds each language in a directory named by its model's language, with the same files", async () => {
   await withDirectory(async (directory) => {
-    const [englishDirectory, zhDirectory] = [
-      path.join(directory, "en"),
-      path.join(directory, "zh"),
-    ];
+    const zhDirectory = path.join(directory, "zh");
     // Each figure names its language's locale.
     const figure = (locale) => JSON.stringify({ meta: { locale } });
     await writeWork(directory, { en: guided(model("shop")), zh: guided(chinese) });

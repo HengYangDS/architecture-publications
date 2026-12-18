@@ -64,5 +64,17 @@ test("the overview names only views the model declares", async () => {
       verifyModel(directory),
       /the overview names the view shipment, which the model does not declare/,
     );
+    const numbered = {
+      ...reached,
+      blocks: [
+        { title: "Stock", items: [["Count", "one per item"]], view: "stock" },
+        { title: "Shipment", items: [], view: 7 },
+      ],
+    };
+    await writeModel(directory, withViews(numbered));
+    await assert.rejects(
+      verifyModel(directory),
+      /the overview names the view 7, which the model does not declare/,
+    );
   });
 });

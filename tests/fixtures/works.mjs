@@ -44,8 +44,8 @@ export async function writeModel(directory, body, styleBody = style) {
 export const chinese = { ...model("shop", "zh-CN"), title: "商店" };
 
 /** A model with one view, named by a block of its overview. */
-export const viewed = (body = model("shop")) => ({
-  ...body,
+export const viewed = () => ({
+  ...model("shop"),
   overview: { blocks: [{ title: "Orders", items: [], view: "overview" }] },
   views: [
     {
