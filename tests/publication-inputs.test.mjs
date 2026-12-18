@@ -239,22 +239,17 @@ test("a work's term table is headed by its title and names its pin", async () =>
   });
 });
 
-test("a work states its overview in its model, and holds no composition", async () => {
+test("a work states its overview in its model as a statement", async () => {
   await withDirectory(async (directory) => {
     const english = path.join(directory, "en");
     const orders = { id: "orders", title: "Orders", summary: "Orders reach the warehouse." };
     await writeWork(directory, { en: { ...model("shop"), overview: stated, views: [orders] } });
     assert.equal(await verifyWork(directory, directory), "shop");
-    // A composition beside the model is no work file, whether or not the model names it.
-    await writeFile(path.join(english, "overview.typ"), '#import "/archpub/house.typ": *\n');
-    await assert.rejects(verifyWork(directory, directory), /en\/overview\.typ is not a work file/);
-    await writeModel(english, { ...model("shop"), overview: "overview.typ" });
-    await assert.rejects(
-      verifyWork(directory, directory),
-      /the overview overview\.typ names a composition, which the publisher retired/,
-    );
-    await rm(path.join(english, "overview.typ"));
-    for (const overview of [3, null, ["a claim"]]) {
+    // A .typ file beside the model is no work file.
+    await writeFile(path.join(english, "notes.typ"), '#import "/archpub/house.typ": *\n');
+    await assert.rejects(verifyWork(directory, directory), /en\/notes\.typ is not a work file/);
+    await rm(path.join(english, "notes.typ"));
+    for (const overview of ["stated", 3, null, ["a claim"]]) {
       await writeModel(english, { ...model("shop"), overview });
       await assert.rejects(
         verifyWork(directory, directory),

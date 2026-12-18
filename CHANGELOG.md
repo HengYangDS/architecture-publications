@@ -10,6 +10,7 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The input check states a work's overview once as a positive contract: `overview`, when present, is a statement object in the model, and any other value fails with that one message. The separate branch that named the retired composition and its dedicated test expectation are removed.
 - Hosted GitHub verification uploads its report only when the run was not cancelled and `build/evidence/ci/verification.json` exists, and still fails when a run reaches the upload without the file; `.github/workflows/ci.yml` is regenerated from the ETHOS common model at `70ea91da5` with `ethos lane project`, while the pin stays 0.2.0-beta.16.
 - The input check refuses a custody member held in Git that cannot be read from the preservation commit, naming the
   member, the commit and Git's reason, and refuses a custody member or style file that leaves the work directory,
