@@ -10,7 +10,12 @@
       `CHANGELOG.md`. Done when `openspec validate state-the-overview-contract-positively --strict` and
       `mise run check` pass.
 
-## 2. Proof
+## 2. Record
 
-- [ ] 2.1 Commit the change, archive it, and run the full ETHOS proof on the archived head under one host
-      ticket. Done when the proof verdict is pass.
+- [x] 2.1 Commit the change on the lane, validate it strictly and run the repository check. Done when
+      `mise run check` passes and the independent review has no findings.
+
+## Workflow follow-up
+
+- Archive applies the spec delta. The full ETHOS proof runs on the archived head under one host ticket, and the
+  published `dev` branch is verified by its hosted legs.
