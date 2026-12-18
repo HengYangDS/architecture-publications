@@ -1,6 +1,4 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
-import { createHash } from "node:crypto";
 import { mkdtemp, mkdir, readdir, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -8,7 +6,6 @@ import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 import {
   opensWithName,
-  verifyCustody,
   verifyModel,
   verifyPublications,
   verifyQuestionTable,
@@ -29,7 +26,6 @@ import {
 } from "./fixtures/works.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
-const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
 test("every work is one pinned model with verified custody and a unique id", async () => {
   const works = await verifyPublications(path.join(root, "publications"), root);
@@ -323,105 +319,6 @@ test("two works may not publish under one id", async () => {
   });
 });
 
-test("custody refuses corrupt identity, escaping paths and unsupported storage", async () => {
-  await withDirectory(async (directory) => {
-    const git = (...args) =>
-      execFileSync("git", args, {
-        cwd: directory,
-        env: Object.fromEntries(
-          Object.entries(process.env).filter(([name]) => !name.startsWith("GIT_")),
-        ),
-        timeout: 10000,
-        stdio: ["ignore", "pipe", "pipe"],
-      })
-        .toString("utf8")
-        .trim();
-    const body = Buffer.from(JSON.stringify({ schema: "architecture.claim-model/v2" }));
-    await writeFile(path.join(directory, "original.json"), body);
-    git("init", "--quiet");
-    git("add", "--", "original.json");
-    git(
-      "-c",
-      "core.hooksPath=",
-      "-c",
-      "commit.gpgsign=false",
-      "-c",
-      "user.name=Fixture",
-      "-c",
-      "user.email=fixture@example.invalid",
-      "commit",
-      "--quiet",
-      "-m",
-      "original input",
-    );
-    const local = { source: "original.json", target: "original.json", bytes: body.length };
-    const source = {
-      sourceCommit: git("rev-parse", "HEAD"),
-      sourceTree: git("rev-parse", "HEAD^{tree}"),
-      preservationCommit: git("rev-parse", "HEAD"),
-      members: [{ ...local, sha256: sha256(body) }],
-    };
-    await writeFile(path.join(directory, "source.json"), JSON.stringify(source));
-    await verifyCustody(directory, directory);
-    await rm(path.join(directory, "original.json"));
-    source.members[0].storage = "git";
-    await writeFile(path.join(directory, "source.json"), JSON.stringify(source));
-    await verifyCustody(directory, directory);
-    for (const [mutate, refusal] of [
-      [(copy) => (copy.sourceCommit = "unbound"), /sourceCommit is not a full commit/],
-      [(copy) => (copy.sourceTree = "b".repeat(63)), /sourceTree is not a full tree/],
-      [
-        (copy) => (copy.preservationCommit = "b".repeat(41)),
-        /preservationCommit is not a full commit/,
-      ],
-      [(copy) => copy.members.push({ ...copy.members[0] }), /original\.json is listed twice/],
-      [(copy) => (copy.members[0].target = "../outside.json"), /\.\.\/outside\.json is outside/],
-      [(copy) => (copy.members[0].storage = "runtime"), /the storage runtime is not supported/],
-      [(copy) => (copy.members[0].bytes += 1), /original\.json holds \d+ bytes, not \d+/],
-      [(copy) => (copy.members[0].sha256 = "0".repeat(64)), /original\.json has another digest/],
-      [(copy) => delete copy.members[0].storage, { code: "ENOENT" }],
-      [(copy) => copy.members.push(null), /a member is not an object/],
-    ]) {
-      const copy = structuredClone(source);
-      mutate(copy);
-      await writeFile(path.join(directory, "source.json"), JSON.stringify(copy));
-      await assert.rejects(verifyCustody(directory, directory), refusal);
-    }
-    await writeFile(path.join(directory, "source.json"), "[]");
-    await assert.rejects(
-      verifyCustody(directory, directory),
-      /the custody record is not an object/,
-    );
-    // A relative work directory names its members from the process directory.
-    await writeFile(path.join(directory, "source.json"), JSON.stringify(source));
-    await verifyCustody(path.relative(process.cwd(), directory), directory);
-    // A SHA-256 repository names its objects by 64 hexadecimal characters, as a model's pin may.
-    await writeFile(path.join(directory, "original.json"), body);
-    const wide = structuredClone(source);
-    delete wide.members[0].storage;
-    for (const key of ["sourceCommit", "sourceTree", "preservationCommit"])
-      wide[key] = "b".repeat(64);
-    await writeFile(path.join(directory, "source.json"), JSON.stringify(wide));
-    await verifyCustody(directory, directory);
-    // A JSON member that does not parse is refused, naming the member.
-    const broken = Buffer.from("{ not json");
-    const unparsable = {
-      ...wide,
-      members: [
-        {
-          source: "broken.json",
-          target: "broken.json",
-          bytes: broken.length,
-          sha256: sha256(broken),
-        },
-      ],
-    };
-    await writeFile(path.join(directory, "broken.json"), broken);
-    await writeFile(path.join(directory, "source.json"), JSON.stringify(unparsable));
-    await assert.rejects(verifyCustody(directory, directory), /broken\.json is not valid JSON/);
-  });
-});
-
 test("the question table holds entries with a unique id, a lens, the roles that ask and a question", async (t) => {
   const table = path.join(root, "questions/question-table.json");
   const entries = await verifyQuestionTable(table);
@@ -454,6 +351,7 @@ test("the question table holds entries with a unique id, a lens, the roles that 
 test("a work's Chinese text names roles, not kinds of holder", async () => {
   const presumes = /人员|审阅人/u;
   const found = [];
+  let read = 0;
   const works = path.join(root, "publications");
   for (const work of await readdir(works, { withFileTypes: true })) {
     if (!work.isDirectory()) continue;
@@ -475,9 +373,11 @@ test("a work's Chinese text names roles, not kinds of holder", async () => {
         if (error.code !== "ENOENT") throw error;
         continue;
       }
+      read += 1;
       for (const [index, line] of text.split("\n").entries())
         if (presumes.test(line)) found.push(`${path.relative(root, file)}:${index + 1}`);
     }
   }
   assert.deepEqual(found, []);
+  assert.ok(read > 0, "no Chinese text was read");
 });

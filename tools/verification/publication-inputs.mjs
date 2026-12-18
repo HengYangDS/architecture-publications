@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { readFile, readdir } from "node:fs/promises";
+import { readFile, readdir, realpath } from "node:fs/promises";
 import path from "node:path";
 
 const MODEL_FORMAT = "architecture-publisher.model";
@@ -22,11 +22,30 @@ const LANGUAGES = new Set([...LOCALES].map(languageOf));
 
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const readJson = async (file) => JSON.parse(await readFile(file, "utf8"));
-const localFile = (directory, relative) => {
+const below = (directory, file) => {
+  const relation = path.relative(directory, file);
+  return (
+    relation !== "" &&
+    relation !== ".." &&
+    !relation.startsWith(`..${path.sep}`) &&
+    !path.isAbsolute(relation)
+  );
+};
+// A file a work names: lexically below the directory, and, where it exists, resolving below it too.
+const localFile = async (directory, relative) => {
   assert.ok(typeof relative === "string" && relative.length > 0, "a member names no target path");
-  const base = path.resolve(directory);
-  const file = path.resolve(base, relative);
-  assert.ok(file.startsWith(`${base}${path.sep}`), `${relative} is outside ${base}`);
+  const root = path.resolve(directory);
+  const base = await realpath(root);
+  const file = path.resolve(root, relative);
+  assert.ok(below(root, file), `${relative} is outside ${root}`);
+  let resolved;
+  try {
+    resolved = await realpath(file);
+  } catch (error) {
+    if (error.code === "ENOENT") return file;
+    throw error;
+  }
+  assert.ok(below(base, resolved), `${relative} is outside ${base}`);
   return file;
 };
 
@@ -53,29 +72,37 @@ export async function verifyCustody(directory, repositoryRoot) {
       typeof member.source === "string" && member.source.length > 0,
       "a member names no source",
     );
-    const file = localFile(directory, member.target);
+    const file = await localFile(directory, member.target);
     assert.ok(!targets.has(file), `${member.target} is listed twice`);
     targets.add(file);
     assert.ok(
       member.storage === undefined || member.storage === "git",
       `the storage ${member.storage} is not supported`,
     );
-    const bytes =
-      member.storage === "git"
-        ? execFileSync(
-            "git",
-            [
-              "show",
-              `${source.preservationCommit}:${path.relative(repositoryRoot, file).split(path.sep).join("/")}`,
-            ],
-            {
-              cwd: repositoryRoot,
-              timeout: 10000,
-              maxBuffer: 8 * 1024 * 1024,
-              stdio: ["ignore", "pipe", "pipe"],
-            },
-          )
-        : await readFile(file);
+    let bytes;
+    if (member.storage === "git") {
+      try {
+        bytes = execFileSync(
+          "git",
+          [
+            "show",
+            `${source.preservationCommit}:${path.relative(repositoryRoot, file).split(path.sep).join("/")}`,
+          ],
+          {
+            cwd: repositoryRoot,
+            timeout: 10000,
+            maxBuffer: 8 * 1024 * 1024,
+            stdio: ["ignore", "pipe", "pipe"],
+          },
+        );
+      } catch {
+        assert.fail(
+          `${member.target} cannot be read from the preservation commit ${source.preservationCommit}`,
+        );
+      }
+    } else {
+      bytes = await readFile(file);
+    }
     assert.equal(
       bytes.length,
       member.bytes,
@@ -124,7 +151,8 @@ export async function verifyModel(directory) {
   const style = typeof model.style === "string" ? model.style.trim() : "";
   assert.ok(style, "the model names no style file");
   assert.ok(!/[/\\]/u.test(style), `the style ${style} is not a file beside the model`);
-  await readJson(localFile(directory, style)).catch((error) => {
+  const styleFile = await localFile(directory, style);
+  await readJson(styleFile).catch((error) => {
     assert.fail(
       `the model names a style file it does not hold: ${style} (${error.code ?? error.message})`,
     );
