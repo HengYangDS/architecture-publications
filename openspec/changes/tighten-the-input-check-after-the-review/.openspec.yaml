@@ -1,0 +1,7 @@
+schema: spec-driven
+created: 2026-12-18
+goal: "The input check and its tests close the findings of the 16 December
+  review: the overview may name only declared views, a Latin title followed
+  directly by CJK text counts as opening with the name, README and term-table
+  headings accept CRLF and a BOM, custody accepts SHA-256 object ids, and the
+  tests pin the messages they expect"

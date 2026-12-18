@@ -43,6 +43,32 @@ export async function writeModel(directory, body, styleBody = style) {
 
 export const chinese = { ...model("shop", "zh-CN"), title: "商店" };
 
+/** A model with one view, named by a block of its overview. */
+export const viewed = (body = model("shop")) => ({
+  ...body,
+  overview: { blocks: [{ title: "Orders", items: [], view: "overview" }] },
+  views: [
+    {
+      id: "overview",
+      title: "Overview",
+      question: "What is in the shop?",
+      summary: "Orders reach the warehouse.",
+    },
+  ],
+});
+
+/** The guide draft a work's model names, in a directory of its own. */
+export const guideDraft = "# Shop {#shop}\n";
+
+/** A model that names its guide. */
+export const guided = (body) => ({ ...body, guide: "guide/guide.archify.md" });
+
+/** Write a language's guide directory and its draft. */
+export async function writeGuide(directory, language) {
+  await mkdir(path.join(directory, language, "guide"), { recursive: true });
+  await writeFile(path.join(directory, language, "guide", "guide.archify.md"), guideDraft);
+}
+
 /** A work's README, headed by its title and naming the revision it pins. */
 export const readme = (title = "Shop", revision = "a".repeat(40)) =>
   `# ${title}\n\nThe model pins \`shop\` at \`${revision}\`.\n`;

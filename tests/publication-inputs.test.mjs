@@ -16,10 +16,13 @@ import {
 } from "../tools/verification/publication-inputs.mjs";
 import {
   chinese,
+  guideDraft,
+  guided,
   model,
   readme,
   stated,
   termTable,
+  viewed,
   withDirectory,
   writeModel,
   writeWork,
@@ -72,6 +75,10 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
       [(copy) => (copy.components[0] = null), /a component is not an object/],
       [(copy) => (copy.components[0].files = [""]), /a claimed file is not a path/],
       [(copy) => (copy.components[0].files = [7]), /a claimed file is not a path/],
+      [
+        (copy) => copy.components.push({ ...copy.components[0] }),
+        /the component orders is declared twice/,
+      ],
       [(copy) => (copy.views = {}), /the model's views are not a list/],
       [(copy) => (copy.views = [null]), /a view is not an object/],
       [
@@ -102,18 +109,7 @@ test("a model is refused unless it is the publisher's format pinned exactly", as
 
 test("every view is named by a title of its own", async () => {
   await withDirectory(async (directory) => {
-    const titled = {
-      ...model("shop"),
-      overview: { blocks: [{ title: "Orders", items: [], view: "overview" }] },
-      views: [
-        {
-          id: "overview",
-          title: "Overview",
-          question: "What is in the shop?",
-          summary: "Orders reach the warehouse.",
-        },
-      ],
-    };
+    const titled = viewed();
     await writeModel(directory, titled);
     assert.equal(await verifyModel(directory), "shop");
     for (const title of [undefined, " ", "Shop"]) {
@@ -138,10 +134,15 @@ test("a work's question and summary do not open with its name, which the cover s
   assert.equal(opensWithName("Film Kit narrates each edition.", "Film Kit"), true);
   assert.equal(opensWithName("AIGW 把配置放在一个文件里。", "AIGW 统一客户端配置"), true);
   assert.equal(opensWithName("数据部门工作指南把读者引到规则。", "数据部门工作指南"), true);
+  assert.equal(opensWithName("Shop是一个商店。", "Shop"), true);
+  assert.equal(opensWithName("Shop은 주문을 받는다.", "Shop"), true);
   assert.equal(opensWithName("Each effect is admitted on a pass.", "ETHOS"), false);
   assert.equal(opensWithName("Filmmakers read it.", "Film Kit"), false);
   await withDirectory(async (directory) => {
     const work = { ...model("shop"), summary: "Shop takes orders." };
+    await writeModel(directory, work);
+    await assert.rejects(verifyModel(directory), /the summary opens with the work's name/);
+    Object.assign(work, { summary: "Shop是一个商店。", question: "怎样送货？" });
     await writeModel(directory, work);
     await assert.rejects(verifyModel(directory), /the summary opens with the work's name/);
     Object.assign(work, { summary: "Orders reach the warehouse.", question: "Shop 怎样送货？" });
@@ -152,18 +153,7 @@ test("a work's question and summary do not open with its name, which the cover s
 
 test("every view carries a summary", async () => {
   await withDirectory(async (directory) => {
-    const summarised = {
-      ...model("shop"),
-      overview: { blocks: [{ title: "Orders", items: [], view: "overview" }] },
-      views: [
-        {
-          id: "overview",
-          title: "Overview",
-          question: "What is in the shop?",
-          summary: "Orders reach the warehouse.",
-        },
-      ],
-    };
+    const summarised = viewed();
     await writeModel(directory, summarised);
     assert.equal(await verifyModel(directory), "shop");
     for (const summary of [undefined, " ", 7]) {
@@ -216,6 +206,9 @@ test("a work's README is headed by its title and names its pin", async () => {
     // The model's title is trimmed before it is set against the heading.
     await writeWork(directory, { en: { ...model("shop"), title: " Shop " } });
     assert.equal(await verifyWork(directory, directory), "shop");
+    // A byte-order mark and CRLF line endings leave the heading the same.
+    await writeFile(path.join(directory, "README.md"), `﻿${readme().replaceAll("\n", "\r\n")}`);
+    assert.equal(await verifyWork(directory, directory), "shop");
   });
 });
 
@@ -238,13 +231,20 @@ test("a work's term table is headed by its title and names its pin", async () =>
       await writeFile(path.join(directory, "concepts.md"), body);
       await assert.rejects(verifyWork(directory, directory), refusal);
     }
+    // A byte-order mark and CRLF line endings leave the heading the same.
+    await writeFile(
+      path.join(directory, "concepts.md"),
+      `﻿${termTable().replaceAll("\n", "\r\n")}`,
+    );
+    assert.equal(await verifyWork(directory, directory), "shop");
   });
 });
 
 test("a work states its overview in its model, and holds no composition", async () => {
   await withDirectory(async (directory) => {
     const english = path.join(directory, "en");
-    await writeWork(directory, { en: { ...model("shop"), overview: stated } });
+    const orders = { id: "orders", title: "Orders", summary: "Orders reach the warehouse." };
+    await writeWork(directory, { en: { ...model("shop"), overview: stated, views: [orders] } });
     assert.equal(await verifyWork(directory, directory), "shop");
     // A composition beside the model is no work file, whether or not the model names it.
     await writeFile(path.join(english, "overview.typ"), '#import "/archpub/house.typ": *\n');
@@ -268,15 +268,14 @@ test("a work states its overview in its model, and holds no composition", async 
 test("a work may hold the guide its model names in a directory of its own", async () => {
   await withDirectory(async (directory) => {
     const english = path.join(directory, "en");
-    const guided = { ...model("shop"), guide: "guide/guide.archify.md" };
     const missing = /en: the guide guide\/guide\.archify\.md is missing/;
     const guideDirectory = path.join(english, "guide");
-    await writeWork(directory, { en: guided });
+    await writeWork(directory, { en: guided(model("shop")) });
     await assert.rejects(verifyWork(directory, directory), missing);
     await mkdir(guideDirectory);
     await writeFile(path.join(guideDirectory, "parts.architecture.json"), "{}\n");
     await assert.rejects(verifyWork(directory, directory), missing);
-    await writeFile(path.join(guideDirectory, "guide.archify.md"), "# Shop {#shop}\n");
+    await writeFile(path.join(guideDirectory, "guide.archify.md"), guideDraft);
     assert.equal(await verifyWork(directory, directory), "shop");
     await mkdir(path.join(guideDirectory, "parts"));
     await assert.rejects(
@@ -367,6 +366,11 @@ test("custody refuses corrupt identity, escaping paths and unsupported storage",
     await verifyCustody(directory, directory);
     for (const [mutate, refusal] of [
       [(copy) => (copy.sourceCommit = "unbound"), /sourceCommit is not a full commit/],
+      [(copy) => (copy.sourceTree = "b".repeat(63)), /sourceTree is not a full tree/],
+      [
+        (copy) => (copy.preservationCommit = "b".repeat(41)),
+        /preservationCommit is not a full commit/,
+      ],
       [(copy) => copy.members.push({ ...copy.members[0] }), /original\.json is listed twice/],
       [(copy) => (copy.members[0].target = "../outside.json"), /\.\.\/outside\.json is outside/],
       [(copy) => (copy.members[0].storage = "runtime"), /the storage runtime is not supported/],
@@ -388,6 +392,30 @@ test("custody refuses corrupt identity, escaping paths and unsupported storage",
     // A relative work directory names its members from the process directory.
     await writeFile(path.join(directory, "source.json"), JSON.stringify(source));
     await verifyCustody(path.relative(process.cwd(), directory), directory);
+    // A SHA-256 repository names its objects by 64 hexadecimal characters, as a model's pin may.
+    await writeFile(path.join(directory, "original.json"), body);
+    const wide = structuredClone(source);
+    delete wide.members[0].storage;
+    for (const key of ["sourceCommit", "sourceTree", "preservationCommit"])
+      wide[key] = "b".repeat(64);
+    await writeFile(path.join(directory, "source.json"), JSON.stringify(wide));
+    await verifyCustody(directory, directory);
+    // A JSON member that does not parse is refused, naming the member.
+    const broken = Buffer.from("{ not json");
+    const unparsable = {
+      ...wide,
+      members: [
+        {
+          source: "broken.json",
+          target: "broken.json",
+          bytes: broken.length,
+          sha256: sha256(broken),
+        },
+      ],
+    };
+    await writeFile(path.join(directory, "broken.json"), broken);
+    await writeFile(path.join(directory, "source.json"), JSON.stringify(unparsable));
+    await assert.rejects(verifyCustody(directory, directory), /broken\.json is not valid JSON/);
   });
 });
 
@@ -405,9 +433,9 @@ test("the question table holds entries with a unique id, a lens, the roles that 
     [(copy) => (copy.entries[0].id = ["a"]), /lower-case slug/u],
     [(copy) => (copy.entries[0].id = 7), /lower-case slug/u],
     [(copy) => (copy.entries[0].asks = []), /no role asks/u],
-    [(copy) => (copy.entries[0].lens = "style"), /lens/u],
-    [(copy) => (copy.entries[0].question = " "), /question/u],
-    [(copy) => (copy.entries[0].asks = ["reviewer"]), /role/u],
+    [(copy) => (copy.entries[0].lens = "style"), /names no known lens/u],
+    [(copy) => (copy.entries[0].question = " "), /has no question/u],
+    [(copy) => (copy.entries[0].asks = ["reviewer"]), /names the unknown role reviewer/u],
   ]) {
     const copy = structuredClone(source);
     mutate(copy);
@@ -424,10 +452,10 @@ test("a work's Chinese text names roles, not kinds of holder", async () => {
   for (const work of await readdir(works, { withFileTypes: true })) {
     if (!work.isDirectory()) continue;
     const files = [path.join(works, work.name, "concepts.md")];
-    const chinese = path.join(works, work.name, "zh");
+    const chineseDirectory = path.join(works, work.name, "zh");
     let entries = [];
     try {
-      entries = await readdir(chinese, { withFileTypes: true, recursive: true });
+      entries = await readdir(chineseDirectory, { withFileTypes: true, recursive: true });
     } catch (error) {
       if (error.code !== "ENOENT") throw error;
     }

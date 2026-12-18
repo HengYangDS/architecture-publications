@@ -5,21 +5,24 @@ import { test } from "node:test";
 import { verifyWork } from "../tools/verification/publication-inputs.mjs";
 import {
   chinese,
+  guided,
   model,
   stated,
   statedInChinese,
   termTable,
   withDirectory,
+  writeGuide,
   writeModel,
   writeWork,
 } from "./fixtures/works.mjs";
 
 test("the languages of a work state one overview, in other words", async () => {
   await withDirectory(async (directory) => {
+    const orders = { id: "orders", title: "Orders", summary: "Orders reach the warehouse." };
     const write = (zh) =>
       writeWork(directory, {
-        en: { ...model("shop"), overview: stated },
-        zh: { ...chinese, overview: zh },
+        en: { ...model("shop"), overview: stated, views: [orders] },
+        zh: { ...chinese, overview: zh, views: [orders] },
       });
     await writeFile(path.join(directory, "concepts.md"), termTable());
     await write(statedInChinese);
@@ -32,8 +35,10 @@ test("the languages of a work state one overview, in other words", async () => {
       verifyWork(directory, directory),
       /zh states another overview than en at \/overview\/course\/steps\/1\/id/,
     );
+    // zh names the view in a block instead of the step, so the view is reached and the step differs.
     const unlinked = structuredClone(statedInChinese);
     delete unlinked.course.steps[0].view;
+    unlinked.blocks.push({ title: "订单", items: [], view: "orders" });
     await write(unlinked);
     await assert.rejects(
       verifyWork(directory, directory),
@@ -44,9 +49,12 @@ test("the languages of a work state one overview, in other words", async () => {
     await write(longer);
     await assert.rejects(
       verifyWork(directory, directory),
-      /zh states another overview than en at \/overview\/blocks\/0\/items/,
+      /zh states another overview than en at \/overview\/blocks\/0\/items$/,
     );
-    await write(undefined);
+    await writeWork(directory, {
+      en: { ...model("shop"), overview: stated, views: [orders] },
+      zh: { ...chinese },
+    });
     await assert.rejects(
       verifyWork(directory, directory),
       /zh states another overview than en at \/overview$/,
@@ -56,10 +64,8 @@ test("the languages of a work state one overview, in other words", async () => {
 
 test("a work in one language holds its guide figure in its model's locale", async () => {
   await withDirectory(async (directory) => {
-    const guided = { ...model("shop"), guide: "guide/guide.archify.md" };
-    await writeWork(directory, { en: guided });
-    await mkdir(path.join(directory, "en", "guide"), { recursive: true });
-    await writeFile(path.join(directory, "en", "guide", "guide.archify.md"), "# Shop {#shop}\n");
+    await writeWork(directory, { en: guided(model("shop")) });
+    await writeGuide(directory, "en");
     const figure = path.join(directory, "en", "guide", "parts.architecture.json");
     await writeFile(figure, JSON.stringify({ meta: { locale: "en" } }));
     assert.equal(await verifyWork(directory, directory), "shop");
@@ -80,17 +86,18 @@ test("a work in one language holds its guide figure in its model's locale", asyn
 
 test("a work holds each language in a directory named by its model's language, with the same files", async () => {
   await withDirectory(async (directory) => {
-    const [english, zh] = [path.join(directory, "en"), path.join(directory, "zh")];
-    const guided = (body) => ({ ...body, guide: "guide/guide.archify.md" });
+    const [englishDirectory, zhDirectory] = [
+      path.join(directory, "en"),
+      path.join(directory, "zh"),
+    ];
     // Each figure names its language's locale.
     const figure = (locale) => JSON.stringify({ meta: { locale } });
     await writeWork(directory, { en: guided(model("shop")), zh: guided(chinese) });
-    for (const language of [english, zh]) {
-      await mkdir(path.join(language, "guide"));
-      await writeFile(path.join(language, "guide", "guide.archify.md"), "# Shop {#shop}\n");
+    for (const language of ["en", "zh"]) {
+      await writeGuide(directory, language);
       await writeFile(
-        path.join(language, "guide", "parts.architecture.json"),
-        figure(language === zh ? "zh-CN" : "en"),
+        path.join(directory, language, "guide", "parts.architecture.json"),
+        figure(language === "zh" ? "zh-CN" : "en"),
       );
     }
     await assert.rejects(
@@ -99,18 +106,18 @@ test("a work holds each language in a directory named by its model's language, w
     );
     await writeFile(path.join(directory, "concepts.md"), termTable());
     assert.equal(await verifyWork(directory, directory), "shop");
-    await rm(path.join(zh, "guide", "parts.architecture.json"));
+    await rm(path.join(zhDirectory, "guide", "parts.architecture.json"));
     await assert.rejects(
       verifyWork(directory, directory),
       /zh lacks guide\/parts\.architecture\.json, which en holds/,
     );
-    await writeFile(path.join(zh, "guide", "parts.architecture.json"), figure("zh-CN"));
-    await writeFile(path.join(zh, "guide", "steps.workflow.json"), "{}\n");
+    await writeFile(path.join(zhDirectory, "guide", "parts.architecture.json"), figure("zh-CN"));
+    await writeFile(path.join(zhDirectory, "guide", "steps.workflow.json"), "{}\n");
     await assert.rejects(
       verifyWork(directory, directory),
       /zh holds guide\/steps\.workflow\.json, which en lacks/,
     );
-    await rm(path.join(zh, "guide", "steps.workflow.json"));
+    await rm(path.join(zhDirectory, "guide", "steps.workflow.json"));
     for (const [change, refusal] of [
       [{ locale: "en" }, /zh holds an en model/],
       [{ locale: undefined }, /zh\/model\.json names no locale the publisher reads/],
@@ -118,18 +125,17 @@ test("a work holds each language in a directory named by its model's language, w
       [{ id: "store" }, /zh holds store, not en's shop/],
       [{ repository: { name: "shop", revision: "b".repeat(40) } }, /zh pins b{40}, not en's a{40}/],
     ]) {
-      await writeModel(zh, { ...guided(chinese), ...change });
+      await writeModel(zhDirectory, { ...guided(chinese), ...change });
       await assert.rejects(verifyWork(directory, directory), refusal);
     }
-    await writeModel(zh, guided(chinese));
-    await rename(zh, path.join(directory, "zh-CN"));
+    await writeModel(zhDirectory, guided(chinese));
+    await rename(zhDirectory, path.join(directory, "zh-CN"));
     await assert.rejects(verifyWork(directory, directory), /: zh-CN is not a work file/);
   });
 });
 
 test("the languages of a work state each guide figure alike, in other words", async () => {
   await withDirectory(async (directory) => {
-    const guided = (body) => ({ ...body, guide: "guide/guide.archify.md" });
     const figure = (locale, words) => ({
       diagram_type: "lifecycle",
       meta: { title: words[0], locale },
@@ -148,13 +154,7 @@ test("the languages of a work state each guide figure alike, in other words", as
       );
     await writeWork(directory, { en: guided(model("shop")), zh: guided(chinese) });
     await writeFile(path.join(directory, "concepts.md"), termTable());
-    for (const language of ["en", "zh"]) {
-      await mkdir(path.join(directory, language, "guide"));
-      await writeFile(
-        path.join(directory, language, "guide", "guide.archify.md"),
-        "# Shop {#shop}\n",
-      );
-    }
+    for (const language of ["en", "zh"]) await writeGuide(directory, language);
     await writeFigure("en", english);
     await writeFigure("zh", chineseFigure);
     assert.equal(await verifyWork(directory, directory), "shop");
@@ -211,7 +211,7 @@ test("the languages of a work state each component's details alike, in other wor
       components: [{ ...body.components[0], details }, ...more],
     });
     const english = { release: "11.0.0", follows: "SemVer 2.0.0.", browser: "158.0.8127.88" };
-    const zh = path.join(directory, "zh");
+    const zhDirectory = path.join(directory, "zh");
     await writeWork(directory, {
       en: detailed(model("shop"), english),
       zh: detailed(chinese, {
@@ -222,26 +222,37 @@ test("the languages of a work state each component's details alike, in other wor
     });
     await writeFile(path.join(directory, "concepts.md"), termTable());
     assert.equal(await verifyWork(directory, directory), "shop");
-    const shown = "3 [11.0.0, 158.0.8127.88, 2.0.0]".replace(/[.[\]]/g, "\\$&");
+    const escape = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const shown = escape("3 [11.0.0, 158.0.8127.88, 2.0.0]");
+    const detailsOf = (got) =>
+      new RegExp(`zh states the details of orders as ${escape(got)}, not en's ${shown}`);
     for (const [details, refusal] of [
-      [{ ...english, 收录: "三份记录" }, new RegExp(`orders as 4 \\[.*\\], not en's ${shown}`)],
-      [{ ...english, release: "10.3.0" }, /zh states the details of orders as 3 \[10\.3\.0, /],
-      [{ ...english, release: "0.2.0-beta.12" }, /\[0\.2\.0-beta\.12, /],
-      [{ ...english, browser: "158.0.8127.89" }, /158\.0\.8127\.89/],
+      [{ ...english, 收录: "三份记录" }, detailsOf("4 [11.0.0, 158.0.8127.88, 2.0.0]")],
+      [{ ...english, release: "10.3.0" }, detailsOf("3 [10.3.0, 158.0.8127.88, 2.0.0]")],
+      [
+        { ...english, release: "0.2.0-beta.12" },
+        detailsOf("3 [0.2.0-beta.12, 158.0.8127.88, 2.0.0]"),
+      ],
+      [{ ...english, browser: "158.0.8127.89" }, detailsOf("3 [11.0.0, 158.0.8127.89, 2.0.0]")],
     ]) {
-      await writeModel(zh, detailed(chinese, details));
+      await writeModel(zhDirectory, detailed(chinese, details));
       await assert.rejects(verifyWork(directory, directory), refusal);
     }
-    const ship = { id: "ship", label: "发货", files: ["ship.go"] };
-    await writeModel(zh, detailed(chinese, english, [ship]));
+    // zh states a component that en lacks.
+    const ship = { id: "ship", label: "Ship", files: ["ship.go"] };
+    await writeModel(zhDirectory, detailed(chinese, english, [ship]));
     await assert.rejects(
       verifyWork(directory, directory),
       /zh states the component ship, which en lacks/,
     );
-    await writeModel(zh, { ...chinese, components: [ship] });
+    // zh lacks a component that en states, and states nothing en lacks.
+    await writeWork(directory, {
+      en: detailed(model("shop"), english, [ship]),
+      zh: detailed(chinese, english),
+    });
     await assert.rejects(
       verifyWork(directory, directory),
-      /zh lacks the component orders, which en states/,
+      /zh lacks the component ship, which en states/,
     );
   });
 });
