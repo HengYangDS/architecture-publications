@@ -111,7 +111,7 @@ function viewsNamed(value, named = new Set()) {
   if (Array.isArray(value)) for (const item of value) viewsNamed(item, named);
   else if (value && typeof value === "object")
     for (const [key, item] of Object.entries(value))
-      if (key === "view" && typeof item === "string") named.add(item);
+      if (key === "view") named.add(item);
       else viewsNamed(item, named);
   return named;
 }
@@ -177,10 +177,11 @@ export async function verifyModel(directory) {
     assert.ok(summary, `view ${view.id} has no summary`);
     assert.ok(named.has(view.id), `the overview names no element for view ${view.id}`);
   }
-  const undeclared = [...named].find((id) => !seen.has(id));
+  const undeclared = [...named].find((id) => typeof id !== "string" || !seen.has(id));
+  const namedView = typeof undeclared === "string" ? undeclared : JSON.stringify(undeclared);
   assert.ok(
-    !undeclared,
-    `the overview names the view ${undeclared}, which the model does not declare`,
+    undeclared === undefined,
+    `the overview names the view ${namedView}, which the model does not declare`,
   );
   // The cover sets the title above the question and the summary: either one opening with the work's name says
   // it twice.
@@ -355,7 +356,7 @@ async function verifyNaming(directory, model, concepts) {
   const title = model.title.trim();
   const revision = model.repository.revision;
   const opening = async (name) =>
-    (await readFile(path.join(directory, name), "utf8")).replace(/^﻿/u, "").split(/\r?\n/u);
+    (await readFile(path.join(directory, name), "utf8")).replace(/^\uFEFF/u, "").split(/\r?\n/u);
   const [readmeHeading, ...readme] = await opening("README.md");
   assert.equal(readmeHeading, `# ${title}`, `README.md is not headed "# ${title}"`);
   assert.ok(

@@ -207,7 +207,10 @@ test("a work's README is headed by its title and names its pin", async () => {
     await writeWork(directory, { en: { ...model("shop"), title: " Shop " } });
     assert.equal(await verifyWork(directory, directory), "shop");
     // A byte-order mark and CRLF line endings leave the heading the same.
-    await writeFile(path.join(directory, "README.md"), `﻿${readme().replaceAll("\n", "\r\n")}`);
+    await writeFile(
+      path.join(directory, "README.md"),
+      `\uFEFF${readme().replaceAll("\n", "\r\n")}`,
+    );
     assert.equal(await verifyWork(directory, directory), "shop");
   });
 });
@@ -234,7 +237,7 @@ test("a work's term table is headed by its title and names its pin", async () =>
     // A byte-order mark and CRLF line endings leave the heading the same.
     await writeFile(
       path.join(directory, "concepts.md"),
-      `﻿${termTable().replaceAll("\n", "\r\n")}`,
+      `\uFEFF${termTable().replaceAll("\n", "\r\n")}`,
     );
     assert.equal(await verifyWork(directory, directory), "shop");
   });
@@ -427,15 +430,18 @@ test("the question table holds entries with a unique id, a lens, the roles that 
   const directory = await mkdtemp(path.join(os.tmpdir(), "publications-questions-"));
   t.after(() => rm(directory, { recursive: true, force: true }));
   for (const [mutate, message] of [
-    [(copy) => copy.entries.push({ ...copy.entries[0] }), /named twice/u],
-    [(copy) => copy.entries.push("plain"), /not an object/u],
-    [(copy) => copy.entries.push(null), /not an object/u],
-    [(copy) => (copy.entries[0].id = ["a"]), /lower-case slug/u],
-    [(copy) => (copy.entries[0].id = 7), /lower-case slug/u],
-    [(copy) => (copy.entries[0].asks = []), /no role asks/u],
-    [(copy) => (copy.entries[0].lens = "style"), /names no known lens/u],
-    [(copy) => (copy.entries[0].question = " "), /has no question/u],
-    [(copy) => (copy.entries[0].asks = ["reviewer"]), /names the unknown role reviewer/u],
+    [(copy) => copy.entries.push({ ...copy.entries[0] }), /the entry what-it-is is named twice/u],
+    [(copy) => copy.entries.push("plain"), /an entry of the question table is not an object/u],
+    [(copy) => copy.entries.push(null), /an entry of the question table is not an object/u],
+    [(copy) => (copy.entries[0].id = ["a"]), /the entry id a is not a lower-case slug/u],
+    [(copy) => (copy.entries[0].id = 7), /the entry id 7 is not a lower-case slug/u],
+    [(copy) => (copy.entries[0].asks = []), /no role asks the entry what-it-is/u],
+    [(copy) => (copy.entries[0].lens = "style"), /the entry what-it-is names no known lens/u],
+    [(copy) => (copy.entries[0].question = " "), /the entry what-it-is has no question/u],
+    [
+      (copy) => (copy.entries[0].asks = ["reviewer"]),
+      /the entry what-it-is names the unknown role reviewer/u,
+    ],
   ]) {
     const copy = structuredClone(source);
     mutate(copy);

@@ -29,10 +29,11 @@ fail naming the member when it does not.
 
 A model's components SHALL be a list of objects. A component's `files`, where it
 states one, SHALL be a list of non-empty strings, and a model SHALL claim at
-least one file. A component's `id`, where it states one, SHALL be unique in its
-model. The input check SHALL fail a model whose components are not a list, whose
-component is not an object, whose `files` is not a list, whose claimed file is
-not a non-empty string, or that declares one component id twice.
+least one file. A component's `id`, where it is a non-empty string, SHALL be
+unique in its model. The input check SHALL fail a model whose components are not
+a list, whose component is not an object, whose `files` is not a list, whose
+claimed file is not a non-empty string, or that declares one non-empty string
+component id twice.
 
 #### Scenario: A model claims no file
 

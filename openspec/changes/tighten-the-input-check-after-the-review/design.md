@@ -19,7 +19,7 @@ still needs no checkout.
 ## Decisions
 
 1. `verifyModel` checks both directions: every declared view is named by the overview, and every `view` an
-   overview element carries is a declared view's id. The refusal names the undeclared id.
+   overview element carries, whatever its type, is a declared view's id. The refusal names the undeclared id.
    - Rests on: the spec's "Every view is reached from its work's overview"; the check currently collects the
      overview's names into a set and tests only `named.has(view.id)`.
 2. `opensWithName` treats Chinese or Korean text directly after the title's first word as a boundary, like a
@@ -50,5 +50,6 @@ still needs no checkout.
 
 - [A stricter overview check refuses a model that names a view it does not declare] → none of the six works
   does today (checked 2026-12-18); the refusal is the spec's intent.
-- [Accepting 64-hex custody ids lets a record mix SHA-1 and SHA-256 ids] → the Git reads still fail unless the
-  preservation commit exists in the checkout; a mixed record is refused by `git show`, not by the pattern.
+- [Accepting 64-hex custody ids lets a record mix SHA-1 and SHA-256 ids] → the spec does not require the three
+  ids to share a length; a git-storage member still fails `git show` unless its preservation commit is in the
+  checkout, while a record of local members passes with any mix of full ids.
