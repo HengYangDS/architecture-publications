@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.47.1: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.48.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "08525c930dc19f65ed8f99baf6ec68c2a61368d5"
+    "revision": "cf4af95b522a3aaeb6731a81f28e70c82522ab3f"
   },
   "coverage": {
     "exclude": [
@@ -74,10 +74,6 @@
       {
         "path": ".github/",
         "reason": "The GitHub Actions workflow."
-      },
-      {
-        "path": ".gitlab-ci.yml",
-        "reason": "The GitLab CI pipeline."
       },
       {
         "path": ".editorconfig",
@@ -432,6 +428,7 @@
         "src/filmkit/py.typed",
         "src/filmkit/repository.py",
         "src/filmkit/film.py",
+        "src/filmkit/script.py",
         "src/filmkit/production.py",
         "src/filmkit/specification.py",
         "src/filmkit/sources.py",
@@ -710,7 +707,7 @@
         "cuts": "font subsets to drawn characters",
         "reads": "@font-face rules once, refusing by name a rule canvas cannot hold",
         "renders": "both pictures, the uncaptioned unless derived, after a passing gate",
-        "derives": "the uncaptioned picture in one x264 encode, under software capture and the pinned canvas",
+        "derives": "the uncaptioned picture in one x264 encode, for an edition declaring it derived, from a picture of the pinned canvas",
         "validates": "each receipt's canvas, frames, size, keyframes",
         "qualifies": "the renderer by a second render, row for row",
         "scans": "for speech over still pictures",
@@ -864,7 +861,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.47.1, from VERSION",
+        "version": "0.48.0, from VERSION",
         "depends": "fontTools 4.69.1, mlx-audio 0.6.8, NumPy and four more",
         "records": "npm, Python and Vale versions in released.json",
         "offers": "filmkit.api and picture/testing.mjs to a film's tests"

@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 545,
-          "end_line": 708,
+          "line": 544,
+          "end_line": 707,
           "label": "Gate"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/rendering.py",
-          "line": 457,
-          "end_line": 474,
+          "line": 456,
+          "end_line": 473,
           "label": "Render"
         }
       ]
@@ -128,8 +128,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
-          "line": 613,
-          "end_line": 648,
+          "line": 615,
+          "end_line": 650,
           "label": "Package"
         }
       ]
@@ -142,8 +142,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/verification.py",
-          "line": 389,
-          "end_line": 435,
+          "line": 391,
+          "end_line": 437,
           "label": "Verify"
         }
       ]

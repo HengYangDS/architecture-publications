@@ -7,57 +7,58 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 - [录音只有自然收尾才能进入音轨](block:p-takes)，除非影片为它的衔接声明了尾音淡出。[](source:abrupt)
 - [画面只有通过门禁才会渲染](block:p-picture)，而且门禁针对的必须是当前的画面合成、时间线、样式表、字体和引擎版本。[](source:render-gate)
 
-@answer scope="Film Kit v0.47.1 · 提交 08525c9 · 源码及项目自带文档"
+@answer scope="Film Kit v0.48.0 · 提交 cf4af95 · 源码及项目自带文档"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="Film Kit 做什么" path="README.md" lines=3:3
-@source spec-rate title="帧率" path="src/filmkit/film.py" lines=46:47
-@source withdrawn-fps title="脚本不声明帧率" path="src/filmkit/withdrawn.py" lines=141:146
-@source spec-sound title="采样率与节目响度" path="src/filmkit/specification.py" lines=29:41
+@source spec-rate title="帧率" path="src/filmkit/film.py" lines=50:51
+@source withdrawn-fps title="脚本不声明帧率" path="src/filmkit/withdrawn.py" lines=176:181
+@source spec-sound title="采样率与节目响度" path="src/filmkit/specification.py" lines=10:21
 @source sample-declaration title="样例影片的声明" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1141:1145
-@source changelog-019 title="0.19.0 的改动" path="CHANGELOG.md" lines=854:869
-@source changelog-020 title="0.20.0 的改动" path="CHANGELOG.md" lines=837:853
-@source changelog-0211 title="0.21.1 的改动" path="CHANGELOG.md" lines=806:812
-@source changelog-0212 title="0.21.2 的发布" path="CHANGELOG.md" lines=800:804
-@source changelog-0213 title="0.21.3 的发布" path="CHANGELOG.md" lines=787:798
-@source changelog-0220 title="0.22.0 的改动" path="CHANGELOG.md" lines=765:785
-@source changelog-0221 title="0.22.1 的发布" path="CHANGELOG.md" lines=740:763
-@source changelog-0222 title="0.22.2 的修复" path="CHANGELOG.md" lines=732:738
-@source changelog-0223 title="0.22.3 的新增" path="CHANGELOG.md" lines=726:730
-@source changelog-0230 title="0.23.0 的改动" path="CHANGELOG.md" lines=674:724
-@source changelog-0231 title="0.23.1 的发布" path="CHANGELOG.md" lines=666:672
-@source changelog-0240 title="0.24.0 的改动" path="CHANGELOG.md" lines=633:664
-@source changelog-0250 title="0.25.0 的改动" path="CHANGELOG.md" lines=602:625
-@source changelog-0260 title="0.26.0 的改动" path="CHANGELOG.md" lines=580:600
-@source changelog-0261 title="0.26.1 的发布" path="CHANGELOG.md" lines=573:578
-@source changelog-0270 title="0.27.0 的改动" path="CHANGELOG.md" lines=551:571
-@source changelog-0280 title="0.28.0 的改动" path="CHANGELOG.md" lines=538:549
-@source changelog-0290 title="0.29.0 的改动" path="CHANGELOG.md" lines=519:536
-@source changelog-0300 title="0.30.0 的改动" path="CHANGELOG.md" lines=504:517
-@source changelog-0310 title="0.31.0 的改动" path="CHANGELOG.md" lines=478:502
-@source changelog-0320 title="0.32.0 的改动" path="CHANGELOG.md" lines=463:476
-@source changelog-0330 title="0.33.0 的改动" path="CHANGELOG.md" lines=446:461
-@source changelog-0340 title="0.34.0 的改动" path="CHANGELOG.md" lines=416:444
-@source changelog-0341 title="0.34.1 的发布" path="CHANGELOG.md" lines=401:414
-@source changelog-0342 title="0.34.2 的发布" path="CHANGELOG.md" lines=395:399
-@source changelog-0350 title="0.35.0 的改动" path="CHANGELOG.md" lines=383:393
-@source changelog-0360 title="0.36.0 的改动" path="CHANGELOG.md" lines=375:381
-@source changelog-0370 title="0.37.0 的改动" path="CHANGELOG.md" lines=346:373
-@source changelog-0371 title="0.37.1 的修复" path="CHANGELOG.md" lines=340:344
-@source changelog-0380 title="0.38.0 的改动" path="CHANGELOG.md" lines=320:338
-@source changelog-0390 title="0.39.0 的改动" path="CHANGELOG.md" lines=281:318
-@source changelog-0400 title="0.40.0 的改动" path="CHANGELOG.md" lines=258:279
-@source changelog-0410 title="0.41.0 的改动" path="CHANGELOG.md" lines=222:256
-@source changelog-0420 title="0.42.0 的改动" path="CHANGELOG.md" lines=200:220
-@source changelog-0430 title="0.43.0 的改动" path="CHANGELOG.md" lines=192:198
-@source changelog-0440 title="0.44.0 的改动" path="CHANGELOG.md" lines=178:190
-@source changelog-0441 title="0.44.1 的修复" path="CHANGELOG.md" lines=158:176
-@source changelog-0442 title="0.44.2 的供应链更新" path="CHANGELOG.md" lines=147:156
-@source changelog-0450 title="0.45.0 的改动" path="CHANGELOG.md" lines=107:145
-@source changelog-0460 title="0.46.0 的改动" path="CHANGELOG.md" lines=94:105
-@source changelog-0470 title="0.47.0 的改动" path="CHANGELOG.md" lines=24:92
-@source changelog-0471 title="0.47.1 的修复" path="CHANGELOG.md" lines=7:22
-@source changelog-050 title="0.5.0 关于收尾的说明" path="CHANGELOG.md" lines=1081:1081
+@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1258:1262
+@source changelog-019 title="0.19.0 的改动" path="CHANGELOG.md" lines=971:986
+@source changelog-020 title="0.20.0 的改动" path="CHANGELOG.md" lines=954:970
+@source changelog-0211 title="0.21.1 的改动" path="CHANGELOG.md" lines=923:929
+@source changelog-0212 title="0.21.2 的发布" path="CHANGELOG.md" lines=917:921
+@source changelog-0213 title="0.21.3 的发布" path="CHANGELOG.md" lines=904:915
+@source changelog-0220 title="0.22.0 的改动" path="CHANGELOG.md" lines=882:902
+@source changelog-0221 title="0.22.1 的发布" path="CHANGELOG.md" lines=857:880
+@source changelog-0222 title="0.22.2 的修复" path="CHANGELOG.md" lines=849:855
+@source changelog-0223 title="0.22.3 的新增" path="CHANGELOG.md" lines=843:847
+@source changelog-0230 title="0.23.0 的改动" path="CHANGELOG.md" lines=791:841
+@source changelog-0231 title="0.23.1 的发布" path="CHANGELOG.md" lines=783:789
+@source changelog-0240 title="0.24.0 的改动" path="CHANGELOG.md" lines=750:781
+@source changelog-0250 title="0.25.0 的改动" path="CHANGELOG.md" lines=719:742
+@source changelog-0260 title="0.26.0 的改动" path="CHANGELOG.md" lines=697:717
+@source changelog-0261 title="0.26.1 的发布" path="CHANGELOG.md" lines=690:695
+@source changelog-0270 title="0.27.0 的改动" path="CHANGELOG.md" lines=668:688
+@source changelog-0280 title="0.28.0 的改动" path="CHANGELOG.md" lines=655:666
+@source changelog-0290 title="0.29.0 的改动" path="CHANGELOG.md" lines=636:653
+@source changelog-0300 title="0.30.0 的改动" path="CHANGELOG.md" lines=621:634
+@source changelog-0310 title="0.31.0 的改动" path="CHANGELOG.md" lines=595:619
+@source changelog-0320 title="0.32.0 的改动" path="CHANGELOG.md" lines=580:593
+@source changelog-0330 title="0.33.0 的改动" path="CHANGELOG.md" lines=563:578
+@source changelog-0340 title="0.34.0 的改动" path="CHANGELOG.md" lines=533:561
+@source changelog-0341 title="0.34.1 的发布" path="CHANGELOG.md" lines=518:531
+@source changelog-0342 title="0.34.2 的发布" path="CHANGELOG.md" lines=512:516
+@source changelog-0350 title="0.35.0 的改动" path="CHANGELOG.md" lines=500:510
+@source changelog-0360 title="0.36.0 的改动" path="CHANGELOG.md" lines=492:498
+@source changelog-0370 title="0.37.0 的改动" path="CHANGELOG.md" lines=463:490
+@source changelog-0371 title="0.37.1 的修复" path="CHANGELOG.md" lines=457:461
+@source changelog-0380 title="0.38.0 的改动" path="CHANGELOG.md" lines=437:455
+@source changelog-0390 title="0.39.0 的改动" path="CHANGELOG.md" lines=398:435
+@source changelog-0400 title="0.40.0 的改动" path="CHANGELOG.md" lines=375:396
+@source changelog-0410 title="0.41.0 的改动" path="CHANGELOG.md" lines=339:373
+@source changelog-0420 title="0.42.0 的改动" path="CHANGELOG.md" lines=317:337
+@source changelog-0430 title="0.43.0 的改动" path="CHANGELOG.md" lines=309:315
+@source changelog-0440 title="0.44.0 的改动" path="CHANGELOG.md" lines=295:307
+@source changelog-0441 title="0.44.1 的修复" path="CHANGELOG.md" lines=275:293
+@source changelog-0442 title="0.44.2 的供应链更新" path="CHANGELOG.md" lines=264:273
+@source changelog-0450 title="0.45.0 的改动" path="CHANGELOG.md" lines=224:262
+@source changelog-0460 title="0.46.0 的改动" path="CHANGELOG.md" lines=211:222
+@source changelog-0470 title="0.47.0 的改动" path="CHANGELOG.md" lines=141:209
+@source changelog-0471 title="0.47.1 的修复" path="CHANGELOG.md" lines=124:139
+@source changelog-0480 title="0.48.0 的改动" path="CHANGELOG.md" lines=7:122
+@source changelog-050 title="0.5.0 关于收尾的说明" path="CHANGELOG.md" lines=1198:1198
 @source readme-engine title="引擎不带任何影片的内容" path="README.md" lines=3:3
 @source readme-requirements title="准备主机" path="docs/install.md" lines=15:18
 @source readme-layout title="影片的目录结构" path="docs/film-layout.md" lines=11:29
@@ -71,12 +72,12 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source docs-supply-first title="先下载安装" path="docs/build-a-film.md" lines=17:17
 @source readme-dev title="开发" path="CONTRIBUTING.md" lines=50:52
 @source agents-contract title="引擎契约" path="AGENTS.md" lines=13:20
-@source changelog-pin title="影片保留原有的锁定版本" path="CHANGELOG.md" lines=1041:1041
-@source film-root title="查找影片" path="src/filmkit/repository.py" lines=47:69
-@source film-load title="检查声明" path="src/filmkit/film.py" lines=607:618
+@source changelog-pin title="影片保留原有的锁定版本" path="CHANGELOG.md" lines=1158:1158
+@source film-root title="查找影片" path="src/filmkit/repository.py" lines=49:71
+@source film-load title="检查声明" path="src/filmkit/film.py" lines=693:704
 @source languages-doc title="每种语言一份声明" path="src/filmkit/languages/en.toml" lines=1:3
-@source film-editions title="影片的语言版" path="src/filmkit/film.py" lines=482:486
-@source edition-places title="语言版写到哪里" path="src/filmkit/production.py" lines=244:262
+@source film-editions title="影片的语言版" path="src/filmkit/film.py" lines=531:535
+@source edition-places title="语言版写到哪里" path="src/filmkit/production.py" lines=245:263
 @source cli-doc title="各个子命令" path="src/filmkit/graph/cli.py" lines=1:93
 @source build-doc title="按运行记录构建" path="src/filmkit/graph/build.py" lines=1:51
 @source plan-doc title="节点的状态" path="src/filmkit/graph/plan.py" lines=1:27
@@ -86,13 +87,13 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source verify-doc title="filmkit verify" path="src/filmkit/graph/verify.py" lines=1:15
 @source places-doc title="以输入命名的文件夹" path="src/filmkit/graph/places.py" lines=1:8
 @source browser-pin title="运行记录锁定的浏览器构建版本" path="src/filmkit/graph/runs.py" lines=246:271
-@source renditions title="四部交付成片" path="src/filmkit/production.py" lines=123:135
-@source program-level title="统一的节目响度" path="src/filmkit/specification.py" lines=39:41
+@source renditions title="四部交付成片" path="src/filmkit/production.py" lines=124:136
+@source program-level title="统一的节目响度" path="src/filmkit/specification.py" lines=19:21
 @source narrate-gate title="旁白等待源文件检查" path="src/filmkit/narration/narrate.py" lines=8:12
 @source narrate-steps title="语音合成、对齐、转写" path="src/filmkit/narration/narrate.py" lines=82:137
 @source check-doc title="源文件检查" path="src/filmkit/check.py" lines=1:64
 @source concepts-doc title="概念检查" path="src/filmkit/concepts.py" lines=1:21
-@source register-doc title="在某处保留的用法" path="src/filmkit/film.py" lines=387:392
+@source register-doc title="在某处保留的用法" path="src/filmkit/film.py" lines=436:441
 @source readings-doc title="读音检查" path="src/filmkit/narration/readings.py" lines=1:74
 @source watch-list title="关注列表里的汉字" path="src/filmkit/languages/zh.toml" lines=55:68
 @source references-doc title="参考录音与配音设定绑定" path="src/filmkit/narration/references.py" lines=1:22
@@ -112,7 +113,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source audition-propose title="推荐的录音" path="src/filmkit/narration/audition.py" lines=88:107
 @source audition-doc title="试音凭什么认定录音合格" path="src/filmkit/narration/audition.py" lines=1:25
 @source judgment-doc title="同一套录音判定" path="src/filmkit/narration/judgment.py" lines=1:78
-@source judgment-units title="录音必须读出它的文本" path="src/filmkit/narration/judgment.py" lines=144:150
+@source judgment-units title="录音必须读出它的文本" path="src/filmkit/narration/judgment.py" lines=145:151
 @source hearings-doc title="作者的试听记录" path="src/filmkit/narration/hearings.py" lines=1:43
 @source reading-units title="按读音比较的单元" path="src/filmkit/narration/recognition.py" lines=8:42
 @source judge-doc title="判定旁白" path="src/filmkit/narration/judge.py" lines=1:35
@@ -127,19 +128,19 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source supply-doc title="下载安装" path="src/filmkit/supply.py" lines=1:26
 @source supply-parts title="下载安装的各项" path="src/filmkit/supply.py" lines=273:293
 @source assembly-doc title="拼接" path="src/filmkit/soundtrack/assembly.py" lines=1:15
-@source abrupt title="拒绝收尾突兀的录音" path="src/filmkit/soundtrack/assembly.py" lines=160:183
-@source program-gain title="用一次增益达到节目响度" path="src/filmkit/soundtrack/assembly.py" lines=466:487
+@source abrupt title="拒绝收尾突兀的录音" path="src/filmkit/soundtrack/assembly.py" lines=161:184
+@source program-gain title="用一次增益达到节目响度" path="src/filmkit/soundtrack/assembly.py" lines=467:488
 @source segment-level title="段落响度向所在章节看齐" path="src/filmkit/soundtrack/level.py" lines=171:199
-@source clip-levels title="先匹配段落响度，再匹配章节响度" path="src/filmkit/soundtrack/assembly.py" lines=549:568
-@source assembly-record title="拼接记录里的段落条目" path="src/filmkit/soundtrack/assembly.py" lines=391:411
+@source clip-levels title="先匹配段落响度，再匹配章节响度" path="src/filmkit/soundtrack/assembly.py" lines=550:569
+@source assembly-record title="拼接记录里的段落条目" path="src/filmkit/soundtrack/assembly.py" lines=392:412
 @source releases title="声明的尾音淡出" path="src/filmkit/soundtrack/policy.py" lines=159:170
 @source sound-gate title="声音门禁" path="src/filmkit/soundtrack/gates.py" lines=1:23
 @source sentence-onsets title="每句嗓音从首词响起" path="src/filmkit/soundtrack/gates.py" lines=184:248
 @source captions-doc title="字幕的起止时间" path="src/filmkit/captions/timing.py" lines=1:24
 @source phrasing-terms title="不把术语留在同一行的断行" path="src/filmkit/captions/phrasing.py" lines=18:20
 @source gate-doc title="画面门禁" path="src/filmkit/picture/gates.py" lines=1:59
-@source frame-gates title="来自评审的规则" path="src/filmkit/picture/gates.py" lines=89:90
-@source gate-check title="check-picture" path="src/filmkit/picture/gates.py" lines=545:708
+@source frame-gates title="来自评审的规则" path="src/filmkit/picture/gates.py" lines=90:91
+@source gate-check title="check-picture" path="src/filmkit/picture/gates.py" lines=544:707
 @source detail-gates-doc title="细节检测的问题与例外" path="src/filmkit/picture/detail_gates.py" lines=1:17
 @source spacing-doc title="标签周围间距的门禁" path="src/filmkit/picture/spacing_gates.py" lines=1:9
 @source spacing-audit title="四种间距下限" path="src/filmkit/picture/frame-audit/spacing.mjs" lines=1:14
@@ -157,13 +158,13 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source faces-doc title="字体只由一处读取" path="src/filmkit/picture/faces.py" lines=1:15
 @source subsets-doc title="影片的字体子集" path="src/filmkit/picture/subsets.py" lines=1:13
 @source browser-doc title="各项检查所用的浏览器" path="src/filmkit/picture/browser.py" lines=1:7
-@source stage title="画面的组装" path="src/filmkit/picture/rendering.py" lines=248:310
-@source render-gate title="渲染须有通过的门禁" path="src/filmkit/picture/rendering.py" lines=428:454
-@source render title="渲染画面" path="src/filmkit/picture/rendering.py" lines=457:474
-@source validate title="校验画面" path="src/filmkit/picture/rendering.py" lines=515:542
+@source stage title="画面的组装" path="src/filmkit/picture/rendering.py" lines=247:309
+@source render-gate title="渲染须有通过的门禁" path="src/filmkit/picture/rendering.py" lines=427:453
+@source render title="渲染画面" path="src/filmkit/picture/rendering.py" lines=456:473
+@source validate title="校验画面" path="src/filmkit/picture/rendering.py" lines=514:541
 @source equivalence-doc title="只在字幕上不同" path="src/filmkit/picture/equivalence.py" lines=1:41
 @source derivation-doc title="派生的无字幕画面" path="src/filmkit/picture/derivation.py" lines=1:48
-@source derivation-way title="派生还是渲染" path="src/filmkit/picture/derivation.py" lines=111:128
+@source derivation-way title="派生还是渲染" path="src/filmkit/picture/derivation.py" lines=107:125
 @source qualification-doc title="鉴定渲染器" path="src/filmkit/picture/qualification.py" lines=1:37
 @source preview-doc title="预览一段画面" path="src/filmkit/picture/preview.py" lines=1:25
 @source tools-doc title="Node 工具运行器" path="src/filmkit/tools.py" lines=1:35
@@ -171,24 +172,24 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source detail-audit-doc title="细节检测" path="src/filmkit/picture/detail-audit.mjs" lines=1:16
 @source mass-audit-doc title="重心检测" path="src/filmkit/picture/mass-audit.mjs" lines=1:35
 @source package-doc title="打包" path="src/filmkit/delivery/packaging.py" lines=1:32
-@source delivered-check title="检查成片" path="src/filmkit/delivery/packaging.py" lines=555:600
-@source package-film title="打包每部成片" path="src/filmkit/delivery/packaging.py" lines=613:648
-@source package-inputs title="成片包绑定什么" path="src/filmkit/delivery/packaging.py" lines=273:285
+@source delivered-check title="检查成片" path="src/filmkit/delivery/packaging.py" lines=557:602
+@source package-film title="打包每部成片" path="src/filmkit/delivery/packaging.py" lines=615:650
+@source package-inputs title="成片包绑定什么" path="src/filmkit/delivery/packaging.py" lines=275:287
 @source player-doc title="播放器页面" path="src/filmkit/delivery/player.py" lines=1:5
 @source verification-doc title="核验" path="src/filmkit/delivery/verification.py" lines=1:21
-@source verify-captions title="字幕文本须排印好" path="src/filmkit/delivery/verification.py" lines=64:85
+@source verify-captions title="字幕文本须排印好" path="src/filmkit/delivery/verification.py" lines=66:87
 @source verify-spotlight title="读回 Spotlight 导入的内容" path="src/filmkit/delivery/verification.py" lines=268:298
-@source verify-review title="能通过核验的评审" path="src/filmkit/delivery/verification.py" lines=301:366
-@source verification-qualify title="一个语言版的检查" path="src/filmkit/delivery/verification.py" lines=389:435
+@source verify-review title="能通过核验的评审" path="src/filmkit/delivery/verification.py" lines=303:368
+@source verification-qualify title="一个语言版的检查" path="src/filmkit/delivery/verification.py" lines=391:437
 @source film-scan title="成片的静止画面扫描" path="src/filmkit/picture/still_scan.py" lines=23:31
 @source reproduction-doc title="复现" path="src/filmkit/delivery/reproduction.py" lines=1:40
 @source release-doc title="写出发布清单" path="src/filmkit/delivery/release.py" lines=1:6
-@source clean-clone-doc title="标签的干净克隆" path="src/filmkit/delivery/clean_clone.py" lines=1:14
+@source clean-clone-doc title="标签的干净克隆" path="src/filmkit/delivery/clean_clone.py" lines=1:18
 @source documents-doc title="交付到影片的交付文件夹" path="src/filmkit/delivery/folder.py" lines=1:56
 @source round-doc title="一轮评审" path="src/filmkit/review/round.py" lines=1:31
-@source human-listening title="人工试听单独进行" path="src/filmkit/review/round.py" lines=90:94
+@source human-listening title="人工试听单独进行" path="src/filmkit/review/round.py" lines=92:96
 @source measurement-doc title="评审测量" path="src/filmkit/review/measurement.py" lines=1:26
-@source clarity-doc title="人声清晰度" path="src/filmkit/review/clarity.py" lines=1:21
+@source clarity-doc title="人声清晰度" path="src/filmkit/soundtrack/clarity.py" lines=1:21
 
 ## Film Kit 读取什么，又把什么留给影片？ {#p-context}
 
@@ -251,7 +252,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 | step-route-select | 选定录音 | 节点 `select` 把每份录音文件及其对齐结果，绑定到当前的脚本、配音设定和旁白参考录音。若录音文件超出影片的停顿上限，或已声明术语读得与参照处不同，就拒绝这份录音文件。[](source:selection)[](source:speech-refusals)术语参照处的首个元音若比本语言版其他各处的中位数开口更大，也会被拒绝。[](source:terms-median) | route-flow | route-select |
 | step-route-assemble | 拼接音轨 | 拼接步骤设计停顿，匹配每个意群、段落和章节的响度，并用一次增益达到节目响度。若排好的音轨里有超出影片上限的无标点停顿，或已声明术语读得与参照处不同，拼接步骤就拒绝这条音轨。[](source:assembly-doc)[](source:clip-levels)[](source:program-gain)语言版的片长是排好的语音、间隔、结尾静音和片尾字幕之和，向上取整到整秒。[](source:assembly-doc)随后节点 `check-sound` 检查拼好的音轨。段落清晰度低于影片声明的下限、收尾突兀或被截断、短语戛然而止，都会被拒绝。[](source:sound-gate) | route-flow | route-assemble |
 | step-route-gate | 检查画面 | `check-picture` 检测每一帧、每个标签的同步和动效，还检测单条线、逐步画出的线条和名称这三类细节。它还测量无字幕组装画面中的重心，然后写出门禁记录。[](source:gate-doc)[](source:detail-gates-doc)影片若声明了间距下限，静止时两个标签之间、标签与标记之间的间距小于下限，也算门禁问题。[](source:spacing-doc)[](source:spacing-audit)同步检测把名称的每一行、每一部分都对照它自己的词句，判法与整个名称相同。[](source:sync-doc) | route-flow | route-gate |
-| step-route-render | 组装、渲染 | 带字幕画面和无字幕画面各自组装；门禁记录写明通过之后，引擎的渲染器才在原生 canvas 上绘制带字幕的那一份。[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc)影片声明软件捕获时，无字幕画面由带字幕画面派生：用 x264 重新编码一次，把字幕带所在的行涂成底色。其他情况下，或者语言版列在 `[picture] native_uncaptioned` 里时，无字幕画面也由渲染器绘制。[](source:derivation-doc)派生得到的这一对画面依据派生记录比对，不解码任何画面。[](source:equivalence-doc) | route-flow | route-render |
+| step-route-render | 组装、渲染 | 带字幕画面和无字幕画面各自组装；门禁记录写明通过之后，引擎的渲染器才在原生 canvas 上绘制带字幕的那一份。[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc)语言版声明 `uncaptioned_picture = "derived"`，且带字幕画面由指定构建版本的 canvas 绘制时，无字幕画面由带字幕画面派生。做法是用 x264 重新编码一次，把字幕带所在的行涂成底色。语言版声明 `rendered` 或未声明，以及带字幕画面由其他版本绘制时，无字幕画面也由渲染器绘制。[](source:derivation-doc)派生得到的这一对画面依据派生记录比对，不解码任何画面。[](source:equivalence-doc) | route-flow | route-render |
 | step-route-compare | 比对两份画面 | 渲染出的两份画面只能在字幕上不同：画面合成在每条字幕处、每隔半秒比对一次，解码后各帧只比对字幕带以外的行。随后逐帧扫描两份画面，找出只持续一帧的故障。同一次扫描还测量边缘细条：每帧最密集的一块里，相差超过 40 级的采样有多少。超出限值的帧会被拒绝。[](source:equivalence-doc) | route-flow | route-compare |
 | step-route-package | 打包成片 | FFmpeg 把每部成片的画面（带字幕或无字幕）与音轨和章节封装在一起；每部成片都先检查，再链接到位。[](source:package-doc)[](source:package-film) | route-flow | route-package |
 | step-route-verify | 核验每个输入 | 运行记录通过之后，核验器才读取并解码记录没有写明的内容。检查范围包括旁白内容、两份画面是否等效、带字幕画面的几何检查记录、解码后全部四部成片和评审。主机上有 `mdimport` 时，还读回 Spotlight 从每部成片导入的关键词和作者。[](source:verification-doc)[](source:verify-spotlight)1080p 带字幕观看版没通过节点 `scan-film` 的静止画面扫描，核验和交付都拒绝这个语言版。[](source:verification-doc)[](source:film-scan) | route-flow | route-verify |
@@ -354,7 +355,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 | step-pic-stage | 画面渲染 | `stage-picture` 把时间线、脚本和样式内联进一份文档，并在 `stage.json` 中记下它的输入。[](source:stage)画面数据另存为 `film.json`，记录里还写明字体和语言。[](source:rendering-doc)[](source:stage) | picture-flow | pic-render | | pic-command-to-pic-render-1 |
 | step-pic-gate | 画面门禁 | `check-picture` 用工具运行器同时执行逐帧、动效、细节和重心检测，再对逐帧检测的绘制记录执行同步检测。[](source:gate-check)[](source:tools-doc)场景亮部的重心偏离 x 960 超过 90 px、持续不少于 1.5 s 的时段，会被列为门禁问题。上下偏离 y 510 超过 50 px、持续不少于 2 s 的静止状态，也是门禁问题。[](source:gate-doc)[](source:changelog-0350)声明了 `[picture.lit]` 的影片，意群说话时内容区域亮格占比低于下限达到声明时长，也算门禁问题，除非该意群列为例外。[](source:lit-gates) | picture-flow | pic-gate | | pic-command-to-pic-gate-1,pic-gate-to-pic-tools-1,pic-tools-to-pic-gate-1 |
 | step-pic-record | 门禁记录 | 绑定检测所依据的输入，并列出每个门禁问题。已声明的标题在片头显示时间太短算一个，静止文字的对比度低于 4.5:1 也算一个。只要有一个门禁问题，就拒绝渲染。[](source:gate-doc)细节检测的问题、大幅偏离中心的时段和间距低于下限的一对，影片都可以声明为例外并写明理由，门禁记录照此列出。[](source:detail-gates-doc)[](source:spacing-doc) | picture-flow | pic-record | | pic-gate-to-pic-record-1 |
-| step-pic-render | 原生渲染器 | `render-picture` 找不到当前输入的通过记录就拒绝，否则渲染组装好的完整超高清带字幕画面。[](source:render-gate)[](source:render)渲染器在 `@napi-rs/canvas` 的 canvas 上绘制，文字交给主机自带的文字渲染器；每一帧都送进 x264，全片分四段，再以流复制合并。[](source:renderer-doc)影片若声明软件捕获，且带字幕画面由指定构建版本的 canvas 绘制，节点 `render-picture-uncaptioned` 就由带字幕画面派生出无字幕画面。其余情况下，或者语言版列在 `[picture] native_uncaptioned` 里时，渲染它自己组装的那份无字幕画面。[](source:derivation-doc)[](source:derivation-way) | picture-flow | pic-renderer | | pic-render-to-pic-record-1,pic-record-to-pic-render-1,pic-render-to-pic-renderer-1,pic-renderer-to-pic-render-1 |
+| step-pic-render | 原生渲染器 | `render-picture` 找不到当前输入的通过记录就拒绝，否则渲染组装好的完整超高清带字幕画面。[](source:render-gate)[](source:render)渲染器在 `@napi-rs/canvas` 的 canvas 上绘制，文字交给主机自带的文字渲染器；每一帧都送进 x264，全片分四段，再以流复制合并。[](source:renderer-doc)语言版声明 `uncaptioned_picture = "derived"`，且带字幕画面由指定构建版本的 canvas 绘制时，节点 `render-picture-uncaptioned` 由带字幕画面派生出无字幕画面。其他语言版则渲染它自己组装的那份无字幕画面。[](source:derivation-doc)[](source:derivation-way) | picture-flow | pic-renderer | | pic-render-to-pic-record-1,pic-record-to-pic-render-1,pic-render-to-pic-renderer-1,pic-renderer-to-pic-render-1 |
 | step-pic-validate | 构建图 | `validate-picture` 把画面绑定到它的渲染记录和组装好的文档，并检查每一帧是否落在 60 fps 网格上。派生的无字幕画面则绑定到它的派生记录。[](source:validate)渲染记录写明 canvas 包、渲染时加载的原生库、文字渲染器和全部所绘帧的摘要。[](source:render-receipt)记录里的 canvas 包、版本或文字渲染器不是引擎所用的，或关键帧偏离 2 s 网格，都拒绝。[](source:receipt-renderer)[](source:validate)[](source:encoding) | picture-flow | pic-command | | pic-command-to-pic-render-3 |
 
 @callout level=note title="可测量的规则，不是审美"
@@ -409,7 +410,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 
 ## Film Kit 怎样走到今天？ {#p-history}
 
-Film Kit 在 2026 年 10 月 30 日发布 v0.1.0，12 月 16 日发布 v0.47.1。[](source:changelog-010)[](source:changelog-0471)时间线列出改变影片制作方式的四十五个版本，时间线上最近三个是 v0.46.0、v0.47.0 和 v0.47.1。[](source:changelog-0460)[](source:changelog-0470)[](source:changelog-0471)时间线上还有补丁版本 v0.21.1 和 v0.21.2，它们只更新了仓库工具链和锁定的依赖包。[](source:changelog-0211)[](source:changelog-0212)v0.21.3 也是如此，没有列入时间线。[](source:changelog-0213)
+Film Kit 在 2026 年 10 月 30 日发布 v0.1.0，12 月 17 日发布 v0.48.0。[](source:changelog-010)[](source:changelog-0480)时间线列出改变影片制作方式的四十六个版本，时间线上最近三个是 v0.47.0、v0.47.1 和 v0.48.0。[](source:changelog-0470)[](source:changelog-0471)[](source:changelog-0480)时间线上还有补丁版本 v0.21.1 和 v0.21.2，它们只更新了仓库工具链和锁定的依赖包。[](source:changelog-0211)[](source:changelog-0212)v0.21.3 也是如此，没有列入时间线。[](source:changelog-0213)
 
 v0.26.1、v0.34.1、v0.34.2 和 v0.44.2 只改了仓库的工具链、CI 和锁文件，也没有列入时间线。[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)[](source:changelog-0442)v0.36.0 把 README 的大部分内容移到 `docs/` 下的页面，并让仓库改用新版 ETHOS。它没有改动引擎代码，也不改变任何影片的产出，所以没有列入时间线。[](source:changelog-0360)
 
