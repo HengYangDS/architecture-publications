@@ -240,11 +240,7 @@ async function holdsDraft(directory, draft) {
  */
 async function modelFiles(directory, model, language) {
   const { overview, guide } = model;
-  // A model may state its overview. A file's name there is a composition, which the publisher no longer reads.
-  assert.ok(
-    typeof overview !== "string",
-    `the overview ${overview} names a composition, which the publisher retired: state the overview in the model`,
-  );
+  // A model may state its overview as the statement the publisher draws.
   assert.ok(
     overview === undefined ||
       (overview !== null && typeof overview === "object" && !Array.isArray(overview)),
