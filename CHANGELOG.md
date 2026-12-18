@@ -11,7 +11,7 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 ### Changed
 
 - The input check refuses a custody member held in Git that cannot be read from the preservation commit, naming the
-  member, the commit and git's reason, and refuses a custody member or style file that leaves the work directory,
+  member, the commit and Git's reason, and refuses a custody member or style file that leaves the work directory,
   directly or through a symbolic link, naming the file; a member named directly and through a link are refused as
   one member listed twice. A custody record of a SHA-256 repository is exercised with a git-held member, and the
   test over a work's Chinese text fails when it reads no file.
