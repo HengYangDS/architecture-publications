@@ -1,0 +1,8 @@
+schema: spec-driven
+created: 2026-12-18
+goal: "The input check and its tests close the last findings of the 16 December
+  review: a git-held custody member that cannot be read from the preservation
+  commit is refused naming the member, a custody path that is a symlink leading
+  outside the work is refused, and the Chinese-text test fails if it reads no
+  file; a custody record of a SHA-256 repository is exercised with a git-held
+  member"

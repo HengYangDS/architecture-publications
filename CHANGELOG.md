@@ -10,6 +10,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The input check refuses a custody member held in Git that cannot be read from the preservation commit, naming the
+  member and the commit, and refuses a custody member or style file that leaves the work directory, directly or
+  through a symbolic link, naming the file. A custody record of a SHA-256 repository is exercised with a git-held
+  member, and the test over a work's Chinese text fails when it reads no file.
 - Hosted GitHub verification runs one leg on each platform `.config/mise/mise.lock` pins — `ubuntu-24.04`,
   `ubuntu-24.04-arm` and `macos-26`, in place of `macos-latest` — cancels a superseded pull-request or
   `proposal/**` run without touching `dev`, `main` or a tag, and checks out with `persist-credentials: false`;
