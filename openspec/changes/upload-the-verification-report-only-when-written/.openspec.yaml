@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-19
+goal: "Hosted GitHub verification uploads its report only when the run wrote one, as the ETHOS common model at 70ea91da5 writes it"
+skip_specs: true
