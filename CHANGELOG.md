@@ -10,6 +10,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Hosted GitHub verification runs one leg on each platform `.config/mise/mise.lock` pins — `ubuntu-24.04`,
+  `ubuntu-24.04-arm` and `macos-26`, in place of `macos-latest` — cancels a superseded pull-request or
+  `proposal/**` run without touching `dev`, `main` or a tag, and checks out with `persist-credentials: false`;
+  the declaration records why the checkout ref is the submitted head and why the locked supply is acquired
+  without a cache.
 - The repository's ETHOS toolchain moves from 0.2.0-beta.14 to 0.2.0-beta.16: `.config/mise/config.toml` declares
   `"github:HengYangDS/ethos" = "0.2.0-beta.16"` and keeps `locked_verify_provenance = true`, so every `mise install`
   verifies the archive's GitHub artifact attestation again; `.config/mise/mise.lock` pins that release's three
