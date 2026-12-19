@@ -120,6 +120,14 @@ test("every code span of a Source cell is a path at the pinned revision", async 
     verifyConceptsSources(work, checkout),
     /the checkout does not hold the pinned commit b{40}/,
   );
+  // A SHA-256 commit is a full pin too: the checkout lacks it, and the refusal names the whole revision.
+  const sha256Pin = "d".repeat(64);
+  const sha256PinOf = (body) => ({ ...body, repository: { name: "shop", revision: sha256Pin } });
+  await writeWork(work, { en: sha256PinOf(model("shop")), zh: sha256PinOf(chinese) });
+  await assert.rejects(
+    verifyConceptsSources(work, checkout),
+    new RegExp(`the checkout does not hold the pinned commit ${sha256Pin}`),
+  );
   // A directory that is not a checkout is named as such.
   const plain = await mkdtemp(path.join(os.tmpdir(), "concepts-plain-"));
   t.after(() => rm(plain, { recursive: true, force: true }));

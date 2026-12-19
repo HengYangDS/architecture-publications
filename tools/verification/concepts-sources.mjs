@@ -5,7 +5,7 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const REVISION = /^[0-9a-f]{40}$/u;
+const REVISION = /^([0-9a-f]{40}|[0-9a-f]{64})$/u;
 const CODE_SPAN = /`([^`]+)`/gu;
 
 /** The code spans of each Source cell of a term table, with the line they stand on. */
