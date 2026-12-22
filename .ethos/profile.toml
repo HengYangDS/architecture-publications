@@ -39,3 +39,6 @@ evidence_class = "proof"
 trust_bearing = true
 writes_files = false
 network_policy = "offline"
+
+[screen]
+modules = ["tools/verification/concepts-sources.mjs"]
