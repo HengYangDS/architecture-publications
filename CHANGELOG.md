@@ -10,6 +10,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The repository's ETHOS toolchain moves from 0.2.0-beta.16 to 0.2.0-beta.18: `.config/mise/config.toml` declares
+  `"github:HengYangDS/ethos" = "0.2.0-beta.18"`, `.config/mise/mise.lock` pins the release's three platforms with
+  GitHub artifact-attestation provenance, and `.ethos/profile.toml` declares `[screen] modules = ["tools/verification/concepts-sources.mjs"]`,
+  the one module that writes to the screen, so `ethos status` reports no `screen-output` or `structured-logging` gap.
 - The term table's source check accepts a work's pin as a 40- or 64-hex commit, as the input check and custody record
   already do, so a work whose described repository uses SHA-256 object names is no longer refused as "pins no full
   revision".
