@@ -10,6 +10,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The repository's ETHOS toolchain moves from 0.2.0-beta.18 to 0.2.0: `.config/mise/config.toml` declares
+  `"github:HengYangDS/ethos" = "0.2.0"`, and `.config/mise/mise.lock` pins the release's three platforms with
+  GitHub artifact-attestation provenance. 0.2.0 is the first stable release after 0.2.0-beta.18; it changes no
+  gate verdict this repository reads and adds no screen gap.
 - The repository's ETHOS toolchain moves from 0.2.0-beta.16 to 0.2.0-beta.18: `.config/mise/config.toml` declares
   `"github:HengYangDS/ethos" = "0.2.0-beta.18"`, `.config/mise/mise.lock` pins the release's three platforms with
   GitHub artifact-attestation provenance, and `.ethos/profile.toml` declares `[screen] modules = ["tools/verification/concepts-sources.mjs"]`,
