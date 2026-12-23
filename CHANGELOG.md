@@ -28,8 +28,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   directly or through a symbolic link, naming the file; a member named directly and through a link are refused as
   one member listed twice. A custody record of a SHA-256 repository is exercised with a git-held member, and the
   test over a work's Chinese text fails when it reads no file.
-- Hosted GitHub verification runs one leg on each platform `.config/mise/mise.lock` pins — `ubuntu-24.04`,
-  `ubuntu-24.04-arm` and `macos-26`, in place of `macos-latest` — cancels a superseded pull-request or
+- Hosted GitHub verification runs one leg on each platform `.config/mise/mise.lock` pins — `ubuntu-24.04` and
+  `ubuntu-24.04-arm` beside `macos-latest` — cancels a superseded pull-request or
   `proposal/**` run without touching `dev`, `main` or a tag, and checks out with `persist-credentials: false`;
   the declaration records why the checkout ref is the submitted head and why the locked supply is acquired
   without a cache.
