@@ -236,7 +236,7 @@ A model with no `label` of its own derives one from its provider's label and its
 
 A family may name an auxiliary family, for a client's auxiliary work such as background requests and titles.[](source:family-struct) Claude Code and Hermes take as their auxiliary model the selected provider's model of that family on the selected protocol.[](source:auxiliary-model)[](source:claude-auxiliary)[](source:hermes-auxiliary) The model whose ID is the family's own wins over a channel of that family, however the two are declared; where the provider lists only channels, the first in configuration order is taken.
 
-In AIGW's own team file, Claude Haiku 5.5, GPT-6 Luna and Gemini 4 Hydrogen are the auxiliary families of the other Claude, GPT and Gemini families.[](source:team-auxiliary)
+In AIGW's own team file, Claude Haiku 5.5, GPT-6 Luna and Gemini Helium are the auxiliary families of the other Claude, GPT and Gemini families.[](source:team-auxiliary)
 
 Client files are the part of one client's own configuration that AIGW owns. AIGW writes and withdraws only its settings there, and missing and unselected clients stay untouched.[](source:client-files-concept)
 
@@ -440,7 +440,7 @@ AIGW answers one question of four, and leaves the others to the products built f
 @facts
 | Install | A signed, notarized Homebrew cask, or portable archives for macOS on ARM64 and Linux on AMD64 and ARM64, which `aigw self install` installs.[](source:readme-install) |
 | Update | A portable update checks `checksums.txt.sig` against the release key built into AIGW before hashing, extracting or running anything.[](source:readme-update-trust) |
-| Peers | Updates read the GitHub release only; the GitLab peer is retired and two GitLab environment variables now make an update or release construction refuse.[](source:readme-update-trust) |
+| Peers | Updates read the GitHub release only; the GitLab peer is retired and two GitLab environment variables now make an update or release construction refuse.[](source:readme-update-trust)[](source:changelog-0190) |
 | Roll back | `aigw self rollback` first gives the kept program a copy of the configuration, and changes nothing if that program cannot read it. No release before 0.7.0 reads `aigw.toml`; one before 0.12.0 reads version 8, so the copy kept before the version 9 edits is restored first.[](source:readme-rollback) A rollback moves no credential: on macOS, a signed release reads the Keychain items of another signed release. On a Homebrew installation the command is refused like the other program commands, and Homebrew installs the earlier release.[](source:rollback-credentials) |
 | Uninstall | `aigw self uninstall` removes AIGW's settings from the client files; providers, models, client selections, Tokens and your own client state remain.[](source:readme-uninstall) |
 

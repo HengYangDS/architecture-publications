@@ -9,7 +9,7 @@
   "scope": "The Film Kit engine as released at v0.53.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
-    "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
+    "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment, selection; and the runs of the narration command by Auditions and edits.",
     "Tests, the sample film, the OpenSpec specifications and changes, the documentation and the repository's tooling and CI are outside the scope."
   ],
   "repository": {
@@ -1613,7 +1613,7 @@
       "id": "narration",
       "title": "Narration and its supply",
       "question": "How is each thought narrated, auditioned and aligned, and what does Supply install first?",
-      "summary": "Thought takes narrates each thought, Auditions and script edits tries other seeds, Take judgment checks each take and Alignment and selection aligns it; Supply installs what they need first.",
+      "summary": "Thought takes narrates each thought, Auditions and edits tries other seeds, Take judgment checks each take and Alignment, selection aligns it; Supply installs what they need first.",
       "members": [
         "narration-command",
         "thought-takes",

@@ -540,8 +540,8 @@
       "at": "2026-12-24T21:08:37+08:00",
       "lane": "catalog",
       "kind": "change",
-      "title": "v0.20.0 ETHOS 0.2.0 and the 24 December catalog reading",
-      "detail": "The repository pins ETHOS 0.2.0. The shipped team file follows the 2026-12-24 catalog reading: Claude Opus 5.6 and Claude Sonnet 5.6 replace 5.5 on DMXAPI, AIHubMix and Suhe.AI, Gemini Helium joins, and the released program does not change.",
+      "title": "v0.20.0 ETHOS 0.2.0 and the December catalog readings",
+      "detail": "The repository pins ETHOS 0.2.0. The shipped team file follows the December catalog readings: the 2026-12-22 reading brings Claude Opus 5.6 and Claude Sonnet 5.6 in place of 5.5 on DMXAPI, AIHubMix and Suhe.AI, and adds Gemini Helium; the 2026-12-24 reading moves no curated model. The released program does not change.",
       "sources": [
         {
           "path": "CHANGELOG.md",

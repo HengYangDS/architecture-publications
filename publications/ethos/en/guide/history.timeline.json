@@ -446,7 +446,7 @@
     },
     {
       "id": "beta-17",
-      "at": "2026-12-20T00:00:00+08:00",
+      "at": "2026-12-20T19:51:09+08:00",
       "lane": "lanes",
       "kind": "change",
       "title": "beta.17 A lane write checks the holder's session marker",

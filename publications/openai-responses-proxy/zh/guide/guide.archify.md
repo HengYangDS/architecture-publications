@@ -29,7 +29,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source readme-evidence title="运行时证据" path="README.md" lines=374:384
 @source arch-authority title="哪些状态归谁" path="docs/architecture/authority-and-runtime-boundary.md" lines=40:50
 @source arch-projection title="投影去除什么" path="docs/architecture/authority-and-runtime-boundary.md" lines=232:245
-@source arch-agent title="加密的 Agent 消息" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:263
+@source arch-agent title="加密的 Agent 消息" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:265
 @source arch-live title="实时响应的边界" path="docs/architecture/authority-and-runtime-boundary.md" lines=271:275
 @source arch-recovery title="恢复的归属" path="docs/architecture/authority-and-runtime-boundary.md" lines=278:289
 @source arch-commit title="提交、预热、交接、重新绑定" path="docs/architecture/authority-and-runtime-boundary.md" lines=325:339
@@ -338,7 +338,9 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 
 代理在 2026 年 7 月发布 1.0.0，12 月发布 8.0.13，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-8013)下面列出其中二十六个版本，它们改变了客户端或运维方遇到的行为。
 
-8.0.2 到 8.0.11 这十个版本里，有九个只改动了发布流程、仓库工具、文档和依赖的锁定版本。[](source:changelog-802)[](source:changelog-809)[](source:changelog-8011)8.0.3 还去掉了对 Python 3.12 和 3.13 的支持。[](source:changelog-803)这九个版本都没有改变客户端或运维方遇到的行为，所以不在时间线上。8.0.10 让发往冷却中上游源站的请求在读取请求体之前就被拒绝，时间线列出了它。[](source:changelog-8010)
+8.0.2 到 8.0.13 这十二个版本里，有九个只改动了发布流程、仓库工具、文档和依赖的锁定版本。[](source:changelog-802)[](source:changelog-809)[](source:changelog-8011)8.0.3 还去掉了对 Python 3.12 和 3.13 的支持。[](source:changelog-803)这九个版本都没有改变客户端或运维方遇到的行为，所以不在时间线上。
+
+8.0.10 让发往冷却中上游源站的请求在读取请求体之前就被拒绝。8.0.12 对加密委托的拒绝先做一次降级重试，8.0.13 给 JSON 文档加了缩进。时间线列出了这三个版本。[](source:changelog-8010)[](source:changelog-8012)[](source:changelog-8013)
 
 @diagram timeline id=history source=history.timeline.json title="这个代理怎样走到今天"
 

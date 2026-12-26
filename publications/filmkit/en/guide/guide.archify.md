@@ -12,6 +12,7 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source readme-what title="What Film Kit does" path="README.md" lines=3:3
 @source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=50:51
 @source withdrawn-fps title="A script declares no frame rate" path="src/filmkit/withdrawn.py" lines=170:175
+@source withdrawn-uncaptioned title="The uncaptioned picture is drawn from its own stage" path="src/filmkit/withdrawn.py" lines=305:305
 @source spec-sound title="Sample rate and program level" path="src/filmkit/specification.py" lines=10:21
 @source sample-declaration title="The sample film's declaration" path="examples/sample-film/content/film.toml" lines=6:29
 @source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1561:1565
@@ -160,15 +161,15 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source renderer-pin title="The pinned canvas build" path="src/filmkit/picture/renderer.py" lines=54:69
 @source released-record title="What the engine was released on" path="src/filmkit/released.json" lines=7:10
 @source receipt-renderer title="A receipt of another renderer" path="src/filmkit/picture/renderer.py" lines=186:198
-@source render-receipt title="What a render receipt names" path="src/filmkit/picture/renderer.py" lines=329:367
+@source render-receipt title="What a render receipt names" path="src/filmkit/picture/renderer.py" lines=359:416
 @source encoding title="The pictures' encoding" path="src/filmkit/picture/encoding.py" lines=1:22
 @source faces-doc title="One reader of the faces" path="src/filmkit/picture/faces.py" lines=1:15
 @source subsets-doc title="A film's font subsets" path="src/filmkit/picture/subsets.py" lines=1:13
 @source browser-doc title="The browser of the checks" path="src/filmkit/picture/browser.py" lines=1:7
 @source stage title="Staging the picture" path="src/filmkit/picture/rendering.py" lines=247:309
 @source render-gate title="A render needs a passing gate" path="src/filmkit/picture/rendering.py" lines=460:486
-@source render title="Rendering the picture" path="src/filmkit/picture/rendering.py" lines=456:473
-@source validate title="Validating the picture" path="src/filmkit/picture/rendering.py" lines=514:541
+@source render title="Rendering the picture" path="src/filmkit/picture/rendering.py" lines=489:518
+@source validate title="Validating the picture" path="src/filmkit/picture/rendering.py" lines=555:576
 @source equivalence-doc title="Only the captions differ" path="src/filmkit/picture/equivalence.py" lines=1:41
 @source qualification-doc title="Qualifying the renderer" path="src/filmkit/picture/qualification.py" lines=1:37
 @source preview-doc title="A stretch previewed" path="src/filmkit/picture/preview.py" lines=1:25
@@ -257,7 +258,7 @@ Each verb runs in the film's folder. A target of `filmkit build` names a node fo
 | step-route-select | Select the takes | The node `select` binds each recording and its alignment to the current script, cast and narrator reference. It refuses a recording that breaks the film's pause limits or says a declared term unlike its reference.[](source:selection)[](source:speech-refusals) It also refuses a term's reference whose first vowel is more open than the median of the edition's other occurrences.[](source:terms-median) | route-flow | route-select |
 | step-route-assemble | Assemble the sound | The assembly designs the pauses, levels each thought, segment and chapter, and reaches the program level with one gain. It refuses the laid-out soundtrack for an unmarked pause above the film's limit or a declared term said unlike its reference.[](source:assembly-doc)[](source:clip-levels)[](source:program-gain) The edition's runtime is the laid-out speech, gaps, closing quiet and credits, rounded up to a whole second.[](source:assembly-doc) The node `check-sound` then judges the assembled soundtrack, and refuses a segment under the film's clarity floor, an abrupt or cut ending and a stopped phrase.[](source:sound-gate) | route-flow | route-assemble |
 | step-route-gate | Check the picture | `check-picture` audits every frame, each label's sync, motion, the detail of single lines, strokes and names, and the uncaptioned stage's mass, then writes the gate record.[](source:gate-doc)[](source:detail-gates-doc) With spacing floors declared, it also gates each pair of labels, or a label and a mark, closer at rest than its floor.[](source:spacing-doc)[](source:spacing-audit) The sync audit judges each line or part of a name against its own words, the same way it judges the name.[](source:sync-doc) | route-flow | route-gate |
-| step-route-render | Stage, render | The captioned and the uncaptioned picture are each staged from their own stage. The engine's renderer draws each on a native canvas only after a passing gate record.[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc) The derived picture is withdrawn: the loader refuses `uncaptioned_picture`, and each film is encoded from the picture it shows. | route-flow | route-render |
+| step-route-render | Stage, render | The captioned and the uncaptioned picture are each staged from their own stage. The engine's renderer draws each on a native canvas only after a passing gate record.[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc) The derived picture is withdrawn: the loader refuses `uncaptioned_picture`, and each film is encoded from the picture it shows.[](source:withdrawn-uncaptioned) | route-flow | route-render |
 | step-route-compare | Compare the pictures | `compare-pictures` decodes nothing. After the caption proof states the caption band, it compares both pictures' per-frame digests of the rows outside the band. It also refuses a frame whose inside-band digest differs from both its neighbours' while they agree.[](source:equivalence-doc) | route-flow | route-compare |
 | step-route-package | Package the films | FFmpeg muxes each film's picture, with captions or without, with the soundtrack and chapters; each film is checked before it is linked into place.[](source:package-doc)[](source:package-film) | route-flow | route-package |
 | step-route-verify | Verify every input | The verifier reads and decodes what no run record states, once the records pass. It checks the narration's content, the pictures' equivalence, the captioned picture's geometry record, all four decoded films and the review. Where the host has `mdimport`, it also reads back the keywords and authors Spotlight imports from each film.[](source:verification-doc)[](source:verify-spotlight) It refuses an edition whose 1080p captioned film has no passing still scan from the node `scan-film`, and delivery asks the same.[](source:verification-doc)[](source:film-scan) | route-flow | route-verify |

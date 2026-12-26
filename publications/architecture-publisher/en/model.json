@@ -1014,7 +1014,7 @@
       "id": "overview",
       "title": "One build, end to end",
       "question": "Which parts does one build pass through, from the author's model to a published delivery?",
-      "summary": "The author runs archpub build, and the delivery builder makes plates, the print edition, the page, and the data with its reader file. The reviewer runs compare, accept and verify; the Acceptance and publication stage sets a colophon page beside the delivery and copies only an accepted delivery to the publication root.",
+      "summary": "The author runs archpub build, and the delivery builder makes plates, the print edition, the page, and the data with its reader file. The reviewer runs compare, accept and verify; the Acceptance, release stage sets a colophon page beside the delivery and copies only an accepted delivery to the publication root.",
       "tiers": [
         {
           "id": "people",

@@ -93,7 +93,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | player                                                        | 播放器                               | `src/filmkit/delivery/player.py`; ddwg-film content/player.html                                                |
 | entry page; language page                                     | 入口页；语言选择页                   | `src/filmkit/delivery/player.py` (选择语言); `src/filmkit/delivery/folder.py`                                  |
 | picture                                                       | 画面                                 | `src/filmkit/picture/gates.py`; ETHOS film content/film-script.json (画面)                                     |
-| composition (picture composition)                             | 画面合成                             | `examples/sample-film/picture/film.js` (画面合成); `docs/film-layout.md`                                       |
+| composition (picture composition)                             | 画面合成                             | `examples/sample-film/picture/film/playback.js` (画面合成); `docs/film-layout.md`                              |
 | gate; gate record                                             | 门禁；门禁记录                       | `src/filmkit/picture/gates.py`                                                                                 |
 | audit; frame, sync, motion audit                              | 检测；逐帧、同步、动效检测           | `src/filmkit/picture/gates.py`; `src/filmkit/picture/sync_audit.py`                                            |
 | ghosts, stalls, pops, jumps, dash snaps                       | 残影、停滞、突现、跳变、虚线突变     | `src/filmkit/picture/motion-audit.mjs`                                                                         |
@@ -105,8 +105,6 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | validate                                                      | 校验                                 | `src/filmkit/picture/rendering.py`                                                                             |
 | still picture; still scan                                     | 静止画面；扫描                       | `src/filmkit/picture/still_scan.py`                                                                            |
 | equivalence (captions only differ)                            | 等效性                               | `src/filmkit/picture/equivalence.py`                                                                           |
-| one-frame fault; every frame                                  | 单帧故障；逐帧                       | `src/filmkit/picture/faults.py`                                                                                |
-| edge sliver; bound; levels apart                              | 边缘细条；限值；相差的级数           | `src/filmkit/picture/slivers.py`                                                                               |
 | version (a film's, from its `VERSION`)                        | 版本号                               | `src/filmkit/delivery/packaging.py`                                                                            |
 | headless; canvas stand-in                                     | 无头；canvas 替身                    | `src/filmkit/picture/headless-composition.mjs`; `src/filmkit/picture/metrics.py`                               |
 | advance widths; faces, fonts                                  | 步进宽度；字体                       | `src/filmkit/picture/metrics.py`                                                                               |
@@ -174,9 +172,7 @@ a film (中文版, 英文版); 版本 stays reserved for a software version. Com
 | exception (a finding the film declares)                       | 例外                                 | `src/filmkit/picture/detail_gates.py`                                                                          |
 | run far off centre                                            | 大幅偏离中心的时段                   | `src/filmkit/picture/detail_gates.py`                                                                          |
 | spacing floor (around a label at rest)                        | 间距下限                             | `src/filmkit/picture/spacing_gates.py`; `src/filmkit/picture/frame-audit/spacing.mjs`                          |
-| derive; derivation; derivation's receipt                      | 派生；派生记录                       | `src/filmkit/picture/derivation.py`                                                                            |
-| ground (the picture holds in its caption band)                | 底色                                 | `src/filmkit/picture/ground.py`                                                                                |
-| capture; software capture                                     | 捕获方式；软件捕获                   | `src/filmkit/withdrawn.py`; `src/filmkit/picture/derivation.py`                                                |
+| capture; software capture                                     | 捕获方式；软件捕获                   | `src/filmkit/withdrawn.py`                                                                                     |
 | qualify (the renderer); qualification                         | 鉴定                                 | `src/filmkit/picture/qualification.py`                                                                         |
 | geometry check; geometry record                               | 几何检查；几何检查记录               | `src/filmkit/picture/geometry-check.mjs`; `src/filmkit/graph/chain.py`                                         |
 | draft (an edition's 10 fps draft)                             | 草稿                                 | `src/filmkit/picture/draft.py`                                                                                 |

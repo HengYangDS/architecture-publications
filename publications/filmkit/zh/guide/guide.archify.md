@@ -12,6 +12,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source readme-what title="Film Kit 做什么" path="README.md" lines=3:3
 @source spec-rate title="帧率" path="src/filmkit/film.py" lines=50:51
 @source withdrawn-fps title="脚本不声明帧率" path="src/filmkit/withdrawn.py" lines=170:175
+@source withdrawn-uncaptioned title="无字幕画面从自己的那份组装绘制" path="src/filmkit/withdrawn.py" lines=305:305
 @source spec-sound title="采样率与节目响度" path="src/filmkit/specification.py" lines=10:21
 @source sample-declaration title="样例影片的声明" path="examples/sample-film/content/film.toml" lines=6:29
 @source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1561:1565
@@ -160,15 +161,15 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 @source renderer-pin title="指定构建版本的 canvas" path="src/filmkit/picture/renderer.py" lines=54:69
 @source released-record title="引擎发布时依据的记录" path="src/filmkit/released.json" lines=7:10
 @source receipt-renderer title="别的渲染器留下的渲染记录" path="src/filmkit/picture/renderer.py" lines=186:198
-@source render-receipt title="渲染记录写明什么" path="src/filmkit/picture/renderer.py" lines=329:367
+@source render-receipt title="渲染记录写明什么" path="src/filmkit/picture/renderer.py" lines=359:416
 @source encoding title="画面的编码" path="src/filmkit/picture/encoding.py" lines=1:22
 @source faces-doc title="字体只由一处读取" path="src/filmkit/picture/faces.py" lines=1:15
 @source subsets-doc title="影片的字体子集" path="src/filmkit/picture/subsets.py" lines=1:13
 @source browser-doc title="各项检查所用的浏览器" path="src/filmkit/picture/browser.py" lines=1:7
 @source stage title="画面的组装" path="src/filmkit/picture/rendering.py" lines=247:309
 @source render-gate title="渲染须有通过的门禁" path="src/filmkit/picture/rendering.py" lines=460:486
-@source render title="渲染画面" path="src/filmkit/picture/rendering.py" lines=456:473
-@source validate title="校验画面" path="src/filmkit/picture/rendering.py" lines=514:541
+@source render title="渲染画面" path="src/filmkit/picture/rendering.py" lines=489:518
+@source validate title="校验画面" path="src/filmkit/picture/rendering.py" lines=555:576
 @source equivalence-doc title="只在字幕上不同" path="src/filmkit/picture/equivalence.py" lines=1:41
 @source qualification-doc title="鉴定渲染器" path="src/filmkit/picture/qualification.py" lines=1:37
 @source preview-doc title="预览一段画面" path="src/filmkit/picture/preview.py" lines=1:25
@@ -257,7 +258,7 @@ Film Kit 从影片自己的仓库重建各个语言版，影片声明的每种�
 | step-route-select | 选定录音 | 节点 `select` 把每份录音文件及其对齐结果，绑定到当前的脚本、配音设定和旁白参考录音。若录音文件超出影片的停顿上限，或已声明术语读得与参照处不同，就拒绝这份录音文件。[](source:selection)[](source:speech-refusals)术语参照处的首个元音若比本语言版其他各处的中位数开口更大，也会被拒绝。[](source:terms-median) | route-flow | route-select |
 | step-route-assemble | 拼接音轨 | 拼接步骤设计停顿，匹配每个意群、段落和章节的响度，并用一次增益达到节目响度。若排好的音轨里有超出影片上限的无标点停顿，或已声明术语读得与参照处不同，拼接步骤就拒绝这条音轨。[](source:assembly-doc)[](source:clip-levels)[](source:program-gain)语言版的片长是排好的语音、间隔、结尾静音和片尾字幕之和，向上取整到整秒。[](source:assembly-doc)随后节点 `check-sound` 检查拼好的音轨。段落清晰度低于影片声明的下限、收尾突兀或被截断、短语戛然而止，都会被拒绝。[](source:sound-gate) | route-flow | route-assemble |
 | step-route-gate | 检查画面 | `check-picture` 检测每一帧、每个标签的同步和动效，还检测单条线、逐步画出的线条和名称这三类细节。它还测量无字幕组装画面中的重心，然后写出门禁记录。[](source:gate-doc)[](source:detail-gates-doc)影片若声明了间距下限，静止时两个标签之间、标签与标记之间的间距小于下限，也算门禁问题。[](source:spacing-doc)[](source:spacing-audit)同步检测把名称的每一行、每一部分都对照它自己的词句，判法与整个名称相同。[](source:sync-doc) | route-flow | route-gate |
-| step-route-render | 组装、渲染 | 带字幕画面和无字幕画面各自从自己的那份组装；门禁记录写明通过之后，引擎的渲染器才在原生 canvas 上分别绘制。[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc)派生画面已撤下：加载器拒绝 `uncaptioned_picture`，每部影片都由它实际显示的画面编码。| route-flow | route-render |
+| step-route-render | 组装、渲染 | 带字幕画面和无字幕画面各自从自己的那份组装；门禁记录写明通过之后，引擎的渲染器才在原生 canvas 上分别绘制。[](source:stage)[](source:render-gate)[](source:render)[](source:renderer-doc)派生画面已撤下：加载器拒绝 `uncaptioned_picture`，每部影片都由它实际显示的画面编码。[](source:withdrawn-uncaptioned)| route-flow | route-render |
 | step-route-compare | 比对两份画面 | `compare-pictures` 不解码任何画面。字幕证明给出字幕带之后，它比对两份画面每帧在字幕带之外各行的摘要。某一帧带内摘要与相邻两帧都不同、而相邻两帧彼此相同时，拒绝这一帧。[](source:equivalence-doc) | route-flow | route-compare |
 | step-route-package | 打包成片 | FFmpeg 把每部成片的画面（带字幕或无字幕）与音轨和章节封装在一起；每部成片都先检查，再链接到位。[](source:package-doc)[](source:package-film) | route-flow | route-package |
 | step-route-verify | 核验每个输入 | 运行记录通过之后，核验器才读取并解码记录没有写明的内容。检查范围包括旁白内容、两份画面是否等效、带字幕画面的几何检查记录、解码后全部四部成片和评审。主机上有 `mdimport` 时，还读回 Spotlight 从每部成片导入的关键词和作者。[](source:verification-doc)[](source:verify-spotlight)1080p 带字幕观看版没通过节点 `scan-film` 的静止画面扫描，核验和交付都拒绝这个语言版。[](source:verification-doc)[](source:film-scan) | route-flow | route-verify |

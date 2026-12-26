@@ -29,7 +29,7 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source readme-evidence title="Runtime evidence" path="README.md" lines=374:384
 @source arch-authority title="Who owns which state" path="docs/architecture/authority-and-runtime-boundary.md" lines=40:50
 @source arch-projection title="What the projection removes" path="docs/architecture/authority-and-runtime-boundary.md" lines=232:245
-@source arch-agent title="Encrypted agent messages" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:263
+@source arch-agent title="Encrypted agent messages" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:265
 @source arch-live title="The live-response boundary" path="docs/architecture/authority-and-runtime-boundary.md" lines=271:275
 @source arch-recovery title="Recovery ownership" path="docs/architecture/authority-and-runtime-boundary.md" lines=278:289
 @source arch-commit title="Commit, prewarm, handoff, rebind" path="docs/architecture/authority-and-runtime-boundary.md" lines=325:339

@@ -3,7 +3,7 @@
 ## 1. Fit the sheet's fixed columns
 
 - [x] 1.1 Shorten every kind word wider than 72 pt and every part name wider than 118.5 pt in the ten models of
-      the five works, and every relation line wider than its column; bundle or trim each relation schedule past
+      the five works and the English model of architecture-publisher, and every relation line wider than its column; bundle or trim each relation schedule past
       sixteen entries. Done when all twelve models pass the fixed-column check with no `plates_text_wider`,
       `plates_relations_wider` or `plates_schedule_over` refusal.
       (Met: all twelve models build with `house: drawing` against architecture-publisher 4011ab0a: ok, no refusal.)
@@ -49,8 +49,9 @@
 - [x] 7.1 Each work's README names its new pin and file count; `CHANGELOG.md` `[Unreleased]` records the
       re-pins and the shortened inputs. Done when `mise run check` passes.
       (Met: READMEs and term tables name the new pins and counts; `[Unreleased]` has both bullets; `mise run check` passes.)
-- [ ] 7.2 One reader other than the writer reads every changed passage in both languages and settles each
+- [x] 7.2 One reader other than the writer reads every changed passage in both languages and settles each
       finding. Done when findings are settled and both checks still pass.
+      (Met: an independent reviewer read ba3440d..2a849d5; its 16 findings are settled in the next commit; the ten model checks, six term-table source checks and `mise run check` pass.)
 
 ## Workflow follow-up
 
