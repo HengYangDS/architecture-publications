@@ -169,15 +169,15 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 82,
-          "end_line": 88,
+          "line": 80,
+          "end_line": 86,
           "label": "演进"
         }
       ]
     },
     {
       "id": "tp-grow",
-      "label": "职级、绩效档位与成长",
+      "label": "职级、档位与成长",
       "sublabel": "评定、晋升",
       "parent": "tp-collab",
       "sources": [
@@ -196,8 +196,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 102,
-          "end_line": 113,
+          "line": 100,
+          "end_line": 111,
           "label": "维护"
         }
       ]
@@ -210,8 +210,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 111,
-          "end_line": 112,
+          "line": 109,
+          "end_line": 110,
           "label": "决策"
         }
       ]
@@ -224,8 +224,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 109,
-          "end_line": 110,
+          "line": 107,
+          "end_line": 108,
           "label": "贡献指南"
         }
       ]

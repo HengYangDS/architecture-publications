@@ -89,8 +89,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/protocol/replay/projection.py",
-          "line": 96,
-          "end_line": 98,
+          "line": 100,
+          "end_line": 102,
           "label": "Store"
         }
       ]
@@ -117,8 +117,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/protocol/replay/input.py",
-          "line": 384,
-          "end_line": 395,
+          "line": 389,
+          "end_line": 400,
           "label": "投递"
         }
       ]
@@ -136,8 +136,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/protocol/replay/projection.py",
-          "line": 99,
-          "end_line": 101,
+          "line": 103,
+          "end_line": 105,
           "label": "绑定"
         }
       ]
@@ -156,8 +156,8 @@
         },
         {
           "path": "src/openai_responses_proxy/protocol/replay/projection.py",
-          "line": 103,
-          "end_line": 110,
+          "line": 107,
+          "end_line": 114,
           "label": "Include"
         }
       ]
@@ -184,8 +184,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/protocol/replay/content.py",
-          "line": 121,
-          "end_line": 128,
+          "line": 143,
+          "end_line": 150,
           "label": "图像"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/protocol/replay/input.py",
-          "line": 486,
-          "end_line": 491,
+          "line": 493,
+          "end_line": 498,
           "label": "未知"
         }
       ]
@@ -231,8 +231,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/protocol/replay/items.py",
-          "line": 309,
-          "end_line": 314,
+          "line": 311,
+          "end_line": 316,
           "label": "孤立的输出"
         }
       ]

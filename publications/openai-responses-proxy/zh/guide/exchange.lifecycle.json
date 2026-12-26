@@ -17,8 +17,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/upstream.py",
-          "line": 351,
-          "end_line": 392,
+          "line": 378,
+          "end_line": 419,
           "label": "发送"
         }
       ]
@@ -31,8 +31,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/upstream.py",
-          "line": 414,
-          "end_line": 427,
+          "line": 441,
+          "end_line": 454,
           "label": "响应"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/downstream.py",
-          "line": 439,
-          "end_line": 459,
+          "line": 509,
+          "end_line": 529,
           "label": "结果未知"
         }
       ]
@@ -87,8 +87,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/relay/downstream.py",
-          "line": 424,
-          "end_line": 436,
+          "line": 494,
+          "end_line": 506,
           "label": "时限"
         }
       ]

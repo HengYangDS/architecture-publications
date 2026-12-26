@@ -17,8 +17,8 @@
       "sources": [
         {
           "path": "docs/guides/team-rollout.md",
-          "line": 15,
-          "end_line": 29,
+          "line": 14,
+          "end_line": 28,
           "label": "Maintainer"
         }
       ]
@@ -31,8 +31,8 @@
       "sources": [
         {
           "path": "docs/reference/product-concepts.md",
-          "line": 56,
-          "end_line": 59,
+          "line": 55,
+          "end_line": 58,
           "label": "Team file"
         }
       ]
@@ -46,8 +46,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 122,
-          "end_line": 142,
+          "line": 124,
+          "end_line": 144,
           "label": "Setup"
         }
       ]
@@ -74,8 +74,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 296,
-          "end_line": 302,
+          "line": 298,
+          "end_line": 304,
           "label": "Adapters"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 319,
-          "end_line": 322,
+          "line": 321,
+          "end_line": 324,
           "label": "Endpoints"
         }
       ]
@@ -102,8 +102,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 178,
-          "end_line": 183,
+          "line": 180,
+          "end_line": 185,
           "label": "Credentials"
         }
       ]

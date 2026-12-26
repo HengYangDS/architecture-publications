@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.48.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.53.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment and selection; and the runs of the narration command by Auditions and script edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "cf4af95b522a3aaeb6731a81f28e70c82522ab3f"
+    "revision": "df2e7f6d2cff296203547aecfec66e6317ff2f65"
   },
   "coverage": {
     "exclude": [
@@ -366,11 +366,11 @@
       "category": "security"
     },
     "narration": {
-      "label": "narration step",
+      "label": "narration",
       "category": "backend"
     },
     "step": {
-      "label": "production step",
+      "label": "stage",
       "category": "backend"
     },
     "adapter": {
@@ -401,7 +401,12 @@
         "refuses": "one stderr line, status 1, or 2 if it cannot finish",
         "retires": "a retired command or withdrawn option, in one line naming its replacement"
       },
-      "files": ["src/filmkit/graph/cli.py", "src/filmkit/retired.py"]
+      "files": [
+        "src/filmkit/graph/cli.py",
+        "src/filmkit/retired.py",
+        "src/filmkit/surface.py",
+        "src/filmkit/surface.mjs"
+      ]
     },
     {
       "id": "narration-command",
@@ -438,7 +443,8 @@
         "src/filmkit/film_picture.py",
         "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
-        "src/filmkit/languages/"
+        "src/filmkit/languages/",
+        "src/filmkit/adopt.py"
       ]
     },
     {
@@ -492,12 +498,13 @@
         "src/filmkit/narration/run_on.py",
         "src/filmkit/narration/retakes.py",
         "src/filmkit/narration/carry.py",
-        "src/filmkit/narration/jobs.py"
+        "src/filmkit/narration/jobs.py",
+        "src/filmkit/narration/qualification.py"
       ]
     },
     {
       "id": "auditions",
-      "label": "Auditions and script edits",
+      "label": "Auditions and edits",
       "kind": "narration",
       "details": {
         "auditions": "other seeds of a thought, proposing one that passes",
@@ -539,7 +546,7 @@
     },
     {
       "id": "alignment",
-      "label": "Alignment and selection",
+      "label": "Alignment, selection",
       "kind": "narration",
       "details": {
         "aligns": "each recording to its exact text with the pinned forced aligner",
@@ -656,7 +663,7 @@
         "runs": "the composition headlessly on a canvas stand-in",
         "measures": "layout, legibility, balance, type, spacing, motion and detail",
         "compares": "uncaptioned frames against captioned ones less captions",
-        "proves": "a derived picture's painted rows hold only captions",
+        "proves": "before any render, that a picture differs from its captioned one only by captions and states the caption band",
         "weighs": "each scene's lit mass, and speech over too dark a stage"
       },
       "files": [
@@ -670,7 +677,6 @@
         "src/filmkit/picture/seat-marks.mjs",
         "src/filmkit/picture/rules/",
         "src/filmkit/picture/caption-equivalence.mjs",
-        "src/filmkit/picture/band-audit.mjs",
         "src/filmkit/picture/anchor-reads.mjs",
         "src/filmkit/picture/mass-audit.mjs"
       ]
@@ -706,13 +712,12 @@
         "stages": "data, script, style and fonts bound in stage.json",
         "cuts": "font subsets to drawn characters",
         "reads": "@font-face rules once, refusing by name a rule canvas cannot hold",
-        "renders": "both pictures, the uncaptioned unless derived, after a passing gate",
-        "derives": "the uncaptioned picture in one x264 encode, for an edition declaring it derived, from a picture of the pinned canvas",
+        "renders": "both pictures, each from its own stage, after a passing gate",
         "validates": "each receipt's canvas, frames, size, keyframes",
         "qualifies": "the renderer by a second render, row for row",
         "scans": "for speech over still pictures",
         "previews": "a gated stretch at 1080p with sound, unless only audited",
-        "compares": "both pictures, letting only captions and in-bound edge slivers differ"
+        "compares": "both pictures by per-frame digests outside and inside the caption band"
       },
       "files": [
         "src/filmkit/picture/__init__.py",
@@ -720,18 +725,16 @@
         "src/filmkit/picture/still_scan.py",
         "src/filmkit/picture/still_record.py",
         "src/filmkit/picture/equivalence.py",
-        "src/filmkit/picture/faults.py",
-        "src/filmkit/picture/slivers.py",
         "src/filmkit/picture/draft.py",
         "src/filmkit/picture/preview.py",
-        "src/filmkit/picture/repair.py",
-        "src/filmkit/picture/derivation.py",
-        "src/filmkit/picture/ground.py",
         "src/filmkit/picture/qualification.py",
         "src/filmkit/picture/faces.py",
         "src/filmkit/picture/subsets.py",
         "src/filmkit/picture/template.py",
-        "src/filmkit/picture/errors.py"
+        "src/filmkit/picture/errors.py",
+        "src/filmkit/picture/compose.mjs",
+        "src/filmkit/picture/composition.py",
+        "src/filmkit/picture/library/"
       ]
     },
     {
@@ -795,7 +798,8 @@
       "files": [
         "src/filmkit/delivery/reproduction.py",
         "src/filmkit/delivery/release.py",
-        "src/filmkit/delivery/clean_clone.py"
+        "src/filmkit/delivery/clean_clone.py",
+        "src/filmkit/delivery/publish.py"
       ]
     },
     {
@@ -808,7 +812,7 @@
         "refuses": "a destination it must not fill, or an edition failing its still scan or with a disputed reading unheard, before changing anything",
         "reads": "the entry page and players in a real browser before rsync"
       },
-      "files": ["src/filmkit/delivery/folder.py"]
+      "files": ["src/filmkit/delivery/folder.py", "src/filmkit/delivery/changelog.py"]
     },
     {
       "id": "review",
@@ -861,7 +865,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.48.0, from VERSION",
+        "version": "0.53.0, from VERSION",
         "depends": "fontTools 4.69.1, mlx-audio 0.6.8, NumPy and four more",
         "records": "npm, Python and Vale versions in released.json",
         "offers": "filmkit.api and picture/testing.mjs to a film's tests"
@@ -911,7 +915,7 @@
     },
     {
       "id": "reviewer",
-      "label": "Independent reviewer",
+      "label": "Outside reviewer",
       "kind": "reviewer",
       "details": {
         "scores": "each edition on the film's declared dimensions"
@@ -1072,7 +1076,7 @@
       "id": "auditions-alignment",
       "from": "auditions",
       "to": "alignment",
-      "label": "reads the receipt, loads the recognizer",
+      "label": "reads receipts, loads the recognizer",
       "files": ["src/filmkit/narration/audition.py"]
     },
     {
@@ -1254,14 +1258,14 @@
       "id": "tool-runner-picture-rendering",
       "from": "tool-runner",
       "to": "picture-rendering",
-      "label": "takes the declared fonts",
+      "label": "takes fonts",
       "files": ["src/filmkit/picture/metrics.py"]
     },
     {
       "id": "tool-runner-native-renderer",
       "from": "tool-runner",
       "to": "native-renderer",
-      "label": "requires the canvas version",
+      "label": "requires canvas",
       "files": ["src/filmkit/tools.py"]
     },
     {
@@ -1301,8 +1305,6 @@
         "src/filmkit/picture/rendering.py",
         "src/filmkit/picture/draft.py",
         "src/filmkit/picture/qualification.py",
-        "src/filmkit/picture/derivation.py",
-        "src/filmkit/picture/repair.py",
         "src/filmkit/picture/preview.py"
       ]
     },
@@ -1403,13 +1405,6 @@
       "to": "verification",
       "label": "accepts the published review",
       "files": ["src/filmkit/delivery/reproduction.py", "src/filmkit/delivery/release.py"]
-    },
-    {
-      "id": "picture-rendering-host-tools",
-      "from": "picture-rendering",
-      "to": "host-tools",
-      "label": "decodes every frame",
-      "files": ["src/filmkit/picture/faults.py"]
     },
     {
       "id": "reproduction-host-tools",
@@ -1527,7 +1522,7 @@
       "id": "reproduction-build-graph",
       "from": "reproduction",
       "to": "build-graph",
-      "label": "measures the comparison, verifies the build",
+      "label": "compares and verifies the build",
       "files": ["src/filmkit/delivery/reproduction.py", "src/filmkit/delivery/release.py"]
     },
     {
@@ -1622,13 +1617,12 @@
       "members": [
         "narration-command",
         "thought-takes",
-        "alignment",
         "auditions",
         "take-judgment",
         "child-processes",
         "supply",
-        "speech-models",
-        "renderer"
+        "renderer",
+        "speech-stack"
       ]
     },
     {
@@ -1656,13 +1650,11 @@
         "picture-gate",
         "tool-runner",
         "picture-audits",
-        "browser-checks",
-        "picture-rendering",
-        "native-renderer",
-        "renderer",
         "engine-package",
         "media-probe",
-        "host-tools"
+        "host-tools",
+        "browser-checks",
+        "renderer-stack"
       ]
     },
     {
@@ -1688,5 +1680,17 @@
     }
   ],
   "license": "MIT",
-  "style": "style.json"
+  "style": "style.json",
+  "groups": [
+    {
+      "id": "renderer-stack",
+      "label": "Render and browser",
+      "members": ["picture-rendering", "native-renderer", "renderer"]
+    },
+    {
+      "id": "speech-stack",
+      "label": "Speech, alignment",
+      "members": ["alignment", "speech-models"]
+    }
+  ]
 }

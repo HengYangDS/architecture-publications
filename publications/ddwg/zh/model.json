@@ -6,7 +6,7 @@
   "title": "数据部门工作指南",
   "question": "怎样把读者引到某项工作适用的规则？指南要改，又怎样提出、检查和发布？",
   "summary": "一张任务地图把每个工作问题引到八个主题之一，章程居首。仓库对读者、引用方和维护者的承诺写在三份 OpenSpec 能力规格里；贡献指南管改动的路径，每项改动都由已安装的 ETHOS 准入、核验并发布，各平台凭各自的证据算发布。",
-  "scope": "v11.1.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
+  "scope": "v11.2.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出两类文件：一类生成、安装或运行对方组件，另一类用链接、写明的路径或需求把读者引到对方、把职责交给对方或约束对方。",
     "八个主题之间只画指向章程的链接；指回入口、任务地图或贡献指南的链接，以及别的文档已经给出的指引，都不画。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "0d873cf7ec6a9da371328d8bf1810e953eb0cc0b"
+    "revision": "938985fa903b9c2301e12ee76c384e5d4ce84349"
   },
   "coverage": {
     "exclude": [
@@ -193,7 +193,7 @@
       {
         "title": "版本",
         "items": [
-          ["VERSION", "11.1.0，唯一的发布标识；变更日志跟着它走"],
+          ["VERSION", "11.2.0，唯一的发布标识；变更日志跟着它走"],
           ["标签", "已签名的 vX.Y.Z，与 VERSION 和对应的变更日志条目一致"]
         ],
         "view": "release"
@@ -247,7 +247,7 @@
       "category": "backend"
     },
     "workspace": {
-      "label": "OpenSpec 工作空间",
+      "label": "OpenSpec",
       "category": "messagebus"
     },
     "spec": {
@@ -255,7 +255,7 @@
       "category": "security"
     },
     "declaration": {
-      "label": "ETHOS 声明",
+      "label": "ETHOS",
       "category": "security"
     },
     "identity": {
@@ -275,7 +275,7 @@
       "category": "external"
     },
     "peer": {
-      "label": "代码托管平台",
+      "label": "代码托管",
       "category": "external"
     }
   },
@@ -392,7 +392,7 @@
     },
     {
       "id": "grow",
-      "label": "职级、绩效档位与成长",
+      "label": "职级、档位与成长",
       "kind": "topic",
       "details": {
         "负责": "八个职级、S 到 D 绩效档位、评定和晋升，以及委托下一职级的责任"
@@ -404,7 +404,7 @@
       "label": "决策记录",
       "kind": "record",
       "details": {
-        "收录": "DR-0001、DR-0004、DR-0005、DR-0006、DR-0007 和 DR-0008，DR-0002 和 DR-0003 留在 Git 里"
+        "收录": "DR-0001、DR-0004、DR-0005、DR-0006、DR-0007、DR-0008 和 DR-0009，DR-0002 和 DR-0003 留在 Git 里"
       },
       "files": ["docs/decisions/"]
     },
@@ -415,7 +415,7 @@
       "details": {
         "负责": "改动的路径：编辑、检查、核验、落地、发布和撤下"
       },
-      "files": ["CONTRIBUTING.md"]
+      "files": ["CONTRIBUTING.md", "docs/guides/"]
     },
     {
       "id": "security",
@@ -486,7 +486,7 @@
       "label": "版本号与变更日志",
       "kind": "identity",
       "details": {
-        "版本": "11.1.0",
+        "版本": "11.2.0",
         "遵循": "语义化版本和 Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -496,7 +496,7 @@
       "label": "工具安装",
       "kind": "input",
       "details": {
-        "锁定": "经 Mise 及其锁文件锁定 ETHOS 0.2.0-beta.16"
+        "锁定": "经 Mise 及其锁文件锁定 ETHOS 0.2.0-beta.17"
       },
       "files": [".config/mise/"]
     },

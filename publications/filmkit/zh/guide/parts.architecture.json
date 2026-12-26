@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 527,
-          "end_line": 606,
+          "line": 542,
+          "end_line": 621,
           "label": "Assemble"
         }
       ]
@@ -142,8 +142,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/verification.py",
-          "line": 391,
-          "end_line": 437,
+          "line": 392,
+          "end_line": 438,
           "label": "Verify"
         }
       ]

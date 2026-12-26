@@ -7,7 +7,7 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 - [Every effect is compiled, judged, freshly admitted and applied by exact compare-and-swap](block:p-plan).[](source:invariants)
 - [Each kind of evidence proves only its own plane](block:p-evidence), so local proof is not anti-forgery assurance.[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0-beta.16 · commit 22693c1 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0 · commit 4521849 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
 @meta locale=en style=editorial feedback_links=false
 @source kernel title="The kernel" path="README.md" lines=98:105
 @source native title="What stays native" path="README.md" lines=24:27
@@ -19,16 +19,16 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source promise title="The promise" path="docs/governance/product-design-contract.md" lines=48:54
 @source root-constraint title="Root constraint" path="docs/governance/product-design-contract.md" lines=61:71
 @source custom-code title="Where ETHOS writes its own code" path="docs/governance/product-design-contract.md" lines=74:82
-@source carrier title="OpenSpec, the only intent carrier" path="docs/governance/product-design-contract.md" lines=137:146
-@source continuation title="One next action" path="docs/governance/product-design-contract.md" lines=195:201
-@source reconcile title="One reconciler for every lane" path="docs/governance/product-design-contract.md" lines=275:277
-@source new-entity title="Three questions before a new entity" path="docs/governance/product-design-contract.md" lines=322:333
+@source carrier title="OpenSpec, the only intent carrier" path="docs/governance/product-design-contract.md" lines=199:208
+@source continuation title="One next action" path="docs/governance/product-design-contract.md" lines=257:263
+@source reconcile title="One reconciler for every lane" path="docs/governance/product-design-contract.md" lines=337:339
+@source new-entity title="Three questions before a new entity" path="docs/governance/product-design-contract.md" lines=384:395
 @source surfaces title="The public surfaces" path="docs/governance/adoption-contract.md" lines=47:57
 @source experience title="Experience as a kernel property" path="docs/governance/adoption-contract.md" lines=59:71
-@source planes title="Evidence planes" path="docs/governance/product-design-contract.md" lines=366:371
-@source independent title="When independent verification applies" path="docs/governance/product-design-contract.md" lines=371:376
-@source non-authorizing title="Inputs, not authority" path="docs/governance/product-design-contract.md" lines=396:403
-@source invariants title="Invariants" path="docs/governance/product-design-contract.md" lines=445:462
+@source planes title="Evidence planes" path="docs/governance/product-design-contract.md" lines=428:433
+@source independent title="When independent verification applies" path="docs/governance/product-design-contract.md" lines=433:438
+@source non-authorizing title="Inputs, not authority" path="docs/governance/product-design-contract.md" lines=458:465
+@source invariants title="Invariants" path="docs/governance/product-design-contract.md" lines=507:524
 @source axioms title="Engineering axioms" path="system/axioms.md" lines=13:31
 @source service title="One application service" path="docs/plans/terminal-governance-product-design.md" lines=402:405
 @source recovery title="Recovery from repository evidence" path="docs/plans/terminal-governance-product-design.md" lines=420:422
@@ -63,9 +63,9 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source publish-preview title="The publication preview" path="docs/architecture/runner-and-mutation.md" lines=206:209
 @source publish title="Publication to each peer" path="docs/architecture/runner-and-mutation.md" lines=215:221
 @source verdict title="The closed verdict" path="docs/architecture/runner-and-mutation.md" lines=242:247
-@source proof-gates title="Packaged gates and a repository's own" path="docs/reference/command-plane.md" lines=366:370
-@source load-limit title="Readiness, then the host load" path="docs/reference/command-plane.md" lines=399:399
-@source standard-proof title="Full proof of a frozen head" path="docs/reference/command-plane.md" lines=372:375
+@source proof-gates title="Packaged gates and a repository's own" path="docs/reference/command-plane.md" lines=380:384
+@source load-limit title="Readiness, then the host load" path="docs/reference/command-plane.md" lines=413:413
+@source standard-proof title="Full proof of a frozen head" path="docs/reference/command-plane.md" lines=386:389
 @source blank-lines title="Blank lines by format" path="docs/reference/configuration.md" lines=197:213
 @source gates-floor title="The packaged proof sets" path="system/gates.toml" lines=5:7
 @source preflight title="The readiness tier before the tests" path="src/ethos/adapters/gates/runner.py" lines=334:366
@@ -75,43 +75,43 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 @source paradigm-context title="DR-0012: the drift that was found" path="docs/decisions/dr-0012-repository-paradigm.md" lines=21:34
 @source paradigm title="DR-0012: what the paradigm fixes" path="docs/decisions/dr-0012-repository-paradigm.md" lines=45:61
 @source paradigm-gap title="DR-0012: what a gap blocks" path="docs/decisions/dr-0012-repository-paradigm.md" lines=72:72
-@source paradigm-preview title="The paradigm repair's preview" path="src/ethos/repository/paradigm/repair.py" lines=70:71
-@source paradigm-next title="The next action of a paradigm report" path="src/ethos/repository/paradigm/repair.py" lines=144:149
+@source paradigm-preview title="The paradigm repair's preview" path="src/ethos/repository/paradigm/repair.py" lines=72:73
+@source paradigm-next title="The next action of a paradigm report" path="src/ethos/repository/paradigm/repair.py" lines=146:151
 @source list-rule title="The Markdown list rule" path="src/ethos/repository/paradigm/markdown_spacing.py" lines=1:9
 @source text-layout title="The canonical text layout" path="src/ethos/repository/paradigm/text_layout.py" lines=1:6
 @source package-docstring title="A package marker's docstring" path="src/ethos/repository/paradigm/packages.py" lines=1:5
 @source commitment title="Compiling the Commitment" path="src/ethos/adapters/openspec/commitment.py" lines=44:56
-@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=196:201
-@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=397:406
-@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=254:267
+@source commitment-class title="Commitment" path="src/ethos/contracts/semantic.py" lines=225:230
+@source facts-class title="Facts" path="src/ethos/contracts/semantic.py" lines=426:435
+@source attestation-class title="Attestation" path="src/ethos/contracts/semantic.py" lines=283:296
 @source plan-class title="TransitionPlan" path="src/ethos/contracts/plan.py" lines=181:193
 @source node-class title="PlanNode" path="src/ethos/contracts/plan.py" lines=46:54
 @source plan-inputs title="PlanInputs" path="src/ethos/contracts/plan.py" lines=91:98
-@source prewrite title="The prewrite guard" path="src/ethos/adapters/admission/prewrite.py" lines=116:148
-@source lane title="Starting a Work Lane" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=343:353
+@source prewrite title="The prewrite guard" path="src/ethos/adapters/admission/prewrite.py" lines=100:124
+@source lane title="Starting a Work Lane" path="src/ethos/adapters/mutation/lane_lifecycle/start.py" lines=283:293
 @source lane-status title="Inspecting a lane's status" path="src/ethos/application/lane/lifecycle.py" lines=44:46
 @source worktree-record title="One worktree in a lane's status" path="src/ethos/adapters/repo/status/workspace.py" lines=392:407
-@source hook title="One hook entry point" path="src/ethos/adapters/repo/hook/protocol.py" lines=22:35
+@source hook title="One hook entry point" path="src/ethos/adapters/repo/hook/protocol.py" lines=48:101
 @source staged-text title="The layout rules pre-commit admits" path="src/ethos/adapters/repo/hook/staged_text.py" lines=1:7
 @source proof title="The proof of one HEAD" path="src/ethos/adapters/mutation/proof.py" lines=415:420
-@source landing title="Landing on the candidate" path="src/ethos/adapters/mutation/landing.py" lines=55:68
+@source landing title="Landing on the candidate" path="src/ethos/adapters/mutation/landing.py" lines=58:71
 @source push title="An exact push to one peer" path="src/ethos/adapters/mutation/publication/execution.py" lines=43:54
 @source hosted-observe title="Observing hosted runs" path="src/ethos/application/publication/hosted.py" lines=1:5
 @source hosted-runs title="One read of a peer's runs" path="src/ethos/adapters/mutation/publication/hosted_runs.py" lines=1:8
 @source peers title="The declared peers" path=".ethos/release.toml" lines=12:25
 @source profile-declaration title="ETHOS's own profile" path=".ethos/profile.toml" lines=1:7
 @source python-range title="The supported Python versions" path="pyproject.toml" lines=1:7
-@source python-declared title="A repository's own Python version" path="src/ethos/contracts/paradigm/paradigm.toml" lines=675:687
-@source python-bound title="One lower bound in the version key" path="src/ethos/contracts/paradigm/declaration.py" lines=521:522
-@source python-carrier title="A value the carrier sets itself" path="src/ethos/contracts/paradigm/declaration.py" lines=150:151
-@source branch-roles title="The branch roles" path="src/ethos/contracts/paradigm/paradigm.toml" lines=81:88
-@source parameters title="Per-file ceilings and the gate deadline" path="src/ethos/contracts/paradigm/paradigm.toml" lines=123:162
+@source python-declared title="A repository's own Python version" path="src/ethos/contracts/paradigm/paradigm.toml" lines=777:789
+@source python-bound title="One lower bound in the version key" path="src/ethos/contracts/paradigm/declaration.py" lines=586:587
+@source python-carrier title="A value the carrier sets itself" path="src/ethos/contracts/paradigm/declaration.py" lines=151:152
+@source branch-roles title="The branch roles" path="src/ethos/contracts/paradigm/paradigm.toml" lines=86:93
+@source parameters title="Per-file ceilings and the gate deadline" path="src/ethos/contracts/paradigm/paradigm.toml" lines=128:167
 @source reporting title="Obligations that only report" path="src/ethos/contracts/paradigm/paradigm.toml" lines=10:20
-@source changelog-first title="0.1.0-alpha.1, the first entry" path="CHANGELOG.md" lines=3857:3863
-@source changelog-pinned title="0.2.0-beta.16, the pinned release" path="CHANGELOG.md" lines=15:179
-@source windows title="Windows removed" path="CHANGELOG.md" lines=635:643
+@source changelog-first title="0.1.0-alpha.1, the first entry" path="CHANGELOG.md" lines=4180:4186
+@source changelog-pinned title="0.2.0, the pinned release" path="CHANGELOG.md" lines=15:67
+@source windows title="Windows removed" path="CHANGELOG.md" lines=958:966
 @source host-refusal title="Refusing an unsupported host" path="src/ethos/adapters/host.py" lines=8:11
-@source quiet-host title="A quiet host skips an interval" path="src/ethos/adapters/gates/proof_slot.py" lines=175:177
+@source quiet-host title="A quiet host skips an interval" path="src/ethos/adapters/gates/proof_slot.py" lines=177:179
 @source structure-kept title="DR-0027: what each repository keeps" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=135:138
 @source structure-code title="DR-0027: no code before 0.2.0" path="docs/decisions/dr-0027-common-semantic-structure.md" lines=126:127
 
@@ -245,7 +245,7 @@ Each arrow points from a part to a part it calls.
 | step-lane | Work Lane | An owned branch and worktree whose Lease names who may write.[](source:lane)[](source:write-boundary) | parts-map | part-lane |
 | step-hooks | Hook protocol | Each native Git hook runs one admission under the selected runtime.[](source:hook)[](source:runtime) | parts-map | part-hooks |
 | step-proof | Proof Attestation | Binds one exact HEAD, and every worktree reads the same proof.[](source:proof)[](source:shared-proof) | parts-map | part-proof |
-| step-landing | Landing and acceptance | Lands on the candidate, then closeout promotes the proven head to accepted.[](source:landing)[](source:closeout) | parts-map | part-landing |
+| step-landing | Landing, acceptance | Lands on the candidate, then closeout promotes the proven head to accepted.[](source:landing)[](source:closeout) | parts-map | part-landing |
 | step-publication | Peer publication | Previews both peers, then pushes each with exact leases; it never claims the two move together.[](source:publish-preview)[](source:push)[](source:peers)[](source:publish) | parts-map | part-publication |
 
 ## What does a full proof run, and where does its time go? {#p-proof}
@@ -332,7 +332,7 @@ Four authored verses constrain its design.[](source:root-constraint) They ask to
 
 ## How did ETHOS get here? {#p-history}
 
-ETHOS's changelog opens with 0.1.0-alpha.1 on 2026-06-30 and reaches 0.2.0-beta.16 on 2026-12-17.[](source:changelog-first)[](source:changelog-pinned) Twenty-two 0.2.0 releases along the way changed what ETHOS does for the repositories it governs; each is labelled by its pre-release name.
+ETHOS's changelog opens with 0.1.0-alpha.1 on 2026-06-30 and reaches 0.2.0 on 2026-12-23.[](source:changelog-first)[](source:changelog-pinned) Twenty-four 0.2.0 releases along the way changed what ETHOS does for the repositories it governs; each pre-release is labelled by its name, and the stable 0.2.0 stands last.
 
 @diagram timeline id=history source=history.timeline.json title="How ETHOS got here"
 

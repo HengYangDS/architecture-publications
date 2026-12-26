@@ -67,7 +67,7 @@
     },
     {
       "id": "tp-decide",
-      "label": "Analysis and decisions",
+      "label": "Analysis, decisions",
       "sublabel": "frame, diagnose, compare",
       "parent": "tp-direction",
       "sources": [
@@ -94,7 +94,7 @@
     },
     {
       "id": "tp-data",
-      "label": "Data quality and adoption",
+      "label": "Quality and adoption",
       "sublabel": "qualify, change data",
       "parent": "tp-delivery",
       "sources": [
@@ -108,7 +108,7 @@
     },
     {
       "id": "tp-deliver",
-      "label": "Execution and delivery",
+      "label": "Execution, delivery",
       "sublabel": "check, verify, close",
       "parent": "tp-delivery",
       "sources": [
@@ -149,7 +149,7 @@
     },
     {
       "id": "tp-agent",
-      "label": "Human–AI collaboration",
+      "label": "Human–AI work",
       "sublabel": "delegate, check output",
       "parent": "tp-collab",
       "sources": [
@@ -163,21 +163,21 @@
     },
     {
       "id": "tp-evolve",
-      "label": "Practice and evolution",
+      "label": "Practice, evolution",
       "sublabel": "coach, improve practice",
       "parent": "tp-collab",
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 82,
-          "end_line": 88,
+          "line": 80,
+          "end_line": 86,
           "label": "Evolve"
         }
       ]
     },
     {
       "id": "tp-grow",
-      "label": "Grades, tiers and growth",
+      "label": "Grades, tiers, growth",
       "sublabel": "assess, promote",
       "parent": "tp-collab",
       "sources": [
@@ -196,8 +196,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 102,
-          "end_line": 113,
+          "line": 100,
+          "end_line": 111,
           "label": "Maintain"
         }
       ]
@@ -210,8 +210,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 111,
-          "end_line": 112,
+          "line": 109,
+          "end_line": 110,
           "label": "Decisions"
         }
       ]
@@ -224,8 +224,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 109,
-          "end_line": 110,
+          "line": 107,
+          "end_line": 108,
           "label": "Contributing"
         }
       ]

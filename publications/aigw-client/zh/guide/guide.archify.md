@@ -7,32 +7,32 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 - [客户端文件里没有令牌](block:p-token)：客户端需要时，由凭据助手从选定的那个存储读取令牌。[](source:helper-projection)
 - [每一级检查多证明一件事](block:p-ready)，而客户端文件已同步，不等于请求已得到应答。[](source:experience-readiness)
 
-@answer scope="AIGW v0.18.3 · 提交 1fa1477 · 源代码及自带文档"
+@answer scope="AIGW v0.20.0 · 提交 ff08c95 · 源代码及自带文档"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="AIGW 是什么" path="README.md" lines=3:6
 @source readme-install title="安装" path="README.md" lines=30:43
-@source readme-team title="应用团队文件" path="README.md" lines=122:135
-@source readme-connect title="连接一个提供商" path="README.md" lines=135:142
-@source readme-activate title="稍后激活" path="README.md" lines=152:159
-@source readme-use title="use 添加什么" path="README.md" lines=117:118
-@source readme-sync title="sync 改变什么" path="README.md" lines=170:176
-@source readme-credentials title="凭据存储" path="README.md" lines=178:183
-@source readme-depths title="check 的四级深度" path="README.md" lines=210:217
-@source readme-model title="产品模型" path="README.md" lines=283:294
-@source readme-adapters title="受支持的客户端" path="README.md" lines=296:302
-@source readme-boundaries title="边界" path="README.md" lines=310:322
-@source readme-rollback title="程序回滚" path="README.md" lines=350:357
-@source readme-uninstall title="卸载" path="README.md" lines=381:386
-@source readme-update-trust title="已签名的更新" path="README.md" lines=392:399
+@source readme-team title="应用团队文件" path="README.md" lines=124:137
+@source readme-connect title="连接一个提供商" path="README.md" lines=137:144
+@source readme-activate title="稍后激活" path="README.md" lines=154:161
+@source readme-use title="use 添加什么" path="README.md" lines=119:120
+@source readme-sync title="sync 改变什么" path="README.md" lines=172:178
+@source readme-credentials title="凭据存储" path="README.md" lines=180:185
+@source readme-depths title="check 的四级深度" path="README.md" lines=212:219
+@source readme-model title="产品模型" path="README.md" lines=285:296
+@source readme-adapters title="受支持的客户端" path="README.md" lines=298:304
+@source readme-boundaries title="边界" path="README.md" lines=312:324
+@source readme-rollback title="程序回滚" path="README.md" lines=352:359
+@source readme-uninstall title="卸载" path="README.md" lines=383:389
+@source readme-update-trust title="已签名的更新" path="README.md" lines=395:405
 @source readme-check title="不做推理的检查" path="README.md" lines=24:26
-@source concepts title="三个名词" path="docs/reference/product-concepts.md" lines=11:14
-@source provider-concept title="提供商" path="docs/reference/product-concepts.md" lines=46:59
-@source model-concept title="模型" path="docs/reference/product-concepts.md" lines=63:82
-@source family-concept title="模型家族" path="docs/reference/product-concepts.md" lines=91:95
-@source selection-concept title="客户端的模型选择" path="docs/reference/product-concepts.md" lines=97:123
-@source client-files-concept title="客户端文件" path="docs/reference/product-concepts.md" lines=125:144
-@source catalog-states title="提供商清单的生命周期" path="docs/reference/product-concepts.md" lines=184:197
-@source catalog-qualify title="鉴定与移除" path="docs/reference/product-concepts.md" lines=199:205
+@source concepts title="三个名词" path="docs/reference/product-concepts.md" lines=10:13
+@source provider-concept title="提供商" path="docs/reference/product-concepts.md" lines=45:58
+@source model-concept title="模型" path="docs/reference/product-concepts.md" lines=62:81
+@source family-concept title="模型家族" path="docs/reference/product-concepts.md" lines=90:94
+@source selection-concept title="客户端的模型选择" path="docs/reference/product-concepts.md" lines=96:123
+@source client-files-concept title="客户端文件" path="docs/reference/product-concepts.md" lines=124:143
+@source catalog-states title="提供商清单的生命周期" path="docs/reference/product-concepts.md" lines=183:196
+@source catalog-qualify title="鉴定与移除" path="docs/reference/product-concepts.md" lines=198:204
 @source provider-struct title="配置中的提供商" path="internal/domain/model.go" lines=77:84
 @source family-struct title="配置中的模型家族" path="internal/domain/model.go" lines=86:95
 @source model-struct title="配置中的模型" path="internal/domain/model.go" lines=97:111
@@ -41,121 +41,123 @@ AIGW 是面向团队 AI 客户端的本地优先控制面。[](source:readme-wha
 @source research-boundary title="更窄的边界" path="docs/research/provider-tooling-assessment.md" lines=204:207
 @source research-restraint title="不做又一个工作台" path="docs/research/provider-tooling-assessment.md" lines=211:219
 @source research-value title="AIGW 的价值假设" path="docs/research/provider-tooling-assessment.md" lines=231:235
-@source experience-questions title="三个问题" path="docs/architecture/terminal-experience.md" lines=11:15
-@source experience-readiness title="就绪状态，逐项分解" path="docs/architecture/terminal-experience.md" lines=17:27
-@source adapter-admission title="两种准入" path="docs/governance/adapter-admission.md" lines=13:23
-@source acceptance-journey title="真实客户端的发布流程" path="docs/guides/real-client-acceptance.md" lines=72:82
-@source rollout-intro title="团队推行" path="docs/guides/team-rollout.md" lines=11:13
-@source rollout-maintainer title="维护者的步骤" path="docs/guides/team-rollout.md" lines=15:29
-@source boundary title="权威来源与统一配置的边界" path="docs/architecture/authority-and-projection-boundary.md" lines=38:41
-@source owners title="哪些状态归谁" path="docs/architecture/authority-and-projection-boundary.md" lines=48:59
-@source transaction title="同步事务" path="internal/app/synchronization/transaction.go" lines=77:96
-@source preflight title="预检" path="internal/app/synchronization/preview.go" lines=151:220
-@source commit-order title="先入口，再配置，最后写入客户端文件" path="internal/app/synchronization/transaction.go" lines=113:138
-@source transaction-boundary title="事务边界" path="docs/architecture/security-model.md" lines=196:210
-@source restore title="带防护的恢复" path="internal/platform/files.go" lines=186:200
-@source store-commit title="提交配置" path="internal/store/store.go" lines=79:82
+@source experience-questions title="三个问题" path="docs/architecture/terminal-experience.md" lines=10:14
+@source experience-readiness title="就绪状态，逐项分解" path="docs/architecture/terminal-experience.md" lines=16:26
+@source adapter-admission title="两种准入" path="docs/governance/adapter-admission.md" lines=12:22
+@source acceptance-journey title="真实客户端的发布流程" path="docs/guides/real-client-acceptance.md" lines=71:81
+@source rollout-intro title="团队推行" path="docs/guides/team-rollout.md" lines=10:12
+@source rollout-maintainer title="维护者的步骤" path="docs/guides/team-rollout.md" lines=14:28
+@source boundary title="权威来源与统一配置的边界" path="docs/architecture/authority-and-projection-boundary.md" lines=37:40
+@source owners title="哪些状态归谁" path="docs/architecture/authority-and-projection-boundary.md" lines=47:55
+@source transaction title="同步事务" path="internal/app/synchronization/transaction.go" lines=79:98
+@source preflight title="预检" path="internal/app/synchronization/preview.go" lines=155:229
+@source commit-order title="先入口，再配置，最后写入客户端文件" path="internal/app/synchronization/transaction.go" lines=79:167
+@source transaction-boundary title="事务边界" path="docs/architecture/security-model.md" lines=200:214
+@source restore title="带防护的恢复" path="internal/platform/files.go" lines=348:362
+@source store-commit title="提交配置" path="internal/store/store.go" lines=86:89
 @source store-owner title="存储管什么" path="internal/store/store.go" lines=1:3
-@source store-lock title="修改锁" path="internal/store/store.go" lines=196:215
+@source store-lock title="修改锁" path="internal/store/store.go" lines=218:237
 @source client-program title="客户端使用哪个程序" path="internal/adapter/program.go" lines=25:32
-@source seam title="适配器契约" path="internal/adapter/registry.go" lines=150:163
-@source entrypoint title="凭据入口" path="docs/architecture/security-model.md" lines=70:78
-@source credential title="凭据协议" path="docs/architecture/security-model.md" lines=135:143
-@source token-storage title="令牌存放在哪里" path="docs/architecture/security-model.md" lines=13:16
-@source token-store title="读取选定的存储" path="docs/architecture/security-model.md" lines=37:43
+@source seam title="适配器契约" path="internal/adapter/registry.go" lines=150:172
+@source entrypoint title="凭据入口" path="docs/architecture/security-model.md" lines=69:77
+@source credential title="凭据协议" path="docs/architecture/security-model.md" lines=139:147
+@source token-storage title="令牌存放在哪里" path="docs/architecture/security-model.md" lines=12:15
+@source token-store title="读取选定的存储" path="docs/architecture/security-model.md" lines=36:42
 @source helper-projection title="Claude Desktop 的客户端文件" path="internal/adapter/claudedesktop/adapter.go" lines=230:244
 @source check-depths title="检查深度的阶梯" path="internal/cli/check/depth.go" lines=17:36
 @source verify-snapshot title="检查何时写入已验证快照" path="internal/cli/check/snapshot.go" lines=20:32
-@source rollback-snapshot title="config rollback 恢复什么" path="internal/cli/config/rollback.go" lines=159:169
-@source decision title="DR-0006：一次带防护的事务" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=15:30
-@source rejected title="DR-0006：被否决的方案" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=32:37
-@source revisit title="DR-0006：何时重新审视" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=45:48
+@source rollback-snapshot title="config rollback 恢复什么" path="internal/cli/config/rollback.go" lines=186:196
+@source decision title="DR-0006：一次带防护的事务" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=14:29
+@source rejected title="DR-0006：被否决的方案" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=31:36
+@source revisit title="DR-0006：何时重新审视" path="docs/decisions/dr-0006-transactional-client-projection.md" lines=44:47
 @source readiness title="就绪状态" path="internal/app/readiness/state.go" lines=1:27
-@source readme-for title="aigw 接受的客户端" path="README.md" lines=166:166
-@source readme-environment title="环境变量中的令牌" path="README.md" lines=185:187
+@source readme-for title="aigw 接受的客户端" path="README.md" lines=168:168
+@source readme-environment title="环境变量中的令牌" path="README.md" lines=187:189
 @source manifest-provider title="团队文件里的一个提供商" path="manifests/team.toml" lines=1:18
-@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1906:1914
-@source changelog-0120 title="0.12.0 的发布" path="CHANGELOG.md" lines=280:372
-@source changelog-0130 title="0.13.0 的发布" path="CHANGELOG.md" lines=253:278
-@source setup-model-kept title="首次 setup 保留的模型偏好" path="CHANGELOG.md" lines=904:908
-@source team-labels title="团队文件替换的 label" path="CHANGELOG.md" lines=909:911
-@source check-parent-session title="在智能体会话里检查客户端" path="CHANGELOG.md" lines=912:916
-@source check-client-report title="客户端自己报出的警告或错误" path="CHANGELOG.md" lines=866:877
-@source check-codex-memory title="检查客户端时 Codex 的记忆任务" path="CHANGELOG.md" lines=878:879
-@source redaction-forms title="脱敏涵盖的凭据形式" path="CHANGELOG.md" lines=880:884
-@source check-schema title="aigw check 的 JSON 文档" path="CHANGELOG.md" lines=888:892
-@source team-lines title="每条产品线的最新模型" path="CHANGELOG.md" lines=893:895
-@source keychain-foreign title="另一个程序存入的钥匙串条目" path="CHANGELOG.md" lines=799:824
-@source rollback-credentials title="程序回滚不移动凭据" path="CHANGELOG.md" lines=831:835
-@source keychain-migration title="没有命令迁移钥匙串条目" path="CHANGELOG.md" lines=836:842
-@source token-empty title="已存入但为空的令牌" path="CHANGELOG.md" lines=849:856
-@source team-per-provider title="按提供商挑选模型" path="CHANGELOG.md" lines=725:729
+@source changelog-010 title="0.1.0 的发布" path="CHANGELOG.md" lines=1985:1993
+@source changelog-0120 title="0.12.0 的发布" path="CHANGELOG.md" lines=359:451
+@source changelog-0130 title="0.13.0 的发布" path="CHANGELOG.md" lines=332:357
+@source setup-model-kept title="首次 setup 保留的模型偏好" path="CHANGELOG.md" lines=983:987
+@source team-labels title="团队文件替换的 label" path="CHANGELOG.md" lines=988:990
+@source check-parent-session title="在智能体会话里检查客户端" path="CHANGELOG.md" lines=991:995
+@source check-client-report title="客户端自己报出的警告或错误" path="CHANGELOG.md" lines=945:956
+@source check-codex-memory title="检查客户端时 Codex 的记忆任务" path="CHANGELOG.md" lines=957:958
+@source redaction-forms title="脱敏涵盖的凭据形式" path="CHANGELOG.md" lines=959:963
+@source check-schema title="aigw check 的 JSON 文档" path="CHANGELOG.md" lines=967:971
+@source team-lines title="每条产品线的最新模型" path="CHANGELOG.md" lines=972:974
+@source keychain-foreign title="另一个程序存入的钥匙串条目" path="CHANGELOG.md" lines=878:903
+@source rollback-credentials title="程序回滚不移动凭据" path="CHANGELOG.md" lines=910:914
+@source keychain-migration title="没有命令迁移钥匙串条目" path="CHANGELOG.md" lines=915:921
+@source token-empty title="已存入但为空的令牌" path="CHANGELOG.md" lines=928:935
+@source team-per-provider title="按提供商挑选模型" path="CHANGELOG.md" lines=804:808
 @source team-selection title="应用团队文件时为谁选定模型" path="internal/cli/setup/team.go" lines=74:79
-@source model-label title="为模型自动生成的 label" path="internal/domain/model.go" lines=560:599
-@source label-shared title="同一提供商的两个模型 label 相同" path="internal/domain/model_validation.go" lines=90:103
+@source model-label title="为模型自动生成的 label" path="internal/domain/model.go" lines=576:615
+@source label-shared title="同一提供商的两个模型 label 相同" path="internal/domain/model_validation.go" lines=90:110
 @source label-refusal title="因 label 相同而拒绝时指出什么" path="internal/domain/model_errors.go" lines=135:146
 @source team-label-refusal title="因 label 相同而拒绝团队文件" path="internal/cli/setup/team.go" lines=199:212
-@source family-created title="model add 新建的模型家族" path="internal/cli/model/add.go" lines=210:224
-@source family-edited title="model edit 新建的模型家族" path="internal/cli/model/edit.go" lines=106:109
+@source family-created title="model add 新建的模型家族" path="internal/cli/model/add.go" lines=213:227
+@source family-edited title="model edit 新建的模型家族" path="internal/cli/model/edit.go" lines=107:110
 @source model-name title="不带提供商的模型名称" path="internal/domain/runtime.go" lines=46:61
-@source codex-alias title="Codex 模型清单里的别名" path="internal/adapter/codex/modelcatalog/document.go" lines=90:146
-@source codex-alias-name title="Codex 的别名取哪个名称" path="internal/adapter/codex/catalog.go" lines=273:273
-@source codex-listing title="Codex 模型清单列出哪些模型" path="internal/adapter/codex/catalog.go" lines=208:215
-@source family-models title="客户端为一个提供商列出的模型" path="internal/domain/model.go" lines=523:544
+@source codex-alias title="Codex 模型清单里的别名" path="internal/adapter/codex/modelcatalog/document.go" lines=104:152
+@source codex-alias-name title="Codex 的别名取哪个名称" path="internal/adapter/codex/catalog.go" lines=304:304
+@source codex-listing title="Codex 模型清单列出哪些模型" path="internal/adapter/codex/catalog.go" lines=221:228
+@source family-models title="客户端为一个提供商列出的模型" path="internal/domain/model.go" lines=539:560
 @source hermes-yaml title="YAML 库" path="go.mod" lines=22:22
-@source hermes-encode title="Hermes 的配置怎样写出" path="internal/adapter/hermes/document.go" lines=131:136
-@source hermes-blocks title="Hermes 配置里的字面块" path="CHANGELOG.md" lines=747:752
-@source hermes-folded title="Hermes 配置里的折叠块标量" path="CHANGELOG.md" lines=769:771
+@source hermes-encode title="Hermes 的配置怎样写出" path="internal/adapter/hermes/document.go" lines=241:246
+@source hermes-blocks title="Hermes 配置里的字面块" path="CHANGELOG.md" lines=826:831
+@source hermes-folded title="Hermes 配置里的折叠块标量" path="CHANGELOG.md" lines=848:850
 @source team-apply title="不论令牌结果如何都应用团队文件" path="internal/cli/setup/team.go" lines=214:218
 @source team-acquire title="setup 要求输入哪些令牌" path="internal/cli/setup/team_tokens.go" lines=14:21
 @source team-choose title="询问你持有哪些提供商的令牌" path="internal/cli/setup/team_tokens.go" lines=60:62
 @source team-askable title="询问时列出哪些提供商" path="internal/cli/setup/team_tokens.go" lines=89:92
 @source team-token-read title="提供商被跳过或令牌不被接受时" path="internal/cli/setup/team_tokens.go" lines=157:165
 @source prompt-cancelled title="在提示处取消" path="internal/cli/invocation/failure.go" lines=78:84
-@source exit-failure title="命令失败时的退出码" path="cmd/aigw/main.go" lines=37:40
+@source exit-failure title="命令失败时的退出码" path="cmd/aigw/main.go" lines=40:43
 @source team-schema title="aigw setup --from 的 JSON 文档" path="internal/cli/setup/team.go" lines=25:29
 @source team-token-states title="应用团队文件后提供商令牌的状态" path="internal/cli/setup/team.go" lines=31:45
 @source team-token-item title="文档里令牌的状态和原因" path="internal/cli/setup/team_report.go" lines=137:145
-@source token-refusal title="提供商拒绝令牌" path="CHANGELOG.md" lines=691:694
+@source token-refusal title="提供商拒绝令牌" path="CHANGELOG.md" lines=770:773
 @source token-validate title="setup 怎样校验令牌" path="internal/cli/setup/team.go" lines=411:417
-@source token-catalog-request title="向提供商清单发出的请求" path="internal/domain/probe.go" lines=34:36
-@source token-limit title="令牌校验的已知局限" path="CHANGELOG.md" lines=706:714
-@source team-suheai title="团队文件里的 Suhe.AI" path="manifests/team.toml" lines=498:501
-@source team-recommendations title="团队文件里的推荐" path="manifests/team.toml" lines=770:800
-@source team-export-arrays title="导出的团队文件里的宽数组" path="internal/store/file.go" lines=345:364
+@source token-catalog-request title="向提供商清单发出的请求" path="internal/domain/probe.go" lines=35:37
+@source token-limit title="令牌校验的已知局限" path="CHANGELOG.md" lines=785:793
+@source team-suheai title="团队文件里的 Suhe.AI" path="manifests/team.toml" lines=453:456
+@source team-recommendations title="团队文件里的推荐" path="manifests/team.toml" lines=713:743
+@source team-export-arrays title="导出的团队文件里的宽数组" path="internal/store/file.go" lines=346:365
 @source team-prune title="导入保留哪些本地配置" path="internal/domain/team_merge.go" lines=96:103
-@source team-keep-local title="--keep-local 选项" path="internal/cli/setup/setup.go" lines=84:84
+@source team-keep-local title="--keep-local 选项" path="internal/cli/setup/setup.go" lines=83:83
 @source follow-working title="每条命令所依据的配置" path="internal/app/synchronization/follow.go" lines=72:78
 @source follow-codex title="Codex 自选的模型" path="internal/adapter/codex/adapter_selection.go" lines=11:17
-@source follow-hermes title="Hermes 自选的模型" path="internal/adapter/hermes/adapter.go" lines=236:243
+@source follow-hermes title="Hermes 自选的模型" path="internal/adapter/hermes/adapter.go" lines=248:255
 @source claude-overrides title="Claude Code 的 modelOverrides" path="internal/adapter/claude/model_overrides.go" lines=12:17
 @source desktop-behaves title="Claude Desktop 模型条目中的 behavesAs" path="internal/adapter/claudedesktop/adapter.go" lines=257:260
-@source token-deadline title="凭据操作到时限时进行到哪一步" path="CHANGELOG.md" lines=659:662
-@source token-unobserved title="凭据存储说不清令牌在不在" path="internal/app/activation/activation.go" lines=70:73
-@source token-unobserved-action title="凭据存储说不清时的下一步" path="internal/app/activation/activation.go" lines=140:149
+@source token-deadline title="凭据操作到时限时进行到哪一步" path="CHANGELOG.md" lines=738:741
+@source token-unobserved title="凭据存储说不清令牌在不在" path="internal/app/activation/activation.go" lines=71:74
+@source token-unobserved-action title="凭据存储说不清时的下一步" path="internal/app/activation/activation.go" lines=141:150
 @source waiting-checked title="等待令牌的客户端的文件" path="internal/app/synchronization/record.go" lines=62:68
 @source check-schema-version title="aigw check 的 JSON 文档版本" path="internal/cli/check/report.go" lines=14:20
-@source changelog-0140 title="0.14.0 的发布" path="CHANGELOG.md" lines=210:238
-@source changelog-0141 title="0.14.1 的发布" path="CHANGELOG.md" lines=195:208
+@source changelog-0140 title="0.14.0 的发布" path="CHANGELOG.md" lines=289:317
+@source changelog-0141 title="0.14.1 的发布" path="CHANGELOG.md" lines=274:287
 @source auxiliary-model title="所选模型的辅助模型" path="internal/domain/auxiliary_model.go" lines=18:34
-@source team-auxiliary title="团队文件中的辅助模型家族" path="manifests/team.toml" lines=612:788
+@source team-auxiliary title="团队文件中的辅助模型家族" path="manifests/team.toml" lines=567:649
 @source claude-auxiliary title="Claude Code 的辅助模型" path="internal/adapter/claude/owned_keys.go" lines=15:39
-@source claude-auxiliary-check title="检查 Claude Code 的 haiku 别名" path="internal/adapter/claude/adapter_verify.go" lines=88:138
+@source claude-auxiliary-check title="检查 Claude Code 的 haiku 别名" path="internal/adapter/claude/adapter_verify.go" lines=89:139
 @source hermes-auxiliary title="Hermes 的辅助槽位" path="internal/adapter/hermes/auxiliary.go" lines=13:25
 @source hermes-slots title="用户自己设的辅助槽位" path="internal/adapter/hermes/auxiliary_plan.go" lines=34:43
 @source auxiliary-report title="报告中的辅助模型" path="internal/app/auxiliary.go" lines=12:19
-@source hermes-verification-home title="Hermes 的验证用主目录" path="internal/adapter/hermes/verification_home.go" lines=177:182
-@source hermes-verification-steps title="建立验证用主目录的步骤" path="internal/adapter/hermes/verification_home.go" lines=212:219
+@source hermes-verification-home title="Hermes 的验证用主目录" path="internal/adapter/hermes/verification_home.go" lines=182:187
+@source hermes-verification-steps title="建立验证用主目录的步骤" path="internal/adapter/hermes/verification_home.go" lines=217:224
 @source hermes-verification-refusal title="Hermes 验证拒绝时给出的提示" path="internal/adapter/hermes/verification_runtime.go" lines=21:31
 @source hermes-environment-refusal title="所选依赖环境缺失或不完整" path="internal/adapter/hermes/verification_runtime.go" lines=124:138
 @source clone-tree title="复制目录树" path="internal/platform/clone.go" lines=13:20
-@source changelog-0150 title="0.15.0 的发布" path="CHANGELOG.md" lines=181:193
-@source changelog-0160 title="0.16.0 的发布" path="CHANGELOG.md" lines=131:161
-@source changelog-0170 title="0.17.0 的发布" path="CHANGELOG.md" lines=115:129
+@source changelog-0150 title="0.15.0 的发布" path="CHANGELOG.md" lines=260:272
+@source changelog-0160 title="0.16.0 的发布" path="CHANGELOG.md" lines=210:240
+@source changelog-0200 title="0.20.0 的发布" path="CHANGELOG.md" lines=14:35
+@source changelog-0190 title="0.19.0 的发布" path="CHANGELOG.md" lines=36:92
+@source changelog-0170 title="0.17.0 的发布" path="CHANGELOG.md" lines=194:208
 @source codex-approval title="检查 Codex 时的审批策略" path="internal/adapter/codex/client.go" lines=93:95
 @source hermes-diagnostic title="检查中 Hermes 自己报出的警告" path="internal/adapter/hermes/adapter_verification.go" lines=131:137
-@source client-report-answer title="AIGW 不接受的答复" path="internal/adapter/verification/verify.go" lines=135:139
-@source verify-diagnostic title="怎样判定客户端报出的诊断" path="internal/adapter/verification/verify.go" lines=150:180
+@source client-report-answer title="AIGW 不接受的答复" path="internal/adapter/verification/verify.go" lines=143:147
+@source verify-diagnostic title="怎样判定客户端报出的诊断" path="internal/adapter/verification/verify.go" lines=173:214
 @source verify-declaration title="适配器声明的配置键" path="internal/adapter/verification/owned.go" lines=7:17
 @source hermes-auxiliary-check title="检查 Hermes 时发出的请求" path="internal/adapter/hermes/adapter_verification.go" lines=76:80
 @source hermes-auxiliary-probe title="经 Hermes 辅助客户端发出的一次请求" path="internal/adapter/hermes/auxiliary_verification.go" lines=17:18
@@ -440,13 +442,13 @@ AIGW 的脱敏涵盖从 `Authorization` 头到行尾这一段、cookie 头，以
 @facts
 | 安装 | 已签名、经公证的 Homebrew cask，或便携归档包（macOS 只有 ARM64 版，Linux 有 AMD64 和 ARM64 版），由 `aigw self install` 安装。[](source:readme-install) |
 | 更新 | 便携程序更新时，在计算哈希、解压或运行任何内容之前，先用 AIGW 内置的发布密钥验证 `checksums.txt.sig`。[](source:readme-update-trust) |
-| 代码托管平台 | 更新读取 GitHub 上的发布版本；要有两个环境变量指明 GitLab，它才加入。一个发布版本绝不由两者拼合而成。[](source:readme-update-trust) |
+| 代码托管平台 | 更新只读取 GitHub 上的发布版本；GitLab 对端已撤下，设置两个 GitLab 环境变量会使更新或发布构建被拒绝。[](source:readme-update-trust) |
 | 回滚 | `aigw self rollback` 先把一份配置副本交给保留的前一版本；它读不了，就什么都不改变。0.7.0 之前的版本都读不了 `aigw.toml`；0.12.0 之前的版本只读第 8 版配置，要先恢复升到第 9 版之前备份的副本。[](source:readme-rollback)回滚不移动任何凭据：在 macOS 上，一个已签名的发布版本能读取另一个已签名版本存入的钥匙串条目。对用 Homebrew 安装的 AIGW，这条命令和其他程序命令一样被拒绝，较早的版本由 Homebrew 安装。[](source:rollback-credentials) |
 | 卸载 | `aigw self uninstall` 从客户端文件中移除 AIGW 的设置；提供商、模型、客户端的模型选择、令牌，还有你自己那份客户端状态，都会保留。[](source:readme-uninstall) |
 
 ## AIGW 怎样走到今天？ {#p-history}
 
-AIGW 于 2026 年 9 月 19 日发布 v0.1.0。本页所述的 v0.18.3，`CHANGELOG.md` 记的日期是 12 月 15 日。[](source:changelog-010)[](source:changelog-0170)下图选出三十一个版本，每个都改变了 AIGW 为用户做的事；仍待解决的事项列在本页最后。
+AIGW 于 2026 年 9 月 19 日发布 v0.1.0。本页所述的 v0.20.0，`CHANGELOG.md` 记的日期是 12 月 24 日。[](source:changelog-010)[](source:changelog-0200)下图选出三十三个版本，每个都改变了 AIGW 为用户做的事；仍待解决的事项列在本页最后。
 
 @diagram timeline id=history source=history.timeline.json title="AIGW 怎样走到今天"
 

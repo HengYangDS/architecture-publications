@@ -17,8 +17,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/lane_lifecycle/start.py",
-          "line": 341,
-          "end_line": 351,
+          "line": 281,
+          "end_line": 291,
           "label": "开始"
         }
       ]
@@ -31,8 +31,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/admission/prewrite.py",
-          "line": 114,
-          "end_line": 146,
+          "line": 100,
+          "end_line": 121,
           "label": "写前准入"
         }
       ]
@@ -65,8 +65,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/landing.py",
-          "line": 53,
-          "end_line": 66,
+          "line": 56,
+          "end_line": 69,
           "label": "落地"
         },
         {
@@ -119,8 +119,8 @@
       "sources": [
         {
           "path": "docs/governance/product-design-contract.md",
-          "line": 268,
-          "end_line": 270,
+          "line": 330,
+          "end_line": 332,
           "label": "协调"
         }
       ]

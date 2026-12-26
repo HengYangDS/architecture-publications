@@ -87,8 +87,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
-          "line": 117,
-          "end_line": 125,
+          "line": 119,
+          "end_line": 127,
           "label": "Canvas"
         }
       ]
@@ -101,8 +101,8 @@
       "sources": [
         {
           "path": "src/filmkit/production.py",
-          "line": 245,
-          "end_line": 263,
+          "line": 249,
+          "end_line": 267,
           "label": "Places"
         }
       ]

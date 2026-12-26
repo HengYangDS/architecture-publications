@@ -38,8 +38,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3630,
-          "end_line": 3638,
+          "line": 3953,
+          "end_line": 3961,
           "label": "0.2.0-alpha.5"
         }
       ]
@@ -53,8 +53,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3542,
-          "end_line": 3555,
+          "line": 3865,
+          "end_line": 3878,
           "label": "0.2.0-alpha.6"
         }
       ]
@@ -68,20 +68,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3390,
-          "end_line": 3394,
+          "line": 3713,
+          "end_line": 3717,
           "label": "0.2.0-alpha.8"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 3444,
-          "end_line": 3449,
+          "line": 3767,
+          "end_line": 3772,
           "label": "0.2.0-alpha.8"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 3348,
-          "end_line": 3350,
+          "line": 3671,
+          "end_line": 3673,
           "label": "0.2.0-alpha.10"
         }
       ]
@@ -96,8 +96,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3131,
-          "end_line": 3142,
+          "line": 3454,
+          "end_line": 3465,
           "label": "0.2.0-alpha.18"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3082,
-          "end_line": 3085,
+          "line": 3405,
+          "end_line": 3408,
           "label": "0.2.0-alpha.19"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2942,
-          "end_line": 2948,
+          "line": 3265,
+          "end_line": 3271,
           "label": "0.2.0-alpha.22"
         }
       ]
@@ -142,8 +142,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2820,
-          "end_line": 2829,
+          "line": 3143,
+          "end_line": 3152,
           "label": "0.2.0-alpha.26"
         }
       ]
@@ -157,8 +157,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2762,
-          "end_line": 2771,
+          "line": 3085,
+          "end_line": 3094,
           "label": "0.2.0-alpha.27"
         }
       ]
@@ -172,8 +172,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2595,
-          "end_line": 2602,
+          "line": 2918,
+          "end_line": 2925,
           "label": "0.2.0-alpha.29"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2463,
-          "end_line": 2485,
+          "line": 2786,
+          "end_line": 2808,
           "label": "0.2.0-beta.2"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2363,
-          "end_line": 2378,
+          "line": 2686,
+          "end_line": 2701,
           "label": "0.2.0-beta.3"
         }
       ]
@@ -219,14 +219,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2150,
-          "end_line": 2159,
+          "line": 2473,
+          "end_line": 2482,
           "label": "0.2.0-beta.6"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2177,
-          "end_line": 2182,
+          "line": 2500,
+          "end_line": 2505,
           "label": "0.2.0-beta.6"
         }
       ]
@@ -241,14 +241,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1867,
-          "end_line": 1881,
+          "line": 2190,
+          "end_line": 2204,
           "label": "0.2.0-beta.7"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2142,
-          "end_line": 2144,
+          "line": 2465,
+          "end_line": 2467,
           "label": "0.2.0-beta.7"
         }
       ]
@@ -262,8 +262,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1747,
-          "end_line": 1749,
+          "line": 2070,
+          "end_line": 2072,
           "label": "0.2.0-beta.8"
         }
       ]
@@ -278,14 +278,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1690,
-          "end_line": 1695,
+          "line": 2013,
+          "end_line": 2018,
           "label": "0.2.0-beta.9"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1681,
-          "end_line": 1682,
+          "line": 2004,
+          "end_line": 2005,
           "label": "0.2.0-beta.9"
         }
       ]
@@ -300,20 +300,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1592,
-          "end_line": 1598,
+          "line": 1915,
+          "end_line": 1921,
           "label": "0.2.0-beta.10"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1599,
-          "end_line": 1605,
+          "line": 1922,
+          "end_line": 1928,
           "label": "0.2.0-beta.10"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1606,
-          "end_line": 1609,
+          "line": 1929,
+          "end_line": 1932,
           "label": "0.2.0-beta.10"
         }
       ]
@@ -328,20 +328,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1261,
-          "end_line": 1269,
+          "line": 1584,
+          "end_line": 1592,
           "label": "0.2.0-beta.11"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1143,
-          "end_line": 1152,
+          "line": 1466,
+          "end_line": 1475,
           "label": "0.2.0-beta.11"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1379,
-          "end_line": 1390,
+          "line": 1702,
+          "end_line": 1713,
           "label": "0.2.0-beta.11"
         }
       ]
@@ -356,20 +356,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 849,
-          "end_line": 858,
+          "line": 1172,
+          "end_line": 1181,
           "label": "0.2.0-beta.12"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 898,
-          "end_line": 903,
+          "line": 1221,
+          "end_line": 1226,
           "label": "0.2.0-beta.12"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1001,
-          "end_line": 1003,
+          "line": 1324,
+          "end_line": 1326,
           "label": "0.2.0-beta.12"
         }
       ]
@@ -384,14 +384,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 635,
-          "end_line": 643,
+          "line": 958,
+          "end_line": 966,
           "label": "0.2.0-beta.13"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 666,
-          "end_line": 671,
+          "line": 989,
+          "end_line": 994,
           "label": "0.2.0-beta.13"
         }
       ]
@@ -406,8 +406,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 438,
-          "end_line": 598,
+          "line": 761,
+          "end_line": 921,
           "label": "0.2.0-beta.14"
         }
       ]
@@ -422,8 +422,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 181,
-          "end_line": 436,
+          "line": 504,
+          "end_line": 759,
           "label": "0.2.0-beta.15"
         }
       ]
@@ -438,9 +438,57 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 179,
+          "line": 338,
+          "end_line": 502,
           "label": "0.2.0-beta.16"
+        }
+      ]
+    },
+    {
+      "id": "beta-17",
+      "at": "2026-12-20T00:00:00+08:00",
+      "lane": "lanes",
+      "kind": "change",
+      "title": "beta.17 A lane write checks the holder's session marker",
+      "detail": "A lane write by a caller whose agent-runtime ancestor carries a session marker is admitted only when the Lease's holder binding names that session; a Lease minted by beta.16 is refused with lease_binding_missing until the holder rebinds it or a takeover mints a new generation. The paradigm reports document-metadata-keys, decision-record-form and positive-contract, each reporting only.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 167,
+          "end_line": 337,
+          "label": "0.2.0-beta.17"
+        }
+      ]
+    },
+    {
+      "id": "beta-18",
+      "at": "2026-12-22T18:46:28+08:00",
+      "lane": "paradigm",
+      "kind": "change",
+      "title": "beta.18 Screen output is declared",
+      "detail": "The paradigm reports screen-output and structured-logging for writes outside the [screen] modules that .ethos/profile.toml declares, and a [screen] entry that matches no tracked path. The product design contract gains the Screen Surface standard, and each language row declares the screen and compact-JSON forms the scan reads.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 69,
+          "end_line": 165,
+          "label": "0.2.0-beta.18"
+        }
+      ]
+    },
+    {
+      "id": "v020",
+      "at": "2026-12-23T11:45:18+08:00",
+      "lane": "host",
+      "kind": "change",
+      "title": "0.2.0 The first stable release",
+      "detail": "0.2.0 is cut on 2026-12-23 and upgrades from beta.18, beta.16 and beta.15. The release pipeline admits a stable vX.Y.Z tag, the product design contract gains the CLI Surface section, and the lock overrides css-select to 7.0.0 against five domutils advisories.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 67,
+          "label": "0.2.0"
         }
       ]
     }

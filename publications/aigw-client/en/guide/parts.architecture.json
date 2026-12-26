@@ -16,8 +16,8 @@
       "sources": [
         {
           "path": "internal/store/store.go",
-          "line": 79,
-          "end_line": 82,
+          "line": 86,
+          "end_line": 89,
           "label": "Commit"
         }
       ]
@@ -30,8 +30,8 @@
       "sources": [
         {
           "path": "internal/app/synchronization/transaction.go",
-          "line": 77,
-          "end_line": 162,
+          "line": 79,
+          "end_line": 167,
           "label": "commit"
         }
       ]
@@ -45,7 +45,7 @@
         {
           "path": "internal/adapter/registry.go",
           "line": 150,
-          "end_line": 168,
+          "end_line": 172,
           "label": "Adapter"
         }
       ]
@@ -58,8 +58,8 @@
       "sources": [
         {
           "path": "internal/adapter/codex/reconcile.go",
-          "line": 110,
-          "end_line": 114,
+          "line": 120,
+          "end_line": 124,
           "label": "Rollback"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "internal/adapter/claude/settings_apply.go",
-          "line": 34,
-          "end_line": 38,
+          "line": 47,
+          "end_line": 51,
           "label": "Rollback"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "internal/adapter/claudedesktop/configuration.go",
-          "line": 279,
-          "end_line": 282,
+          "line": 296,
+          "end_line": 299,
           "label": "Rollback"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "internal/adapter/hermes/projection_apply.go",
-          "line": 91,
-          "end_line": 94,
+          "line": 97,
+          "end_line": 100,
           "label": "Rollback"
         }
       ]

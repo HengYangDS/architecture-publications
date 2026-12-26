@@ -46,8 +46,8 @@
       "sources": [
         {
           "path": "docs/guides/team-rollout.md",
-          "line": 17,
-          "end_line": 22,
+          "line": 16,
+          "end_line": 21,
           "label": "Curate"
         }
       ]
@@ -60,8 +60,8 @@
       "sources": [
         {
           "path": "docs/guides/team-rollout.md",
-          "line": 24,
-          "end_line": 29,
+          "line": 23,
+          "end_line": 28,
           "label": "Publish"
         }
       ]
@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 122,
-          "end_line": 135,
+          "line": 124,
+          "end_line": 137,
           "label": "Apply"
         }
       ]
@@ -102,8 +102,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 135,
-          "end_line": 142,
+          "line": 137,
+          "end_line": 144,
           "label": "Connect"
         }
       ]
@@ -116,8 +116,8 @@
       "sources": [
         {
           "path": "README.md",
-          "line": 152,
-          "end_line": 159,
+          "line": 154,
+          "end_line": 161,
           "label": "Activate"
         }
       ]

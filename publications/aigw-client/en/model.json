@@ -6,7 +6,7 @@
   "title": "AIGW Client Projection",
   "question": "How does AIGW turn one reviewed configuration into guarded client files in every admitted client?",
   "summary": "Providers, models and client selections live in one configuration, aigw.toml, changed under one lock, and the provider Tokens in one selected store. Each client's files take only AIGW's own settings through one adapter seam, as a guarded, compensated transaction. No request passes through AIGW.",
-  "scope": "The AIGW program as released at v0.18.3: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
+  "scope": "The AIGW program as released at v0.20.0: its production Go packages, the command entry point, the team file manifests/team.toml and go.mod.",
   "limits": [
     "A component lists only the production files under the paths it claims, and a relation only the files of the packages that import the other component.",
     "Tests, their inputs and the repository's tools, CI and documentation are outside the scope."
@@ -14,7 +14,7 @@
   "repository": {
     "name": "aigw-cli",
     "url": "https://github.com/HengYangDS/aigw-cli.git",
-    "revision": "1fa1477fa8322e86bd5eb0c38015bfc6895fd275"
+    "revision": "ff08c95920f84f61355000c37d3c8c8737df0218"
   },
   "coverage": {
     "include": ["cmd/", "internal/", "manifests/", "go.mod"],
@@ -266,7 +266,7 @@
       "category": "database"
     },
     "client": {
-      "label": "client adapter",
+      "label": "adapter",
       "category": "external"
     }
   },
@@ -453,7 +453,7 @@
       "label": "Program updates",
       "kind": "boundary",
       "details": {
-        "resolves": "signed releases from GitHub and GitLab",
+        "resolves": "signed releases from GitHub",
         "installs": "a verified portable program, one predecessor kept"
       },
       "files": ["internal/program/"]
@@ -1243,7 +1243,6 @@
         "internal/program/artifact/signature.go",
         "internal/program/candidate.go",
         "internal/program/github.go",
-        "internal/program/gitlab.go",
         "internal/program/inspect.go",
         "internal/program/install.go",
         "internal/program/ownership.go",

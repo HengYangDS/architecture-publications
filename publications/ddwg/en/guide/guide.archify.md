@@ -7,7 +7,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
 - [Passing checks do not show adoption](block:p-open): a readable route and passing checks do not prove that members use the guidance.[](source:map-maintain)
 
-@answer scope="DDWG v11.1.0 · commit 0d873cf7 · its documents, specs and configuration"
+@answer scope="DDWG v11.2.0 · commit 938985fa · its documents, specs and configuration"
 @meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:18
@@ -17,8 +17,8 @@ The guidelines are a documentation repository that members and Agents read witho
 @source agent-contributing title="The route for a change" path="AGENTS.md" lines=15:15
 @source map-open title="One page per work question" path="docs/README.md" lines=11:15
 @source map-groups title="The task map's routes" path="docs/README.md" lines=17:88
-@source map-route title="Follow the work through" path="docs/README.md" lines=90:100
-@source map-maintain title="Maintain this repository" path="docs/README.md" lines=102:113
+@source map-route title="Follow the work through" path="docs/README.md" lines=88:98
+@source map-maintain title="Maintain this repository" path="docs/README.md" lines=100:111
 @source charter-purpose title="When to use the charter" path="docs/charter.md" lines=11:20
 @source charter-words title="How to read a rule" path="docs/charter.md" lines=35:42
 @source charter-authority title="Authority to act" path="docs/charter.md" lines=78:94
@@ -44,25 +44,25 @@ The guidelines are a documentation repository that members and Agents read witho
 @source dr7-decision title="DR-0007: the topics are the normative text" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="The official Change and what ETHOS owns" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="What ETHOS owns" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="The archive still owes delivery" path="CONTRIBUTING.md" lines=135:143
+@source gov-archive title="The archive still owes delivery" path="CONTRIBUTING.md" lines=137:145
 @source gov-planes title="Two publication planes" path="docs/decisions/dr-0004-official-lifecycle.md" lines=43:45
 @source gov-peers title="Each Forge's own evidence" path="openspec/specs/publication/spec.md" lines=102:110
 @source gov-version title="Citations name a signed release tag" path="openspec/specs/publication/spec.md" lines=149:157
-@source gov-checks title="Each check and its gate" path="CONTRIBUTING.md" lines=87:100
+@source gov-checks title="The check command and the gate registry" path="CONTRIBUTING.md" lines=75:83
 @source gov-no-code title="A maintenance duty as repository code" path="openspec/specs/verification/spec.md" lines=27:35
-@source contrib-audience title="Who Contributing is for" path="CONTRIBUTING.md" lines=3:7
-@source contrib-owners title="One owner for every statement" path="CONTRIBUTING.md" lines=9:17
-@source contrib-check title="What check and proof run" path="CONTRIBUTING.md" lines=74:86
-@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=94:96
-@source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=19:35
-@source contrib-prepare title="Prepare the edition" path="CONTRIBUTING.md" lines=156:158
-@source contrib-prove title="Prove, land and publish" path="CONTRIBUTING.md" lines=102:106
-@source contrib-cut title="Cut and tag the release" path="CONTRIBUTING.md" lines=160:174
-@source contrib-publish title="Create the Release" path="CONTRIBUTING.md" lines=175:184
-@source contrib-verify title="Verify the release" path="CONTRIBUTING.md" lines=185:192
-@source change-record title="A change's intent" path="CONTRIBUTING.md" lines=11:13
-@source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=39:43
-@source specs-index title="Where a promise lives" path="CONTRIBUTING.md" lines=11:12
+@source contrib-audience title="Who Contributing is for" path="CONTRIBUTING.md" lines=3:8
+@source contrib-owners title="One owner for every statement" path="CONTRIBUTING.md" lines=10:18
+@source contrib-check title="What check runs" path="CONTRIBUTING.md" lines=75:83
+@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=79:80
+@source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=20:36
+@source contrib-prepare title="Prepare the edition" path="docs/guides/publish-a-release.md" lines=20:22
+@source contrib-prove title="Prove, land and publish" path="CONTRIBUTING.md" lines=93:97
+@source contrib-cut title="Cut and tag the release" path="docs/guides/publish-a-release.md" lines=25:39
+@source contrib-publish title="Create the Release" path="docs/guides/publish-a-release.md" lines=40:49
+@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=50:57
+@source change-record title="A change's intent" path="CONTRIBUTING.md" lines=12:14
+@source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=40:44
+@source specs-index title="Where a promise lives" path="CONTRIBUTING.md" lines=12:13
 @source gd-entry title="Task-oriented guidance discovery" path="openspec/specs/guidance-discovery/spec.md" lines=3:7
 @source gd-owner title="Unique normative owner" path="openspec/specs/guidance-discovery/spec.md" lines=11:19
 @source gd-install title="Reading needs no installation" path="openspec/specs/guidance-discovery/spec.md" lines=118:125
@@ -82,9 +82,10 @@ The guidelines are a documentation repository that members and Agents read witho
 @source skill-readme title="The optional Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="Earlier editions had no release tags" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1457:1494
-@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=106:145
-@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=15:104
+@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1528:1565
+@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=177:216
+@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=15:84
+@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=86:175
 
 ## Who reads the guidelines, and where do they start? {#p-readers}
 
@@ -97,7 +98,7 @@ Members and Agents read the same pages, and reading needs no installed software.
 | step-rd-agents | Agent entry | An Agent runs `ethos status` and follows the guidance it reports; before changing tracked files it obtains exact-path admission, and it reads Contributing for the route.[](source:agents-scope)[](source:agents-change)[](source:agent-contributing) | readers-map | rd-agents |
 | step-rd-map | Task map | Each work question goes to the topic that owns it; an urgent failure or breach has the first route.[](source:map-open) | readers-map | rd-map |
 | step-rd-contributing | Contributing | Holds the commands for maintainers who change, check or publish, and links the one owner of every other kind of statement.[](source:contrib-audience)[](source:contrib-owners) | readers-map | rd-contributing |
-| step-rd-skill | Department work Skill | Optional for an Agent in another project; it states no rule and leads to the task map at the release that project names.[](source:skill-readme) | readers-map | rd-skill |
+| step-rd-skill | Department Skill | Optional for an Agent in another project; it states no rule and leads to the task map at the release that project names.[](source:skill-readme) | readers-map | rd-skill |
 | step-rd-security | Security | A security or privacy problem goes to a private report, never to a public issue or pull request.[](source:security-report) | readers-map | rd-security |
 
 ## Which topic owns which work question? {#p-topics}
@@ -145,11 +146,11 @@ Each topic owns its rules and links to the topic that owns the next duty.[](sour
 @diagram architecture id=handoffs-map source=handoffs.architecture.json
 
 @steps id=handoffs-steps
-| step-ho-agent | Human–AI collaboration | An Agent builds the smallest sufficient model and checks the execution preconditions before it writes.[](source:agent-model) | handoffs-map | ho-agent |
-| step-ho-uses | Data quality and adoption | Owns the professional and use decisions that delegated work cannot make, and closes a data claim through delivery.[](source:agent-uses)[](source:data-close) | handoffs-map | ho-data |
-| step-ho-decide | Analysis and decisions | A choice is recorded in the decision-document order; once action begins, delivery takes over.[](source:decide-record)[](source:decide-act) | handoffs-map | ho-decide |
-| step-ho-deliver | Execution and delivery | Owns completion: once a decision is acted on, and for every completion report, its conditions, evidence limits and named states apply.[](source:decide-act)[](source:communicate-next)[](source:deliver-states) | handoffs-map | ho-deliver |
-| step-ho-evolve | Practice and evolution | Holds the emergency route that urgent containment follows; a change to a rule still follows Contributing.[](source:deliver-urgent)[](source:evolve-governance) | handoffs-map | ho-evolve |
+| step-ho-agent | Human–AI work | An Agent builds the smallest sufficient model and checks the execution preconditions before it writes.[](source:agent-model) | handoffs-map | ho-agent |
+| step-ho-uses | Quality and adoption | Owns the professional and use decisions that delegated work cannot make, and closes a data claim through delivery.[](source:agent-uses)[](source:data-close) | handoffs-map | ho-data |
+| step-ho-decide | Analysis, decisions | A choice is recorded in the decision-document order; once action begins, delivery takes over.[](source:decide-record)[](source:decide-act) | handoffs-map | ho-decide |
+| step-ho-deliver | Execution, delivery | Owns completion: once a decision is acted on, and for every completion report, its conditions, evidence limits and named states apply.[](source:decide-act)[](source:communicate-next)[](source:deliver-states) | handoffs-map | ho-deliver |
+| step-ho-evolve | Practice, evolution | Holds the emergency route that urgent containment follows; a change to a rule still follows Contributing.[](source:deliver-urgent)[](source:evolve-governance) | handoffs-map | ho-evolve |
 
 The working loop runs frame, analyze, decide, execute, verify and learn. These actions guide the work and may be combined or revisited, keeping every applicable duty.[](source:deliver-loop)
 
@@ -211,7 +212,7 @@ The repository has no package, test or check command of its own; installed ETHOS
 | ETHOS installation             | Mise configuration and its lock                          |
 | Generated CI                   | The verification parameters and runner declarations      |
 
-The gate registry declares which of these the full graph runs and which waits for a release, and Contributing's check table names the command for each.[](source:gates-registry)[](source:gov-checks) Mise installs the one locked ETHOS release, which supplies its own Node, formatters and prose and link tools.[](source:mise-supply)[](source:contrib-supply) The common model generates both Forges' pipelines from the parameters, and every hosted job runs the same full graph.[](source:ci-projection)[](source:github-job)
+The gate registry declares which of these the full graph runs and which waits for a release, and Contributing names `mise run check` as the one command.[](source:gates-registry)[](source:gov-checks) Mise installs the one locked ETHOS release, which supplies its own Node, formatters and prose and link tools.[](source:mise-supply)[](source:contrib-supply) The common model generates both Forges' pipelines from the parameters, and every hosted job runs the same full graph.[](source:ci-projection)[](source:github-job)
 
 Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 
@@ -257,7 +258,7 @@ A withdrawn task keeps its line and identity without a checkbox, so the archived
 
 ## How did the guidelines get here? {#p-history}
 
-Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty releases that changed what members, Agents or maintainers read. The latest release, v11.1.0 of 2026-12-17, is the last of them.[](source:changelog-1110)
+Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-one releases that changed what members, Agents or maintainers read. The latest release, v11.2.0 of 2026-12-21, is the last of them.[](source:changelog-1120)
 
 @diagram timeline id=history source=history.timeline.json title="How the guidelines got here"
 

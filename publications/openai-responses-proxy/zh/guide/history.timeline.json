@@ -37,8 +37,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2697,
-          "end_line": 2703,
+          "line": 2825,
+          "end_line": 2831,
           "label": "1.0.0"
         }
       ]
@@ -52,8 +52,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2569,
-          "end_line": 2614,
+          "line": 2697,
+          "end_line": 2742,
           "label": "1.0.12"
         }
       ]
@@ -67,8 +67,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2186,
-          "end_line": 2197,
+          "line": 2314,
+          "end_line": 2325,
           "label": "1.0.43"
         }
       ]
@@ -83,8 +83,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2092,
-          "end_line": 2158,
+          "line": 2220,
+          "end_line": 2286,
           "label": "2.0.2"
         }
       ]
@@ -98,8 +98,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1326,
-          "end_line": 1333,
+          "line": 1454,
+          "end_line": 1461,
           "label": "3.1.16"
         }
       ]
@@ -114,8 +114,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1293,
-          "end_line": 1316,
+          "line": 1421,
+          "end_line": 1444,
           "label": "4.0.0"
         }
       ]
@@ -130,8 +130,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1192,
-          "end_line": 1209,
+          "line": 1320,
+          "end_line": 1337,
           "label": "5.0.0"
         }
       ]
@@ -146,8 +146,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1129,
-          "end_line": 1165,
+          "line": 1257,
+          "end_line": 1293,
           "label": "5.0.3"
         }
       ]
@@ -162,8 +162,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 966,
-          "end_line": 1072,
+          "line": 1094,
+          "end_line": 1200,
           "label": "5.1.0"
         }
       ]
@@ -178,8 +178,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 920,
-          "end_line": 942,
+          "line": 1048,
+          "end_line": 1070,
           "label": "5.1.3"
         }
       ]
@@ -194,8 +194,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 865,
-          "end_line": 888,
+          "line": 993,
+          "end_line": 1016,
           "label": "5.1.7"
         }
       ]
@@ -209,8 +209,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 797,
-          "end_line": 818,
+          "line": 925,
+          "end_line": 946,
           "label": "5.1.10"
         }
       ]
@@ -224,8 +224,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 763,
-          "end_line": 795,
+          "line": 891,
+          "end_line": 923,
           "label": "5.1.11"
         }
       ]
@@ -239,8 +239,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 741,
-          "end_line": 761,
+          "line": 869,
+          "end_line": 889,
           "label": "5.1.12"
         }
       ]
@@ -255,8 +255,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 685,
-          "end_line": 739,
+          "line": 813,
+          "end_line": 867,
           "label": "6.0.0"
         }
       ]
@@ -270,8 +270,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 645,
-          "end_line": 683,
+          "line": 773,
+          "end_line": 811,
           "label": "6.0.1"
         }
       ]
@@ -285,8 +285,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 592,
-          "end_line": 643,
+          "line": 720,
+          "end_line": 771,
           "label": "6.0.2"
         }
       ]
@@ -300,8 +300,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 562,
-          "end_line": 590,
+          "line": 690,
+          "end_line": 718,
           "label": "6.0.3"
         }
       ]
@@ -315,8 +315,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 523,
-          "end_line": 560,
+          "line": 651,
+          "end_line": 688,
           "label": "7.0.0"
         }
       ]
@@ -330,8 +330,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 509,
-          "end_line": 521,
+          "line": 637,
+          "end_line": 649,
           "label": "7.0.1"
         }
       ]
@@ -345,8 +345,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 496,
-          "end_line": 507,
+          "line": 624,
+          "end_line": 635,
           "label": "7.0.2"
         }
       ]
@@ -360,8 +360,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 452,
-          "end_line": 494,
+          "line": 580,
+          "end_line": 622,
           "label": "8.0.0"
         }
       ]
@@ -375,8 +375,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 393,
-          "end_line": 450,
+          "line": 521,
+          "end_line": 578,
           "label": "8.0.1"
         }
       ]
@@ -390,9 +390,39 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 30,
-          "end_line": 53,
+          "line": 158,
+          "end_line": 181,
           "label": "8.0.10"
+        }
+      ]
+    },
+    {
+      "id": "v8012",
+      "at": "2026-12-21T11:28:30+08:00",
+      "lane": "recovery",
+      "title": "v8.0.12 加密委托被拒后降级重试一次",
+      "detail": "带加密 agent_message 任务的请求第一次仍保留信封和密文；上游在转发任何内容之前以 invalid_encrypted_content 拒绝时，代理做一次降级尝试，把每个加密的智能体任务正文换成明确的省略标记，并保留路由头。`/healthz` 报告解析器状态；一次性的 retry 处置撤掉，400 invalid_payload 像其他未匹配的 400 一样按终态转发；传输重试按扣除压缩阶段后的尝试次数计数。",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 49,
+          "end_line": 137,
+          "label": "8.0.12"
+        }
+      ]
+    },
+    {
+      "id": "v8013",
+      "at": "2026-12-24T14:48:15+08:00",
+      "lane": "product",
+      "title": "v8.0.13 JSON 文档改为缩进输出",
+      "detail": "每条命令的屏幕输出和诊断都经过同一个展示模块；机器读取的文档写成两空格缩进、键排序、末尾一个换行的 JSON 对象，人工输出、JSON 的键、值和退出码不变。ETHOS 升到 0.2.0；历史中带空 developer 占位消息的会话恢复时，该占位消息会在转发前略去。",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 11,
+          "end_line": 47,
+          "label": "8.0.13"
         }
       ]
     }

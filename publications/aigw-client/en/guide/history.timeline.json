@@ -37,14 +37,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1906,
-          "end_line": 1914,
+          "line": 1985,
+          "end_line": 1993,
           "label": "0.1.0"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1994,
-          "end_line": 1995,
+          "line": 2073,
+          "end_line": 2074,
           "label": "0.1.0"
         }
       ]
@@ -59,8 +59,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1820,
-          "end_line": 1844,
+          "line": 1899,
+          "end_line": 1923,
           "label": "0.2.0"
         }
       ]
@@ -75,8 +75,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1792,
-          "end_line": 1818,
+          "line": 1871,
+          "end_line": 1897,
           "label": "0.3.0"
         }
       ]
@@ -90,8 +90,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1571,
-          "end_line": 1597,
+          "line": 1650,
+          "end_line": 1676,
           "label": "0.4.1"
         }
       ]
@@ -105,8 +105,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1507,
-          "end_line": 1517,
+          "line": 1586,
+          "end_line": 1596,
           "label": "0.4.5"
         }
       ]
@@ -121,8 +121,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1491,
-          "end_line": 1505,
+          "line": 1570,
+          "end_line": 1584,
           "label": "0.4.6"
         }
       ]
@@ -136,8 +136,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1480,
-          "end_line": 1489,
+          "line": 1559,
+          "end_line": 1568,
           "label": "0.4.7"
         }
       ]
@@ -151,8 +151,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1458,
-          "end_line": 1468,
+          "line": 1537,
+          "end_line": 1547,
           "label": "0.4.9"
         }
       ]
@@ -167,8 +167,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1339,
-          "end_line": 1364,
+          "line": 1418,
+          "end_line": 1443,
           "label": "0.4.16"
         }
       ]
@@ -182,8 +182,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1308,
-          "end_line": 1337,
+          "line": 1387,
+          "end_line": 1416,
           "label": "0.4.17"
         }
       ]
@@ -198,8 +198,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1191,
-          "end_line": 1232,
+          "line": 1270,
+          "end_line": 1311,
           "label": "0.5.0"
         }
       ]
@@ -213,8 +213,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1161,
-          "end_line": 1169,
+          "line": 1240,
+          "end_line": 1248,
           "label": "0.6.1"
         }
       ]
@@ -229,8 +229,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 939,
-          "end_line": 1160,
+          "line": 1018,
+          "end_line": 1239,
           "label": "0.7.0"
         }
       ]
@@ -244,8 +244,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 900,
-          "end_line": 938,
+          "line": 979,
+          "end_line": 1017,
           "label": "0.7.1"
         }
       ]
@@ -259,8 +259,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 862,
-          "end_line": 898,
+          "line": 941,
+          "end_line": 977,
           "label": "0.7.2"
         }
       ]
@@ -275,8 +275,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 795,
-          "end_line": 860,
+          "line": 874,
+          "end_line": 939,
           "label": "0.8.0"
         }
       ]
@@ -290,8 +290,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 773,
-          "end_line": 793,
+          "line": 852,
+          "end_line": 872,
           "label": "0.8.1"
         }
       ]
@@ -306,8 +306,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 716,
-          "end_line": 771,
+          "line": 795,
+          "end_line": 850,
           "label": "0.8.2"
         }
       ]
@@ -322,8 +322,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 668,
-          "end_line": 714,
+          "line": 747,
+          "end_line": 793,
           "label": "0.8.3"
         }
       ]
@@ -337,8 +337,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 637,
-          "end_line": 666,
+          "line": 716,
+          "end_line": 745,
           "label": "0.9.0"
         }
       ]
@@ -353,8 +353,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 516,
-          "end_line": 635,
+          "line": 595,
+          "end_line": 714,
           "label": "0.10.0"
         }
       ]
@@ -369,8 +369,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 374,
-          "end_line": 514,
+          "line": 453,
+          "end_line": 593,
           "label": "0.11.0"
         }
       ]
@@ -385,8 +385,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 280,
-          "end_line": 372,
+          "line": 359,
+          "end_line": 451,
           "label": "0.12.0"
         }
       ]
@@ -401,8 +401,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 253,
-          "end_line": 278,
+          "line": 332,
+          "end_line": 357,
           "label": "0.13.0"
         }
       ]
@@ -417,8 +417,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 210,
-          "end_line": 238,
+          "line": 289,
+          "end_line": 317,
           "label": "0.14.0"
         }
       ]
@@ -433,8 +433,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 195,
-          "end_line": 208,
+          "line": 274,
+          "end_line": 287,
           "label": "0.14.1"
         }
       ]
@@ -449,8 +449,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 181,
-          "end_line": 193,
+          "line": 260,
+          "end_line": 272,
           "label": "0.15.0"
         }
       ]
@@ -465,8 +465,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 131,
-          "end_line": 161,
+          "line": 210,
+          "end_line": 240,
           "label": "0.16.0"
         }
       ]
@@ -481,8 +481,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 115,
-          "end_line": 129,
+          "line": 194,
+          "end_line": 208,
           "label": "0.17.0"
         }
       ]
@@ -497,8 +497,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 102,
-          "end_line": 114,
+          "line": 181,
+          "end_line": 193,
           "label": "0.18.0"
         }
       ]
@@ -513,9 +513,41 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 14,
-          "end_line": 79,
+          "line": 93,
+          "end_line": 158,
           "label": "0.18.3"
+        }
+      ]
+    },
+    {
+      "id": "v0190",
+      "at": "2026-12-20T22:46:50+08:00",
+      "lane": "trust",
+      "kind": "change",
+      "title": "v0.19.0 GitLab peer retired, credential output needs a pipe",
+      "detail": "The GitLab release peer is retired: releases come only from GitHub, and setting a GitLab release origin or repository variable makes an update or release construction refuse. aigw credential refuses when its standard output is an interactive terminal and points to aigw check --depth local. The shipped team file follows the December catalog readings, and client list, config rollback, setup and uninstall fixes land.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 36,
+          "end_line": 92,
+          "label": "0.19.0"
+        }
+      ]
+    },
+    {
+      "id": "v0200",
+      "at": "2026-12-24T21:08:37+08:00",
+      "lane": "catalog",
+      "kind": "change",
+      "title": "v0.20.0 ETHOS 0.2.0 and the 24 December catalog reading",
+      "detail": "The repository pins ETHOS 0.2.0. The shipped team file follows the 2026-12-24 catalog reading: Claude Opus 5.6 and Claude Sonnet 5.6 replace 5.5 on DMXAPI, AIHubMix and Suhe.AI, Gemini Helium joins, and the released program does not change.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 14,
+          "end_line": 35,
+          "label": "0.20.0"
         }
       ]
     }

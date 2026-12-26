@@ -82,7 +82,7 @@
     {
       "id": "ctx-service",
       "type": "external",
-      "label": "Native service manager",
+      "label": "Native service host",
       "sublabel": "launchd, systemd",
       "sources": [
         {

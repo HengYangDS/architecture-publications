@@ -228,7 +228,7 @@
       "category": "person"
     },
     "command": {
-      "label": "command line",
+      "label": "command",
       "category": "frontend"
     },
     "stage": {
@@ -240,7 +240,7 @@
       "category": "security"
     },
     "engine": {
-      "label": "layout engine",
+      "label": "layout",
       "category": "backend"
     },
     "medium": {
@@ -248,7 +248,7 @@
       "category": "frontend"
     },
     "supply": {
-      "label": "vendored supply",
+      "label": "vendored",
       "category": "database"
     },
     "repository": {
@@ -256,11 +256,11 @@
       "category": "external"
     },
     "tool": {
-      "label": "external tool",
+      "label": "tool",
       "category": "external"
     },
     "store": {
-      "label": "delivery store",
+      "label": "store",
       "category": "external"
     }
   },
@@ -527,7 +527,7 @@
     },
     {
       "id": "overview",
-      "label": "House class and overview",
+      "label": "Class and overview",
       "kind": "medium",
       "details": {
         "holds": "the house class and its tokens, with the four built-in palettes, which typeset the edition",
@@ -568,7 +568,7 @@
     },
     {
       "id": "acceptance",
-      "label": "Acceptance and publication",
+      "label": "Acceptance, release",
       "kind": "stage",
       "details": {
         "records": "who accepted which bytes and when, as an in-toto Statement",

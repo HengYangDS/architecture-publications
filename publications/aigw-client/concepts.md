@@ -1,7 +1,7 @@
 # AIGW Client Projection: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `aigw-cli` at v0.18.3 (`1fa1477`) that defines or uses the term; the repository defines no Chinese
+names the file of `aigw-cli` at v0.20.0 (`ff08c95`) that defines or uses the term; the repository defines no Chinese
 renderings of its own, and its glossary is `docs/reference/product-concepts.md`. Command names, flags, paths, package
 names, `aigw check` depths and readiness JSON values stay in Latin type.
 
@@ -81,7 +81,7 @@ names, `aigw check` depths and readiness JSON values stay in Latin type.
 | contract (kind)                                                                        | 契约                                                             | model.json kinds; `internal/adapter/contract/`                                                          |
 | boundary (kind)                                                                        | 边界                                                             | model.json kinds; `docs/architecture/authority-and-projection-boundary.md`                              |
 | authority (kind)                                                                       | 权威来源                                                         | model.json kinds; `docs/architecture/authority-and-projection-boundary.md`                              |
-| client adapter (kind)                                                                  | 客户端适配器                                                     | model.json kinds; `docs/reference/product-concepts.md`                                                  |
+| adapter (kind)                                                                         | 客户端适配器                                                     | model.json kinds; `docs/reference/product-concepts.md`                                                  |
 | Synchronizer                                                                           | 同步器                                                           | `internal/app/synchronization/synchronizer.go`                                                          |
 | preflight                                                                              | 预检                                                             | `internal/app/synchronization/transaction.go`                                                           |
 | credential entrypoint; private copy                                                    | 凭据入口；私有副本                                               | `docs/architecture/security-model.md`                                                                   |

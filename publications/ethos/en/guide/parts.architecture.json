@@ -53,13 +53,13 @@
     {
       "id": "part-landing",
       "type": "backend",
-      "label": "Landing and acceptance",
+      "label": "Landing, acceptance",
       "sublabel": "candidate, then accepted",
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/landing.py",
-          "line": 53,
-          "end_line": 66,
+          "line": 56,
+          "end_line": 69,
           "label": "Land"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/admission/prewrite.py",
-          "line": 114,
-          "end_line": 146,
+          "line": 100,
+          "end_line": 124,
           "label": "Guard"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/mutation/lane_lifecycle/start.py",
-          "line": 341,
-          "end_line": 351,
+          "line": 281,
+          "end_line": 291,
           "label": "Start"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "src/ethos/adapters/repo/hook/protocol.py",
-          "line": 20,
-          "end_line": 33,
+          "line": 48,
+          "end_line": 101,
           "label": "Hook"
         }
       ]

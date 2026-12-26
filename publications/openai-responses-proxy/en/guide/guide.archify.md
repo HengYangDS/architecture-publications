@@ -7,7 +7,7 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 - [An upgrade keeps admitting turns](block:p-handoff): the successor process inherits the listening socket, and the old one finishes what it accepted.[](source:readme-handoff)
 - [Every installation step is journaled](block:p-install), so `recover` finishes or undoes an interrupted one.[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.11 · commit 82c6bf7 · its source and its own documents"
+@answer scope="OpenAI Responses Proxy v8.0.13 · commit c075faf · its source and its own documents"
 @meta locale=en style=editorial feedback_links=false
 @source readme-what title="What the proxy is" path="README.md" lines=3:6
 @source readme-portable title="No conversation storage is edited" path="README.md" lines=11:12
@@ -30,12 +30,12 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source arch-authority title="Who owns which state" path="docs/architecture/authority-and-runtime-boundary.md" lines=40:50
 @source arch-projection title="What the projection removes" path="docs/architecture/authority-and-runtime-boundary.md" lines=232:245
 @source arch-agent title="Encrypted agent messages" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:263
-@source arch-live title="The live-response boundary" path="docs/architecture/authority-and-runtime-boundary.md" lines=265:269
+@source arch-live title="The live-response boundary" path="docs/architecture/authority-and-runtime-boundary.md" lines=271:275
 @source arch-recovery title="Recovery ownership" path="docs/architecture/authority-and-runtime-boundary.md" lines=278:289
-@source arch-commit title="Commit, prewarm, handoff, rebind" path="docs/architecture/authority-and-runtime-boundary.md" lines=318:332
-@source arch-selector title="One selector" path="docs/architecture/authority-and-runtime-boundary.md" lines=334:347
-@source arch-completion title="Completion and recovery" path="docs/architecture/authority-and-runtime-boundary.md" lines=349:356
-@source arch-deletion title="Exact-file deletion" path="docs/architecture/authority-and-runtime-boundary.md" lines=358:368
+@source arch-commit title="Commit, prewarm, handoff, rebind" path="docs/architecture/authority-and-runtime-boundary.md" lines=325:339
+@source arch-selector title="One selector" path="docs/architecture/authority-and-runtime-boundary.md" lines=341:354
+@source arch-completion title="Completion and recovery" path="docs/architecture/authority-and-runtime-boundary.md" lines=356:363
+@source arch-deletion title="Exact-file deletion" path="docs/architecture/authority-and-runtime-boundary.md" lines=365:375
 @source threat-assets title="Assets and the client's credential" path="docs/architecture/threat-model.md" lines=18:30
 @source threat-boundaries title="Trust boundaries" path="docs/architecture/threat-model.md" lines=32:43
 @source threat-residual title="Residual risks" path="docs/architecture/threat-model.md" lines=72:84
@@ -43,25 +43,25 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source dr2-decision title="DR-0002: stateless, portable replay" path="docs/decisions/dr-0002-provider-portable-stateless-replay.md" lines=23:48
 @source dr2-consequence title="DR-0002: continuity from replayed dialogue" path="docs/decisions/dr-0002-provider-portable-stateless-replay.md" lines=59:68
 @source dr3-decision title="DR-0003: recovery scoped by upstream origin" path="docs/decisions/dr-0003-provider-scoped-recovery-and-backpressure.md" lines=23:38
-@source dr6-resend title="DR-0006: a sent request is not sent again" path="docs/decisions/dr-0006-semantic-fit-before-framework-adoption.md" lines=200:228
-@source code-route title="Route dispatch" path="src/openai_responses_proxy/serving/server.py" lines=177:198
-@source code-refuse title="Refusing a client or a route" path="src/openai_responses_proxy/relay/responses.py" lines=210:235
+@source dr6-resend title="DR-0006: a sent request is not sent again" path="docs/decisions/dr-0006-semantic-fit-before-framework-adoption.md" lines=199:227
+@source code-route title="Route dispatch" path="src/openai_responses_proxy/serving/server.py" lines=195:216
+@source code-refuse title="Refusing a client or a route" path="src/openai_responses_proxy/relay/responses.py" lines=218:243
 @source code-body title="Reading one framed body" path="src/openai_responses_proxy/relay/responses.py" lines=137:155
-@source code-project title="Projection" path="src/openai_responses_proxy/relay/responses.py" lines=270:293
-@source code-gate title="A cooling origin refuses first" path="src/openai_responses_proxy/relay/responses.py" lines=240:241
-@source code-admit title="Admission and release" path="src/openai_responses_proxy/relay/responses.py" lines=317:341
+@source code-project title="Projection" path="src/openai_responses_proxy/relay/responses.py" lines=280:303
+@source code-gate title="A cooling origin refuses first" path="src/openai_responses_proxy/relay/responses.py" lines=248:249
+@source code-admit title="Admission and release" path="src/openai_responses_proxy/relay/responses.py" lines=327:351
 @source code-cooldown title="Cooldowns per upstream origin" path="src/openai_responses_proxy/relay/responses.py" lines=33:79
-@source code-deadline title="One exchange, one deadline" path="src/openai_responses_proxy/relay/exchange.py" lines=119:149
+@source code-deadline title="One exchange, one deadline" path="src/openai_responses_proxy/relay/exchange.py" lines=123:153
 @source code-http-error title="Classified upstream errors" path="src/openai_responses_proxy/relay/exchange.py" lines=366:429
 @source code-transport-error title="Transport failures" path="src/openai_responses_proxy/relay/exchange.py" lines=432:468
-@source code-outcome title="A failure after a complete send" path="src/openai_responses_proxy/relay/upstream.py" lines=414:427
-@source code-reused title="A failed send on a reused connection" path="src/openai_responses_proxy/relay/upstream.py" lines=351:392
+@source code-outcome title="A failure after a complete send" path="src/openai_responses_proxy/relay/upstream.py" lines=441:454
+@source code-reused title="A failed send on a reused connection" path="src/openai_responses_proxy/relay/upstream.py" lines=378:419
 @source code-reopen title="Only a pre-content failure is reopened" path="src/openai_responses_proxy/relay/sse.py" lines=277:284
 @source code-hold title="Events held before content" path="src/openai_responses_proxy/relay/sse.py" lines=128:170
-@source code-stream-terminals title="The events that end a stream" path="src/openai_responses_proxy/relay/sse.py" lines=34:35
+@source code-stream-terminals title="The events that end a stream" path="src/openai_responses_proxy/relay/sse.py" lines=35:36
 @source code-stream-end title="The end of a committed stream" path="src/openai_responses_proxy/relay/sse.py" lines=325:329
-@source code-stream-class title="The failure class of a failed stream" path="src/openai_responses_proxy/relay/sse.py" lines=336:350
-@source code-stream-log title="The log line for a stream's ending" path="src/openai_responses_proxy/relay/sse.py" lines=354:374
+@source code-stream-class title="The failure class of a failed stream" path="src/openai_responses_proxy/relay/sse.py" lines=385:399
+@source code-stream-log title="The log line for a stream's ending" path="src/openai_responses_proxy/relay/sse.py" lines=539:559
 @source code-json-terminal title="The log line for a delivered JSON response" path="src/openai_responses_proxy/relay/downstream.py" lines=485:488
 @source code-diagnostic title="Codes and event types named in diagnostics" path="src/openai_responses_proxy/protocol/response.py" lines=92:112
 @source code-disposition title="Which statuses are retried" path="src/openai_responses_proxy/protocol/recovery/execution.py" lines=56:92
@@ -71,16 +71,16 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source code-signature title="Verifying the signature" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=295:333
 @source code-artifact title="Admitting the archive" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=223:292
 @source code-begin title="Beginning a transaction" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=391:470
-@source code-downgrade title="Downgrade and replay refused" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=414:419
+@source code-downgrade title="Downgrade and replay refused" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=415:420
 @source code-materialize title="Materializing the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=138:199
-@source code-activate title="Activating the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=201:236
+@source code-activate title="Activating the candidate" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=202:237
 @source code-finalize title="Finalizing the installation" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=44:65
-@source code-rollback title="Rolling back" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=255:271
+@source code-rollback title="Rolling back" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=256:272
 @source code-recover title="Recovering from the journal" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=28:161
 @source code-close title="Closing an unwritten transaction" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=164:183
-@source code-recover-wait title="Waiting before a restoration" path="src/openai_responses_proxy/lifecycle/control.py" lines=442:488
+@source code-recover-wait title="Waiting before a restoration" path="src/openai_responses_proxy/lifecycle/control.py" lines=452:498
 @source code-strategy title="Both handoff capabilities" path="src/openai_responses_proxy/lifecycle/deployment/strategy.py" lines=49:59
-@source code-incompatible title="An incompatible runtime is refused" path="src/openai_responses_proxy/lifecycle/deployment/apply.py" lines=117:120
+@source code-incompatible title="An incompatible runtime is refused" path="src/openai_responses_proxy/lifecycle/deployment/apply.py" lines=122:125
 @source code-lease title="The predecessor's lease" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=125:133
 @source code-request title="Requesting the handoff" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=395:490
 @source code-finalized title="Proof of a finalized successor" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=561:574
@@ -88,9 +88,9 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source code-predecessor title="Proof that the predecessor still serves" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=375:392
 @source code-wait-at-rest title="Waiting out an unanswered request" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=250:277
 @source code-resolve title="Resolving a failed request" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=493:558
-@source code-disk-match title="Only the selected payload" path="src/openai_responses_proxy/serving/control.py" lines=137:150
+@source code-disk-match title="Only the selected payload" path="src/openai_responses_proxy/serving/control.py" lines=140:153
 @source code-expired title="An expired request is refused" path="src/openai_responses_proxy/serving/control.py" lines=76:82
-@source code-spawn title="Passing the socket" path="src/openai_responses_proxy/serving/handoff/protocol.py" lines=198:244
+@source code-spawn title="Passing the socket" path="src/openai_responses_proxy/serving/handoff/protocol.py" lines=250:296
 @source code-prepare title="Preparing a successor" path="src/openai_responses_proxy/serving/handoff/transaction.py" lines=256:324
 @source code-commit title="Crossing COMMIT" path="src/openai_responses_proxy/serving/handoff/transaction.py" lines=335:371
 @source code-old-finishes title="The old listener finishes" path="src/openai_responses_proxy/serving/handoff/transaction.py" lines=398:429
@@ -100,13 +100,13 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source code-canonical title="One spelling for each upstream" path="src/openai_responses_proxy/relay/addressing.py" lines=84:129
 @source code-selector title="Reading the selector" path="src/openai_responses_proxy/serving/identity.py" lines=110:133
 @source code-selected title="The selected generation" path="src/openai_responses_proxy/lifecycle/generation.py" lines=74:79
-@source code-no-selection title="Status without a selected generation" path="src/openai_responses_proxy/lifecycle/control.py" lines=240:247
+@source code-no-selection title="Status without a selected generation" path="src/openai_responses_proxy/lifecycle/control.py" lines=247:254
 @source code-journal-paths title="The journal beside the data root" path="src/openai_responses_proxy/lifecycle/records.py" lines=26:38
-@source code-command-path title="The command path" path="src/openai_responses_proxy/lifecycle/command.py" lines=36:45
+@source code-command-path title="The command path" path="src/openai_responses_proxy/lifecycle/command.py" lines=37:46
 @source code-uninstall title="The order of an uninstall" path="src/openai_responses_proxy/lifecycle/uninstall.py" lines=129:139
-@source code-purge title="A purge needs an owned generation" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=228:241
-@source code-watchdogs-linux title="Ending each generation's watchdog on Linux" path="src/openai_responses_proxy/lifecycle/supervision/linux.py" lines=197:207
-@source code-plist title="The launch agent" path="src/openai_responses_proxy/lifecycle/supervision/macos.py" lines=125:138
+@source code-purge title="A purge needs an owned generation" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=233:246
+@source code-watchdogs-linux title="Ending each generation's watchdog on Linux" path="src/openai_responses_proxy/lifecycle/supervision/linux.py" lines=202:212
+@source code-plist title="The launch agent" path="src/openai_responses_proxy/lifecycle/supervision/macos.py" lines=138:151
 @source code-domains title="GUI or Background domain" path="src/openai_responses_proxy/lifecycle/supervision/macos.py" lines=66:87
 @source code-unit title="The systemd user unit" path="src/openai_responses_proxy/lifecycle/supervision/linux.py" lines=21:35
 @source code-roots title="Data and state roots" path="src/openai_responses_proxy/runtime/config.py" lines=147:170
@@ -116,28 +116,30 @@ OpenAI Responses Proxy is a loopback listener between a Responses client, such a
 @source code-earlier-shape title="A payload of an earlier shape" path="src/openai_responses_proxy/lifecycle/generation.py" lines=98:103
 @source readme-eligibility title="A payload of 7.0.2 or earlier" path="README.md" lines=119:122
 @source code-status-next title="One next command per state" path="src/openai_responses_proxy/cli/outcome.py" lines=37:43
-@source code-lock title="One lifecycle writer" path="src/openai_responses_proxy/cli/application.py" lines=67:86
+@source code-lock title="One lifecycle writer" path="src/openai_responses_proxy/cli/application.py" lines=66:85
 @source code-options title="What the port and deadline options accept" path="src/openai_responses_proxy/cli/options.py" lines=32:73
 @source readme-port title="The default port" path="README.md" lines=90:98
 @source readme-budgets title="Limits a fresh installation may choose" path="README.md" lines=354:370
 @source code-defaults title="Runtime defaults" path="src/openai_responses_proxy/runtime/config.py" lines=66:82
 @source code-platforms title="Release platforms" path="src/openai_responses_proxy/product_identity.py" lines=13:20
-@source changelog-100 title="The 1.0.0 release" path="CHANGELOG.md" lines=2697:2703
-@source changelog-202 title="Renamed in 2.0.2" path="CHANGELOG.md" lines=2092:2102
-@source changelog-500 title="Renamed in 5.0.0" path="CHANGELOG.md" lines=1192:1199
-@source changelog-5111 title="The 5.1.11 release" path="CHANGELOG.md" lines=763:776
-@source changelog-5112 title="The 5.1.12 release" path="CHANGELOG.md" lines=741:761
-@source changelog-600 title="The 6.0.0 release" path="CHANGELOG.md" lines=685:739
-@source changelog-601 title="The 6.0.1 release" path="CHANGELOG.md" lines=645:683
-@source changelog-602 title="The 6.0.2 release" path="CHANGELOG.md" lines=592:643
-@source changelog-603 title="The 6.0.3 release" path="CHANGELOG.md" lines=562:590
-@source changelog-800 title="The 8.0.0 release" path="CHANGELOG.md" lines=452:494
-@source changelog-801 title="The 8.0.1 release" path="CHANGELOG.md" lines=393:450
-@source changelog-802 title="The 8.0.2 release" path="CHANGELOG.md" lines=371:391
-@source changelog-803 title="The 8.0.3 release" path="CHANGELOG.md" lines=328:369
-@source changelog-809 title="The 8.0.9 release" path="CHANGELOG.md" lines=55:78
-@source changelog-8010 title="The 8.0.10 release" path="CHANGELOG.md" lines=30:53
-@source changelog-8011 title="The 8.0.11 release" path="CHANGELOG.md" lines=11:28
+@source changelog-100 title="The 1.0.0 release" path="CHANGELOG.md" lines=2825:2831
+@source changelog-202 title="Renamed in 2.0.2" path="CHANGELOG.md" lines=2220:2230
+@source changelog-500 title="Renamed in 5.0.0" path="CHANGELOG.md" lines=1320:1327
+@source changelog-5111 title="The 5.1.11 release" path="CHANGELOG.md" lines=891:904
+@source changelog-5112 title="The 5.1.12 release" path="CHANGELOG.md" lines=869:889
+@source changelog-600 title="The 6.0.0 release" path="CHANGELOG.md" lines=813:867
+@source changelog-601 title="The 6.0.1 release" path="CHANGELOG.md" lines=773:811
+@source changelog-602 title="The 6.0.2 release" path="CHANGELOG.md" lines=720:771
+@source changelog-603 title="The 6.0.3 release" path="CHANGELOG.md" lines=690:718
+@source changelog-800 title="The 8.0.0 release" path="CHANGELOG.md" lines=580:622
+@source changelog-801 title="The 8.0.1 release" path="CHANGELOG.md" lines=521:578
+@source changelog-802 title="The 8.0.2 release" path="CHANGELOG.md" lines=499:519
+@source changelog-803 title="The 8.0.3 release" path="CHANGELOG.md" lines=456:497
+@source changelog-809 title="The 8.0.9 release" path="CHANGELOG.md" lines=183:206
+@source changelog-8010 title="The 8.0.10 release" path="CHANGELOG.md" lines=158:181
+@source changelog-8013 title="The 8.0.13 release" path="CHANGELOG.md" lines=11:47
+@source changelog-8012 title="The 8.0.12 release" path="CHANGELOG.md" lines=49:137
+@source changelog-8011 title="The 8.0.11 release" path="CHANGELOG.md" lines=139:156
 
 ## Who sends traffic through the proxy, and what does it leave to others? {#p-context}
 
@@ -163,7 +165,7 @@ The listener binds 127.0.0.1 only and does not authenticate requests.[](source:t
 | step-ctx-proxy | OpenAI Responses Proxy | Listens on 127.0.0.1 only and holds no credential of its own; the client's Authorization header goes upstream for one request.[](source:threat-boundaries)[](source:threat-assets) | context-map | ctx-proxy |
 | step-ctx-providers | Provider endpoints | Any Responses upstream that the client's base URL names; a new one needs no proxy release.[](source:readme-routes) Plain HTTP is allowed only for a loopback upstream.[](source:threat-boundaries) | context-map | ctx-providers |
 | step-ctx-operator | Operator | Installs a signed release asset with a trust anchor supplied through a separate trusted channel.[](source:readme-install) | context-map | ctx-operator |
-| step-ctx-service | Native service manager | Keeps the watchdog running: launchd on macOS, a systemd user manager on Linux.[](source:readme-macos)[](source:readme-linux) | context-map | ctx-service |
+| step-ctx-service | Native service host | Keeps the watchdog running: launchd on macOS, a systemd user manager on Linux.[](source:readme-macos)[](source:readme-linux) | context-map | ctx-service |
 
 | Owner                | Authoritative state                                                    |
 | -------------------- | ---------------------------------------------------------------------- |
@@ -241,16 +243,16 @@ A provider that received a complete request may already be working on it. Sendin
 
 Each upstream error has one bounded answer, and a cooldown holds back only the upstream origin that caused it.[](source:dr3-decision)[](source:arch-recovery)
 
-| Upstream answer                       | What the proxy does                                                                                                                                                      |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `429`                                 | Relays it once, then cools that upstream origin for its Retry-After, at most 300 s[](source:code-http-error)                                                             |
-| `503` after bounded retries           | Relays the original error, then briefly cools that upstream origin[](source:code-disposition)[](source:code-http-error)                                                  |
-| `477`                                 | Relays it once, like any other client error[](source:dr3-decision)                                                                                                       |
-| `response_failed`                     | Strictly shrinking, pair-safe retries, then at most one dialogue-only attempt[](source:code-compact)                                                                     |
-| Invalid `input` union                 | One smaller current-dialogue attempt, then stops[](source:code-input-variant)                                                                                            |
-| Input too long or media over budget   | One attempt without older history, if the current input allows, then stops[](source:code-capacity)[](source:code-compact)                                                |
-| `invalid_encrypted_content`           | Relays the refusal without replacing the task[](source:arch-agent)                                                                                                       |
-| A top-level `error` event in a stream | Relays the event and the end of the response, and nothing the upstream sends after it[](source:code-stream-terminals)[](source:code-stream-end)[](source:changelog-5112) |
+| Upstream answer                       | What the proxy does                                                                                                                                                                                                               |
+| ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `429`                                 | Relays it once, then cools that upstream origin for its Retry-After, at most 300 s[](source:code-http-error)                                                                                                                      |
+| `503` after bounded retries           | Relays the original error, then briefly cools that upstream origin[](source:code-disposition)[](source:code-http-error)                                                                                                           |
+| `477`                                 | Relays it once, like any other client error[](source:dr3-decision)                                                                                                                                                                |
+| `response_failed`                     | Strictly shrinking, pair-safe retries, then at most one dialogue-only attempt[](source:code-compact)                                                                                                                              |
+| Invalid `input` union                 | One smaller current-dialogue attempt, then stops[](source:code-input-variant)                                                                                                                                                     |
+| Input too long or media over budget   | One attempt without older history, if the current input allows, then stops[](source:code-capacity)[](source:code-compact)                                                                                                         |
+| `invalid_encrypted_content`           | One degraded attempt replaces each encrypted agent task body with an omission marker, keeping its routing header; a second refusal, a refusal after commitment or a request without one is relayed unchanged[](source:arch-agent) |
+| A top-level `error` event in a stream | Relays the event and the end of the response, and nothing the upstream sends after it[](source:code-stream-terminals)[](source:code-stream-end)[](source:changelog-5112)                                                          |
 
 ## How does a signed release become the serving generation? {#p-install}
 
@@ -334,9 +336,11 @@ These are the macOS defaults; Linux follows XDG directories.[](source:code-roots
 
 ## How did the proxy get here? {#p-history}
 
-The proxy went from 1.0.0 in July 2026 to 8.0.11 in December, and changed its name twice on the way.[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-8011) Below are twenty-four of its releases that changed what a client or an operator meets.
+The proxy went from 1.0.0 in July 2026 to 8.0.13 in December, and changed its name twice on the way.[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-8013) Below are twenty-six of its releases that changed what a client or an operator meets.
 
-Of the ten releases from 8.0.2 to 8.0.11, nine changed only the release procedure, the repository's tools, its documents and the pinned versions of its dependencies.[](source:changelog-802)[](source:changelog-809)[](source:changelog-8011) 8.0.3 dropped support for Python 3.12 and 3.13.[](source:changelog-803) None of the nine changed what a client or an operator meets, so the timeline leaves them out. 8.0.10 refuses a request to a cooling upstream origin before reading its body, and the timeline shows it.[](source:changelog-8010)
+Of the twelve releases from 8.0.2 to 8.0.13, nine changed only the release procedure, the repository's tools, its documents and the pinned versions of its dependencies.[](source:changelog-802)[](source:changelog-809)[](source:changelog-8011) 8.0.3 dropped support for Python 3.12 and 3.13.[](source:changelog-803) None of the nine changed what a client or an operator meets, so the timeline leaves them out.
+
+8.0.10 refuses a request to a cooling upstream origin before reading its body. 8.0.12 answers an encrypted-delegation refusal with one degraded attempt, and 8.0.13 indents the JSON documents. The timeline shows these three.[](source:changelog-8010)[](source:changelog-8012)[](source:changelog-8013)
 
 @diagram timeline id=history source=history.timeline.json title="How the proxy got here"
 
@@ -347,7 +351,7 @@ The watchdog starts the listener when its port is closed, and waits while a tran
 @diagram architecture id=running-map source=running.architecture.json
 
 @steps id=running-steps
-| step-run-manager | Native service manager | Starts the watchdog at load and keeps it alive.[](source:code-plist)[](source:code-unit) | running-map | run-manager |
+| step-run-manager | Native service host | Starts the watchdog at load and keeps it alive.[](source:code-plist)[](source:code-unit) | running-map | run-manager |
 | step-run-watchdog | Watchdog | Checks the listener port every 15 s and backs off up to 120 s while starts keep failing.[](source:code-watchdog) | running-map | run-watchdog |
 | step-run-carrier | runtime-config.json | The listener, watchdog and handoff child each load the config beside their own executable, not the shell's environment.[](source:code-activate-carrier) | running-map | run-carrier |
 | step-run-cli | Command line | One lifecycle writer at a time; `status` reads /healthz and the payload without changing anything.[](source:code-lock)[](source:readme-evidence) | running-map | run-cli |
