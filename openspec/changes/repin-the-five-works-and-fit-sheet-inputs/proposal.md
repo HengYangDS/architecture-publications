@@ -43,6 +43,7 @@ None. `archpub check --repo` verifies every citation at the new pin and the fixe
 ## Impact
 
 `publications/<work>/` for `aigw-client`, `ddwg`, `ethos`, `filmkit` and `openai-responses-proxy` (models, guides
-with their diagram files, READMEs and term tables) and `CHANGELOG.md`. The described repositories are unchanged.
+with their diagram files, READMEs and term tables), `publications/architecture-publisher/en/model.json` and its
+term table (shortened labels only) and `CHANGELOG.md`. The described repositories are unchanged.
 
 Queue: maintenance.

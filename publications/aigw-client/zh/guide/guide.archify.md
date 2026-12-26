@@ -238,7 +238,7 @@ AIGW 自带一份团队文件，其中每个提供商在 Claude、GPT 和 Gemini
 
 其中 ID 就是该家族本身的那个，声明过就不论先后压过该家族的其他渠道；只有渠道时，取配置顺序最前的一个。[](source:auxiliary-model)[](source:claude-auxiliary)[](source:hermes-auxiliary)
 
-在 AIGW 自带的团队文件里，Claude Haiku 5.5、GPT-6 Luna 和 Gemini 4 Hydrogen 分别是其余 Claude、GPT、Gemini 模型家族的辅助模型家族。[](source:team-auxiliary)
+在 AIGW 自带的团队文件里，Claude Haiku 5.5、GPT-6 Luna 和 Gemini Helium 分别是其余 Claude、GPT、Gemini 模型家族的辅助模型家族。[](source:team-auxiliary)
 
 客户端文件指单个客户端自身配置中归 AIGW 管的那部分。AIGW 只在其中写入和撤回自己的设置。客户端如果缺失，或还没有选定模型，就保持原样。[](source:client-files-concept)
 
@@ -442,7 +442,7 @@ AIGW 的脱敏涵盖从 `Authorization` 头到行尾这一段、cookie 头，以
 @facts
 | 安装 | 已签名、经公证的 Homebrew cask，或便携归档包（macOS 只有 ARM64 版，Linux 有 AMD64 和 ARM64 版），由 `aigw self install` 安装。[](source:readme-install) |
 | 更新 | 便携程序更新时，在计算哈希、解压或运行任何内容之前，先用 AIGW 内置的发布密钥验证 `checksums.txt.sig`。[](source:readme-update-trust) |
-| 代码托管平台 | 更新只读取 GitHub 上的发布版本；GitLab 对端已撤下，设置两个 GitLab 环境变量会使更新或发布构建被拒绝。[](source:readme-update-trust) |
+| 代码托管平台 | 更新只读取 GitHub 上的发布版本；GitLab 对端已撤下，设置两个 GitLab 环境变量会使更新或发布构建被拒绝。[](source:readme-update-trust)[](source:changelog-0190) |
 | 回滚 | `aigw self rollback` 先把一份配置副本交给保留的前一版本；它读不了，就什么都不改变。0.7.0 之前的版本都读不了 `aigw.toml`；0.12.0 之前的版本只读第 8 版配置，要先恢复升到第 9 版之前备份的副本。[](source:readme-rollback)回滚不移动任何凭据：在 macOS 上，一个已签名的发布版本能读取另一个已签名版本存入的钥匙串条目。对用 Homebrew 安装的 AIGW，这条命令和其他程序命令一样被拒绝，较早的版本由 Homebrew 安装。[](source:rollback-credentials) |
 | 卸载 | `aigw self uninstall` 从客户端文件中移除 AIGW 的设置；提供商、模型、客户端的模型选择、令牌，还有你自己那份客户端状态，都会保留。[](source:readme-uninstall) |
 

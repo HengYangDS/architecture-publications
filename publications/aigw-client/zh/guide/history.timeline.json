@@ -540,8 +540,8 @@
       "at": "2026-12-24T21:08:37+08:00",
       "lane": "catalog",
       "kind": "change",
-      "title": "v0.20.0 锁定 ETHOS 0.2.0，团队文件跟随 12 月 24 日的目录读数",
-      "detail": "仓库锁定 ETHOS 0.2.0。自带的团队文件跟随 2026-12-24 的目录读数：Claude Opus 5.6 和 Claude Sonnet 5.6 在 DMXAPI、AIHubMix 与 Suhe.AI 取代 5.5，Gemini Helium 加入；已发布的程序不变。",
+      "title": "v0.20.0 锁定 ETHOS 0.2.0，团队文件跟随 12 月的目录读数",
+      "detail": "仓库锁定 ETHOS 0.2.0。自带的团队文件跟随 12 月的目录读数：12 月 22 日的读数让 Claude Opus 5.6 和 Claude Sonnet 5.6 在 DMXAPI、AIHubMix 与 Suhe.AI 取代 5.5，并加入 Gemini Helium；12 月 24 日的读数没有移动任何精选模型。已发布的程序不变。",
       "sources": [
         {
           "path": "CHANGELOG.md",
