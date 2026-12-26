@@ -8,6 +8,13 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ## [Unreleased]
 
+### Changed
+
+- The repository pins ETHOS `github:HengYangDS/ethos` at 0.3.0-beta.1 and locks its linux-arm64,
+  linux-x64 and macos-arm64 archives. Node moves to 26.15.1 and `prettier` to 3.10.3 in
+  `package.json` and `package-lock.json`. The design rules take the shared derived-measures rule
+  of the 0.3.0-beta.1 paradigm. No publication, model pin or command changes.
+
 ## [0.3.0] - 2026-12-26
 
 ### Changed
