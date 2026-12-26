@@ -8,6 +8,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-26
+
 ### Changed
 
 - Each work follows its repository's newest release — aigw-client v0.20.0 (`ff08c95920`), the Data Department
