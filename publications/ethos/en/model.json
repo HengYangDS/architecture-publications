@@ -6,7 +6,7 @@
   "title": "ETHOS",
   "question": "How does ETHOS turn official intent and fresh facts into proven repository change, and what does it hold every repository to?",
   "summary": "It compiles an OpenSpec Change, fresh facts and prior Attestations into one TransitionPlan, and admits each effect only on a pass. Every governed repository, ETHOS itself included, keeps to one declared structure.",
-  "scope": "The ETHOS product as released at v0.2.0-beta.16: the src/ethos package, its system declarations and the repository's own .ethos binding.",
+  "scope": "The ETHOS product as released at v0.2.0: the src/ethos package, its system declarations and the repository's own .ethos binding.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that import the other component.",
     "Relations show only source imports and process calls, not runtime order or design intent."
@@ -14,7 +14,7 @@
   "repository": {
     "name": "ethos",
     "url": "https://github.com/HengYangDS/ethos.git",
-    "revision": "22693c19b9ee71e7a9f0a20812f90bcf0df38cad"
+    "revision": "4521849e0182159ce07f2efb5ac0ec99d2a6111d"
   },
   "coverage": {
     "include": ["src/ethos/", "system/", ".ethos/"]
@@ -284,7 +284,7 @@
       "category": "frontend"
     },
     "service": {
-      "label": "ETHOS module",
+      "label": "module",
       "category": "backend"
     },
     "contract": {
@@ -300,11 +300,11 @@
       "category": "security"
     },
     "store": {
-      "label": "Git-common store",
+      "label": "Git store",
       "category": "database"
     },
     "tool": {
-      "label": "external tool",
+      "label": "tool",
       "category": "external"
     },
     "peer": {
@@ -330,7 +330,7 @@
       "details": {
         "projects": "status, plan, land, publish and adopt"
       },
-      "files": ["src/ethos/surface/mcp/"]
+      "files": ["src/ethos/surface/mcp/", "src/ethos/application/caller.py"]
     },
     {
       "id": "skills",
@@ -393,7 +393,7 @@
     },
     {
       "id": "contracts",
-      "label": "Contracts and schemas",
+      "label": "Contracts, schemas",
       "kind": "contract",
       "details": {
         "holds": "typed values, public results and the kernel JSON schemas"
@@ -649,7 +649,7 @@
     },
     {
       "id": "landing",
-      "label": "Landing and acceptance",
+      "label": "Landing, acceptance",
       "kind": "service",
       "details": {
         "command": "ethos land",
@@ -699,7 +699,7 @@
     },
     {
       "id": "commits",
-      "label": "Commits and signatures",
+      "label": "Commits, signatures",
       "kind": "admission",
       "details": {
         "enforces": "the commit grammar and SSH signatures against the trust anchor"
@@ -837,7 +837,7 @@
     },
     {
       "id": "git-read",
-      "label": "Git, process and host observation",
+      "label": "Git, process, host",
       "kind": "service",
       "details": {
         "reads": "Git facts, objects, content and processes without effects",
@@ -848,7 +848,8 @@
         "src/ethos/adapters/process.py",
         "src/ethos/adapters/open_files.py",
         "src/ethos/adapters/actor.py",
-        "src/ethos/adapters/host.py"
+        "src/ethos/adapters/host.py",
+        "src/ethos/adapters/holder_identity.py"
       ]
     },
     {

@@ -45,8 +45,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/transaction/execution.py",
-          "line": 201,
-          "end_line": 236,
+          "line": 202,
+          "end_line": 237,
           "label": "激活"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/transaction/execution.py",
-          "line": 280,
-          "end_line": 300,
+          "line": 281,
+          "end_line": 301,
           "label": "保留"
         }
       ]
@@ -87,8 +87,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/transaction/execution.py",
-          "line": 255,
-          "end_line": 271,
+          "line": 256,
+          "end_line": 272,
           "label": "回滚"
         }
       ]

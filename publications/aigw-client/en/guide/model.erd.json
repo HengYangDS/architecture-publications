@@ -175,8 +175,8 @@
       "sources": [
         {
           "path": "docs/architecture/security-model.md",
-          "line": 13,
-          "end_line": 16,
+          "line": 12,
+          "end_line": 15,
           "label": "Credential storage"
         }
       ]

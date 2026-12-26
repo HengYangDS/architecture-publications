@@ -10,6 +10,15 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Each work follows its repository's newest release — aigw-client v0.20.0 (`ff08c95920`), the Data Department
+  Work Guidelines v11.2.0 (`938985fa90`), ETHOS v0.2.0 (`4521849e01`), Film Kit v0.53.0 (`df2e7f6d2c`) and the
+  OpenAI Responses Proxy v8.0.13 (`c075faf62b`) — with every citation the release shifted moved, each touched one
+  reread and each claim it made false corrected in both languages. Film Kit's derived uncaptioned picture and its
+  decoding comparison are gone, its pictures are judged by the digests of their drawn frames, and one placer
+  places a declared scene; ETHOS reaches its first stable 0.2.0; aigw-client retires its GitLab peer.
+- Kind words, part names and relation lines wider than the drawing sheet's fixed columns are shortened in both
+  languages, and Film Kit's two relation schedules past sixteen entries are bundled into two groups, so the
+  twelve models pass the sheet's fixed schedule of sixteen entries per band.
 - The repository's ETHOS toolchain moves from 0.2.0-beta.18 to 0.2.0: `.config/mise/config.toml` declares
   `"github:HengYangDS/ethos" = "0.2.0"`, and `.config/mise/mise.lock` pins the release's three platforms with
   GitHub artifact-attestation provenance. 0.2.0 is the first stable release after 0.2.0-beta.18; it changes no

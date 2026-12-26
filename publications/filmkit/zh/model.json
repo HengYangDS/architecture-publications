@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "怎样用受版本管理的源文件，重建一部影片的各个语言版？又靠什么保证每一步用的都是该用的输入？",
   "summary": "用锁定版本的本地语音合成模型逐个意群朗读每个语言版，按统一的节目响度拼成一条音轨，给字幕打时间轴，画面先过门禁再渲染，最后打包出四部成片：超高清母版和 1080p 观看版，各有带字幕和无字幕两种。每一步都记下所读内容的 SHA-256，记录绑定的字节一旦对不上，后面的步骤就拒绝它。",
-  "scope": "v0.48.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
+  "scope": "v0.53.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出发起调用或启动进程的模块。",
     "关系只表示源码里的函数调用和子进程调用，不表示运行顺序。有四类调用没有画出，配套网页里都写明了：读取“朗读单元”和“影片与语言版”的多数调用；“核验”和“评审”的调用遍及整个构建；“录音判定”要调用“对齐与选定”；“试音与脚本修改”要运行旁白命令。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "cf4af95b522a3aaeb6731a81f28e70c82522ab3f"
+    "revision": "df2e7f6d2cff296203547aecfec66e6317ff2f65"
   },
   "coverage": {
     "exclude": [
@@ -380,7 +380,12 @@
         "拒绝": "向标准错误写一行，退出状态 1，无法完成时为 2",
         "退役": "已退役的命令和停用的选项只输出一行，指明替代写法"
       },
-      "files": ["src/filmkit/graph/cli.py", "src/filmkit/retired.py"]
+      "files": [
+        "src/filmkit/graph/cli.py",
+        "src/filmkit/retired.py",
+        "src/filmkit/surface.py",
+        "src/filmkit/surface.mjs"
+      ]
     },
     {
       "id": "narration-command",
@@ -417,7 +422,8 @@
         "src/filmkit/film_picture.py",
         "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
-        "src/filmkit/languages/"
+        "src/filmkit/languages/",
+        "src/filmkit/adopt.py"
       ]
     },
     {
@@ -471,7 +477,8 @@
         "src/filmkit/narration/run_on.py",
         "src/filmkit/narration/retakes.py",
         "src/filmkit/narration/carry.py",
-        "src/filmkit/narration/jobs.py"
+        "src/filmkit/narration/jobs.py",
+        "src/filmkit/narration/qualification.py"
       ]
     },
     {
@@ -635,7 +642,7 @@
         "运行": "用 canvas 替身无头运行影片的画面合成",
         "测量": "版面、易读性、平衡、排版、间距、动效和线条细节",
         "比对": "无字幕帧与去掉字幕后的带字幕帧逐帧比对",
-        "证明": "派生时涂底色的像素行里只有字幕",
+        "证明": "任何渲染之前，证明一份画面与带字幕画面只差字幕，并给出字幕带的行",
         "测量重心": "测量每个场景亮部的重心，找出亮格过少的说话段"
       },
       "files": [
@@ -649,7 +656,6 @@
         "src/filmkit/picture/seat-marks.mjs",
         "src/filmkit/picture/rules/",
         "src/filmkit/picture/caption-equivalence.mjs",
-        "src/filmkit/picture/band-audit.mjs",
         "src/filmkit/picture/anchor-reads.mjs",
         "src/filmkit/picture/mass-audit.mjs"
       ]
@@ -685,13 +691,12 @@
         "组装": "画面数据、脚本、样式和字体，绑定于 stage.json",
         "裁切": "字体子集裁到影片绘制的字符",
         "读取字体": "@font-face 规则只读一次，canvas 办不到的指名拒绝",
-        "渲染": "门禁通过后渲染带字幕画面和非派生的无字幕画面",
-        "派生": "语言版声明派生、且带字幕画面由锁定版本的 canvas 绘制时，涂掉字幕带、用 x264 重编码一次，得到无字幕画面",
+        "渲染": "门禁通过后渲染两份画面，各自从自己组装的那份",
         "校验": "核对 canvas 版本、帧、尺寸和关键帧间隔",
         "鉴定": "换分段数再渲染一次，所绘帧逐行一致",
         "扫描": "找出画面静止仍在说话之处",
         "预览": "取一段按门禁判定，除非只做检测，否则连同声音绘成 1080p",
-        "比对": "比对两份画面，只许字幕不同、边缘细条不超限"
+        "比对": "用每帧字幕带内外各行的摘要比对两份画面"
       },
       "files": [
         "src/filmkit/picture/__init__.py",
@@ -699,18 +704,16 @@
         "src/filmkit/picture/still_scan.py",
         "src/filmkit/picture/still_record.py",
         "src/filmkit/picture/equivalence.py",
-        "src/filmkit/picture/faults.py",
-        "src/filmkit/picture/slivers.py",
         "src/filmkit/picture/draft.py",
         "src/filmkit/picture/preview.py",
-        "src/filmkit/picture/repair.py",
-        "src/filmkit/picture/derivation.py",
-        "src/filmkit/picture/ground.py",
         "src/filmkit/picture/qualification.py",
         "src/filmkit/picture/faces.py",
         "src/filmkit/picture/subsets.py",
         "src/filmkit/picture/template.py",
-        "src/filmkit/picture/errors.py"
+        "src/filmkit/picture/errors.py",
+        "src/filmkit/picture/compose.mjs",
+        "src/filmkit/picture/composition.py",
+        "src/filmkit/picture/library/"
       ]
     },
     {
@@ -774,7 +777,8 @@
       "files": [
         "src/filmkit/delivery/reproduction.py",
         "src/filmkit/delivery/release.py",
-        "src/filmkit/delivery/clean_clone.py"
+        "src/filmkit/delivery/clean_clone.py",
+        "src/filmkit/delivery/publish.py"
       ]
     },
     {
@@ -787,7 +791,7 @@
         "拒绝": "不当的目的地，或者扫描未过、或者有争议的读音未经试听的语言版，动手前即拒绝",
         "读回": "rsync 之前先用真实浏览器读入口页和两个播放器"
       },
-      "files": ["src/filmkit/delivery/folder.py"]
+      "files": ["src/filmkit/delivery/folder.py", "src/filmkit/delivery/changelog.py"]
     },
     {
       "id": "review",
@@ -840,7 +844,7 @@
       "kind": "contract",
       "details": {
         "打包": "把引擎和它的 Node 工具打成一个 wheel",
-        "版本": "0.48.0，取自 VERSION",
+        "版本": "0.53.0，取自 VERSION",
         "依赖": "fontTools 4.69.1、mlx-audio 0.6.8 及 NumPy 等五个包",
         "记录": "released.json 记下 npm 包、Python 包和 Vale 的版本",
         "接口": "影片自己的测试只导入 filmkit.api 和 picture/testing.mjs"
@@ -1233,14 +1237,14 @@
       "id": "tool-runner-picture-rendering",
       "from": "tool-runner",
       "to": "picture-rendering",
-      "label": "取用声明的字体",
+      "label": "取用字体",
       "files": ["src/filmkit/picture/metrics.py"]
     },
     {
       "id": "tool-runner-native-renderer",
       "from": "tool-runner",
       "to": "native-renderer",
-      "label": "要求 canvas 版本相符",
+      "label": "要求 canvas 版本",
       "files": ["src/filmkit/tools.py"]
     },
     {
@@ -1280,8 +1284,6 @@
         "src/filmkit/picture/rendering.py",
         "src/filmkit/picture/draft.py",
         "src/filmkit/picture/qualification.py",
-        "src/filmkit/picture/derivation.py",
-        "src/filmkit/picture/repair.py",
         "src/filmkit/picture/preview.py"
       ]
     },
@@ -1382,13 +1384,6 @@
       "to": "verification",
       "label": "验收已发布的评审",
       "files": ["src/filmkit/delivery/reproduction.py", "src/filmkit/delivery/release.py"]
-    },
-    {
-      "id": "picture-rendering-host-tools",
-      "from": "picture-rendering",
-      "to": "host-tools",
-      "label": "逐帧解码",
-      "files": ["src/filmkit/picture/faults.py"]
     },
     {
       "id": "reproduction-host-tools",
@@ -1601,13 +1596,12 @@
       "members": [
         "narration-command",
         "thought-takes",
-        "alignment",
         "auditions",
         "take-judgment",
         "child-processes",
         "supply",
-        "speech-models",
-        "renderer"
+        "renderer",
+        "speech-stack"
       ]
     },
     {
@@ -1635,13 +1629,11 @@
         "picture-gate",
         "tool-runner",
         "picture-audits",
-        "browser-checks",
-        "picture-rendering",
-        "native-renderer",
-        "renderer",
         "engine-package",
         "media-probe",
-        "host-tools"
+        "host-tools",
+        "browser-checks",
+        "renderer-stack"
       ]
     },
     {
@@ -1667,5 +1659,17 @@
     }
   ],
   "license": "MIT",
-  "style": "style.json"
+  "style": "style.json",
+  "groups": [
+    {
+      "id": "renderer-stack",
+      "label": "渲染与浏览器栈",
+      "members": ["picture-rendering", "native-renderer", "renderer"]
+    },
+    {
+      "id": "speech-stack",
+      "label": "对齐与语音模型",
+      "members": ["alignment", "speech-models"]
+    }
+  ]
 }

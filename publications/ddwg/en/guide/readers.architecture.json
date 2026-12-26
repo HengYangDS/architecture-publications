@@ -88,8 +88,8 @@
       "sources": [
         {
           "path": "CONTRIBUTING.md",
-          "line": 9,
-          "end_line": 17,
+          "line": 10,
+          "end_line": 18,
           "label": "One owner"
         }
       ]
@@ -97,7 +97,7 @@
     {
       "id": "rd-skill",
       "type": "backend",
-      "label": "Department work Skill",
+      "label": "Department Skill",
       "sublabel": "optional, routes only",
       "sources": [
         {

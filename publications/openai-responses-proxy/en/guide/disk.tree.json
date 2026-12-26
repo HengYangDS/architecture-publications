@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/cli/application.py",
-          "line": 67,
-          "end_line": 86,
+          "line": 66,
+          "end_line": 85,
           "label": "Lock"
         }
       ]
@@ -155,8 +155,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/command.py",
-          "line": 36,
-          "end_line": 45,
+          "line": 37,
+          "end_line": 46,
           "label": "Command path"
         }
       ]
@@ -169,8 +169,8 @@
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/supervision/macos.py",
-          "line": 49,
-          "end_line": 51,
+          "line": 68,
+          "end_line": 70,
           "label": "Plist path"
         }
       ]

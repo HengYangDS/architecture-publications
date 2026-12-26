@@ -1,7 +1,7 @@
 # OpenAI Responses Proxy: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source
-names the file of `openai-responses-proxy` at v8.0.11 (`82c6bf7`) that defines or uses the term. Commands, fields,
+names the file of `openai-responses-proxy` at v8.0.13 (`c075faf`) that defines or uses the term. Commands, fields,
 status values, HTTP status codes and file names stay in Latin type.
 
 | English                                                                     | 中文                                                                             | Source                                                                |

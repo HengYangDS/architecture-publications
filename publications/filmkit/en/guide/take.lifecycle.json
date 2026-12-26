@@ -17,8 +17,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/jobs.py",
-          "line": 214,
-          "end_line": 233,
+          "line": 219,
+          "end_line": 238,
           "label": "Plan"
         },
         {
@@ -71,8 +71,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 527,
-          "end_line": 606,
+          "line": 542,
+          "end_line": 621,
           "label": "Assemble"
         }
       ]
@@ -99,8 +99,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/audition.py",
-          "line": 88,
-          "end_line": 107,
+          "line": 89,
+          "end_line": 108,
           "label": "Propose"
         }
       ]

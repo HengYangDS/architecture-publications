@@ -30,8 +30,8 @@
       "sources": [
         {
           "path": "src/filmkit/narration/selection.py",
-          "line": 165,
-          "end_line": 175,
+          "line": 184,
+          "end_line": 194,
           "label": "Selection"
         }
       ]
@@ -53,8 +53,8 @@
       "sources": [
         {
           "path": "src/filmkit/production.py",
-          "line": 228,
-          "end_line": 230,
+          "line": 232,
+          "end_line": 234,
           "label": "Script"
         }
       ]
@@ -105,8 +105,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 579,
-          "end_line": 595,
+          "line": 594,
+          "end_line": 610,
           "label": "Timeline"
         }
       ]
@@ -139,8 +139,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/rendering.py",
-          "line": 289,
-          "end_line": 307,
+          "line": 301,
+          "end_line": 319,
           "label": "Stage"
         }
       ]
@@ -183,8 +183,8 @@
       "sources": [
         {
           "path": "src/filmkit/delivery/packaging.py",
-          "line": 275,
-          "end_line": 302,
+          "line": 277,
+          "end_line": 304,
           "label": "Package"
         }
       ]
@@ -215,8 +215,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 689,
-          "end_line": 699,
+          "line": 699,
+          "end_line": 709,
           "label": "Record"
         }
       ]

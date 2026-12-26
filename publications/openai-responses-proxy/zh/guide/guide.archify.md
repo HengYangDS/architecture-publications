@@ -7,7 +7,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 - [升级期间继续放行每轮请求](block:p-handoff)：后继进程继承监听套接字，旧进程做完已接受的请求。[](source:readme-handoff)
 - [每个安装步骤都记入事务日志](block:p-install)，因此 `recover` 能完成或撤销中断的安装。[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.11 · 提交 82c6bf7 · 源代码与项目自有文档"
+@answer scope="OpenAI Responses Proxy v8.0.13 · 提交 c075faf · 源代码与项目自有文档"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="代理是什么" path="README.md" lines=3:6
 @source readme-portable title="不改动会话存储" path="README.md" lines=11:12
@@ -30,12 +30,12 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source arch-authority title="哪些状态归谁" path="docs/architecture/authority-and-runtime-boundary.md" lines=40:50
 @source arch-projection title="投影去除什么" path="docs/architecture/authority-and-runtime-boundary.md" lines=232:245
 @source arch-agent title="加密的 Agent 消息" path="docs/architecture/authority-and-runtime-boundary.md" lines=254:263
-@source arch-live title="实时响应的边界" path="docs/architecture/authority-and-runtime-boundary.md" lines=265:269
+@source arch-live title="实时响应的边界" path="docs/architecture/authority-and-runtime-boundary.md" lines=271:275
 @source arch-recovery title="恢复的归属" path="docs/architecture/authority-and-runtime-boundary.md" lines=278:289
-@source arch-commit title="提交、预热、交接、重新绑定" path="docs/architecture/authority-and-runtime-boundary.md" lines=318:332
-@source arch-selector title="唯一的选择器" path="docs/architecture/authority-and-runtime-boundary.md" lines=334:347
-@source arch-completion title="完成与恢复" path="docs/architecture/authority-and-runtime-boundary.md" lines=349:356
-@source arch-deletion title="只删除记下的文件" path="docs/architecture/authority-and-runtime-boundary.md" lines=358:368
+@source arch-commit title="提交、预热、交接、重新绑定" path="docs/architecture/authority-and-runtime-boundary.md" lines=325:339
+@source arch-selector title="唯一的选择器" path="docs/architecture/authority-and-runtime-boundary.md" lines=341:354
+@source arch-completion title="完成与恢复" path="docs/architecture/authority-and-runtime-boundary.md" lines=356:363
+@source arch-deletion title="只删除记下的文件" path="docs/architecture/authority-and-runtime-boundary.md" lines=365:375
 @source threat-assets title="资产与客户端凭据" path="docs/architecture/threat-model.md" lines=18:30
 @source threat-boundaries title="信任边界" path="docs/architecture/threat-model.md" lines=32:43
 @source threat-residual title="残余风险" path="docs/architecture/threat-model.md" lines=72:84
@@ -43,25 +43,25 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source dr2-decision title="DR-0002：无状态、可移植的重放" path="docs/decisions/dr-0002-provider-portable-stateless-replay.md" lines=23:48
 @source dr2-consequence title="DR-0002：连续性来自重放的对话" path="docs/decisions/dr-0002-provider-portable-stateless-replay.md" lines=59:68
 @source dr3-decision title="DR-0003：以上游源站为界的恢复" path="docs/decisions/dr-0003-provider-scoped-recovery-and-backpressure.md" lines=23:38
-@source dr6-resend title="DR-0006：已发出的请求不再发送" path="docs/decisions/dr-0006-semantic-fit-before-framework-adoption.md" lines=200:228
-@source code-route title="路由分派" path="src/openai_responses_proxy/serving/server.py" lines=177:198
-@source code-refuse title="拒绝客户端或路由" path="src/openai_responses_proxy/relay/responses.py" lines=210:235
+@source dr6-resend title="DR-0006：已发出的请求不再发送" path="docs/decisions/dr-0006-semantic-fit-before-framework-adoption.md" lines=199:227
+@source code-route title="路由分派" path="src/openai_responses_proxy/serving/server.py" lines=195:216
+@source code-refuse title="拒绝客户端或路由" path="src/openai_responses_proxy/relay/responses.py" lines=218:243
 @source code-body title="按长度读取单个请求体" path="src/openai_responses_proxy/relay/responses.py" lines=137:155
-@source code-project title="投影" path="src/openai_responses_proxy/relay/responses.py" lines=270:293
-@source code-gate title="冷却中的源站先行拒绝" path="src/openai_responses_proxy/relay/responses.py" lines=240:241
-@source code-admit title="准入与释放" path="src/openai_responses_proxy/relay/responses.py" lines=317:341
+@source code-project title="投影" path="src/openai_responses_proxy/relay/responses.py" lines=280:303
+@source code-gate title="冷却中的源站先行拒绝" path="src/openai_responses_proxy/relay/responses.py" lines=248:249
+@source code-admit title="准入与释放" path="src/openai_responses_proxy/relay/responses.py" lines=327:351
 @source code-cooldown title="按上游源站冷却" path="src/openai_responses_proxy/relay/responses.py" lines=33:79
-@source code-deadline title="一次交互，一个时限" path="src/openai_responses_proxy/relay/exchange.py" lines=119:149
+@source code-deadline title="一次交互，一个时限" path="src/openai_responses_proxy/relay/exchange.py" lines=123:153
 @source code-http-error title="已归类的上游错误" path="src/openai_responses_proxy/relay/exchange.py" lines=366:429
 @source code-transport-error title="传输失败" path="src/openai_responses_proxy/relay/exchange.py" lines=432:468
-@source code-outcome title="完整发出之后的失败" path="src/openai_responses_proxy/relay/upstream.py" lines=414:427
-@source code-reused title="复用连接上的发送失败" path="src/openai_responses_proxy/relay/upstream.py" lines=351:392
+@source code-outcome title="完整发出之后的失败" path="src/openai_responses_proxy/relay/upstream.py" lines=441:454
+@source code-reused title="复用连接上的发送失败" path="src/openai_responses_proxy/relay/upstream.py" lines=378:419
 @source code-reopen title="只有内容之前的失败才重新发起" path="src/openai_responses_proxy/relay/sse.py" lines=277:284
 @source code-hold title="内容之前暂存的事件" path="src/openai_responses_proxy/relay/sse.py" lines=128:170
-@source code-stream-terminals title="结束一条流的事件" path="src/openai_responses_proxy/relay/sse.py" lines=34:35
+@source code-stream-terminals title="结束一条流的事件" path="src/openai_responses_proxy/relay/sse.py" lines=35:36
 @source code-stream-end title="响应已提交的流怎样结束" path="src/openai_responses_proxy/relay/sse.py" lines=325:329
-@source code-stream-class title="失败的流归入的失败类别" path="src/openai_responses_proxy/relay/sse.py" lines=336:350
-@source code-stream-log title="记录流怎样结束的日志行" path="src/openai_responses_proxy/relay/sse.py" lines=354:374
+@source code-stream-class title="失败的流归入的失败类别" path="src/openai_responses_proxy/relay/sse.py" lines=385:399
+@source code-stream-log title="记录流怎样结束的日志行" path="src/openai_responses_proxy/relay/sse.py" lines=539:559
 @source code-json-terminal title="JSON 响应投递后的日志行" path="src/openai_responses_proxy/relay/downstream.py" lines=485:488
 @source code-diagnostic title="诊断信息里的错误码与事件类型" path="src/openai_responses_proxy/protocol/response.py" lines=92:112
 @source code-disposition title="哪些状态码会重试" path="src/openai_responses_proxy/protocol/recovery/execution.py" lines=56:92
@@ -71,16 +71,16 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source code-signature title="验证签名" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=295:333
 @source code-artifact title="归档包的准入" path="src/openai_responses_proxy/lifecycle/artifact.py" lines=223:292
 @source code-begin title="开始事务" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=391:470
-@source code-downgrade title="拒绝降级与重装" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=414:419
+@source code-downgrade title="拒绝降级与重装" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=415:420
 @source code-materialize title="候选落盘" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=138:199
-@source code-activate title="激活候选" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=201:236
+@source code-activate title="激活候选" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=202:237
 @source code-finalize title="完结安装" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=44:65
-@source code-rollback title="回滚" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=255:271
+@source code-rollback title="回滚" path="src/openai_responses_proxy/lifecycle/transaction/execution.py" lines=256:272
 @source code-recover title="依据事务日志恢复" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=28:161
 @source code-close title="关闭未写入的事务" path="src/openai_responses_proxy/lifecycle/transaction/recovery.py" lines=164:183
-@source code-recover-wait title="还原之前的等待" path="src/openai_responses_proxy/lifecycle/control.py" lines=442:488
+@source code-recover-wait title="还原之前的等待" path="src/openai_responses_proxy/lifecycle/control.py" lines=452:498
 @source code-strategy title="两项交接能力" path="src/openai_responses_proxy/lifecycle/deployment/strategy.py" lines=49:59
-@source code-incompatible title="拒绝不兼容的运行时" path="src/openai_responses_proxy/lifecycle/deployment/apply.py" lines=117:120
+@source code-incompatible title="拒绝不兼容的运行时" path="src/openai_responses_proxy/lifecycle/deployment/apply.py" lines=122:125
 @source code-lease title="旧监听器的租约" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=125:133
 @source code-request title="请求交接" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=395:490
 @source code-finalized title="证明后继进程已完结" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=561:574
@@ -88,9 +88,9 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source code-predecessor title="证明旧监听器仍在服务" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=375:392
 @source code-wait-at-rest title="请求没有应答时的等待" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=250:277
 @source code-resolve title="为失败的请求判定结果" path="src/openai_responses_proxy/lifecycle/deployment/handoff.py" lines=493:558
-@source code-disk-match title="只认选定的载荷" path="src/openai_responses_proxy/serving/control.py" lines=137:150
+@source code-disk-match title="只认选定的载荷" path="src/openai_responses_proxy/serving/control.py" lines=140:153
 @source code-expired title="拒绝过期的交接请求" path="src/openai_responses_proxy/serving/control.py" lines=76:82
-@source code-spawn title="传递套接字" path="src/openai_responses_proxy/serving/handoff/protocol.py" lines=198:244
+@source code-spawn title="传递套接字" path="src/openai_responses_proxy/serving/handoff/protocol.py" lines=250:296
 @source code-prepare title="准备后继进程" path="src/openai_responses_proxy/serving/handoff/transaction.py" lines=256:324
 @source code-commit title="越过 COMMIT" path="src/openai_responses_proxy/serving/handoff/transaction.py" lines=335:371
 @source code-old-finishes title="旧监听器收尾" path="src/openai_responses_proxy/serving/handoff/transaction.py" lines=398:429
@@ -100,13 +100,13 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source code-canonical title="每个上游一种写法" path="src/openai_responses_proxy/relay/addressing.py" lines=84:129
 @source code-selector title="读取选择器" path="src/openai_responses_proxy/serving/identity.py" lines=110:133
 @source code-selected title="选定的一代" path="src/openai_responses_proxy/lifecycle/generation.py" lines=74:79
-@source code-no-selection title="未选定任何一代时的 status" path="src/openai_responses_proxy/lifecycle/control.py" lines=240:247
+@source code-no-selection title="未选定任何一代时的 status" path="src/openai_responses_proxy/lifecycle/control.py" lines=247:254
 @source code-journal-paths title="数据根目录旁的事务日志" path="src/openai_responses_proxy/lifecycle/records.py" lines=26:38
-@source code-command-path title="命令路径" path="src/openai_responses_proxy/lifecycle/command.py" lines=36:45
+@source code-command-path title="命令路径" path="src/openai_responses_proxy/lifecycle/command.py" lines=37:46
 @source code-uninstall title="卸载的先后顺序" path="src/openai_responses_proxy/lifecycle/uninstall.py" lines=129:139
-@source code-purge title="清除以自有的代为前提" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=228:241
-@source code-watchdogs-linux title="Linux 上结束每一代的看门狗" path="src/openai_responses_proxy/lifecycle/supervision/linux.py" lines=197:207
-@source code-plist title="launchd Agent" path="src/openai_responses_proxy/lifecycle/supervision/macos.py" lines=125:138
+@source code-purge title="清除以自有的代为前提" path="src/openai_responses_proxy/lifecycle/transaction/completion.py" lines=233:246
+@source code-watchdogs-linux title="Linux 上结束每一代的看门狗" path="src/openai_responses_proxy/lifecycle/supervision/linux.py" lines=202:212
+@source code-plist title="launchd Agent" path="src/openai_responses_proxy/lifecycle/supervision/macos.py" lines=138:151
 @source code-domains title="GUI 登录域或 Background 域" path="src/openai_responses_proxy/lifecycle/supervision/macos.py" lines=66:87
 @source code-unit title="systemd 用户单元" path="src/openai_responses_proxy/lifecycle/supervision/linux.py" lines=21:35
 @source code-roots title="数据根目录与状态根目录" path="src/openai_responses_proxy/runtime/config.py" lines=147:170
@@ -116,28 +116,30 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 @source code-earlier-shape title="更早载荷形态的一代" path="src/openai_responses_proxy/lifecycle/generation.py" lines=98:103
 @source readme-eligibility title="7.0.2 及更早版本的载荷" path="README.md" lines=119:122
 @source code-status-next title="每种状态一条下一步命令" path="src/openai_responses_proxy/cli/outcome.py" lines=37:43
-@source code-lock title="唯一的生命周期写入者" path="src/openai_responses_proxy/cli/application.py" lines=67:86
+@source code-lock title="唯一的生命周期写入者" path="src/openai_responses_proxy/cli/application.py" lines=66:85
 @source code-options title="端口与时限选项接受的取值" path="src/openai_responses_proxy/cli/options.py" lines=32:73
 @source readme-port title="默认端口" path="README.md" lines=90:98
 @source readme-budgets title="全新安装可另选的上限" path="README.md" lines=354:370
 @source code-defaults title="运行时默认值" path="src/openai_responses_proxy/runtime/config.py" lines=66:82
 @source code-platforms title="发布平台" path="src/openai_responses_proxy/product_identity.py" lines=13:20
-@source changelog-100 title="1.0.0 版" path="CHANGELOG.md" lines=2697:2703
-@source changelog-202 title="2.0.2 改名" path="CHANGELOG.md" lines=2092:2102
-@source changelog-500 title="5.0.0 改名" path="CHANGELOG.md" lines=1192:1199
-@source changelog-5111 title="5.1.11 版" path="CHANGELOG.md" lines=763:776
-@source changelog-5112 title="5.1.12 版" path="CHANGELOG.md" lines=741:761
-@source changelog-600 title="6.0.0 版" path="CHANGELOG.md" lines=685:739
-@source changelog-601 title="6.0.1 版" path="CHANGELOG.md" lines=645:683
-@source changelog-602 title="6.0.2 版" path="CHANGELOG.md" lines=592:643
-@source changelog-603 title="6.0.3 版" path="CHANGELOG.md" lines=562:590
-@source changelog-800 title="8.0.0 版" path="CHANGELOG.md" lines=452:494
-@source changelog-801 title="8.0.1 版" path="CHANGELOG.md" lines=393:450
-@source changelog-802 title="8.0.2 版" path="CHANGELOG.md" lines=371:391
-@source changelog-803 title="8.0.3 版" path="CHANGELOG.md" lines=328:369
-@source changelog-809 title="8.0.9 版" path="CHANGELOG.md" lines=55:78
-@source changelog-8010 title="8.0.10 版" path="CHANGELOG.md" lines=30:53
-@source changelog-8011 title="8.0.11 版" path="CHANGELOG.md" lines=11:28
+@source changelog-100 title="1.0.0 版" path="CHANGELOG.md" lines=2825:2831
+@source changelog-202 title="2.0.2 改名" path="CHANGELOG.md" lines=2220:2230
+@source changelog-500 title="5.0.0 改名" path="CHANGELOG.md" lines=1320:1327
+@source changelog-5111 title="5.1.11 版" path="CHANGELOG.md" lines=891:904
+@source changelog-5112 title="5.1.12 版" path="CHANGELOG.md" lines=869:889
+@source changelog-600 title="6.0.0 版" path="CHANGELOG.md" lines=813:867
+@source changelog-601 title="6.0.1 版" path="CHANGELOG.md" lines=773:811
+@source changelog-602 title="6.0.2 版" path="CHANGELOG.md" lines=720:771
+@source changelog-603 title="6.0.3 版" path="CHANGELOG.md" lines=690:718
+@source changelog-800 title="8.0.0 版" path="CHANGELOG.md" lines=580:622
+@source changelog-801 title="8.0.1 版" path="CHANGELOG.md" lines=521:578
+@source changelog-802 title="8.0.2 版" path="CHANGELOG.md" lines=499:519
+@source changelog-803 title="8.0.3 版" path="CHANGELOG.md" lines=456:497
+@source changelog-809 title="8.0.9 版" path="CHANGELOG.md" lines=183:206
+@source changelog-8010 title="8.0.10 版" path="CHANGELOG.md" lines=158:181
+@source changelog-8013 title="8.0.13 版" path="CHANGELOG.md" lines=11:47
+@source changelog-8012 title="8.0.12 版" path="CHANGELOG.md" lines=49:137
+@source changelog-8011 title="8.0.11 版" path="CHANGELOG.md" lines=139:156
 
 ## 谁通过代理发送流量，代理又把哪些事留给别人？ {#p-context}
 
@@ -241,16 +243,16 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 
 每种上游错误只有一种应对，而且有限度；冷却只限制引发错误的那个上游源站。[](source:dr3-decision)[](source:arch-recovery)
 
-| 上游应答                    | 代理的做法                                                                                                                                |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `429`                       | 转发一次，再按 Retry-After 冷却这个上游源站，至多 300 秒[](source:code-http-error)                                                        |
-| 限次重试后的 `503`          | 转发原始错误，再短暂冷却这个上游源站[](source:code-disposition)[](source:code-http-error)                                                 |
-| `477`                       | 转发一次，与其他客户端错误相同[](source:dr3-decision)                                                                                     |
-| `response_failed`           | 以严格更小、不拆配对的请求重试，之后至多再试一次只含对话的请求[](source:code-compact)                                                     |
-| 无效的 `input` 联合类型     | 改用更小的当前对话尝试一次，然后停止[](source:code-input-variant)                                                                         |
-| 输入超长或媒体超预算        | 当前输入允许时，去掉较早的历史再试一次，然后停止[](source:code-capacity)[](source:code-compact)                                           |
-| `invalid_encrypted_content` | 转发这次拒绝，不替换任务[](source:arch-agent)                                                                                             |
-| 流中的顶层 `error` 事件     | 转发该事件和响应的结尾，上游在它之后发来的内容不再转发[](source:code-stream-terminals)[](source:code-stream-end)[](source:changelog-5112) |
+| 上游应答                    | 代理的做法                                                                                                                                      |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `429`                       | 转发一次，再按 Retry-After 冷却这个上游源站，至多 300 秒[](source:code-http-error)                                                              |
+| 限次重试后的 `503`          | 转发原始错误，再短暂冷却这个上游源站[](source:code-disposition)[](source:code-http-error)                                                       |
+| `477`                       | 转发一次，与其他客户端错误相同[](source:dr3-decision)                                                                                           |
+| `response_failed`           | 以严格更小、不拆配对的请求重试，之后至多再试一次只含对话的请求[](source:code-compact)                                                           |
+| 无效的 `input` 联合类型     | 改用更小的当前对话尝试一次，然后停止[](source:code-input-variant)                                                                               |
+| 输入超长或媒体超预算        | 当前输入允许时，去掉较早的历史再试一次，然后停止[](source:code-capacity)[](source:code-compact)                                                 |
+| `invalid_encrypted_content` | 先做一次降级尝试，把每个加密的智能体任务正文换成省略标记，保留路由头；再次被拒、提交后才被拒或请求中没有加密任务时原样转发[](source:arch-agent) |
+| 流中的顶层 `error` 事件     | 转发该事件和响应的结尾，上游在它之后发来的内容不再转发[](source:code-stream-terminals)[](source:code-stream-end)[](source:changelog-5112)       |
 
 ## 已签名的发布版本如何成为正在服务的一代？ {#p-install}
 
@@ -334,7 +336,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 
 ## 这个代理怎样走到今天？ {#p-history}
 
-代理在 2026 年 7 月发布 1.0.0，12 月发布 8.0.11，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-8011)下面列出其中二十四个版本，它们改变了客户端或运维方遇到的行为。
+代理在 2026 年 7 月发布 1.0.0，12 月发布 8.0.13，其间两次改名。[](source:changelog-100)[](source:changelog-202)[](source:changelog-500)[](source:changelog-8013)下面列出其中二十六个版本，它们改变了客户端或运维方遇到的行为。
 
 8.0.2 到 8.0.11 这十个版本里，有九个只改动了发布流程、仓库工具、文档和依赖的锁定版本。[](source:changelog-802)[](source:changelog-809)[](source:changelog-8011)8.0.3 还去掉了对 Python 3.12 和 3.13 的支持。[](source:changelog-803)这九个版本都没有改变客户端或运维方遇到的行为，所以不在时间线上。8.0.10 让发往冷却中上游源站的请求在读取请求体之前就被拒绝，时间线列出了它。[](source:changelog-8010)
 

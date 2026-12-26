@@ -6,7 +6,7 @@
   "title": "Data Department Work Guidelines",
   "question": "How do the Data Department work guidelines lead a reader to the rule that governs a task, and how is a change to them proposed, checked and released?",
   "summary": "One task map routes each work question to one of eight topics led by the charter. Three OpenSpec capability specs state what the repository promises its readers, the projects that cite it and its maintainers; Contributing holds the change path, and installed ETHOS admits, proves and publishes every change, each Forge by its own evidence.",
-  "scope": "The guidelines as released at v11.1.0: the entries, the task map, the eight topics, the decision records, the optional department work Skill, the private security route, the OpenSpec workspace with its three capability specs, and the configuration of ETHOS, tools, checks, CI and the gate registry that maintains them.",
+  "scope": "The guidelines as released at v11.2.0: the entries, the task map, the eight topics, the decision records, the optional department work Skill, the private security route, the OpenSpec workspace with its three capability specs, and the configuration of ETHOS, tools, checks, CI and the gate registry that maintains them.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only those that generate, install or run the other component, or whose link, named path or requirement routes a reader to it, places a duty on it or constrains it.",
     "Between the eight topics, only links to the charter are drawn. Links back to an entry, the task map or Contributing, and pointers that another document already holds, are not.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "0d873cf7ec6a9da371328d8bf1810e953eb0cc0b"
+    "revision": "938985fa903b9c2301e12ee76c384e5d4ce84349"
   },
   "coverage": {
     "exclude": [
@@ -214,7 +214,7 @@
       {
         "title": "The release",
         "items": [
-          ["VERSION", "11.1.0, the one release identity; the Changelog follows it"],
+          ["VERSION", "11.2.0, the one release identity; the Changelog follows it"],
           ["Tag", "a signed vX.Y.Z that matches VERSION and its Changelog entry"]
         ],
         "view": "release"
@@ -248,19 +248,19 @@
       "category": "frontend"
     },
     "map": {
-      "label": "reading map",
+      "label": "map",
       "category": "frontend"
     },
     "topic": {
-      "label": "normative topic",
+      "label": "topic",
       "category": "backend"
     },
     "record": {
-      "label": "decision record",
+      "label": "record",
       "category": "database"
     },
     "policy": {
-      "label": "governance page",
+      "label": "governance",
       "category": "security"
     },
     "procedure": {
@@ -268,19 +268,19 @@
       "category": "backend"
     },
     "workspace": {
-      "label": "OpenSpec workspace",
+      "label": "OpenSpec",
       "category": "messagebus"
     },
     "spec": {
-      "label": "capability spec",
+      "label": "spec",
       "category": "security"
     },
     "declaration": {
-      "label": "ETHOS declaration",
+      "label": "declaration",
       "category": "security"
     },
     "identity": {
-      "label": "release record",
+      "label": "release",
       "category": "database"
     },
     "input": {
@@ -288,11 +288,11 @@
       "category": "backend"
     },
     "projection": {
-      "label": "generated CI",
+      "label": "CI",
       "category": "cloud"
     },
     "tool": {
-      "label": "external tool",
+      "label": "tool",
       "category": "external"
     },
     "peer": {
@@ -330,7 +330,7 @@
     },
     {
       "id": "department-skill",
-      "label": "Department work Skill",
+      "label": "Department Skill",
       "kind": "entry",
       "details": {
         "routes": "an Agent in another repository to the task map at the release that project names",
@@ -359,7 +359,7 @@
     },
     {
       "id": "decide",
-      "label": "Analysis and decisions",
+      "label": "Analysis, decisions",
       "kind": "topic",
       "details": {
         "owns": "problem framing, failure diagnosis, comparable options"
@@ -368,7 +368,7 @@
     },
     {
       "id": "deliver",
-      "label": "Execution and delivery",
+      "label": "Execution, delivery",
       "kind": "topic",
       "details": {
         "owns": "preconditions, completion conditions, named work states"
@@ -377,7 +377,7 @@
     },
     {
       "id": "data",
-      "label": "Data quality and adoption",
+      "label": "Quality and adoption",
       "kind": "topic",
       "details": {
         "owns": "eight admission conditions, use admission, data changes, nine functions"
@@ -395,7 +395,7 @@
     },
     {
       "id": "human-agent",
-      "label": "Human–AI collaboration",
+      "label": "Human–AI work",
       "kind": "topic",
       "details": {
         "owns": "delegation, Agent execution, checking Agent output"
@@ -404,7 +404,7 @@
     },
     {
       "id": "evolve",
-      "label": "Practice and evolution",
+      "label": "Practice, evolution",
       "kind": "topic",
       "details": {
         "owns": "practice admission, review cadence, emergencies"
@@ -413,7 +413,7 @@
     },
     {
       "id": "grow",
-      "label": "Grades, tiers and growth",
+      "label": "Grades, tiers, growth",
       "kind": "topic",
       "details": {
         "owns": "eight grades, tiers S to D, assessment, promotion and delegation of a next grade's responsibility"
@@ -425,7 +425,7 @@
       "label": "Decision records",
       "kind": "record",
       "details": {
-        "keeps": "DR-0001, DR-0004, DR-0005, DR-0006, DR-0007 and DR-0008, with DR-0002 and DR-0003 held in Git"
+        "keeps": "DR-0001, DR-0004, DR-0005, DR-0006, DR-0007, DR-0008 and DR-0009, with DR-0002 and DR-0003 held in Git"
       },
       "files": ["docs/decisions/"]
     },
@@ -436,7 +436,7 @@
       "details": {
         "owns": "the change path: edit, check, prove, land, publish and retire"
       },
-      "files": ["CONTRIBUTING.md"]
+      "files": ["CONTRIBUTING.md", "docs/guides/"]
     },
     {
       "id": "security",
@@ -504,10 +504,10 @@
     },
     {
       "id": "edition",
-      "label": "Version and Changelog",
+      "label": "Version, Changelog",
       "kind": "identity",
       "details": {
-        "release": "11.1.0",
+        "release": "11.2.0",
         "follows": "Semantic Versioning and Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -517,7 +517,7 @@
       "label": "Tool supply",
       "kind": "input",
       "details": {
-        "pins": "ETHOS 0.2.0-beta.16 through Mise and its lock"
+        "pins": "ETHOS 0.2.0-beta.17 through Mise and its lock"
       },
       "files": [".config/mise/"]
     },

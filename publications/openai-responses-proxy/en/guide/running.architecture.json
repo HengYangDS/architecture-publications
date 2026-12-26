@@ -25,13 +25,13 @@
     {
       "id": "run-manager",
       "type": "external",
-      "label": "Native service manager",
+      "label": "Native service host",
       "sublabel": "launchd, systemd",
       "sources": [
         {
           "path": "src/openai_responses_proxy/lifecycle/supervision/macos.py",
-          "line": 125,
-          "end_line": 138,
+          "line": 138,
+          "end_line": 151,
           "label": "Launch agent"
         }
       ]

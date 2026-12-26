@@ -11,7 +11,7 @@
     {
       "id": "ho-agent",
       "type": "frontend",
-      "label": "Human–AI collaboration",
+      "label": "Human–AI work",
       "sublabel": "delegation, Agent output",
       "sources": [
         {
@@ -25,7 +25,7 @@
     {
       "id": "ho-decide",
       "type": "backend",
-      "label": "Analysis and decisions",
+      "label": "Analysis, decisions",
       "sublabel": "framing, options",
       "sources": [
         {
@@ -53,7 +53,7 @@
     {
       "id": "ho-data",
       "type": "database",
-      "label": "Data quality and adoption",
+      "label": "Quality and adoption",
       "sublabel": "admission, use",
       "sources": [
         {
@@ -67,7 +67,7 @@
     {
       "id": "ho-deliver",
       "type": "security",
-      "label": "Execution and delivery",
+      "label": "Execution, delivery",
       "sublabel": "completion, states",
       "sources": [
         {
@@ -81,7 +81,7 @@
     {
       "id": "ho-evolve",
       "type": "backend",
-      "label": "Practice and evolution",
+      "label": "Practice, evolution",
       "sublabel": "emergencies",
       "sources": [
         {

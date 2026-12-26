@@ -7,7 +7,7 @@
 - [改动先准入，后写入](block:p-change)：先选定一项正式变更，拿到自己的工作通道，再让确切路径通过准入。[](source:agents-change)
 - [检查通过不说明已被采用](block:p-open)：路线读得通、检查通过，都证明不了成员在用这份指南。[](source:map-maintain)
 
-@answer scope="DDWG v11.1.0 · 提交 0d873cf7 · 文档、规格和配置"
+@answer scope="DDWG v11.2.0 · 提交 938985fa · 文档、规格和配置"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:18
@@ -17,8 +17,8 @@
 @source agent-contributing title="改动的路线" path="AGENTS.md" lines=15:15
 @source map-open title="每个工作问题对应一页" path="docs/README.md" lines=11:15
 @source map-groups title="任务地图的路线" path="docs/README.md" lines=17:88
-@source map-route title="顺着工作读下去" path="docs/README.md" lines=90:100
-@source map-maintain title="维护本仓库" path="docs/README.md" lines=102:113
+@source map-route title="顺着工作读下去" path="docs/README.md" lines=88:98
+@source map-maintain title="维护本仓库" path="docs/README.md" lines=100:111
 @source charter-purpose title="什么时候读章程" path="docs/charter.md" lines=11:20
 @source charter-words title="怎样读一条规则" path="docs/charter.md" lines=35:42
 @source charter-authority title="行动依据" path="docs/charter.md" lines=78:94
@@ -44,25 +44,25 @@
 @source dr7-decision title="DR-0007：主题就是规范文本" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="正式变更与 ETHOS 的职责" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="ETHOS 管什么" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="归档仍欠交付" path="CONTRIBUTING.md" lines=135:143
+@source gov-archive title="归档仍欠交付" path="CONTRIBUTING.md" lines=137:145
 @source gov-planes title="两个发布层面" path="docs/decisions/dr-0004-official-lifecycle.md" lines=43:45
 @source gov-peers title="每个平台各自的证据" path="openspec/specs/publication/spec.md" lines=102:110
 @source gov-version title="引用只认签名发布标签" path="openspec/specs/publication/spec.md" lines=149:157
-@source gov-checks title="每项检查和它的门" path="CONTRIBUTING.md" lines=87:100
+@source gov-checks title="检查命令与门禁登记表" path="CONTRIBUTING.md" lines=75:83
 @source gov-no-code title="无人负责的职责才写成代码" path="openspec/specs/verification/spec.md" lines=27:35
-@source contrib-audience title="贡献指南写给谁" path="CONTRIBUTING.md" lines=3:7
-@source contrib-owners title="每条说法只有一个负责人" path="CONTRIBUTING.md" lines=9:17
-@source contrib-check title="检查和核验跑什么" path="CONTRIBUTING.md" lines=74:86
-@source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=94:96
-@source contrib-supply title="准备好 ETHOS" path="CONTRIBUTING.md" lines=19:35
-@source contrib-prepare title="准备版本" path="CONTRIBUTING.md" lines=156:158
-@source contrib-prove title="核验、落地与发布" path="CONTRIBUTING.md" lines=102:106
-@source contrib-cut title="定版并打标签" path="CONTRIBUTING.md" lines=160:174
-@source contrib-publish title="创建发行版" path="CONTRIBUTING.md" lines=175:184
-@source contrib-verify title="核验已发布的版本" path="CONTRIBUTING.md" lines=185:192
-@source change-record title="一项变更的意图" path="CONTRIBUTING.md" lines=11:13
-@source change-admission title="写入之前先准入" path="CONTRIBUTING.md" lines=39:43
-@source specs-index title="承诺写在哪里" path="CONTRIBUTING.md" lines=11:12
+@source contrib-audience title="贡献指南写给谁" path="CONTRIBUTING.md" lines=3:8
+@source contrib-owners title="每条说法只有一个负责人" path="CONTRIBUTING.md" lines=10:18
+@source contrib-check title="检查跑什么" path="CONTRIBUTING.md" lines=75:83
+@source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=79:80
+@source contrib-supply title="准备好 ETHOS" path="CONTRIBUTING.md" lines=20:36
+@source contrib-prepare title="准备版本" path="docs/guides/publish-a-release.md" lines=20:22
+@source contrib-prove title="核验、落地与发布" path="CONTRIBUTING.md" lines=93:97
+@source contrib-cut title="定版并打标签" path="docs/guides/publish-a-release.md" lines=25:39
+@source contrib-publish title="创建发行版" path="docs/guides/publish-a-release.md" lines=40:49
+@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=50:57
+@source change-record title="一项变更的意图" path="CONTRIBUTING.md" lines=12:14
+@source change-admission title="写入之前先准入" path="CONTRIBUTING.md" lines=40:44
+@source specs-index title="承诺写在哪里" path="CONTRIBUTING.md" lines=12:13
 @source gd-entry title="按任务查找指南" path="openspec/specs/guidance-discovery/spec.md" lines=3:7
 @source gd-owner title="每条规范只归一处" path="openspec/specs/guidance-discovery/spec.md" lines=11:19
 @source gd-install title="阅读无需安装" path="openspec/specs/guidance-discovery/spec.md" lines=118:125
@@ -82,9 +82,10 @@
 @source skill-readme title="可选的 Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="更早的版本没有发布标签" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1457:1494
-@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=106:145
-@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=15:104
+@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1528:1565
+@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=177:216
+@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=15:84
+@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=86:175
 
 ## 谁读这份指南，从哪里开始？ {#p-readers}
 
@@ -211,7 +212,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 | ETHOS 安装                  | Mise 配置及其锁文件                          |
 | 生成的 CI                   | 核验参数和 Runner 声明                       |
 
-门禁登记表写明哪些检查由全套核验运行、哪些等发布时再跑，贡献指南的检查表给出每一项对应的命令。[](source:gates-registry)[](source:gov-checks)Mise 安装锁文件固定的那一个 ETHOS 版本，这个版本自带 Node、格式化工具，以及行文和链接工具。[](source:mise-supply)[](source:contrib-supply)通用模型依据核验参数生成两个平台的流水线，每个托管作业都运行同样的全套核验。[](source:ci-projection)[](source:github-job)
+门禁登记表写明哪些检查由全套核验运行、哪些等发布时再跑，贡献指南把 `mise run check` 写成唯一的命令。[](source:gates-registry)[](source:gov-checks)Mise 安装锁文件固定的那一个 ETHOS 版本，这个版本自带 Node、格式化工具，以及行文和链接工具。[](source:mise-supply)[](source:contrib-supply)通用模型依据核验参数生成两个平台的流水线，每个托管作业都运行同样的全套核验。[](source:ci-projection)[](source:github-job)
 
 两个平台的 CI 都只在 ARM macOS 上运行。[](source:ci-platform)
 
@@ -257,7 +258,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 
 ## 这套指南怎样走到今天？ {#p-history}
 
-正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.1.0 于 2026 年 12 月 17 日发布，也是其中最后一个。[](source:changelog-1110)
+正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十一个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.2.0 于 2026 年 12 月 21 日发布，也是其中最后一个。[](source:changelog-1120)
 
 @diagram timeline id=history source=history.timeline.json title="这套指南怎样走到今天"
 
