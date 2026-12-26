@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-26
+goal: VERSION reaches 0.3.0, the changelog names that release, and the accepted head carries the signed tag v0.3.0 on GitHub.
+skip_specs: true
