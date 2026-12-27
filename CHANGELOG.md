@@ -21,6 +21,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 - The Architecture Publisher work is re-pinned at v0.31.1 (`b93a53e7`): the model, the guides, the
   term table and the README describe the publisher as released there, every shifted citation moved
   and every touched one reread, and the timeline counts 0.31.0 and 0.31.1.
+- The Architecture Publisher work clears the two author-fixable warnings `archpub check` reported at
+  v0.31.1: the English `edition` view summary is shortened so its plate sets its notes, and the
+  Chinese `overview` view writes its two command-list relation labels with slashes so the work stands
+  at 16 pt.
 
 ## [0.3.0] - 2026-12-26
 
