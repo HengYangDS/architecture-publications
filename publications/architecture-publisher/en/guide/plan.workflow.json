@@ -45,8 +45,8 @@
       "sources": [
         {
           "path": "src/plan/views.mjs",
-          "line": 136,
-          "end_line": 141,
+          "line": 46,
+          "end_line": 58,
           "label": "Declared"
         }
       ]

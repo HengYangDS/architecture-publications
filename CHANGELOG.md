@@ -18,6 +18,9 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   of the 0.3.0-beta.1 paradigm. No publication, model pin or command changes.
 - The root README names Architecture Publisher 0.31.1 as the release the works are built with, in
   place of 0.30.0.
+- The Architecture Publisher work is re-pinned at v0.31.1 (`b93a53e7`): the model, the guides, the
+  term table and the README describe the publisher as released there, every shifted citation moved
+  and every touched one reread, and the timeline counts 0.31.0 and 0.31.1.
 
 ## [0.3.0] - 2026-12-26
 

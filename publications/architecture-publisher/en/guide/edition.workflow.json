@@ -67,8 +67,8 @@
       "sources": [
         {
           "path": "src/poster/compose/plates.mjs",
-          "line": 179,
-          "end_line": 192,
+          "line": 147,
+          "end_line": 198,
           "label": "Compositions"
         }
       ]
@@ -80,9 +80,9 @@
       "label": "Laid out in the body?",
       "sources": [
         {
-          "path": "src/poster/compose/plates.mjs",
-          "line": 281,
-          "end_line": 294,
+          "path": "src/poster/compose/plates/region.mjs",
+          "line": 44,
+          "end_line": 64,
           "label": "Admitted"
         }
       ]
@@ -94,9 +94,9 @@
       "label": "Choose its width",
       "sources": [
         {
-          "path": "src/poster/compose/plates.mjs",
-          "line": 431,
-          "end_line": 488,
+          "path": "src/poster/compose/plates/region.mjs",
+          "line": 17,
+          "end_line": 31,
           "label": "Width"
         }
       ]
@@ -137,8 +137,8 @@
       "sources": [
         {
           "path": "docs/reference/operations.md",
-          "line": 302,
-          "end_line": 310,
+          "line": 259,
+          "end_line": 275,
           "label": "Text"
         }
       ]

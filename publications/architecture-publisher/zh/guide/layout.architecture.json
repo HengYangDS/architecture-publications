@@ -16,8 +16,8 @@
       "sources": [
         {
           "path": "src/poster/plate.mjs",
-          "line": 123,
-          "end_line": 123,
+          "line": 313,
+          "end_line": 376,
           "label": "Plate layout"
         }
       ]
@@ -44,8 +44,8 @@
       "sources": [
         {
           "path": "src/layout/grid.mjs",
-          "line": 100,
-          "end_line": 134,
+          "line": 163,
+          "end_line": 176,
           "label": "layoutView"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "src/layout/placement.mjs",
-          "line": 200,
-          "end_line": 215,
+          "line": 201,
+          "end_line": 256,
           "label": "placeRows"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "src/layout/channels.mjs",
-          "line": 63,
-          "end_line": 71,
+          "line": 75,
+          "end_line": 205,
           "label": "buildWires"
         }
       ]

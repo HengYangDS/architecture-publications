@@ -2,8 +2,8 @@
 
 [`en/model.json`](en/model.json) is an Architecture Model of how Architecture
 Publisher turns an architecture model into the plates and a page. It pins
-`architecture-publisher` at v0.30.0
-(`6163167a995162f3e3c13e8547a915264f3d8f02`), and its components own all 134
+`architecture-publisher` at v0.31.1
+(`b93a53e75a59f11a5395a48f1ba571b1abe0bcc5`), and its components own all 166
 files of its coverage scope: the publisher's source under `src/`, its
 `package.json` and the manifests of its six vendored supplies. Thirty-three
 components, fifty-five relations and six views show one build from the author
@@ -22,15 +22,18 @@ plate and the plates a PDF, how a plate draws its parts as cards with the
 strips of their files, how the page and the overview are made and checked,
 what the manifest binds and how a delivery is accepted and published. It shows
 the releases that brought the publisher here and ends with what moving the pin
-changes. Each claim about the product cites a line range at v0.30.0, and the
+changes. Each claim about the product cites a line range at v0.31.1, and the
 diagrams the draft names sit beside it. The re-pin counts were measured on
-2026-12-17, when this work moved from v0.29.0 to v0.30.0. The release modified
-5 of the 134 files in scope: `package.json`, `src/refusal.json`,
-`src/projection.mjs`, `src/sources/bind.mjs` and `src/pinned/evidence.mjs`. With
-`--repo`, a guide's cited range that is not lines of its file at the pin is now
-refused with `guide_range_missing`, and the worklist binds each file's line
-count. No claim and no relation file was refused, no file fell under no claim,
-and the two citations the release touched were reread. The move to v0.29.0
+2026-12-27, when this work moved from v0.30.0 to v0.31.1. The 0.31.0 release
+modified 73 of the 134 files in scope, deleted 6 and added 38, and the move
+gave the new `src/typeface.mjs` to the typefaces claim; it draws every page
+style's figures on one grid, moves a card's details into the note beside the
+figure, lays a delivery out by kind, records manifest version 11, adds the
+page's spine and the reading, structure, opened part, history and change
+pages, and retires the `signature` page style and the rules that chose a
+composition. 0.31.1 fixed the preview labels' reading floor. No claim and no
+relation file was refused, and no file fell under no claim after the re-pin.
+The move to v0.29.0 The move to v0.29.0
 moved `src/edition/` to `src/plates/`, `src/model/edition.mjs` to
 `src/model/palette.mjs` and `src/facts/edition.mjs` to `src/facts/plates.mjs`,
 and added `src/digest.mjs` outside every claimed directory, so the check first

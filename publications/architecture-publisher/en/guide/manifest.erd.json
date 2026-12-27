@@ -65,7 +65,7 @@
         },
         {
           "name": "version",
-          "type": "9"
+          "type": "11"
         },
         {
           "name": "publisher",
@@ -99,8 +99,8 @@
       "sources": [
         {
           "path": "src/manifest.mjs",
-          "line": 107,
-          "end_line": 166,
+          "line": 138,
+          "end_line": 203,
           "label": "Manifest"
         }
       ]

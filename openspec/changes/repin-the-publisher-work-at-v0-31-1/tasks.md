@@ -9,22 +9,24 @@
 
 ## 2. Re-pin Architecture Publisher at v0.31.1
 
-- [ ] 2.1 Move `repository.revision` to `b93a53e7` in both models, move the shifted citations, reread the
+- [x] 2.1 Move `repository.revision` to `b93a53e7` in both models, move the shifted citations, reread the
       touched ones, own the added files and settle the deleted ones. Done when `archpub check --repo` at the
       new pin reports nothing refused for both models.
-      State: revision moved, 120 shifted citations moved, `src/typeface.mjs` added to the `typefaces` claim;
-      touched citations still to reread (guide and 11 figure JSON citations).
-- [ ] 2.2 Correct the claims the release made false in the models, the guides, the README and the term table.
+      Evidence: `build/evidence/repin-0-31-1/check-0311c-{en,zh}.json` (ticket 14968): both `ok: true`, 166
+      sources verified, 0 uncovered, 0 refused; warnings only (`line_row_untested`, en `plate_notes_unset` on
+      `edition`, zh `plate_type_reduced` on `overview`).
+- [x] 2.2 Correct the claims the release made false in the models, the guides, the README and the term table.
       Done when every stated behaviour matches v0.31.1.
-      State: `model.json` en/zh rewritten; guides, README, `concepts.md` and `CHANGELOG.md` still at v0.30.0.
-- [ ] 2.3 Count 0.31.0 and 0.31.1 in the history and give them timeline events; name the pin in the README,
+      Evidence: `model.json` en/zh, both guides, the README and `concepts.md` rewritten at v0.31.1; both guides
+      pass Archify's strict writing check.
+- [x] 2.3 Count 0.31.0 and 0.31.1 in the history and give them timeline events; name the pin in the README,
       the term table, the guide answer line and the scope. Done when `archpub check --repo` passes.
-      State: the scope names v0.31.1; the guide answer line, history count, timeline events, README and term
-      table remain.
+      Evidence: `check-0311c-{en,zh}.json` `ok: true`; timeline events `v0310` and `v0311` in both guides.
 
 ## 3. Record
 
-- [ ] 3.1 Record the re-pin under `Unreleased` in `CHANGELOG.md`. Done when `mise run check` passes.
+- [x] 3.1 Record the re-pin under `Unreleased` in `CHANGELOG.md`. Done when `mise run check` passes.
+      Evidence: `mise run check` 26 pass, 0 fail.
 
 ## Workflow follow-up
 
