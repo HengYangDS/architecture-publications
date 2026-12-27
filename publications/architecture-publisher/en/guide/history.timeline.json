@@ -482,6 +482,38 @@
           "label": "0.30.0"
         }
       ]
+    },
+    {
+      "id": "v0310",
+      "at": "2026-12-27T14:36:59+08:00",
+      "lane": "layout",
+      "kind": "change",
+      "title": "0.31.0 One grid, six page styles and the page's spine",
+      "detail": "Every page style draws its figures on one grid; a card holds its part's name, strip and kind, and details move into the note beside the figure. The page gains the model's spine, a reading page, a structure page, an opened part page, a history in time page and a change between two pins page; a delivery is laid out by kind and records manifest version 11. The page style `signature` is retired, `swiss`, `notebook` and `terminal` join `register`, `drawing` and `monograph`, and no rule chooses a composition: a view names one or is drawn in rows.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 22,
+          "end_line": 265,
+          "label": "0.31.0"
+        }
+      ]
+    },
+    {
+      "id": "v0311",
+      "at": "2026-12-27T19:03:28+08:00",
+      "lane": "edition",
+      "kind": "change",
+      "title": "0.31.1 Preview labels at the reading floor",
+      "detail": "A page's preview diagrams rank one below the reading floor after every diagram that meets it, reading the smallest node text from Archify's own measure, so a preview's component labels stay at the desktop reading floor.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 11,
+          "end_line": 20,
+          "label": "0.31.1"
+        }
+      ]
     }
   ]
 }

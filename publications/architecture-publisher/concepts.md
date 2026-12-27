@@ -1,7 +1,7 @@
 # Architecture Publisher: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. Source names the file of
-`architecture-publisher` at v0.30.0 (`6163167a`) that defines or uses the term; the plates' own
+`architecture-publisher` at v0.31.1 (`b93a53e7`) that defines or uses the term; the plates' own
 Chinese words come from `src/plates/words.mjs` and `src/locale.mjs`. Renderings marked "approved" are the
 owner-approved shared renderings.
 
