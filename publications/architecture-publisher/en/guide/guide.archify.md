@@ -9,56 +9,56 @@
 
 @answer scope="Architecture Publisher v0.30.0 · commit 6163167a · its source and its own documents · re-pin counts measured on 2026-12-17"
 @meta locale=en style=editorial feedback_links=false
-@source contract-product title="The product" path="docs/product-contract.md" lines=13:21
-@source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=38:43
+@source contract-product title="The product" path="docs/product-contract.md" lines=12:20
+@source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=37:42
 @source contract-processing title="The six steps of a build" path="docs/product-contract.md" lines=73:86
-@source contract-bytes title="The same inputs, the same bytes" path="docs/product-contract.md" lines=88:90
+@source contract-bytes title="The same inputs, the same bytes" path="docs/product-contract.md" lines=87:89
 @source contract-guide title="The guide and the generated page" path="docs/product-contract.md" lines=142:152
 @source contract-layout-floor title="Cards, wires and no overlap" path="docs/product-contract.md" lines=165:178
-@source contract-acceptance title="Acceptance and publication" path="docs/product-contract.md" lines=190:194
-@source contract-counts title="Counts, never refusals" path="docs/product-contract.md" lines=205:207
+@source contract-acceptance title="Acceptance and publication" path="docs/product-contract.md" lines=194:198
+@source contract-counts title="Counts, never refusals" path="docs/product-contract.md" lines=209:211
 @source model-meaning title="The only source of meaning" path="docs/reference/model.md" lines=11:17
 @source model-fields title="Top-level fields" path="docs/reference/model.md" lines=61:89
 @source model-unknown title="Unknown fields" path="docs/reference/model.md" lines=108:109
-@source model-claims title="The most specific claim" path="docs/reference/model.md" lines=180:197
-@source model-repo title="Reading at the revision" path="docs/reference/model.md" lines=192:200
-@source model-version-one title="From earlier versions" path="docs/reference/model.md" lines=250:263
-@source model-coverage title="Coverage paths and globs" path="docs/reference/model.md" lines=276:282
-@source model-repin title="The re-pin worklist" path="docs/reference/model.md" lines=304:316
-@source model-shifted title="Shifted and touched citations" path="docs/reference/model.md" lines=318:321
+@source model-claims title="The most specific claim" path="docs/reference/model.md" lines=194:211
+@source model-repo title="Reading at the revision" path="docs/reference/model.md" lines=206:214
+@source model-version-one title="From earlier versions" path="docs/reference/model.md" lines=264:277
+@source model-coverage title="Coverage paths and globs" path="docs/reference/model.md" lines=290:296
+@source model-repin title="The re-pin worklist" path="docs/reference/model.md" lines=318:330
+@source model-shifted title="Shifted and touched citations" path="docs/reference/model.md" lines=332:335
 @source model-overview title="The overview a model states" path="docs/reference/overview.md" lines=11:17
 @source model-groups title="Groups" path="docs/reference/model.md" lines=524:530
 @source model-views title="Views" path="docs/reference/model.md" lines=532:551
-@source model-views-plan title="Declared and planned views" path="docs/reference/model.md" lines=606:609
+@source model-views-plan title="Declared and planned views" path="docs/reference/model.md" lines=571:574
 @source ops-check title="archpub check" path="docs/reference/operations.md" lines=100:112
 @source ops-needs title="What the publisher needs" path="docs/reference/operations.md" lines=63:73
 @source ops-build title="archpub build" path="docs/reference/operations.md" lines=113:115
-@source ops-migrate title="Import, scaffold and migrate" path="docs/reference/operations.md" lines=130:132
+@source ops-migrate title="Import, scaffold and migrate" path="docs/reference/operations.md" lines=129:131
 @source cli-exit title="Exit status and refusals" path="docs/reference/command-line.md" lines=40:57
 @source ops-rows title="Rows, placement and channels" path="docs/reference/operations.md" lines=150:166
 @source ops-overlap title="A layout never overlaps" path="docs/reference/operations.md" lines=168:173
 @source ops-gates title="The four balance gates" path="docs/reference/operations.md" lines=209:214
-@source ops-page title="The generated page" path="docs/reference/operations.md" lines=322:331
-@source ops-page-grid title="The page's diagrams on the same grid" path="docs/reference/operations.md" lines=333:338
+@source ops-page title="The generated page" path="docs/reference/operations.md" lines=278:287
+@source ops-page-grid title="The page's diagrams on the same grid" path="docs/reference/operations.md" lines=289:294
 @source ops-overview title="The overview" path="docs/reference/operations.md" lines=396:412
 @source ops-guide title="The guide" path="docs/reference/operations.md" lines=417:434
-@source ops-guide-clone title="Sources verified at the revision" path="docs/reference/operations.md" lines=436:444
-@source ops-scaffold title="A starting guide" path="docs/reference/operations.md" lines=446:449
+@source ops-guide-clone title="Sources verified at the revision" path="docs/reference/operations.md" lines=398:406
+@source ops-scaffold title="A starting guide" path="docs/reference/operations.md" lines=416:419
 @source ops-delivery title="The delivery's files" path="docs/reference/operations.md" lines=455:471
 @source ops-manifest title="The manifest" path="docs/reference/operations.md" lines=477:495
-@source ops-accept title="archpub accept" path="docs/reference/operations.md" lines=503:507
-@source ops-publish title="archpub publish" path="docs/reference/operations.md" lines=555:559
+@source ops-accept title="archpub accept" path="docs/reference/operations.md" lines=473:477
+@source ops-publish title="archpub publish" path="docs/reference/operations.md" lines=525:529
 @source readme-layout title="Layout is a grid" path="README.md" lines=63:65
 @source build-prepare title="One build's route" path="src/build.mjs" lines=193:313
 @source overview-warnings title="What a check warns of on the overview" path="src/build.mjs" lines=127:168
 @source overview-unreached title="A view the overview does not reach" path="src/build.mjs" lines=304:313
-@source build-artifacts title="Every artifact's digest" path="src/build.mjs" lines=468:485
+@source build-artifacts title="Every artifact's digest" path="src/build.mjs" lines=423:440
 @source manifest-record title="The manifest record" path="src/manifest.mjs" lines=102:167
-@source build-rename title="Renamed into place" path="src/build.mjs" lines=586:601
+@source build-rename title="Renamed into place" path="src/build.mjs" lines=547:562
 @source load-top title="The model's fields" path="src/model/schema.json" lines=7:17
-@source load-problems title="Every problem in one pass" path="src/model/load.mjs" lines=62:73
-@source load-files title="Claims and cited files" path="src/model/load.mjs" lines=165:203
-@source load-version title="A version 1 model" path="src/model/load.mjs" lines=205:215
+@source load-problems title="Every problem in one pass" path="src/model/load.mjs" lines=63:74
+@source load-files title="Claims and cited files" path="src/model/load.mjs" lines=166:204
+@source load-version title="A version 1 model" path="src/model/load.mjs" lines=206:216
 @source load-views title="Tiers or members" path="src/model/load.mjs" lines=421:453
 @source model-composition title="A view's composition" path="docs/reference/model.md" lines=553:594
 @source paths-coverage title="Checking the coverage scope" path="src/model/paths.mjs" lines=45:85
@@ -66,17 +66,17 @@
 @source git-commit title="The pinned commit" path="src/sources/git.mjs" lines=68:78
 @source scope-glob title="Globs matched by Git" path="src/sources/scope.mjs" lines=29:51
 @source scope-at title="The scope at a commit" path="src/sources/scope.mjs" lines=86:128
-@source bind-owner title="The most specific claim" path="src/sources/bind.mjs" lines=172:177
-@source bind-refuse title="files_unresolved" path="src/sources/bind.mjs" lines=201:220
-@source bind-read title="One batch of digests" path="src/sources/bind.mjs" lines=221:238
+@source bind-owner title="The most specific claim" path="src/sources/bind.mjs" lines=201:206
+@source bind-refuse title="files_unresolved" path="src/sources/bind.mjs" lines=230:249
+@source bind-read title="One batch of digests" path="src/sources/bind.mjs" lines=250:267
 @source views-plan title="Planning the views" path="src/plan/views.mjs" lines=131:159
-@source views-undrawn title="What no view draws" path="src/plan/views.mjs" lines=161:179
-@source views-admit title="Admitting every view" path="src/plan/views.mjs" lines=201:224
-@source guide-read title="Reading the draft" path="src/map/guide.mjs" lines=190:221
+@source views-undrawn title="What no view draws" path="src/plan/views.mjs" lines=254:272
+@source views-admit title="Admitting every view" path="src/plan/views.mjs" lines=294:317
+@source guide-read title="Reading the draft" path="src/map/guide.mjs" lines=173:204
 @source guide-page title="The draft as the page" path="src/map/guide.mjs" lines=223:292
-@source guide-clone title="A temporary clone" path="src/map/guide.mjs" lines=312:332
+@source guide-clone title="A temporary clone" path="src/map/guide.mjs" lines=342:362
 @source explainer-page title="One panel per view" path="src/map/explainer.mjs" lines=210:227
-@source explainer-deliver title="Finalizing with Archify" path="src/map/explainer.mjs" lines=403:414
+@source explainer-deliver title="Finalizing with Archify" path="src/map/explainer.mjs" lines=424:435
 @source page-held title="The page Archify wrote, held for the delivery" path="src/map/explainer.mjs" lines=283:378
 @source typeset-version title="Typst 0.15.1" path="src/overview/typeset.mjs" lines=46:63
 @source typeset-stage title="Staging the class, the drawing and the model" path="src/overview/typeset.mjs" lines=102:128
@@ -86,7 +86,7 @@
 @source overview-forms title="What a statement may hold" path="src/model/overview.mjs" lines=1:10
 @source drawn-layout title="How the page is laid out" path="src/overview/drawn.typ" lines=3:11
 @source drawn-fit title="A page at two spacings" path="src/overview/drawn.typ" lines=763:780
-@source contract-plate-floor title="The plate quality floor" path="docs/product-contract.md" lines=156:161
+@source contract-plate-floor title="The plate quality floor" path="docs/product-contract.md" lines=164:169
 @source ops-plate title="A plate" path="docs/reference/operations.md" lines=194:204
 @source ops-reading title="A plate's width and reading" path="docs/reference/operations.md" lines=226:266
 @source ops-edition title="The plates" path="docs/reference/operations.md" lines=268:285
@@ -108,69 +108,69 @@
 @source ops-trunk title="A trunk into one card" path="docs/reference/compositions.md" lines=42:57
 @source ops-letters title="Tiers by letter, parts by number" path="docs/reference/compositions.md" lines=59:62
 @source ops-notes title="Part notes" path="docs/reference/compositions.md" lines=66:94
-@source matrix-heads title="The cards that head a matrix's rows" path="src/poster/compose/matrix-draw.mjs" lines=178:181
+@source matrix-heads title="The cards that head a matrix's rows" path="src/poster/compose/matrix-draw.mjs" lines=186:189
 @source measure-slant title="Wires across, down and at a slant" path="src/layout/measure.mjs" lines=1:7
-@source edition-typeset title="One pass, one PDF" path="src/plates/typeset.mjs" lines=23:27
-@source edition-images title="The page images" path="src/plates/typeset.mjs" lines=153:174
+@source edition-typeset title="One pass, one PDF" path="src/plates/typeset.mjs" lines=24:28
+@source edition-images title="The page images" path="src/plates/typeset.mjs" lines=156:177
 @source edition-width title="The default width" path="src/delivery.json" lines=3:3
-@source edition-figures title="Each plate's figure files" path="src/plates/typeset.mjs" lines=175:215
+@source edition-figures title="Each plate's figure files" path="src/plates/typeset.mjs" lines=178:218
 @source checks-boxes title="Text inside and apart" path="src/overview/checks.mjs" lines=4:58
 @source checks-lines title="Text clear of lines and rings" path="src/overview/checks.mjs" lines=101:145
-@source glyphs-overview title="A character no bundled face draws" path="src/overview/glyphs.mjs" lines=43:68
-@source edition-overview title="The overview set in the plates" path="src/plates/typeset.mjs" lines=80:93
+@source glyphs-overview title="A character no bundled face draws" path="src/overview/glyphs.mjs" lines=33:58
+@source edition-overview title="The overview set in the plates" path="src/plates/typeset.mjs" lines=83:96
 @source supply-verify title="Supplies verified by digest" path="src/supply.mjs" lines=21:39
 @source delivery-verify title="Verifying a delivery" path="src/delivery.mjs" lines=26:54
-@source delivery-compare title="Comparing two deliveries" path="src/delivery.mjs" lines=70:123
+@source delivery-compare title="Comparing two deliveries" path="src/delivery.mjs" lines=81:134
 @source evidence-table title="The evidence table" path="src/pinned/evidence.mjs" lines=21:67
 @source data-format title="The data's format in one schema" path="src/pinned/format.mjs" lines=3:10
 @source guide-pinned title="The guide read at the pin" path="src/projection.mjs" lines=58:95
 @source delivery-names title="An id that names two files alike" path="src/projection.mjs" lines=37:56
 @source facts-edition title="The plates' measured facts" path="src/facts/plates.mjs" lines=5:10
-@source delivery-accept title="Recording an acceptance" path="src/delivery.mjs" lines=168:236
-@source delivery-publish title="Publishing a copy" path="src/delivery.mjs" lines=335:376
+@source delivery-accept title="Recording an acceptance" path="src/delivery.mjs" lines=179:247
+@source delivery-publish title="Publishing a copy" path="src/delivery.mjs" lines=346:387
 @source worklist-fates title="What became of each file" path="src/sources/worklist.mjs" lines=5:12
 @source worklist-citation title="How a cited range fares" path="src/sources/worklist.mjs" lines=63:67
 @source worklist-repin title="The worklist" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="A minimal model" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="The smallest model" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="The first release" path="CHANGELOG.md" lines=1869:1875
-@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1289:1294
-@source changelog-0250 title="The 0.29.0 release" path="CHANGELOG.md" lines=156:196
-@source changelog-0300 title="The 0.30.0 release" path="CHANGELOG.md" lines=11:35
+@source changelog-first title="The first release" path="CHANGELOG.md" lines=2124:2130
+@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1544:1549
+@source changelog-0250 title="The 0.29.0 release" path="CHANGELOG.md" lines=411:451
+@source changelog-0300 title="The 0.30.0 release" path="CHANGELOG.md" lines=266:290
 @source model-cards title="Every part is one card" path="docs/reference/model.md" lines=359:371
-@source model-ages title="The four age bands" path="docs/reference/model.md" lines=392:396
+@source model-ages title="The four age bands" path="docs/reference/model.md" lines=405:409
 @source model-count title="The number of cited files" path="docs/reference/model.md" lines=402:409
-@source model-palette title="Built-in palettes and a model's own" path="docs/reference/model.md" lines=421:434
-@source model-palette-rules title="The rules a palette must pass" path="docs/reference/model.md" lines=446:457
+@source model-palette title="Built-in palettes and a model's own" path="docs/reference/model.md" lines=436:449
+@source model-palette-rules title="The rules a palette must pass" path="docs/reference/model.md" lines=461:472
 @source model-no-strip title="When a card has no strip" path="docs/reference/model.md" lines=359:369
-@source model-palette-overview title="The overview in the same palette" path="docs/reference/model.md" lines=467:468
+@source model-palette-overview title="The overview in the same palette" path="docs/reference/model.md" lines=482:483
 @source ops-strip-box title="A card's box" path="docs/reference/operations.md" lines=217:218
-@source ops-acceptance-scope title="What acceptance establishes" path="docs/reference/operations.md" lines=509:510
-@source ops-colophon title="The colophon page" path="docs/reference/operations.md" lines=508:526
-@source ops-statement title="The acceptance record" path="docs/reference/operations.md" lines=532:537
-@source ops-sign title="Signing the record" path="docs/reference/operations.md" lines=539:542
-@source ops-verify title="archpub verify" path="docs/reference/operations.md" lines=544:553
-@source ops-earlier-records title="Records of earlier releases" path="docs/reference/operations.md" lines=561:563
+@source ops-acceptance-scope title="What acceptance establishes" path="docs/reference/operations.md" lines=479:480
+@source ops-colophon title="The colophon page" path="docs/reference/operations.md" lines=478:496
+@source ops-statement title="The acceptance record" path="docs/reference/operations.md" lines=502:507
+@source ops-sign title="Signing the record" path="docs/reference/operations.md" lines=509:512
+@source ops-verify title="archpub verify" path="docs/reference/operations.md" lines=514:523
+@source ops-earlier-records title="Records of earlier releases" path="docs/reference/operations.md" lines=531:533
 @source manifest-version title="Manifest version 10" path="src/manifest.mjs" lines=21:21
 @source style-choice title="Choosing the plates' style" path="src/style.mjs" lines=9:25
 @source ages-bands title="The same bands for every delivery" path="src/facts/ages.mjs" lines=1:10
-@source bind-times title="Each file's last change" path="src/sources/bind.mjs" lines=49:65
+@source bind-times title="Each file's last change" path="src/sources/bind.mjs" lines=78:94
 @source edition-read title="Reading the palette" path="src/model/palette.mjs" lines=277:310
-@source strip-marks title="What a strip shows" path="src/poster/strip.mjs" lines=5:14
+@source strip-marks title="What a strip shows" path="src/poster/strip.mjs" lines=6:15
 @source strip-lengths title="One strip length for the plates" path="src/poster/strip.mjs" lines=50:60
 @source placement-narrowest title="No column narrower than a strip" path="src/layout/placement.mjs" lines=263:270
-@source delivery-statement title="An in-toto Statement" path="src/delivery.mjs" lines=11:18
-@source delivery-sign title="Signing the record's exact bytes" path="src/delivery.mjs" lines=151:159
-@source delivery-check title="Verifying an acceptance" path="src/delivery.mjs" lines=314:333
+@source delivery-statement title="An in-toto Statement" path="src/delivery.mjs" lines=12:19
+@source delivery-sign title="Signing the record's exact bytes" path="src/delivery.mjs" lines=162:170
+@source delivery-check title="Verifying an acceptance" path="src/delivery.mjs" lines=325:344
 @source colophon-page title="What the colophon page sets" path="src/plates/colophon.mjs" lines=46:86
-@source ops-key-line title="The key's line" path="docs/reference/operations.md" lines=297:300
-@source ops-title-block title="A plate's title block" path="docs/reference/operations.md" lines=289:297
+@source ops-key-line title="The key's line" path="docs/reference/operations.md" lines=253:256
+@source ops-title-block title="A plate's title block" path="docs/reference/operations.md" lines=245:253
 @source house-key title="A key set by its baseline" path="src/overview/house.typ" lines=630:633
 @source strip-key title="The key where strips are drawn" path="src/poster/strip.mjs" lines=209:215
 @source strip-hub title="The hub's line in the key" path="src/poster/strip.mjs" lines=303:306
-@source words-leads title="The words beside the hub's line" path="src/locale.mjs" lines=105:105
-@source locale-unspaced title="Languages written without word spaces" path="src/locale.mjs" lines=253:260
-@source text-paragraph title="A detail wrapped as a paragraph" path="src/poster/text.mjs" lines=307:311
+@source words-leads title="The words beside the hub's line" path="src/locale.mjs" lines=121:121
+@source locale-unspaced title="Languages written without word spaces" path="src/locale.mjs" lines=317:324
+@source text-paragraph title="A detail wrapped as a paragraph" path="src/poster/text.mjs" lines=347:351
 @source spread-lines title="Which details are spread" path="src/poster/spread.mjs" lines=3:9
 @source spread-limit title="The slack a spread line closes" path="src/breaks.mjs" lines=85:95
 @source text-kerning title="The house faces with their kerning" path="src/poster/text.mjs" lines=19:25

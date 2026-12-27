@@ -5,8 +5,8 @@
   "locale": "en",
   "title": "Architecture Publisher",
   "question": "How does Architecture Publisher turn an architecture model into the plates and an HTML page?",
-  "summary": "A build validates the model, gives each file in its scope at the pinned revision to the component that claims it, plans the views and lays each out on one grid. It typesets the plates: the model's overview and one plate per view, each part a card with a strip whose length is in proportion to the size of its files. It also writes one HTML page, which is the author's guide when the model names one; the edition as data, with a reader file for a reader that works from text; and a manifest of their digests. A named reviewer accepts the delivery before it is published.",
-  "scope": "Architecture Publisher as released at v0.30.0: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
+  "summary": "A build validates the model, gives each file in its scope at the pinned revision to the component that claims it, plans the views and lays each out on one grid. It typesets the plates: a title page, contents, a reading page, the model's overview, one plate per view and pages that open the repository and its history, each part a card with a strip whose length is in proportion to the size of its files. It also writes one HTML page: the model's spine, the overview's panels and an index of views and parts, with the author's guide under the spine when the model names one; the edition as data, with a reader file for a reader that works from text; and a manifest of their digests. A named reviewer accepts the delivery before it is published.",
+  "scope": "Architecture Publisher as released at v0.31.1: the publisher's source under src/, its package manifest and the manifests of its vendored supplies.",
   "limits": [
     "A component lists only the files under the paths it claims, each file given to its most specific claim; a relation lists only the modules that import or call the other component.",
     "Relations show only imports and process calls in the source, not runtime order; none is drawn for the shared refusal type, the child environment, or the delivery's names and house tokens that many modules read (src/names.mjs, src/house.mjs).",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "architecture-publisher",
     "url": "https://github.com/HengYangDS/architecture-publisher",
-    "revision": "6163167a995162f3e3c13e8547a915264f3d8f02"
+    "revision": "b93a53e75a59f11a5395a48f1ba571b1abe0bcc5"
   },
   "coverage": {
     "include": ["src/", "package.json", "renderers/*/supply/supply.json", "supplies/*/supply.json"]
@@ -135,12 +135,17 @@
       {
         "title": "Supplies in custody",
         "items": [
-          ["Archify", "3.3.0"],
+          ["Archify", "3.3.5"],
           ["opentype.js", "2.0.0"],
-          ["Lucide", "1.83.0"],
+          ["Lucide", "1.96.0"],
           ["Noto Sans CJK SC", "2.004"],
           ["Source Serif 4", "4.005"],
-          ["Source Sans 3", "3.052"]
+          ["Source Sans 3", "3.052"],
+          ["IBM Plex Sans", "3.005"],
+          ["IBM Plex Mono", "2.004"],
+          ["Noto Serif SC", "2.003"],
+          ["Work Sans", "2.012"],
+          ["LXGW WenKai", "1.530"]
         ]
       },
       {
@@ -148,7 +153,7 @@
         "items": [
           [
             "Rows",
-            "in tiers, parts on shared row lines of one grid, each as wide as its text or strip"
+            "parts on shared row lines and columns of one grid, every card of a work one width"
           ],
           ["Wires", "horizontal or vertical between rows; at any slant in a radial figure"],
           ["Overlap", "a layout that overlaps is never drawn"],
@@ -160,7 +165,10 @@
         "title": "What a delivery holds",
         "items": [
           ["Edition", "one PDF/A-3a and PDF/UA-1 file; its pages as PNG, 3840 px wide by default"],
-          ["Page", "one HTML file: the author's guide, or one Archify panel per view"],
+          [
+            "Page",
+            "one HTML file: the model's spine, the overview's panels and an index; the author's guide under the spine, or one Archify panel per view"
+          ],
           [
             "Data",
             "the model as read, the edition as JSON with each read file's digest, and a reader file"
@@ -203,7 +211,7 @@
           ["build", "write a delivery; compare, accept, verify and publish follow"],
           [
             "import",
-            "write a model from LikeC4; migrate converts versions 1 and 2; scaffold drafts a guide"
+            "write a model from LikeC4; migrate converts versions 1 to 4; scaffold drafts a guide"
           ]
         ]
       },
@@ -307,7 +315,7 @@
       "label": "Model migration",
       "kind": "stage",
       "details": {
-        "converts": "a version 1 or 2 model into version 3, a version 1 catalog into claims"
+        "converts": "a version 1 to 4 model into version 5, with its look in a style file beside it, and a version 1 catalog into claims"
       },
       "files": ["src/importers/model.mjs"]
     },
@@ -317,7 +325,7 @@
       "kind": "check",
       "details": {
         "validates": "version 5, every problem with its JSON path",
-        "admits": "a style file beside it: the page style, a built-in palette or the model's own held to print rules, and each kind's icon",
+        "admits": "a style file beside it: the page style, a built-in palette or the model's own held to print rules, each kind's icon and the letter a drawing sheet gives it",
         "reads": "the overview the model states, as steps and blocks without positions; a composition's file name is refused"
       },
       "files": ["src/model/"]
@@ -348,7 +356,7 @@
       "details": {
         "gives": "each file in the scope to its most specific claim",
         "reads": "Git at the pinned revision, never changing the checkout",
-        "dates": "each file by its last change, for three fixed age bands"
+        "dates": "each file by its last change, for four fixed age bands"
       },
       "files": ["src/sources/", "src/environment.mjs", "src/environment.json"]
     },
@@ -385,7 +393,7 @@
       "kind": "check",
       "details": {
         "measures": "what a plate draws that its author did not state: a part's files and their bytes, each file's share and age band, a view's hub and the files a relation cites",
-        "sorts": "files into three fixed age bands: changed within 7 days of the pin, over 7 and within 90 days, and earlier",
+        "sorts": "files into four fixed age bands: changed within 7 days of the pin, over 7 and within 30 days, within 90 days, and earlier",
         "lists": "each property once, with its subject, its unit and whether it is measured from the pin or from the model"
       },
       "files": ["src/facts/"]
@@ -405,7 +413,7 @@
       "kind": "engine",
       "details": {
         "places": "cards on one grid",
-        "sizes": "each card as large as its content; none is stretched to fill a plate"
+        "sizes": "cards of a work share one width and cards of a row one height; none is stretched to fill a plate"
       },
       "files": ["src/layout/"]
     },
@@ -460,13 +468,14 @@
       "label": "Plate composer",
       "kind": "medium",
       "details": {
-        "composes": "each view as one plate for the edition's body, at the narrowest of three widths that wires no worse, or at the full width with its summary above it, or over the whole body with its summary in its head where it fits",
-        "chooses": "for each view, tiers, a matrix, a radial figure or a spine",
+        "composes": "each view as one plate for the region its page gives every figure, its summary and its parts' notes in the column beside it",
+        "draws": "each view in rows, or in the matrix, radial figure or spine its author names; a named composition that does not fit is drawn in rows, with the warning `plate_composition_unfitted`",
+        "cards": "each part as one card holding its name, strip and kind, the cards of a work one width and the figures of a work one type step",
         "records": "the balance gates each plate misses, for the reviewer",
-        "draws": "each part as one card, its strip's length the size of its files, on one scale for the edition",
-        "numbers": "each part of a plate in tiers that states a detail or claims a path, on its card and in a note beside or under the figure, where the notes fit",
+        "numbers": "each part that states a detail in a disc on its card, its note in the column beside the figure, in reading order",
         "justifies": "a part's details in an edition written without spaces between words, each line but a detail's last spread to one measure",
-        "names": "what a figure shows and a card does not say, in its plate's key; the hub by lines twice as heavy"
+        "names": "what a figure shows and a card does not say, in its plate's key; the hub by lines twice as heavy",
+        "warns": "where the author can act: a name set smaller with its row (`plate_name_reduced`), the view that sets the whole work at a smaller type step (`plate_type_reduced`), and notes the column does not hold (`plate_notes_unset`)"
       },
       "files": ["src/poster/"]
     },
@@ -475,10 +484,11 @@
       "label": "Typefaces",
       "kind": "medium",
       "details": {
-        "measures": "figure text in Source Sans 3 and Noto Sans CJK SC, a summary in Source Serif 4 and a plate's title in Source Serif 4 Subhead, as the edition sets them, the house faces with their own pair kerning",
-        "wraps": "a part's details as a paragraph in an edition written without spaces between words, each line filled by the width Typst sets it in"
+        "measures": "figure text in the faces the page style sets: the house's Source Sans 3 with its semibold and Noto Sans CJK SC for the characters it lacks; a summary in Source Serif 4 and a plate's title in the display face, as the edition sets them, with their own pair kerning",
+        "wraps": "a part's details as a paragraph in an edition written without spaces between words, each line filled by the width Typst sets it in",
+        "parses": "each font file once in a process, however many roles, page styles and the overview's glyph check name it"
       },
-      "files": ["src/poster/text.mjs", "src/breaks.mjs"]
+      "files": ["src/poster/text.mjs", "src/breaks.mjs", "src/typeface.mjs"]
     },
     {
       "id": "presentation",
@@ -504,7 +514,7 @@
       "label": "Explainer page",
       "kind": "medium",
       "details": {
-        "delivers": "one native Archify page, one panel per view without a guide"
+        "delivers": "one native Archify page: the model's spine, the overview's panels and an index of views and parts, and one panel per view when the model names no guide"
       },
       "files": ["src/map/"]
     },
@@ -513,7 +523,7 @@
       "label": "Guide",
       "kind": "medium",
       "details": {
-        "delivers": "the guide, an Archify draft, as the page",
+        "delivers": "the author's guide, an Archify draft, composed under the model's spine as the page",
         "verifies": "every cited range at the pinned revision",
         "lays out": "each diagram of the draft before Archify reads it; a file that places one is refused"
       },
@@ -530,8 +540,8 @@
       "label": "Class and overview",
       "kind": "medium",
       "details": {
-        "holds": "the house class and its tokens, with the four built-in palettes, which typeset the edition",
-        "draws": "the overview from what the model states: the course across the first band, the blocks after it in halves and thirds",
+        "holds": "the house class and its tokens, the eight built-in palettes and the six page styles (register, drawing, monograph, swiss, notebook and terminal), which typeset the edition",
+        "draws": "the overview from what the model states: the course across the first band, the blocks after it packed into rows of halves and thirds to the least height over the page",
         "checks": "the page Typst drew: each text inside the page and clear of the others and of every line, and each character in a bundled face",
         "sets": "a plate's key by its baseline, each mark centred on its label, and a spread line of details to its measure"
       },
@@ -542,7 +552,7 @@
       "label": "Plates document",
       "kind": "medium",
       "details": {
-        "typesets": "the record, every plate and the overview in one Typst pass, as PDF/A-3a and PDF/UA-1",
+        "typesets": "the title page, contents, reading page, overview, every plate, the structure page, the opened part page, the history in time page, the change between two pins page and the index in one Typst pass, as PDF/A-3a and PDF/UA-1",
         "renders": "the overview's and each plate's page as PNG at each width, and each plate's figure alone as PNG and SVG",
         "sets": "its own words in the model's language",
         "titles": "each plate's foot as a drawing sheet's title block: the work and its release, the plate among how many and its title, the commit and its date, the editors, the language and the licence; a field the work does not state is left out",
@@ -1064,7 +1074,7 @@
       "id": "models",
       "title": "Where a model comes from",
       "question": "Which parts bring a model in from LikeC4 or from an earlier version, and which validates every model?",
-      "summary": "The author writes the model by hand, or archpub brings one in: the LikeC4 importer parses a LikeC4 workspace, and Model migration converts a version 1 or 2 model to version 3. The model loader validates every model as version 3.",
+      "summary": "The author writes the model by hand, or archpub brings one in: the LikeC4 importer parses a LikeC4 workspace, and Model migration converts a version 1, 2, 3 or 4 model into version 5 with its look in a style file. The model loader validates every model as version 5.",
       "members": ["author", "cli", "importer", "migration", "model", "words", "supplies"]
     },
     {
@@ -1094,7 +1104,7 @@
       "id": "edition",
       "title": "The plates",
       "question": "What turns the planned views into the plates a reader receives, and which supplies does it use?",
-      "summary": "The plate composer turns each planned view into one plate and draws each part as one card, with a strip whose length is in proportion to the size of its files. The Plates document part typesets the record, every plate and the overview, which is drawn from what the model states, in one Typst pass; the Supplies part provides the fonts and the icons.",
+      "summary": "The plate composer turns each planned view into one plate and draws each part as one card, with a strip whose length is in proportion to the size of its files. The Plates document part typesets the title page, contents, reading page, overview, every plate and the further pages in one Typst pass, the overview drawn from what the model states; the Supplies part provides the fonts and the icons.",
       "members": [
         "builder",
         "plan",
@@ -1112,7 +1122,7 @@
       "id": "page",
       "title": "The page",
       "question": "How is the page made, and what is checked on the way?",
-      "summary": "The Explainer page part makes the page with Archify, one panel per view; it delivers the author's guide when the model names one. The Guide part clones the repository at the pinned revision to verify every cited range there.",
+      "summary": "The Explainer page part makes the page with Archify: the model's spine, the overview's panels and an index of views and parts, one panel per view, and the author's guide composed under the spine when the model names one. The Guide part clones the repository at the pinned revision to verify every cited range there.",
       "members": ["builder", "map", "guide", "presentation", "words", "supplies", "repository"]
     }
   ],

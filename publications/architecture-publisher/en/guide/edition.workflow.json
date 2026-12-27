@@ -123,8 +123,8 @@
       "sources": [
         {
           "path": "src/plates/typeset.mjs",
-          "line": 23,
-          "end_line": 27,
+          "line": 24,
+          "end_line": 28,
           "label": "Plates"
         }
       ]
@@ -151,8 +151,8 @@
       "sources": [
         {
           "path": "src/plates/typeset.mjs",
-          "line": 153,
-          "end_line": 174,
+          "line": 156,
+          "end_line": 177,
           "label": "Images"
         }
       ]

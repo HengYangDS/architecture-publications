@@ -30,8 +30,8 @@
       "sources": [
         {
           "path": "src/map/archify.mjs",
-          "line": 198,
-          "end_line": 206,
+          "line": 201,
+          "end_line": 209,
           "label": "Diagram layout"
         }
       ]

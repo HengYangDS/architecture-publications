@@ -47,8 +47,8 @@
       "sources": [
         {
           "path": "src/delivery.mjs",
-          "line": 203,
-          "end_line": 218,
+          "line": 214,
+          "end_line": 229,
           "label": "Acceptance"
         }
       ]
@@ -171,8 +171,8 @@
       "sources": [
         {
           "path": "src/manifest.mjs",
-          "line": 124,
-          "end_line": 130,
+          "line": 125,
+          "end_line": 131,
           "label": "Supplies"
         }
       ]
@@ -199,8 +199,8 @@
       "sources": [
         {
           "path": "src/build.mjs",
-          "line": 468,
-          "end_line": 485,
+          "line": 423,
+          "end_line": 440,
           "label": "digestTree"
         }
       ]

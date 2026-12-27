@@ -47,8 +47,8 @@
       "sources": [
         {
           "path": "src/model/load.mjs",
-          "line": 38,
-          "end_line": 59,
+          "line": 39,
+          "end_line": 60,
           "label": "Fields"
         }
       ]
@@ -103,8 +103,8 @@
       "sources": [
         {
           "path": "src/model/load.mjs",
-          "line": 333,
-          "end_line": 341,
+          "line": 334,
+          "end_line": 342,
           "label": "Relations"
         }
       ]
@@ -143,8 +143,8 @@
       "sources": [
         {
           "path": "src/model/load.mjs",
-          "line": 312,
-          "end_line": 331,
+          "line": 313,
+          "end_line": 332,
           "label": "Components"
         }
       ]
