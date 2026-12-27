@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "src/plates/typeset.mjs",
-          "line": 80,
-          "end_line": 93,
+          "line": 83,
+          "end_line": 96,
           "label": "In the plates"
         }
       ]

@@ -9,56 +9,56 @@
 
 @answer scope="Architecture Publisher v0.30.0 · 提交 6163167a · 源码与项目自身的文档 · 更换提交的计数测于 2026-12-17"
 @meta locale=zh-CN style=editorial feedback_links=false
-@source contract-product title="产品" path="docs/product-contract.md" lines=13:21
-@source contract-meaning title="含义与形式归谁" path="docs/product-contract.md" lines=38:43
+@source contract-product title="产品" path="docs/product-contract.md" lines=12:20
+@source contract-meaning title="含义与形式归谁" path="docs/product-contract.md" lines=37:42
 @source contract-processing title="一次构建的六步" path="docs/product-contract.md" lines=73:86
-@source contract-bytes title="相同输入，相同字节" path="docs/product-contract.md" lines=88:90
+@source contract-bytes title="相同输入，相同字节" path="docs/product-contract.md" lines=87:89
 @source contract-guide title="导读与自动生成的页面" path="docs/product-contract.md" lines=142:152
 @source contract-layout-floor title="卡片、连线，绝无重叠" path="docs/product-contract.md" lines=165:178
-@source contract-acceptance title="验收与出版" path="docs/product-contract.md" lines=190:194
-@source contract-counts title="只计数，不拒绝" path="docs/product-contract.md" lines=205:207
+@source contract-acceptance title="验收与出版" path="docs/product-contract.md" lines=194:198
+@source contract-counts title="只计数，不拒绝" path="docs/product-contract.md" lines=209:211
 @source model-meaning title="含义的唯一来源" path="docs/reference/model.md" lines=11:17
 @source model-fields title="顶层字段" path="docs/reference/model.md" lines=61:89
 @source model-unknown title="未知字段" path="docs/reference/model.md" lines=108:109
-@source model-claims title="最具体的认领规则" path="docs/reference/model.md" lines=180:197
-@source model-repo title="按提交读取" path="docs/reference/model.md" lines=192:200
-@source model-version-one title="从早期版本转换" path="docs/reference/model.md" lines=250:263
-@source model-coverage title="覆盖路径与 glob" path="docs/reference/model.md" lines=276:282
-@source model-repin title="更换提交的待办清单" path="docs/reference/model.md" lines=304:316
-@source model-shifted title="偏移与被触及的引用" path="docs/reference/model.md" lines=318:321
+@source model-claims title="最具体的认领规则" path="docs/reference/model.md" lines=194:211
+@source model-repo title="按提交读取" path="docs/reference/model.md" lines=206:214
+@source model-version-one title="从早期版本转换" path="docs/reference/model.md" lines=264:277
+@source model-coverage title="覆盖路径与 glob" path="docs/reference/model.md" lines=290:296
+@source model-repin title="更换提交的待办清单" path="docs/reference/model.md" lines=318:330
+@source model-shifted title="偏移与被触及的引用" path="docs/reference/model.md" lines=332:335
 @source model-overview title="模型写明的总览" path="docs/reference/overview.md" lines=11:17
 @source model-groups title="分组" path="docs/reference/model.md" lines=524:530
 @source model-views title="视图" path="docs/reference/model.md" lines=532:551
-@source model-views-plan title="声明的视图与规划的视图" path="docs/reference/model.md" lines=606:609
+@source model-views-plan title="声明的视图与规划的视图" path="docs/reference/model.md" lines=571:574
 @source ops-check title="archpub check" path="docs/reference/operations.md" lines=100:112
 @source ops-needs title="出版工具的依赖" path="docs/reference/operations.md" lines=63:73
 @source ops-build title="archpub build" path="docs/reference/operations.md" lines=113:115
-@source ops-migrate title="导入、生成初稿与迁移" path="docs/reference/operations.md" lines=130:132
+@source ops-migrate title="导入、生成初稿与迁移" path="docs/reference/operations.md" lines=129:131
 @source cli-exit title="退出码与拒绝" path="docs/reference/command-line.md" lines=40:57
 @source ops-rows title="行、摆放与通道" path="docs/reference/operations.md" lines=150:166
 @source ops-overlap title="布局绝不重叠" path="docs/reference/operations.md" lines=168:173
 @source ops-gates title="四项平衡检查" path="docs/reference/operations.md" lines=209:214
-@source ops-page title="自动生成的页面" path="docs/reference/operations.md" lines=322:331
-@source ops-page-grid title="页面中的图用同一套网格" path="docs/reference/operations.md" lines=333:338
+@source ops-page title="自动生成的页面" path="docs/reference/operations.md" lines=278:287
+@source ops-page-grid title="页面中的图用同一套网格" path="docs/reference/operations.md" lines=289:294
 @source ops-overview title="总览" path="docs/reference/operations.md" lines=396:412
 @source ops-guide title="导读" path="docs/reference/operations.md" lines=417:434
-@source ops-guide-clone title="按提交核验来源" path="docs/reference/operations.md" lines=436:444
-@source ops-scaffold title="导读初稿" path="docs/reference/operations.md" lines=446:449
+@source ops-guide-clone title="按提交核验来源" path="docs/reference/operations.md" lines=398:406
+@source ops-scaffold title="导读初稿" path="docs/reference/operations.md" lines=416:419
 @source ops-delivery title="交付物中的文件" path="docs/reference/operations.md" lines=455:471
 @source ops-manifest title="清单" path="docs/reference/operations.md" lines=477:495
-@source ops-accept title="archpub accept" path="docs/reference/operations.md" lines=503:507
-@source ops-publish title="archpub publish" path="docs/reference/operations.md" lines=555:559
+@source ops-accept title="archpub accept" path="docs/reference/operations.md" lines=473:477
+@source ops-publish title="archpub publish" path="docs/reference/operations.md" lines=525:529
 @source readme-layout title="布局即网格" path="README.md" lines=63:65
 @source build-prepare title="一次构建的路线" path="src/build.mjs" lines=193:313
 @source overview-warnings title="检查对总览发出的警告" path="src/build.mjs" lines=127:168
 @source overview-unreached title="总览未指明的视图" path="src/build.mjs" lines=304:313
-@source build-artifacts title="每个产物的哈希摘要" path="src/build.mjs" lines=468:485
+@source build-artifacts title="每个产物的哈希摘要" path="src/build.mjs" lines=423:440
 @source manifest-record title="清单记录" path="src/manifest.mjs" lines=102:167
-@source build-rename title="重命名就位" path="src/build.mjs" lines=586:601
+@source build-rename title="重命名就位" path="src/build.mjs" lines=547:562
 @source load-top title="模型的字段" path="src/model/schema.json" lines=7:17
-@source load-problems title="一遍报出全部问题" path="src/model/load.mjs" lines=62:73
-@source load-files title="认领规则与被引用的文件" path="src/model/load.mjs" lines=165:203
-@source load-version title="第 1 版模型" path="src/model/load.mjs" lines=205:215
+@source load-problems title="一遍报出全部问题" path="src/model/load.mjs" lines=63:74
+@source load-files title="认领规则与被引用的文件" path="src/model/load.mjs" lines=166:204
+@source load-version title="第 1 版模型" path="src/model/load.mjs" lines=206:216
 @source load-views title="tiers 或 members" path="src/model/load.mjs" lines=421:453
 @source model-composition title="视图的构图" path="docs/reference/model.md" lines=553:594
 @source paths-coverage title="检查覆盖范围" path="src/model/paths.mjs" lines=45:85
@@ -66,17 +66,17 @@
 @source git-commit title="固定的提交" path="src/sources/git.mjs" lines=68:78
 @source scope-glob title="由 Git 匹配 glob" path="src/sources/scope.mjs" lines=29:51
 @source scope-at title="某个提交上的范围" path="src/sources/scope.mjs" lines=86:128
-@source bind-owner title="最具体的认领规则" path="src/sources/bind.mjs" lines=172:177
-@source bind-refuse title="files_unresolved" path="src/sources/bind.mjs" lines=201:220
-@source bind-read title="一批读出哈希摘要" path="src/sources/bind.mjs" lines=221:238
+@source bind-owner title="最具体的认领规则" path="src/sources/bind.mjs" lines=201:206
+@source bind-refuse title="files_unresolved" path="src/sources/bind.mjs" lines=230:249
+@source bind-read title="一批读出哈希摘要" path="src/sources/bind.mjs" lines=250:267
 @source views-plan title="规划视图" path="src/plan/views.mjs" lines=131:159
-@source views-undrawn title="没有视图画出的部分" path="src/plan/views.mjs" lines=161:179
-@source views-admit title="逐一接纳视图" path="src/plan/views.mjs" lines=201:224
-@source guide-read title="读取草稿" path="src/map/guide.mjs" lines=190:221
+@source views-undrawn title="没有视图画出的部分" path="src/plan/views.mjs" lines=254:272
+@source views-admit title="逐一接纳视图" path="src/plan/views.mjs" lines=294:317
+@source guide-read title="读取草稿" path="src/map/guide.mjs" lines=173:204
 @source guide-page title="草稿即页面" path="src/map/guide.mjs" lines=223:292
-@source guide-clone title="临时克隆" path="src/map/guide.mjs" lines=312:332
+@source guide-clone title="临时克隆" path="src/map/guide.mjs" lines=342:362
 @source explainer-page title="每个视图一个面板" path="src/map/explainer.mjs" lines=210:227
-@source explainer-deliver title="用 Archify 定稿" path="src/map/explainer.mjs" lines=403:414
+@source explainer-deliver title="用 Archify 定稿" path="src/map/explainer.mjs" lines=424:435
 @source page-held title="Archify 写出的页面，留待交付" path="src/map/explainer.mjs" lines=283:378
 @source typeset-version title="Typst 0.15.1" path="src/overview/typeset.mjs" lines=46:63
 @source typeset-stage title="暂存版式类、模型和绘制总览的文件" path="src/overview/typeset.mjs" lines=102:128
@@ -86,7 +86,7 @@
 @source overview-forms title="总览里可以写什么" path="src/model/overview.mjs" lines=1:10
 @source drawn-layout title="版面怎样布局" path="src/overview/drawn.typ" lines=3:11
 @source drawn-fit title="两档间距各排一遍" path="src/overview/drawn.typ" lines=763:780
-@source contract-plate-floor title="图版质量底线" path="docs/product-contract.md" lines=156:161
+@source contract-plate-floor title="图版质量底线" path="docs/product-contract.md" lines=164:169
 @source ops-plate title="图版" path="docs/reference/operations.md" lines=194:204
 @source ops-reading title="图版的宽度与说明栏" path="docs/reference/operations.md" lines=226:266
 @source ops-edition title="图册" path="docs/reference/operations.md" lines=268:285
@@ -108,69 +108,69 @@
 @source ops-trunk title="汇入一张卡片的汇流线" path="docs/reference/compositions.md" lines=42:57
 @source ops-letters title="层级用字母，组件用数字" path="docs/reference/compositions.md" lines=59:62
 @source ops-notes title="组件注释" path="docs/reference/compositions.md" lines=66:94
-@source matrix-heads title="矩阵各行行首的卡片" path="src/poster/compose/matrix-draw.mjs" lines=178:181
+@source matrix-heads title="矩阵各行行首的卡片" path="src/poster/compose/matrix-draw.mjs" lines=186:189
 @source measure-slant title="横向、竖向与斜向的连线" path="src/layout/measure.mjs" lines=1:7
-@source edition-typeset title="一遍排版，一个 PDF" path="src/plates/typeset.mjs" lines=23:27
-@source edition-images title="各页图像" path="src/plates/typeset.mjs" lines=153:174
+@source edition-typeset title="一遍排版，一个 PDF" path="src/plates/typeset.mjs" lines=24:28
+@source edition-images title="各页图像" path="src/plates/typeset.mjs" lines=156:177
 @source edition-width title="默认宽度" path="src/delivery.json" lines=3:3
-@source edition-figures title="单独输出每幅图" path="src/plates/typeset.mjs" lines=175:215
+@source edition-figures title="单独输出每幅图" path="src/plates/typeset.mjs" lines=178:218
 @source checks-boxes title="文字在界内且不相叠" path="src/overview/checks.mjs" lines=4:58
 @source checks-lines title="文字不被线和圆环压住" path="src/overview/checks.mjs" lines=101:145
-@source glyphs-overview title="随附字体画不出的字符" path="src/overview/glyphs.mjs" lines=43:68
-@source edition-overview title="总览排入图册" path="src/plates/typeset.mjs" lines=80:93
+@source glyphs-overview title="随附字体画不出的字符" path="src/overview/glyphs.mjs" lines=33:58
+@source edition-overview title="总览排入图册" path="src/plates/typeset.mjs" lines=83:96
 @source supply-verify title="按哈希摘要核验物料" path="src/supply.mjs" lines=21:39
 @source delivery-verify title="核验交付物" path="src/delivery.mjs" lines=26:54
-@source delivery-compare title="比较两份交付物" path="src/delivery.mjs" lines=70:123
+@source delivery-compare title="比较两份交付物" path="src/delivery.mjs" lines=81:134
 @source evidence-table title="证据表" path="src/pinned/evidence.mjs" lines=21:67
 @source data-format title="数据格式只写在一份模式里" path="src/pinned/format.mjs" lines=3:10
 @source guide-pinned title="按固定的提交读取导读" path="src/projection.mjs" lines=58:95
 @source delivery-names title="会让两个文件同名的 id" path="src/projection.mjs" lines=37:56
 @source facts-edition title="为图版测得的事实" path="src/facts/plates.mjs" lines=5:10
-@source delivery-accept title="记录验收" path="src/delivery.mjs" lines=168:236
-@source delivery-publish title="出版一份副本" path="src/delivery.mjs" lines=335:376
+@source delivery-accept title="记录验收" path="src/delivery.mjs" lines=179:247
+@source delivery-publish title="出版一份副本" path="src/delivery.mjs" lines=346:387
 @source worklist-fates title="每个文件的去向" path="src/sources/worklist.mjs" lines=5:12
 @source worklist-citation title="引用区间的变化" path="src/sources/worklist.mjs" lines=63:67
 @source worklist-repin title="待办清单" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="最小模型" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="最小的模型" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=1869:1875
-@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1289:1294
-@source changelog-0250 title="0.29.0 版本" path="CHANGELOG.md" lines=156:196
-@source changelog-0300 title="0.30.0 版本" path="CHANGELOG.md" lines=11:35
+@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=2124:2130
+@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1544:1549
+@source changelog-0250 title="0.29.0 版本" path="CHANGELOG.md" lines=411:451
+@source changelog-0300 title="0.30.0 版本" path="CHANGELOG.md" lines=266:290
 @source model-cards title="每个组件一张卡片" path="docs/reference/model.md" lines=359:371
-@source model-ages title="新旧四档" path="docs/reference/model.md" lines=392:396
+@source model-ages title="新旧四档" path="docs/reference/model.md" lines=405:409
 @source model-count title="连线上的引用文件数" path="docs/reference/model.md" lines=402:409
-@source model-palette title="内置配色与自带配色" path="docs/reference/model.md" lines=421:434
-@source model-palette-rules title="自带配色要过的规则" path="docs/reference/model.md" lines=446:457
+@source model-palette title="内置配色与自带配色" path="docs/reference/model.md" lines=436:449
+@source model-palette-rules title="自带配色要过的规则" path="docs/reference/model.md" lines=461:472
 @source model-no-strip title="卡片何时不画条带" path="docs/reference/model.md" lines=359:369
-@source model-palette-overview title="总览用同一套配色" path="docs/reference/model.md" lines=467:468
+@source model-palette-overview title="总览用同一套配色" path="docs/reference/model.md" lines=482:483
 @source ops-strip-box title="卡片所占的方框" path="docs/reference/operations.md" lines=217:218
-@source ops-acceptance-scope title="验收说明什么" path="docs/reference/operations.md" lines=509:510
-@source ops-colophon title="验收页" path="docs/reference/operations.md" lines=508:526
-@source ops-statement title="验收记录" path="docs/reference/operations.md" lines=532:537
-@source ops-sign title="为验收记录签名" path="docs/reference/operations.md" lines=539:542
-@source ops-verify title="archpub verify" path="docs/reference/operations.md" lines=544:553
-@source ops-earlier-records title="旧版本的验收记录" path="docs/reference/operations.md" lines=561:563
+@source ops-acceptance-scope title="验收说明什么" path="docs/reference/operations.md" lines=479:480
+@source ops-colophon title="验收页" path="docs/reference/operations.md" lines=478:496
+@source ops-statement title="验收记录" path="docs/reference/operations.md" lines=502:507
+@source ops-sign title="为验收记录签名" path="docs/reference/operations.md" lines=509:512
+@source ops-verify title="archpub verify" path="docs/reference/operations.md" lines=514:523
+@source ops-earlier-records title="旧版本的验收记录" path="docs/reference/operations.md" lines=531:533
 @source manifest-version title="清单第 10 版" path="src/manifest.mjs" lines=21:21
 @source style-choice title="选定图册的配色" path="src/style.mjs" lines=9:25
 @source ages-bands title="每份交付物共用的四档" path="src/facts/ages.mjs" lines=1:10
-@source bind-times title="每个文件最近一次改动" path="src/sources/bind.mjs" lines=49:65
+@source bind-times title="每个文件最近一次改动" path="src/sources/bind.mjs" lines=78:94
 @source edition-read title="读取配色" path="src/model/palette.mjs" lines=277:310
-@source strip-marks title="条带画的是什么" path="src/poster/strip.mjs" lines=5:14
+@source strip-marks title="条带画的是什么" path="src/poster/strip.mjs" lines=6:15
 @source strip-lengths title="全册条带同一比例" path="src/poster/strip.mjs" lines=50:60
 @source placement-narrowest title="列宽不小于最长的条带" path="src/layout/placement.mjs" lines=263:270
-@source delivery-statement title="一份 in-toto Statement" path="src/delivery.mjs" lines=11:18
-@source delivery-sign title="对记录的原始字节签名" path="src/delivery.mjs" lines=151:159
-@source delivery-check title="核验一次验收" path="src/delivery.mjs" lines=314:333
+@source delivery-statement title="一份 in-toto Statement" path="src/delivery.mjs" lines=12:19
+@source delivery-sign title="对记录的原始字节签名" path="src/delivery.mjs" lines=162:170
+@source delivery-check title="核验一次验收" path="src/delivery.mjs" lines=325:344
 @source colophon-page title="验收页上的内容" path="src/plates/colophon.mjs" lines=46:86
-@source ops-key-line title="图例所在的线" path="docs/reference/operations.md" lines=297:300
-@source ops-title-block title="图版的标题栏" path="docs/reference/operations.md" lines=289:297
+@source ops-key-line title="图例所在的线" path="docs/reference/operations.md" lines=253:256
+@source ops-title-block title="图版的标题栏" path="docs/reference/operations.md" lines=245:253
 @source house-key title="按基线定位的图例" path="src/overview/house.typ" lines=630:633
 @source strip-key title="画条带时的图例" path="src/poster/strip.mjs" lines=209:215
 @source strip-hub title="图例里表示枢纽的线" path="src/poster/strip.mjs" lines=303:306
-@source words-leads title="枢纽线旁的用语" path="src/locale.mjs" lines=105:105
-@source locale-unspaced title="词间不留空格的语言" path="src/locale.mjs" lines=253:260
-@source text-paragraph title="详情按段落断行" path="src/poster/text.mjs" lines=307:311
+@source words-leads title="枢纽线旁的用语" path="src/locale.mjs" lines=121:121
+@source locale-unspaced title="词间不留空格的语言" path="src/locale.mjs" lines=317:324
+@source text-paragraph title="详情按段落断行" path="src/poster/text.mjs" lines=347:351
 @source spread-lines title="哪些详情要撑满行宽" path="src/poster/spread.mjs" lines=3:9
 @source spread-limit title="撑满一行可以消去的余量" path="src/breaks.mjs" lines=85:95
 @source text-kerning title="专用字体及其字偶间距" path="src/poster/text.mjs" lines=19:25
