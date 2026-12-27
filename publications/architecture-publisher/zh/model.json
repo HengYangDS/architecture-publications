@@ -626,7 +626,7 @@
       "id": "reviewer-cli",
       "from": "reviewer",
       "to": "cli",
-      "label": "运行 compare、accept、verify"
+      "label": "运行 compare/accept/verify"
     },
     {
       "id": "cli-importer",
@@ -653,7 +653,7 @@
       "id": "cli-acceptance",
       "from": "cli",
       "to": "acceptance",
-      "label": "compare、accept、verify、publish",
+      "label": "compare/accept/verify/publish",
       "files": ["src/cli/run.mjs"]
     },
     {

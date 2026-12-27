@@ -1104,7 +1104,7 @@
       "id": "edition",
       "title": "The plates",
       "question": "What turns the planned views into the plates a reader receives, and which supplies does it use?",
-      "summary": "The plate composer turns each planned view into one plate and draws each part as one card, with a strip whose length is in proportion to the size of its files. The Plates document part typesets the title page, contents, reading page, overview, every plate and the further pages in one Typst pass, the overview drawn from what the model states; the Supplies part provides the fonts and the icons.",
+      "summary": "The plate composer turns each planned view into one plate and draws each part as one card, with a strip whose length is in proportion to the size of its files. The Plates document part typesets every page in one Typst pass, the overview drawn from what the model states; the Supplies part provides the fonts and the icons.",
       "members": [
         "builder",
         "plan",
