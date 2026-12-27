@@ -16,6 +16,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   linux-x64 and macos-arm64 archives. Node moves to 26.15.1 and `prettier` to 3.10.3 in
   `package.json` and `package-lock.json`. The design rules take the shared derived-measures rule
   of the 0.3.0-beta.1 paradigm. No publication, model pin or command changes.
+- The root README names Architecture Publisher 0.31.1 as the release the works are built with, in
+  place of 0.30.0.
 
 ## [0.3.0] - 2026-12-26
 
