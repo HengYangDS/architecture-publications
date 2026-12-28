@@ -8,6 +8,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-28
+
 ### Changed
 
 - Re-pin the Data Department Work Guidelines work at the rewritten commit `983a4a69` (v11.2.0),
