@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "怎样用受版本管理的源文件，重建一部影片的各个语言版？又靠什么保证每一步用的都是该用的输入？",
   "summary": "用锁定版本的本地语音合成模型逐个意群朗读每个语言版，按统一的节目响度拼成一条音轨，给字幕打时间轴，画面先过门禁再渲染，最后打包出四部成片：超高清母版和 1080p 观看版，各有带字幕和无字幕两种。每一步都记下所读内容的 SHA-256，记录绑定的字节一旦对不上，后面的步骤就拒绝它。",
-  "scope": "v0.53.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
+  "scope": "v0.55.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出发起调用或启动进程的模块。",
     "关系只表示源码里的函数调用和子进程调用，不表示运行顺序。有四类调用没有画出，配套网页里都写明了：读取“朗读单元”和“影片与语言版”的多数调用；“核验”和“评审”的调用遍及整个构建；“录音判定”要调用“对齐与选定”；“试音与脚本修改”要运行旁白命令。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "df2e7f6d2cff296203547aecfec66e6317ff2f65"
+    "revision": "d0de51dcd9108d20b4e9c8b45758b888b6f059eb"
   },
   "coverage": {
     "exclude": [
@@ -295,7 +295,7 @@
           ["旁白记录", "每个意群的请求指纹、文本、种子和波形"],
           ["narration-selected", "脚本、配音设定、每份录音文件和旁白参考录音"],
           ["audio-assembly", "脚本、音轨、设计好的停顿和节目响度"],
-          ["stage.json", "脚本、时间线、拼接记录、音轨和来源清单"],
+          ["stage.json", "脚本、时间线、拼接记录、音轨、来源清单和语言版的画面值"],
           ["picture-gates", "画面合成、时间线、样式表、字体和引擎版本"],
           ["渲染记录", "组装好的文档和渲染出的画面"],
           ["film-package", "两份画面及二者的等效性、音轨、封面、脚本和章节"]
@@ -403,7 +403,7 @@
       "kind": "contract",
       "details": {
         "定位": "FILMKIT_ROOT 指定的影片，或最近的 content/film.toml",
-        "声明": "文件前缀、语言版、字体、播放器配色、评审规则和来源清单，开工前检查",
+        "声明": "文件前缀、语言版、字体、播放器配色、评审规则、来源清单和每个语言版的画面词句与字幕大小，开工前检查",
         "固定规格": "60 fps、48 kHz、-16.5 LUFS，超高清母版和 1080p 观看版各分有无字幕",
         "语言": "每种语言的引号和读音检查由引擎声明，影片点名的语言即其语言版"
       },
@@ -423,6 +423,7 @@
         "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
         "src/filmkit/languages/",
+        "src/filmkit/picture/values.py",
         "src/filmkit/adopt.py"
       ]
     },
@@ -688,7 +689,7 @@
       "label": "画面渲染",
       "kind": "step",
       "details": {
-        "组装": "画面数据、脚本、样式和字体，绑定于 stage.json",
+        "组装": "画面数据（含语言版的画面值）、脚本、样式和字体，绑定于 stage.json",
         "裁切": "字体子集裁到影片绘制的字符",
         "读取字体": "@font-face 规则只读一次，canvas 办不到的指名拒绝",
         "渲染": "门禁通过后渲染两份画面，各自从自己组装的那份",
@@ -722,13 +723,14 @@
       "kind": "step",
       "details": {
         "绘制": "在 @napi-rs/canvas 上绘制画面，文字交主机渲染，不用浏览器",
-        "编码": "送 x264 编码，每 2 s 一个关键帧、无 B 帧，分四段并行再合并，草稿只用一个进程",
+        "编码": "送 x264 编码，每 2 s 一个关键帧、无 B 帧；按关键帧分组绘制，只重绘输入有变的分组，最多分四段并行，草稿只用一个进程",
         "锁定": "@napi-rs/canvas 1.2.1，Apple 芯片上另锁原生库的 SHA-256，版本不符即拒绝",
-        "记录": "canvas 版本、原生库、文字渲染器、分段数和全部帧摘要"
+        "记录": "canvas 版本、原生库、文字渲染器、各分组的键及重绘或复用、分段数、全部帧摘要、最低亮度 PSNR 和成片 SHA-256"
       },
       "files": [
         "src/filmkit/picture/renderer.py",
         "src/filmkit/picture/native-canvas.mjs",
+        "src/filmkit/picture/native-plan.mjs",
         "src/filmkit/picture/encoding.py"
       ]
     },
@@ -844,7 +846,7 @@
       "kind": "contract",
       "details": {
         "打包": "把引擎和它的 Node 工具打成一个 wheel",
-        "版本": "0.53.0，取自 VERSION",
+        "版本": "0.55.0，取自 VERSION",
         "依赖": "fontTools 4.69.1、mlx-audio 0.6.8 及 NumPy 等五个包",
         "记录": "released.json 记下 npm 包、Python 包和 Vale 的版本",
         "接口": "影片自己的测试只导入 filmkit.api 和 picture/testing.mjs"

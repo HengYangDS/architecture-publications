@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/rendering.py",
-          "line": 456,
-          "end_line": 473,
+          "line": 453,
+          "end_line": 470,
           "label": "Render"
         }
       ]
@@ -115,7 +115,7 @@
         {
           "path": "src/filmkit/picture/renderer.py",
           "line": 1,
-          "end_line": 32,
+          "end_line": 36,
           "label": "Renderer"
         }
       ]

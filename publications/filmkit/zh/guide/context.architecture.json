@@ -87,8 +87,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/renderer.py",
-          "line": 119,
-          "end_line": 127,
+          "line": 276,
+          "end_line": 284,
           "label": "Canvas"
         }
       ]

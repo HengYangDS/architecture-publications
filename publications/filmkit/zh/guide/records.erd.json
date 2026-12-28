@@ -139,8 +139,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/rendering.py",
-          "line": 301,
-          "end_line": 319,
+          "line": 304,
+          "end_line": 322,
           "label": "Stage"
         }
       ]

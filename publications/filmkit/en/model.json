@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.53.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.55.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment, selection; and the runs of the narration command by Auditions and edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "df2e7f6d2cff296203547aecfec66e6317ff2f65"
+    "revision": "d0de51dcd9108d20b4e9c8b45758b888b6f059eb"
   },
   "coverage": {
     "exclude": [
@@ -313,7 +313,10 @@
             "audio-assembly",
             "the script, the soundtrack, the designed pauses and the program level"
           ],
-          ["stage.json", "the script, timeline, assembly, soundtrack and source manifest"],
+          [
+            "stage.json",
+            "the script, timeline, assembly, soundtrack, source manifest and the edition's picture values"
+          ],
           ["picture-gates", "the composition, timeline, stylesheet, fonts and engine version"],
           ["render receipt", "the staged document and the rendered picture"],
           [
@@ -424,7 +427,7 @@
       "kind": "contract",
       "details": {
         "finds": "the film FILMKIT_ROOT names, or the nearest content/film.toml",
-        "declares": "file prefix, editions, fonts, player colours, review policy and source manifest, checked first",
+        "declares": "file prefix, editions, fonts, player colours, review policy, source manifest, and each edition's picture words and caption size, checked first",
         "fixes": "60 fps, 48 kHz and -16.5 LUFS, with UHD and 1080p films, captioned and not",
         "languages": "each language's quotes and reading checks, a film naming its editions"
       },
@@ -444,6 +447,7 @@
         "src/filmkit/edition_texts.py",
         "src/filmkit/withdrawn.py",
         "src/filmkit/languages/",
+        "src/filmkit/picture/values.py",
         "src/filmkit/adopt.py"
       ]
     },
@@ -709,7 +713,7 @@
       "label": "Picture rendering",
       "kind": "step",
       "details": {
-        "stages": "data, script, style and fonts bound in stage.json",
+        "stages": "data with the edition's picture values, script, style and fonts bound in stage.json",
         "cuts": "font subsets to drawn characters",
         "reads": "@font-face rules once, refusing by name a rule canvas cannot hold",
         "renders": "both pictures, each from its own stage, after a passing gate",
@@ -743,13 +747,14 @@
       "kind": "step",
       "details": {
         "draws": "staged pictures on @napi-rs/canvas, text by the host's renderer",
-        "encodes": "by x264, keyframes 2 s apart, no B-frames, four spans in parallel, a draft in one",
+        "encodes": "by x264, keyframes 2 s apart, no B-frames; drawn in keyframe groups, only the groups whose inputs changed, up to four spans in parallel, a draft in one",
         "pins": "@napi-rs/canvas 1.2.1 and, on Apple silicon, its library's SHA-256, refusing another version",
-        "records": "canvas version, native library, text renderer, spans, frame digests"
+        "records": "canvas version, native library, text renderer, the groups with their keys and whether drawn or reused, spans, frame digests, lowest luma PSNR and the picture's SHA-256"
       },
       "files": [
         "src/filmkit/picture/renderer.py",
         "src/filmkit/picture/native-canvas.mjs",
+        "src/filmkit/picture/native-plan.mjs",
         "src/filmkit/picture/encoding.py"
       ]
     },
@@ -865,7 +870,7 @@
       "kind": "contract",
       "details": {
         "packages": "src/filmkit as one wheel, its Node tools included",
-        "version": "0.53.0, from VERSION",
+        "version": "0.55.0, from VERSION",
         "depends": "fontTools 4.69.1, mlx-audio 0.6.8, NumPy and four more",
         "records": "npm, Python and Vale versions in released.json",
         "offers": "filmkit.api and picture/testing.mjs to a film's tests"

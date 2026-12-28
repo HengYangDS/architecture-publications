@@ -8,6 +8,14 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ## [Unreleased]
 
+### Changed
+
+- The Film Kit work is re-pinned at v0.55.0 (`d0de51dc`): the model, both guides, the term
+  table and the README describe the engine as released there, with each edition's picture
+  values and the picture render that draws only the keyframe groups whose inputs changed. The
+  117 shifted citations in each language are moved and the 9 touched ones reread, and the
+  timeline gains the v0.54.0 and v0.55.0 events.
+
 ## [0.3.1] - 2026-12-28
 
 ### Changed
