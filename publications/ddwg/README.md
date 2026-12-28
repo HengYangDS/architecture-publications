@@ -4,7 +4,7 @@
 work guidelines lead a reader to the rule that owns a task, and how a change to
 them is proposed, checked and released. It pins
 `data-department-work-guidelines` at v11.2.0
-(`938985fa903b9c2301e12ee76c384e5d4ce84349`), and its components own all 51
+(`983a4a6950b6b5ef3f0464f1bf69e7e96e86d5ce`), and its components own all 51
 files of its coverage scope: the two entries, the task map, the eight topics,
 the decision records, the maintenance documents, the OpenSpec workspace with
 its three capability specs, and the ETHOS, tool, check and CI configuration.

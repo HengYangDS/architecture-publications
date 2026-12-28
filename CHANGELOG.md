@@ -10,6 +10,9 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Re-pin the Data Department Work Guidelines work at the rewritten commit `983a4a69` (v11.2.0),
+  mapped from `938985fa` after the source repository's history rewrite; no citation changes. No
+  specification requirement changes (`skip_specs`).
 - Upgrade `.config/mise/mise.lock` from lockfile format version 3 to version 5 with native
   `mise lock --upgrade`; the locked versions, checksums and provenance are unchanged. No
   specification requirement changes (`skip_specs`).

@@ -7,7 +7,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
 - [Passing checks do not show adoption](block:p-open): a readable route and passing checks do not prove that members use the guidance.[](source:map-maintain)
 
-@answer scope="DDWG v11.2.0 · commit 938985fa · its documents, specs and configuration"
+@answer scope="DDWG v11.2.0 · commit 983a4a69 · its documents, specs and configuration"
 @meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:18
