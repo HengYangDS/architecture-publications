@@ -10,6 +10,9 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Upgrade `.config/mise/mise.lock` from lockfile format version 3 to version 5 with native
+  `mise lock --upgrade`; the locked versions, checksums and provenance are unchanged. No
+  specification requirement changes (`skip_specs`).
 - Lock ETHOS `0.3.0-beta.3` instead of `0.3.0-beta.2` and rebind the hook runtime to it. No
   specification requirement changes (`skip_specs`).
 - Lock ETHOS `0.3.0-beta.2` instead of `0.3.0-beta.1` and rebind the hook runtime to it. No
