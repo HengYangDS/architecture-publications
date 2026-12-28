@@ -10,6 +10,8 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- Lock ETHOS `0.3.0-beta.3` instead of `0.3.0-beta.2` and rebind the hook runtime to it. No
+  specification requirement changes (`skip_specs`).
 - Lock ETHOS `0.3.0-beta.2` instead of `0.3.0-beta.1` and rebind the hook runtime to it. No
   specification requirement changes (`skip_specs`).
 - The repository pins ETHOS `github:HengYangDS/ethos` at 0.3.0-beta.1 and locks its linux-arm64,
