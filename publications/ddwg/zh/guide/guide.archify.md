@@ -7,7 +7,7 @@
 - [改动先准入，后写入](block:p-change)：先选定一项正式变更，拿到自己的工作通道，再让确切路径通过准入。[](source:agents-change)
 - [检查通过不说明已被采用](block:p-open)：路线读得通、检查通过，都证明不了成员在用这份指南。[](source:map-maintain)
 
-@answer scope="DDWG v11.2.0 · 提交 938985fa · 文档、规格和配置"
+@answer scope="DDWG v11.2.0 · 提交 983a4a69 · 文档、规格和配置"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:18

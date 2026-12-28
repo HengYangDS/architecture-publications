@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "938985fa903b9c2301e12ee76c384e5d4ce84349"
+    "revision": "983a4a6950b6b5ef3f0464f1bf69e7e96e86d5ce"
   },
   "coverage": {
     "exclude": [
