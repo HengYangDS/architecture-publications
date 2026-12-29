@@ -7,7 +7,7 @@ ETHOS admits a change only on evidence: an official OpenSpec Change states the i
 - [Every effect is compiled, judged, freshly admitted and applied by exact compare-and-swap](block:p-plan).[](source:invariants)
 - [Each kind of evidence proves only its own plane](block:p-evidence), so local proof is not anti-forgery assurance.[](source:planes)[](source:proof-boundary)
 
-@answer scope="ETHOS v0.2.0 · commit 4521849 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
+@answer scope="ETHOS v0.2.0 · commit 74caf68 · its source and its own documents · proof timings measured on 2026-11-19 under v0.2.0-beta.10"
 @meta locale=en style=editorial feedback_links=false
 @source kernel title="The kernel" path="README.md" lines=98:105
 @source native title="What stays native" path="README.md" lines=24:27

@@ -15,7 +15,7 @@
   "repository": {
     "name": "openai-responses-proxy",
     "url": "https://github.com/HengYangDS/openai-responses-proxy.git",
-    "revision": "c075faf62b050d5e3f1336c0c48eb70871594d76"
+    "revision": "58930cef367356df023c0d388eaec95200f690fa"
   },
   "coverage": {
     "exclude": [

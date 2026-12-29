@@ -15,6 +15,12 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   values and the picture render that draws only the keyframe groups whose inputs changed. The
   117 shifted citations in each language are moved and the 9 touched ones reread, and the
   timeline gains the v0.54.0 and v0.55.0 events.
+- Re-pin the ETHOS and OpenAI Responses Proxy works at the commits their rewritten histories
+  hold: ETHOS v0.2.0 at `74caf681`, mapped from `4521849e`, and OpenAI Responses Proxy v8.0.13 at
+  `58930cef`, mapped from `c075faf6`. The ETHOS custody record's `sourceCommit` moves to
+  `5489a203` and both custody records' `preservationCommit` to `964c9b44`, mapped from `e60fec51`
+  and `e30a26d5`. Each replacement has the same tree, so no citation changes. No specification
+  requirement changes (`skip_specs`).
 
 ## [0.3.1] - 2026-12-28
 

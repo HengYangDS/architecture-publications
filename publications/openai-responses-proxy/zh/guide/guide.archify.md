@@ -7,7 +7,7 @@ OpenAI Responses Proxy 是一个回环监听器，架在 Codex 这类 Responses 
 - [升级期间继续放行每轮请求](block:p-handoff)：后继进程继承监听套接字，旧进程做完已接受的请求。[](source:readme-handoff)
 - [每个安装步骤都记入事务日志](block:p-install)，因此 `recover` 能完成或撤销中断的安装。[](source:arch-completion)
 
-@answer scope="OpenAI Responses Proxy v8.0.13 · 提交 c075faf · 源代码与项目自有文档"
+@answer scope="OpenAI Responses Proxy v8.0.13 · 提交 58930ce · 源代码与项目自有文档"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-what title="代理是什么" path="README.md" lines=3:6
 @source readme-portable title="不改动会话存储" path="README.md" lines=11:12

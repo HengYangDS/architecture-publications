@@ -2,7 +2,7 @@
   "repository": "aigw-client",
   "sourceCommit": "e2eca41303f1aa7fd51ccc542bc15da40153ea5f",
   "sourceTree": "4c9e205bf4c04021561cc1b231dae290b098f3b1",
-  "preservationCommit": "e30a26d5eb1b70355398b2fa5522785bf75a0eb8",
+  "preservationCommit": "964c9b44432b6f8fc72d23fe0a193aa3319cf2eb",
   "members": [
     {
       "source": "architecture/edition-provider/claim-model.json",

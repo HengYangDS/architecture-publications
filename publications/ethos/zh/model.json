@@ -14,7 +14,7 @@
   "repository": {
     "name": "ethos",
     "url": "https://github.com/HengYangDS/ethos.git",
-    "revision": "4521849e0182159ce07f2efb5ac0ec99d2a6111d"
+    "revision": "74caf681a35a70ac1c56cacdc9f4b3eb17e15ee6"
   },
   "coverage": {
     "include": ["src/ethos/", "system/", ".ethos/"]

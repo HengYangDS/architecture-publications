@@ -3,7 +3,7 @@
 [`en/model.json`](en/model.json) is an Architecture Model of how ETHOS turns
 official intent and fresh facts into proven repository change, and what it
 holds every repository to. It pins ETHOS at v0.2.0
-(`4521849e0182159ce07f2efb5ac0ec99d2a6111d`), and its components own all 574
+(`74caf681a35a70ac1c56cacdc9f4b3eb17e15ee6`), and its components own all 574
 files of its coverage scope: the `src/ethos` package, `system/` and the
 repository's own `.ethos/` binding.
 Forty-two components and ninety relations are drawn in eleven views: one
@@ -51,6 +51,6 @@ Checking and building the work needs the Architecture Publisher releases and the
 [README](../../README.md) names.
 
 [`source.json`](source.json) records the design and artwork preserved from
-ETHOS `e60fec5` with their digests. They describe a retired publication
+ETHOS `5489a20` with their digests. They describe a retired publication
 contract and are retained at the preservation commit it names, not kept as
 current files.

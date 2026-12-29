@@ -1,8 +1,8 @@
 {
   "repository": "ethos",
-  "sourceCommit": "e60fec512d899711d0ec4391f5a257984516b92d",
+  "sourceCommit": "5489a20350838342d063fcfd20f3b7e7d626dd00",
   "sourceTree": "5b9493a93bba7fed781dabead051f4d1f50e571c",
-  "preservationCommit": "e30a26d5eb1b70355398b2fa5522785bf75a0eb8",
+  "preservationCommit": "964c9b44432b6f8fc72d23fe0a193aa3319cf2eb",
   "members": [
     {
       "source": "integrations/architecture-publisher/src/edition/authoring/catalog.json",

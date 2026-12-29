@@ -3,7 +3,7 @@
 [`en/model.json`](en/model.json) is an Architecture Model of how OpenAI Responses Proxy makes a Codex
 Responses turn portable across third-party providers, and how it installs and keeps its own
 listener running. It pins `openai-responses-proxy` at v8.0.13
-(`c075faf62b050d5e3f1336c0c48eb70871594d76`), and its components own all 79 files of its coverage
+(`58930cef367356df023c0d388eaec95200f690fa`), and its components own all 79 files of its coverage
 scope: the `src/openai_responses_proxy` package, `pyproject.toml` and `VERSION`. Twenty-four
 components, forty relations and six views show one turn from the client to a provider, what
 leaves the listener, how each failure stays bounded to its upstream origin, one
