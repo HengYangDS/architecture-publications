@@ -38,8 +38,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3953,
-          "end_line": 3961,
+          "line": 4192,
+          "end_line": 4200,
           "label": "0.2.0-alpha.5"
         }
       ]
@@ -53,8 +53,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3865,
-          "end_line": 3878,
+          "line": 4104,
+          "end_line": 4117,
           "label": "0.2.0-alpha.6"
         }
       ]
@@ -68,20 +68,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3713,
-          "end_line": 3717,
+          "line": 3952,
+          "end_line": 3956,
           "label": "0.2.0-alpha.8"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 3767,
-          "end_line": 3772,
+          "line": 4006,
+          "end_line": 4011,
           "label": "0.2.0-alpha.8"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 3671,
-          "end_line": 3673,
+          "line": 3910,
+          "end_line": 3912,
           "label": "0.2.0-alpha.10"
         }
       ]
@@ -96,8 +96,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3454,
-          "end_line": 3465,
+          "line": 3693,
+          "end_line": 3704,
           "label": "0.2.0-alpha.18"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3405,
-          "end_line": 3408,
+          "line": 3644,
+          "end_line": 3647,
           "label": "0.2.0-alpha.19"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3265,
-          "end_line": 3271,
+          "line": 3504,
+          "end_line": 3510,
           "label": "0.2.0-alpha.22"
         }
       ]
@@ -142,8 +142,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3143,
-          "end_line": 3152,
+          "line": 3382,
+          "end_line": 3391,
           "label": "0.2.0-alpha.26"
         }
       ]
@@ -157,8 +157,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 3085,
-          "end_line": 3094,
+          "line": 3324,
+          "end_line": 3333,
           "label": "0.2.0-alpha.27"
         }
       ]
@@ -172,8 +172,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2918,
-          "end_line": 2925,
+          "line": 3157,
+          "end_line": 3164,
           "label": "0.2.0-alpha.29"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2786,
-          "end_line": 2808,
+          "line": 3025,
+          "end_line": 3047,
           "label": "0.2.0-beta.2"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2686,
-          "end_line": 2701,
+          "line": 2925,
+          "end_line": 2940,
           "label": "0.2.0-beta.3"
         }
       ]
@@ -219,14 +219,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2473,
-          "end_line": 2482,
+          "line": 2712,
+          "end_line": 2721,
           "label": "0.2.0-beta.6"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2500,
-          "end_line": 2505,
+          "line": 2739,
+          "end_line": 2744,
           "label": "0.2.0-beta.6"
         }
       ]
@@ -241,14 +241,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2190,
-          "end_line": 2204,
+          "line": 2429,
+          "end_line": 2443,
           "label": "0.2.0-beta.7"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2465,
-          "end_line": 2467,
+          "line": 2704,
+          "end_line": 2706,
           "label": "0.2.0-beta.7"
         }
       ]
@@ -262,8 +262,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2070,
-          "end_line": 2072,
+          "line": 2309,
+          "end_line": 2311,
           "label": "0.2.0-beta.8"
         }
       ]
@@ -278,14 +278,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 2013,
-          "end_line": 2018,
+          "line": 2252,
+          "end_line": 2257,
           "label": "0.2.0-beta.9"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 2004,
-          "end_line": 2005,
+          "line": 2243,
+          "end_line": 2244,
           "label": "0.2.0-beta.9"
         }
       ]
@@ -300,20 +300,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1915,
-          "end_line": 1921,
+          "line": 2154,
+          "end_line": 2160,
           "label": "0.2.0-beta.10"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1922,
-          "end_line": 1928,
+          "line": 2161,
+          "end_line": 2167,
           "label": "0.2.0-beta.10"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1929,
-          "end_line": 1932,
+          "line": 2168,
+          "end_line": 2171,
           "label": "0.2.0-beta.10"
         }
       ]
@@ -328,20 +328,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1584,
-          "end_line": 1592,
+          "line": 1823,
+          "end_line": 1831,
           "label": "0.2.0-beta.11"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1466,
-          "end_line": 1475,
+          "line": 1705,
+          "end_line": 1714,
           "label": "0.2.0-beta.11"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1702,
-          "end_line": 1713,
+          "line": 1941,
+          "end_line": 1952,
           "label": "0.2.0-beta.11"
         }
       ]
@@ -356,20 +356,20 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1172,
-          "end_line": 1181,
+          "line": 1411,
+          "end_line": 1420,
           "label": "0.2.0-beta.12"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1221,
-          "end_line": 1226,
+          "line": 1460,
+          "end_line": 1465,
           "label": "0.2.0-beta.12"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 1324,
-          "end_line": 1326,
+          "line": 1563,
+          "end_line": 1565,
           "label": "0.2.0-beta.12"
         }
       ]
@@ -384,14 +384,14 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 958,
-          "end_line": 966,
+          "line": 1197,
+          "end_line": 1205,
           "label": "0.2.0-beta.13"
         },
         {
           "path": "CHANGELOG.md",
-          "line": 989,
-          "end_line": 994,
+          "line": 1228,
+          "end_line": 1233,
           "label": "0.2.0-beta.13"
         }
       ]
@@ -406,8 +406,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 761,
-          "end_line": 921,
+          "line": 1000,
+          "end_line": 1160,
           "label": "0.2.0-beta.14"
         }
       ]
@@ -422,8 +422,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 504,
-          "end_line": 759,
+          "line": 743,
+          "end_line": 998,
           "label": "0.2.0-beta.15"
         }
       ]
@@ -438,8 +438,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 338,
-          "end_line": 502,
+          "line": 577,
+          "end_line": 741,
           "label": "0.2.0-beta.16"
         }
       ]
@@ -454,8 +454,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 167,
-          "end_line": 337,
+          "line": 406,
+          "end_line": 576,
           "label": "0.2.0-beta.17"
         }
       ]
@@ -470,8 +470,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 69,
-          "end_line": 165,
+          "line": 308,
+          "end_line": 404,
           "label": "0.2.0-beta.18"
         }
       ]
@@ -486,9 +486,57 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 67,
+          "line": 254,
+          "end_line": 306,
           "label": "0.2.0"
+        }
+      ]
+    },
+    {
+      "id": "v030-beta-1",
+      "at": "2026-12-26T07:34:26+08:00",
+      "lane": "host",
+      "kind": "change",
+      "title": "beta.1 History rebuilt, one push scope",
+      "detail": "`ethos lane repair-signature --rebuild` rewrites a landed history and `ethos publish --rebuild` sends it to each peer, signing each commit once and mapping every quoted ID. The pre-push hook reads the Attestation set once per push, and a hosted run that no runner took is `unacquired`, reported as `unknown`. `ethos hook retire-supply` drops its options and `ethos lane repair-signature` drops `--replacement`.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 125,
+          "end_line": 253,
+          "label": "0.3.0-beta.1"
+        }
+      ]
+    },
+    {
+      "id": "v030-beta-2",
+      "at": "2026-12-27T14:00:29+08:00",
+      "lane": "lanes",
+      "kind": "change",
+      "title": "beta.2 Lease revoke, changed scope fails closed",
+      "detail": "`ethos lane lease revoke` deletes one exact expired Lease row, and `ethos lane retire absorbed-ref` retires an unlinked topic ref whose Lease row expired. A rule may declare `consumes_rules`, and changed-scope gate selection now fails closed to the complete gate set. `ethos plan --changed --json` reports the scope state and unmatched paths.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 50,
+          "end_line": 124,
+          "label": "0.3.0-beta.2"
+        }
+      ]
+    },
+    {
+      "id": "v030-beta-3",
+      "at": "2026-12-28T11:13:08+08:00",
+      "lane": "proof",
+      "kind": "change",
+      "title": "beta.3 Rebuilt tags publish, plan reasons kept",
+      "detail": "`ethos publish --rebuild` publishes a re-created tag on the proof its original release record embeds, and `ethos plan --changed --json` keeps a rule-selected gate's `selection_reasons`. The documentation registry README states that a repository may raise its index ceiling in `.ethos/rules.toml` `[paradigm.size]`.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 49,
+          "label": "0.3.0-beta.3"
         }
       ]
     }

@@ -21,6 +21,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
   `5489a203` and both custody records' `preservationCommit` to `964c9b44`, mapped from `e60fec51`
   and `e30a26d5`. Each replacement has the same tree, so no citation changes. No specification
   requirement changes (`skip_specs`).
+- The ETHOS work is re-pinned at v0.3.0-beta.3 (`0c8543b5`): the model, both guides, the term
+  table and the README describe the product as released there, with the history rebuild, the
+  lease revoke, the forge jobs and changed-scope gate selection. The 53 shifted citations in each
+  language are moved, the 7 touched ones reread, `src/ethos/application/forge.py` joins Peer
+  publication, and the timeline gains the 0.3.0-beta.1, 0.3.0-beta.2 and 0.3.0-beta.3 events.
 
 ## [0.3.1] - 2026-12-28
 
