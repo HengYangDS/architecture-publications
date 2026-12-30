@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "怎样用受版本管理的源文件，重建一部影片的各个语言版？又靠什么保证每一步用的都是该用的输入？",
   "summary": "用锁定版本的本地语音合成模型逐个意群朗读每个语言版，按统一的节目响度拼成一条音轨，给字幕打时间轴，画面先过门禁再渲染，最后打包出四部成片：超高清母版和 1080p 观看版，各有带字幕和无字幕两种。每一步都记下所读内容的 SHA-256，记录绑定的字节一旦对不上，后面的步骤就拒绝它。",
-  "scope": "v0.58.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
+  "scope": "v0.59.0 发布时的 Film Kit 引擎：src/filmkit 包，包括 Python 模块、Node 工具和各语言的声明，以及用来打包它的 pyproject.toml 和 VERSION。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出发起调用或启动进程的模块。",
     "关系只表示源码里的函数调用和子进程调用，不表示运行顺序。有四类调用没有画出，配套网页里都写明了：读取“朗读单元”和“影片与语言版”的多数调用；“核验”和“评审”的调用遍及整个构建；“录音判定”要调用“对齐与选定”；“试音与脚本修改”要运行旁白命令。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "c2c28d18e3220421fc743faea6c14395ac43f925"
+    "revision": "80e760eb82d78ad647191f6e3ed0ed1701343252"
   },
   "coverage": {
     "exclude": [
@@ -492,7 +492,7 @@
         "收敛": "无需作者指定，为未通过的意群绑定通过判定且余量最大的录音，再按拼接的算法核算片长",
         "绑定": "把选中的种子绑定到意群的原文和朗读文本",
         "解除": "不再对应自身朗读文本的重录或剪切点不再成立的连读重录，在收敛首次朗读前解除",
-        "修改": "按修改清单原地改意群、文字和字幕行，重录和读音随词移动"
+        "修改": "按修改清单原地改意群、文字和字幕行，重录和读音随词移动，并报告改过的段落旧文说到而新文不再说的画面用词"
       },
       "files": [
         "src/filmkit/narration/audition.py",
@@ -502,7 +502,8 @@
         "src/filmkit/narration/script_edits.py",
         "src/filmkit/narration/sheets.py",
         "src/filmkit/narration/text_map.py",
-        "src/filmkit/narration/admission.py"
+        "src/filmkit/narration/admission.py",
+        "src/filmkit/narration/picture_words.py"
       ]
     },
     {
@@ -581,7 +582,7 @@
         "拼接": "选定录音加设计好的停顿，按统一响度拼成音轨",
         "拒绝": "未声明淡出的突兀收尾、超限的无标点停顿和读音不符的已声明术语",
         "产物": "音轨、时间线、拼接记录和声音门禁的记录",
-        "判定": "按评审的测法检查音轨，拒绝清晰度不足、截断或嗓音迟起",
+        "判定": "按评审的测法检查音轨，拒绝清晰度不足、截断、嗓音迟起，以及比上一版低出声明余量的重录音意群",
         "响度匹配": "按脚本声明的容差，意群、段落、章节逐级向上看齐，各用一次静态增益"
       },
       "files": ["src/filmkit/soundtrack/"]

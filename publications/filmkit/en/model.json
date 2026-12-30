@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.58.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.59.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment, selection; and the runs of the narration command by Auditions and edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "c2c28d18e3220421fc743faea6c14395ac43f925"
+    "revision": "80e760eb82d78ad647191f6e3ed0ed1701343252"
   },
   "coverage": {
     "exclude": [
@@ -519,7 +519,7 @@
         "converges": "an edition unaided, binding each refused thought's passing take of widest margin, then counting its runtime as the assembly does",
         "binds": "the chosen seed to the thought's exact text and speech",
         "releases": "retakes unbound from their speech or run-ons whose cut fails, before the first narration",
-        "edits": "thoughts, texts and captions in place, retakes moving with them"
+        "edits": "thoughts, texts and captions in place, retakes moving with them, and the picture words a changed segment's old text said and its new text no longer says"
       },
       "files": [
         "src/filmkit/narration/audition.py",
@@ -529,7 +529,8 @@
         "src/filmkit/narration/script_edits.py",
         "src/filmkit/narration/sheets.py",
         "src/filmkit/narration/text_map.py",
-        "src/filmkit/narration/admission.py"
+        "src/filmkit/narration/admission.py",
+        "src/filmkit/narration/picture_words.py"
       ]
     },
     {
@@ -608,7 +609,7 @@
         "assembles": "the selected takes with designed pauses at one program level",
         "refuses": "undeclared abrupt endings, overlong unmarked pauses and misread declared terms",
         "writes": "the soundtrack, timeline, receipt and sound gate record",
-        "judges": "the result by the review's measures, refusing low clarity, cut endings and late voices",
+        "judges": "the result by the review's measures, refusing low clarity, cut endings, late voices and a retaken thought lower than the previous edition's by more than the declared margin",
         "levels": "thoughts, segments and chapters up to the film, within a script's tolerances, by static gains"
       },
       "files": ["src/filmkit/soundtrack/"]

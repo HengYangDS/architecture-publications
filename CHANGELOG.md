@@ -10,6 +10,12 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Film Kit work is re-pinned at v0.59.0 (`80e760eb`): the model, both guides, the term table
+  and the README describe the engine as released there, with the sound gate's comparison of a
+  retaken thought with the edition's previous sound gate record (`[sound.previous]`) and the
+  picture words `filmkit edit` reports. The 123 shifted citations in each language are moved and
+  the touched one reread; `src/filmkit/narration/picture_words.py` joins Auditions and edits, and
+  the timeline gains the v0.59.0 event.
 - The Architecture Publisher work is re-pinned at v0.32.0 (`da6c5cef`): the model, both guides,
   the term table and the README describe the publisher as released there, with the repository
   section's four pages redrawn as figures and the model's optional `history` and `changes`
