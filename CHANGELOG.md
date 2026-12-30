@@ -10,6 +10,13 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Data Department Work Guidelines work is re-pinned at v11.3.0 (`fb6e07b7`): the model,
+  both guides, the term table and the README describe the guidelines as released there, with the
+  review-and-improve guide, the rewritten history map under `docs/reference/`, the
+  evidence-bounded use claim and the publication requirement "Published history changes only by
+  a recorded exception". The 72 shifted citations in each language are moved and the 20 touched
+  ones reread; the four reference files join Decision records, the guide gains the task rules of
+  `openspec/config.yaml` and the 11.3.0 section, and the timeline gains the v11.3.0 event.
 - The Film Kit work is re-pinned at v0.59.0 (`80e760eb`): the model, both guides, the term table
   and the README describe the engine as released there, with the sound gate's comparison of a
   retaken thought with the edition's previous sound gate record (`[sound.previous]`) and the

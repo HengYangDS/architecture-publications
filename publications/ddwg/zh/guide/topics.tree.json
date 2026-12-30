@@ -18,8 +18,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 9,
-          "end_line": 15,
+          "line": 8,
+          "end_line": 14,
           "label": "任务地图"
         }
       ]
@@ -32,8 +32,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 14,
-          "end_line": 15,
+          "line": 13,
+          "end_line": 14,
           "label": "紧急"
         }
       ]
@@ -45,8 +45,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 17,
-          "end_line": 33,
+          "line": 16,
+          "end_line": 32,
           "label": "方向"
         }
       ]
@@ -59,8 +59,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 19,
-          "end_line": 23,
+          "line": 18,
+          "end_line": 22,
           "label": "章程"
         }
       ]
@@ -73,8 +73,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 24,
-          "end_line": 33,
+          "line": 23,
+          "end_line": 32,
           "label": "决策"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 35,
-          "end_line": 51,
+          "line": 34,
+          "end_line": 50,
           "label": "数据与交付"
         }
       ]
@@ -100,8 +100,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 37,
-          "end_line": 48,
+          "line": 36,
+          "end_line": 47,
           "label": "数据"
         }
       ]
@@ -114,8 +114,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 49,
-          "end_line": 51,
+          "line": 48,
+          "end_line": 50,
           "label": "交付"
         }
       ]
@@ -127,8 +127,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 53,
-          "end_line": 88,
+          "line": 52,
+          "end_line": 87,
           "label": "协作"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 55,
-          "end_line": 62,
+          "line": 54,
+          "end_line": 61,
           "label": "沟通"
         }
       ]
@@ -155,8 +155,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 63,
-          "end_line": 69,
+          "line": 62,
+          "end_line": 68,
           "label": "委托"
         }
       ]
@@ -169,8 +169,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 80,
-          "end_line": 86,
+          "line": 79,
+          "end_line": 85,
           "label": "演进"
         }
       ]
@@ -183,8 +183,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 70,
-          "end_line": 81,
+          "line": 69,
+          "end_line": 80,
           "label": "成长"
         }
       ]
@@ -196,7 +196,7 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 100,
+          "line": 99,
           "end_line": 111,
           "label": "维护"
         }
@@ -210,8 +210,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 109,
-          "end_line": 110,
+          "line": 102,
+          "end_line": 103,
           "label": "决策"
         }
       ]
@@ -224,8 +224,8 @@
       "sources": [
         {
           "path": "docs/README.md",
-          "line": 107,
-          "end_line": 108,
+          "line": 101,
+          "end_line": 102,
           "label": "贡献指南"
         }
       ]

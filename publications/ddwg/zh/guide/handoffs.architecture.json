@@ -16,8 +16,8 @@
       "sources": [
         {
           "path": "docs/human-agent.md",
-          "line": 111,
-          "end_line": 124,
+          "line": 110,
+          "end_line": 123,
           "label": "智能体执行"
         }
       ]
@@ -30,8 +30,8 @@
       "sources": [
         {
           "path": "docs/decide.md",
-          "line": 158,
-          "end_line": 167,
+          "line": 157,
+          "end_line": 166,
           "label": "记录"
         }
       ]
@@ -44,8 +44,8 @@
       "sources": [
         {
           "path": "docs/communicate.md",
-          "line": 138,
-          "end_line": 157,
+          "line": 137,
+          "end_line": 156,
           "label": "决策文档"
         }
       ]
@@ -58,8 +58,8 @@
       "sources": [
         {
           "path": "docs/data.md",
-          "line": 76,
-          "end_line": 96,
+          "line": 75,
+          "end_line": 95,
           "label": "准入"
         }
       ]
@@ -72,8 +72,8 @@
       "sources": [
         {
           "path": "docs/deliver.md",
-          "line": 52,
-          "end_line": 64,
+          "line": 51,
+          "end_line": 63,
           "label": "收尾"
         }
       ]
@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "docs/deliver.md",
-          "line": 134,
-          "end_line": 143,
+          "line": 133,
+          "end_line": 142,
           "label": "紧急情况与例外"
         }
       ]

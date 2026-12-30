@@ -5,63 +5,63 @@ The guidelines are a documentation repository that members and Agents read witho
 - [Each rule has one owner](block:p-topics): navigation, examples, decision records and Contributing link to that owner and do not restate it.[](source:gd-owner)
 - [The charter binds every topic](block:p-charter): four non-negotiable boundaries hold for all work, and risk sets the form of the record.[](source:charter-boundaries)[](source:charter-risk)
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
-- [Passing checks do not show adoption](block:p-open): a readable route and passing checks do not prove that members use the guidance.[](source:map-maintain)
+- [Passing checks do not show adoption](block:p-open): the evidence-bounded use claim bounds what a passing check or route proves.[](source:map-maintain)
 
-@answer scope="DDWG v11.2.0 · commit 983a4a69 · its documents, specs and configuration"
+@answer scope="DDWG v11.3.0 · commit fb6e07b7 · its documents, specs and configuration"
 @meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:18
-@source readme-facts title="Four facts need different evidence" path="README.md" lines=20:23
 @source agents-scope title="The Agent entry" path="AGENTS.md" lines=3:9
 @source agents-change title="Before changing tracked files" path="AGENTS.md" lines=6:9
 @source agent-contributing title="The route for a change" path="AGENTS.md" lines=15:15
-@source map-open title="One page per work question" path="docs/README.md" lines=11:15
-@source map-groups title="The task map's routes" path="docs/README.md" lines=17:88
-@source map-route title="Follow the work through" path="docs/README.md" lines=88:98
-@source map-maintain title="Maintain this repository" path="docs/README.md" lines=100:111
-@source charter-purpose title="When to use the charter" path="docs/charter.md" lines=11:20
-@source charter-words title="How to read a rule" path="docs/charter.md" lines=35:42
-@source charter-authority title="Authority to act" path="docs/charter.md" lines=78:94
-@source charter-facts title="Authority about facts" path="docs/charter.md" lines=96:105
-@source charter-boundaries title="Four non-negotiable boundaries" path="docs/charter.md" lines=113:130
-@source charter-risk title="Form follows risk" path="docs/charter.md" lines=152:160
-@source charter-review title="Independent review" path="docs/charter.md" lines=162:167
-@source charter-version title="Guideline stewardship" path="docs/charter.md" lines=228:237
-@source decide-record title="Record the choice and next action" path="docs/decide.md" lines=158:167
-@source decide-act title="Once action begins" path="docs/decide.md" lines=181:183
-@source deliver-loop title="The working loop" path="docs/deliver.md" lines=80:93
-@source deliver-states title="Name the state, not the effort" path="docs/deliver.md" lines=95:113
-@source deliver-urgent title="Emergencies and exceptions" path="docs/deliver.md" lines=134:141
-@source data-close title="Close the claim through delivery" path="docs/data.md" lines=91:96
-@source communicate-next title="Completion reports and undefined problems" path="docs/communicate.md" lines=216:218
-@source agent-model title="Agent execution" path="docs/human-agent.md" lines=111:124
-@source agent-uses title="Decisions owned by others" path="docs/human-agent.md" lines=61:64
-@source evolve-governance title="Rule changes follow Contributing" path="docs/evolve.md" lines=78:80
-@source records-register title="The register of decisions" path="docs/decisions/README.md" lines=19:32
-@source dr4-decision title="DR-0004: the official lifecycle" path="docs/decisions/dr-0004-official-lifecycle.md" lines=21:35
-@source dr5-decision title="DR-0005: close on delivered scope" path="docs/decisions/dr-0005-change-closure-scope.md" lines=29:50
-@source dr5-alternatives title="DR-0005: rejected alternatives" path="docs/decisions/dr-0005-change-closure-scope.md" lines=52:60
+@source map-open title="One page per work question" path="docs/README.md" lines=10:14
+@source map-groups title="The task map's routes" path="docs/README.md" lines=16:87
+@source map-route title="Follow the work through" path="docs/README.md" lines=87:97
+@source map-maintain title="Maintain this repository" path="docs/README.md" lines=99:111
+@source charter-purpose title="When to use the charter" path="docs/charter.md" lines=10:19
+@source charter-words title="How to read a rule" path="docs/charter.md" lines=34:41
+@source charter-authority title="Authority to act" path="docs/charter.md" lines=77:93
+@source charter-facts title="Authority about facts" path="docs/charter.md" lines=95:104
+@source charter-boundaries title="Four non-negotiable boundaries" path="docs/charter.md" lines=112:129
+@source charter-risk title="Form follows risk" path="docs/charter.md" lines=151:159
+@source charter-review title="Independent review" path="docs/charter.md" lines=161:166
+@source charter-version title="Guideline stewardship" path="docs/charter.md" lines=210:219
+@source decide-record title="Record the choice and next action" path="docs/decide.md" lines=157:166
+@source decide-act title="Once action begins" path="docs/decide.md" lines=180:182
+@source deliver-loop title="The working loop" path="docs/deliver.md" lines=79:92
+@source deliver-states title="Name the state, not the effort" path="docs/deliver.md" lines=94:112
+@source deliver-urgent title="Emergencies and exceptions" path="docs/deliver.md" lines=133:140
+@source data-close title="Close the claim through delivery" path="docs/data.md" lines=90:95
+@source communicate-next title="Completion reports and undefined problems" path="docs/communicate.md" lines=215:217
+@source agent-model title="Agent execution" path="docs/human-agent.md" lines=110:123
+@source agent-uses title="Decisions owned by others" path="docs/human-agent.md" lines=60:63
+@source evolve-governance title="Rule changes follow Contributing" path="docs/evolve.md" lines=77:79
+@source records-register title="The register of decisions" path="docs/decisions/README.md" lines=20:39
+@source dr4-decision title="DR-0004: the official lifecycle" path="docs/decisions/dr-0004-official-lifecycle.md" lines=22:36
+@source dr5-decision title="DR-0005: close on delivered scope" path="docs/decisions/dr-0005-change-closure-scope.md" lines=29:34
+@source dr5-alternatives title="DR-0005: rejected alternatives" path="docs/decisions/dr-0005-change-closure-scope.md" lines=36:44
+@source gov-tasks title="How a task leaves a Change" path="openspec/config.yaml" lines=53:61
 @source dr7-decision title="DR-0007: the topics are the normative text" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="The official Change and what ETHOS owns" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="What ETHOS owns" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="The archive still owes delivery" path="CONTRIBUTING.md" lines=137:145
-@source gov-planes title="Two publication planes" path="docs/decisions/dr-0004-official-lifecycle.md" lines=43:45
-@source gov-peers title="Each Forge's own evidence" path="openspec/specs/publication/spec.md" lines=102:110
-@source gov-version title="Citations name a signed release tag" path="openspec/specs/publication/spec.md" lines=149:157
-@source gov-checks title="The check command and the gate registry" path="CONTRIBUTING.md" lines=75:83
+@source gov-archive title="Archive the Change" path="docs/guides/land-and-publish.md" lines=67:76
+@source gov-planes title="Two publication planes" path="docs/decisions/dr-0004-official-lifecycle.md" lines=44:46
+@source gov-peers title="Each Forge's own evidence" path="openspec/specs/publication/spec.md" lines=32:40
+@source gov-version title="Citations name a signed release tag" path="openspec/specs/publication/spec.md" lines=79:87
+@source gov-checks title="The check command and the gate registry" path="CONTRIBUTING.md" lines=84:99
 @source gov-no-code title="A maintenance duty as repository code" path="openspec/specs/verification/spec.md" lines=27:35
 @source contrib-audience title="Who Contributing is for" path="CONTRIBUTING.md" lines=3:8
 @source contrib-owners title="One owner for every statement" path="CONTRIBUTING.md" lines=10:18
-@source contrib-check title="What check runs" path="CONTRIBUTING.md" lines=75:83
-@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=79:80
-@source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=20:36
+@source contrib-check title="What check runs" path="CONTRIBUTING.md" lines=84:89
+@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=88:89
+@source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=20:39
 @source contrib-prepare title="Prepare the edition" path="docs/guides/publish-a-release.md" lines=20:22
-@source contrib-prove title="Prove, land and publish" path="CONTRIBUTING.md" lines=93:97
+@source contrib-prove title="Prove, land and publish" path="docs/guides/land-and-publish.md" lines=15:33
 @source contrib-cut title="Cut and tag the release" path="docs/guides/publish-a-release.md" lines=25:39
 @source contrib-publish title="Create the Release" path="docs/guides/publish-a-release.md" lines=40:49
-@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=50:57
+@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=50:62
 @source change-record title="A change's intent" path="CONTRIBUTING.md" lines=12:14
-@source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=40:44
+@source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=43:47
 @source specs-index title="Where a promise lives" path="CONTRIBUTING.md" lines=12:13
 @source gd-entry title="Task-oriented guidance discovery" path="openspec/specs/guidance-discovery/spec.md" lines=3:7
 @source gd-owner title="Unique normative owner" path="openspec/specs/guidance-discovery/spec.md" lines=11:19
@@ -70,9 +70,9 @@ The guidelines are a documentation repository that members and Agents read witho
 @source verification-isolation title="Review and protected CI are isolated" path="openspec/specs/verification/spec.md" lines=43:49
 @source verification-review title="Reader interpretation is reviewed" path="openspec/specs/guidance-discovery/spec.md" lines=144:157
 @source publication-identity title="Versions follow the public surface" path="openspec/specs/publication/spec.md" lines=11:17
-@source publication-history title="Published history changes only by the recorded decision" path="openspec/specs/publication/spec.md" lines=32:41
+@source publication-history title="Published history changes only by a recorded exception" path="openspec/specs/publication/spec.md" lines=90:98
 @source profile-sources title="The normative sources" path=".ethos/profile.toml" lines=5:14
-@source release-peers title="The release declaration" path=".ethos/release.toml" lines=1:21
+@source release-peers title="The release declaration" path=".ethos/release.toml" lines=1:22
 @source mise-supply title="The locked ETHOS supply" path=".config/mise/config.toml" lines=3:8
 @source gates-registry title="The proof sets" path="system/gates.toml" lines=5:12
 @source ci-projection title="Generated pipelines" path=".config/checks/ci-projection/policy.toml" lines=1:16
@@ -82,10 +82,11 @@ The guidelines are a documentation repository that members and Agents read witho
 @source skill-readme title="The optional Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="Earlier editions had no release tags" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1528:1565
-@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=177:216
-@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=15:84
-@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=86:175
+@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1668:1705
+@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=317:356
+@source changelog-1130 title="The 11.3.0 release" path="CHANGELOG.md" lines=15:153
+@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=155:224
+@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=226:315
 
 ## Who reads the guidelines, and where do they start? {#p-readers}
 
@@ -112,7 +113,7 @@ The task map groups its routes by the kind of work. A reader opens only the topi
 | step-tp-direction | Direction and decisions | Establish authority and the risk level, frame a decision, or diagnose a failure.[](source:map-groups) | topics-tree | tp-direction |
 | step-tp-delivery | Data and delivery | Qualify a data asset, change shared data, or close work against its completion conditions.[](source:map-groups) | topics-tree | tp-delivery |
 | step-tp-collab | Collaboration and improvement | Prepare an update, escalate a risk, delegate to an Agent, coach a member, assess a period or a promotion, or improve a practice.[](source:map-groups) | topics-tree | tp-collab |
-| step-tp-maintain | Maintain this repository | OpenSpec and ETHOS own change authority; Contributing leads to them, and decision records keep the reasons current rules cannot explain.[](source:map-maintain) | topics-tree | tp-maintain |
+| step-tp-maintain | Maintain this repository | Contributing leads to the OpenSpec and ETHOS rules for changing this repository, and decision records keep choices that current rules alone cannot explain. The rewritten history map resolves an id that the 2026-12-28 rewrite replaced.[](source:map-maintain) | topics-tree | tp-maintain |
 
 The ETHOS profile names the same eight topics as the repository's normative sources.[](source:profile-sources)
 
@@ -196,7 +197,7 @@ Installed ETHOS owns attribution, the lane lease, admission, proof, acceptance a
 | step-ch-runtime | Installed ETHOS | Admits the exact paths just before a write, and its Git hooks admit each commit and push.[](source:agents-change)[](source:change-admission) | change-flow | ch-runtime |
 | step-ch-prove | Installed ETHOS | Proof runs the full graph at the exact HEAD; a refusal is never bypassed by a raw push.[](source:contrib-prove) | change-flow | ch-runtime |
 | step-ch-archive | Official Change | Acceptance into dev does not close delivery; the archive commit needs its own signature, proof and publication.[](source:gov-archive) | change-flow | ch-change |
-| step-ch-forge | Selected Forge | Each peer is published and verified independently; one peer's result proves nothing about the other.[](source:gov-peers)[](source:readme-facts) | change-flow | ch-forge |
+| step-ch-forge | Selected Forge | Each peer is published and verified independently; one peer's result proves nothing about the other.[](source:gov-peers) | change-flow | ch-forge |
 
 ## What do the checks read? {#p-checks}
 
@@ -233,7 +234,7 @@ Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 
 @steps id=release-steps
 | step-rl-prepare | Prepare the release | Update `VERSION` under the official Change and keep notes under Unreleased, with no date before the cut.[](source:contrib-prepare) | release-flow | rl-prepare |
-| step-rl-prove | Prove and accept | Commit with a trusted SSH signature and prove the exact OID; archive only when every declared obligation has evidence.[](source:contrib-prove)[](source:gov-archive) | release-flow | rl-prove |
+| step-rl-prove | Prove and accept | Prove the exact commit and land it; archive only when every declared obligation has evidence.[](source:contrib-prove)[](source:gov-archive) | release-flow | rl-prove |
 | step-rl-cut | Cut and tag | Date the section, prove again, and after the selected Forge's source jobs pass, sign the annotated tag through `ethos land --release`.[](source:contrib-cut) | release-flow | rl-cut |
 | step-rl-publish | Create the Release | The notes open with a `History:` line linking the comparison, the Release carries a title, and no download is attached.[](source:contrib-publish) | release-flow | rl-publish |
 | step-rl-verify | Verify the release | Check that Forge's refs, Release and source jobs at the tag; keep the other peer's delivery open until its own checks pass.[](source:contrib-verify) | release-flow | rl-verify |
@@ -246,7 +247,7 @@ Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 
 ## Why one official Change, and when does it close? {#p-decisions}
 
-A decision record keeps a lasting choice and its rejected alternatives, never tasks, commands or logs.[](source:records-register) DR-0004 and DR-0005 decide how a change is carried and when it closes; DR-0007 decides which text states a work duty.[](source:dr4-decision)[](source:dr7-decision)
+A decision record keeps a lasting choice and its rejected alternatives, never tasks, commands or logs.[](source:records-register) DR-0004 and DR-0005 decide how a change is carried and when it closes; DR-0007 decides which text states a work duty.[](source:dr4-decision)[](source:dr5-decision)[](source:dr7-decision)
 
 | Decision                    | Chosen                                                                               | Rejected                                                                            |
 | --------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
@@ -254,11 +255,11 @@ A decision record keeps a lasting choice and its rejected alternatives, never ta
 | DR-0005: closure scope      | Close a Change on its delivered tasks; withdraw the rest with a reason {good:Chosen} | Waiting for every environment, or checking unfinished tasks {bad:Rejected}          |
 | DR-0007: normative text     | A work duty is stated only in its topic {good:Chosen}                                | Keeping both texts, or a rule for which one prevails {bad:Rejected}                 |
 
-A withdrawn task keeps its line and identity without a checkbox, so the archived Change still shows its whole plan.[](source:dr5-decision)[](source:dr5-alternatives)
+A task that leaves keeps its line, number and nesting without a checkbox, marked with why it left, and progress counts only the tasks kept.[](source:gov-tasks)[](source:dr5-alternatives)
 
 ## How did the guidelines get here? {#p-history}
 
-Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-one releases that changed what members, Agents or maintainers read. The latest release, v11.2.0 of 2026-12-21, is the last of them.[](source:changelog-1120)
+Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-two releases that changed what members, Agents or maintainers read. The latest release, v11.3.0 of 2026-12-30, is the last of them.[](source:changelog-1130)
 
 @diagram timeline id=history source=history.timeline.json title="How the guidelines got here"
 
@@ -266,9 +267,9 @@ Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had 
 
 The source states its own open items and the limits of its checks.
 
-| Area            | State                              | What that means                                                                                                                                 |
-| --------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Reader routes   | Required {good:Editorial review}   | Representative member and Agent tasks must be walked through the routes; that review is not adoption.[](source:verification-review)             |
-| Unselected peer | Pending {caution:Its own evidence} | Its broken links stay pending in the Change; release acceptance rests on the selected Forge alone.[](source:gov-peers)[](source:contrib-verify) |
-| Spelling        | Temporary {caution:Increment}      | The repository keeps a spelling increment until shared spelling qualifies its corpus.[](source:contrib-spelling)                                |
-| Team use        | Not shown {caution:Outside source} | Checks, proof and publication do not show that members use the guidance.[](source:map-maintain)                                                 |
+| Area            | State                              | What that means                                                                                                                                        |
+| --------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Reader routes   | Required {good:Editorial review}   | Representative member and Agent tasks must be walked through the routes; that review is not adoption.[](source:verification-review)                    |
+| Unselected peer | Pending {caution:Its own evidence} | Its broken links stay pending in the Change; release acceptance rests on the selected Forge alone.[](source:gov-peers)[](source:contrib-verify)        |
+| Spelling        | Temporary {caution:Increment}      | The repository keeps a spelling increment until shared spelling qualifies its corpus.[](source:contrib-spelling)                                       |
+| Team use        | Not shown {caution:Outside source} | Checks, proof and publication do not show that members use the guidance; the evidence-bounded use claim bounds what they prove.[](source:map-maintain) |

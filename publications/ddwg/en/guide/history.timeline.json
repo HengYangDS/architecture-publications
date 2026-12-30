@@ -34,8 +34,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1528,
-          "end_line": 1565,
+          "line": 1668,
+          "end_line": 1705,
           "label": "4.0.0"
         }
       ]
@@ -49,8 +49,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1509,
-          "end_line": 1519,
+          "line": 1649,
+          "end_line": 1659,
           "label": "4.1.0"
         }
       ]
@@ -65,8 +65,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1462,
-          "end_line": 1482,
+          "line": 1602,
+          "end_line": 1622,
           "label": "5.0.0"
         }
       ]
@@ -80,8 +80,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1430,
-          "end_line": 1445,
+          "line": 1570,
+          "end_line": 1585,
           "label": "5.0.3"
         }
       ]
@@ -95,8 +95,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1381,
-          "end_line": 1402,
+          "line": 1521,
+          "end_line": 1542,
           "label": "5.1.0"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1244,
-          "end_line": 1268,
+          "line": 1384,
+          "end_line": 1408,
           "label": "7.0.0"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1228,
-          "end_line": 1242,
+          "line": 1368,
+          "end_line": 1382,
           "label": "7.0.1"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1172,
-          "end_line": 1201,
+          "line": 1312,
+          "end_line": 1341,
           "label": "7.0.4"
         }
       ]
@@ -156,8 +156,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1139,
-          "end_line": 1146,
+          "line": 1279,
+          "end_line": 1286,
           "label": "7.0.6"
         }
       ]
@@ -171,8 +171,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1014,
-          "end_line": 1079,
+          "line": 1154,
+          "end_line": 1219,
           "label": "7.0.12"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 848,
-          "end_line": 1012,
+          "line": 988,
+          "end_line": 1152,
           "label": "8.0.0"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 783,
-          "end_line": 846,
+          "line": 923,
+          "end_line": 986,
           "label": "9.0.0"
         }
       ]
@@ -218,8 +218,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 758,
-          "end_line": 781,
+          "line": 898,
+          "end_line": 921,
           "label": "9.1.0"
         }
       ]
@@ -233,8 +233,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 732,
-          "end_line": 744,
+          "line": 872,
+          "end_line": 884,
           "label": "9.3.0"
         }
       ]
@@ -249,8 +249,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 702,
-          "end_line": 730,
+          "line": 842,
+          "end_line": 870,
           "label": "10.0.0"
         }
       ]
@@ -264,8 +264,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 657,
-          "end_line": 665,
+          "line": 797,
+          "end_line": 805,
           "label": "10.1.0"
         }
       ]
@@ -279,8 +279,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 613,
-          "end_line": 623,
+          "line": 753,
+          "end_line": 763,
           "label": "10.2.0"
         }
       ]
@@ -294,8 +294,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 587,
-          "end_line": 611,
+          "line": 727,
+          "end_line": 751,
           "label": "10.3.0"
         }
       ]
@@ -310,8 +310,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 177,
-          "end_line": 216,
+          "line": 317,
+          "end_line": 356,
           "label": "11.0.0"
         }
       ]
@@ -326,8 +326,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 86,
-          "end_line": 175,
+          "line": 226,
+          "end_line": 315,
           "label": "11.1.0"
         }
       ]
@@ -342,9 +342,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 84,
+          "line": 155,
+          "end_line": 224,
           "label": "11.2.0"
+        }
+      ]
+    },
+    {
+      "id": "v1130",
+      "at": "2026-12-30T10:24:48+08:00",
+      "lane": "repository",
+      "kind": "change",
+      "title": "v11.3.0 History rewrite applied, reader contracts and one live statement per rule",
+      "detail": "The maintainer guide review and improve the repository states the review cycle, and each maintainer guide states its reader contract. The decided history rewrite is applied on both Forges, with the rewritten history map and the old projects' records under docs/reference/, and DR-0014 records that the rewrite's conditions live in the decision records; the publication requirement becomes \"Published history changes only by a recorded exception\". Each rule has one live statement: DR-0005's Decision points to the closure rule in openspec/config.yaml, the task map routes practice admission and the evidence-bounded use claim to their owners, and the prove-and-land procedure moves to docs/guides/land-and-publish.md. DR-0002, DR-0003 and DR-0011 return to the records as deprecated or superseded, and the repository runs ETHOS 0.3.0-beta.3.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 153,
+          "label": "11.3.0"
         }
       ]
     }
