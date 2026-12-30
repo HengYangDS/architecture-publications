@@ -6,7 +6,7 @@
   "title": "数据部门工作指南",
   "question": "怎样把读者引到某项工作适用的规则？指南要改，又怎样提出、检查和发布？",
   "summary": "一张任务地图把每个工作问题引到八个主题之一，章程居首。仓库对读者、引用方和维护者的承诺写在三份 OpenSpec 能力规格里；贡献指南管改动的路径，每项改动都由已安装的 ETHOS 准入、核验并发布，各平台凭各自的证据算发布。",
-  "scope": "v11.3.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
+  "scope": "v11.4.0 发布时的指南：各个入口、任务地图、八个主题、决策记录、可选的部门工作 Skill、安全私密上报通道、OpenSpec 工作空间和其中的三份能力规格，以及维护这一切的 ETHOS 配置、工具配置、检查配置、CI 配置和门禁登记表。",
   "limits": [
     "组件只列出它认领的路径下的文件，关系只列出两类文件：一类生成、安装或运行对方组件，另一类用链接、写明的路径或需求把读者引到对方、把职责交给对方或约束对方。",
     "八个主题之间只画指向章程的链接；指回入口、任务地图或贡献指南的链接，以及别的文档已经给出的指引，都不画。",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "fb6e07b77f747913f0c09b51bfafa8a8e80decb1"
+    "revision": "83dfcf850fe12c2837865de20e1853eaedfe552d"
   },
   "coverage": {
     "exclude": [
@@ -325,7 +325,7 @@
         "指路": "把每个工作问题引到负责它的主题",
         "优先": "处理紧急故障或越界事件的路线"
       },
-      "files": ["docs/README.md"]
+      "files": ["docs/README.md", "docs/governance/README.md"]
     },
     {
       "id": "charter",
@@ -334,7 +334,7 @@
       "details": {
         "负责": "两种依据、四条底线、L0 到 L2 风险分级"
       },
-      "files": ["docs/charter.md"]
+      "files": ["docs/governance/charter.md"]
     },
     {
       "id": "decide",
@@ -343,7 +343,7 @@
       "details": {
         "负责": "界定问题、诊断故障、让方案可比"
       },
-      "files": ["docs/decide.md"]
+      "files": ["docs/governance/decide.md"]
     },
     {
       "id": "deliver",
@@ -352,7 +352,7 @@
       "details": {
         "负责": "前提条件、完成条件、有名称的工作状态"
       },
-      "files": ["docs/deliver.md"]
+      "files": ["docs/governance/deliver.md"]
     },
     {
       "id": "data",
@@ -361,7 +361,7 @@
       "details": {
         "负责": "八项准入条件、用途准入、数据变更、九个职能"
       },
-      "files": ["docs/data.md"]
+      "files": ["docs/governance/data.md"]
     },
     {
       "id": "communicate",
@@ -370,7 +370,7 @@
       "details": {
         "负责": "汇报、决策文档、上报、写作"
       },
-      "files": ["docs/communicate.md"]
+      "files": ["docs/governance/communicate.md"]
     },
     {
       "id": "human-agent",
@@ -379,7 +379,7 @@
       "details": {
         "负责": "委托、智能体执行、检查智能体输出"
       },
-      "files": ["docs/human-agent.md"]
+      "files": ["docs/governance/human-agent.md"]
     },
     {
       "id": "evolve",
@@ -388,7 +388,7 @@
       "details": {
         "负责": "实践准入、评审节奏、紧急情况"
       },
-      "files": ["docs/evolve.md"]
+      "files": ["docs/governance/evolve.md"]
     },
     {
       "id": "grow",
@@ -397,14 +397,14 @@
       "details": {
         "负责": "八个职级、S 到 D 绩效档位、评定和晋升，以及委托下一职级的责任"
       },
-      "files": ["docs/grow.md"]
+      "files": ["docs/governance/grow.md"]
     },
     {
       "id": "decision-records",
       "label": "决策记录",
       "kind": "record",
       "details": {
-        "收录": "DR-0001 和 DR-0004 至 DR-0014，DR-0002 和 DR-0003 作为已废弃保留，改写过的历史映射表在 docs/reference/ 下"
+        "收录": "DR-0001 和 DR-0004 至 DR-0014，DR-0002 和 DR-0003 作为已废弃保留，改写过的历史映射表、消费者记录和 ETHOS 请求记录在 docs/reference/ 下"
       },
       "files": ["docs/decisions/", "docs/reference/"]
     },
@@ -486,7 +486,7 @@
       "label": "版本号与变更日志",
       "kind": "identity",
       "details": {
-        "版本": "11.3.0",
+        "版本": "11.4.0",
         "遵循": "语义化版本和 Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -678,42 +678,42 @@
       "from": "decide",
       "to": "charter",
       "label": "风险分级",
-      "files": ["docs/decide.md"]
+      "files": ["docs/governance/decide.md"]
     },
     {
       "id": "deliver-charter",
       "from": "deliver",
       "to": "charter",
       "label": "风险分级",
-      "files": ["docs/deliver.md"]
+      "files": ["docs/governance/deliver.md"]
     },
     {
       "id": "data-charter",
       "from": "data",
       "to": "charter",
       "label": "风险分级",
-      "files": ["docs/data.md"]
+      "files": ["docs/governance/data.md"]
     },
     {
       "id": "human-agent-charter",
       "from": "human-agent",
       "to": "charter",
       "label": "风险分级",
-      "files": ["docs/human-agent.md"]
+      "files": ["docs/governance/human-agent.md"]
     },
     {
       "id": "evolve-charter",
       "from": "evolve",
       "to": "charter",
       "label": "底线、风险分级",
-      "files": ["docs/evolve.md"]
+      "files": ["docs/governance/evolve.md"]
     },
     {
       "id": "grow-charter",
       "from": "grow",
       "to": "charter",
       "label": "依据、底线、风险分级",
-      "files": ["docs/grow.md"]
+      "files": ["docs/governance/grow.md"]
     },
     {
       "id": "decision-records-charter",

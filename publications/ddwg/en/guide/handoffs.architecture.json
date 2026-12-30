@@ -15,7 +15,7 @@
       "sublabel": "delegation, Agent output",
       "sources": [
         {
-          "path": "docs/human-agent.md",
+          "path": "docs/governance/human-agent.md",
           "line": 110,
           "end_line": 123,
           "label": "Agent execution"
@@ -29,9 +29,9 @@
       "sublabel": "framing, options",
       "sources": [
         {
-          "path": "docs/decide.md",
-          "line": 157,
-          "end_line": 166,
+          "path": "docs/governance/decide.md",
+          "line": 158,
+          "end_line": 167,
           "label": "Record"
         }
       ]
@@ -43,9 +43,9 @@
       "sublabel": "decision documents",
       "sources": [
         {
-          "path": "docs/communicate.md",
-          "line": 137,
-          "end_line": 156,
+          "path": "docs/governance/communicate.md",
+          "line": 133,
+          "end_line": 152,
           "label": "Decision document"
         }
       ]
@@ -57,9 +57,9 @@
       "sublabel": "admission, use",
       "sources": [
         {
-          "path": "docs/data.md",
-          "line": 75,
-          "end_line": 95,
+          "path": "docs/governance/data.md",
+          "line": 78,
+          "end_line": 98,
           "label": "Admission"
         }
       ]
@@ -71,7 +71,7 @@
       "sublabel": "completion, states",
       "sources": [
         {
-          "path": "docs/deliver.md",
+          "path": "docs/governance/deliver.md",
           "line": 51,
           "end_line": 63,
           "label": "Close the work"
@@ -85,9 +85,9 @@
       "sublabel": "emergencies",
       "sources": [
         {
-          "path": "docs/deliver.md",
-          "line": 133,
-          "end_line": 142,
+          "path": "docs/governance/deliver.md",
+          "line": 131,
+          "end_line": 140,
           "label": "Emergencies"
         }
       ]

@@ -6,7 +6,7 @@
   "title": "Data Department Work Guidelines",
   "question": "How do the Data Department work guidelines lead a reader to the rule that governs a task, and how is a change to them proposed, checked and released?",
   "summary": "One task map routes each work question to one of eight topics led by the charter. Three OpenSpec capability specs state what the repository promises its readers, the projects that cite it and its maintainers; Contributing holds the change path, and installed ETHOS admits, proves and publishes every change, each Forge by its own evidence.",
-  "scope": "The guidelines as released at v11.3.0: the entries, the task map, the eight topics, the decision records, the optional department work Skill, the private security route, the OpenSpec workspace with its three capability specs, and the configuration of ETHOS, tools, checks, CI and the gate registry that maintains them.",
+  "scope": "The guidelines as released at v11.4.0: the entries, the task map, the eight topics, the decision records, the optional department work Skill, the private security route, the OpenSpec workspace with its three capability specs, and the configuration of ETHOS, tools, checks, CI and the gate registry that maintains them.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only those that generate, install or run the other component, or whose link, named path or requirement routes a reader to it, places a duty on it or constrains it.",
     "Between the eight topics, only links to the charter are drawn. Links back to an entry, the task map or Contributing, and pointers that another document already holds, are not.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "data-department-work-guidelines",
     "url": "https://github.com/HengYangDS/data-department-work-guidelines.git",
-    "revision": "fb6e07b77f747913f0c09b51bfafa8a8e80decb1"
+    "revision": "83dfcf850fe12c2837865de20e1853eaedfe552d"
   },
   "coverage": {
     "exclude": [
@@ -346,7 +346,7 @@
         "routes": "each work question to the topic that owns it",
         "first": "the route for an urgent failure or breach"
       },
-      "files": ["docs/README.md"]
+      "files": ["docs/README.md", "docs/governance/README.md"]
     },
     {
       "id": "charter",
@@ -355,7 +355,7 @@
       "details": {
         "owns": "two kinds of authority, four non-negotiable boundaries, risk levels L0 to L2"
       },
-      "files": ["docs/charter.md"]
+      "files": ["docs/governance/charter.md"]
     },
     {
       "id": "decide",
@@ -364,7 +364,7 @@
       "details": {
         "owns": "problem framing, failure diagnosis, comparable options"
       },
-      "files": ["docs/decide.md"]
+      "files": ["docs/governance/decide.md"]
     },
     {
       "id": "deliver",
@@ -373,7 +373,7 @@
       "details": {
         "owns": "preconditions, completion conditions, named work states"
       },
-      "files": ["docs/deliver.md"]
+      "files": ["docs/governance/deliver.md"]
     },
     {
       "id": "data",
@@ -382,7 +382,7 @@
       "details": {
         "owns": "eight admission conditions, use admission, data changes, nine functions"
       },
-      "files": ["docs/data.md"]
+      "files": ["docs/governance/data.md"]
     },
     {
       "id": "communicate",
@@ -391,7 +391,7 @@
       "details": {
         "owns": "updates, decision documents, escalation, writing"
       },
-      "files": ["docs/communicate.md"]
+      "files": ["docs/governance/communicate.md"]
     },
     {
       "id": "human-agent",
@@ -400,7 +400,7 @@
       "details": {
         "owns": "delegation, Agent execution, checking Agent output"
       },
-      "files": ["docs/human-agent.md"]
+      "files": ["docs/governance/human-agent.md"]
     },
     {
       "id": "evolve",
@@ -409,7 +409,7 @@
       "details": {
         "owns": "practice admission, review cadence, emergencies"
       },
-      "files": ["docs/evolve.md"]
+      "files": ["docs/governance/evolve.md"]
     },
     {
       "id": "grow",
@@ -418,14 +418,14 @@
       "details": {
         "owns": "eight grades, tiers S to D, assessment, promotion and delegation of a next grade's responsibility"
       },
-      "files": ["docs/grow.md"]
+      "files": ["docs/governance/grow.md"]
     },
     {
       "id": "decision-records",
       "label": "Decision records",
       "kind": "record",
       "details": {
-        "keeps": "DR-0001 and DR-0004 to DR-0014, with DR-0002 and DR-0003 kept as deprecated, and the rewritten history map under docs/reference/"
+        "keeps": "DR-0001 and DR-0004 to DR-0014, with DR-0002 and DR-0003 kept as deprecated, and the rewritten history map, consumer and ETHOS request records under docs/reference/"
       },
       "files": ["docs/decisions/", "docs/reference/"]
     },
@@ -507,7 +507,7 @@
       "label": "Version, Changelog",
       "kind": "identity",
       "details": {
-        "release": "11.3.0",
+        "release": "11.4.0",
         "follows": "Semantic Versioning and Keep a Changelog"
       },
       "files": ["VERSION", "CHANGELOG.md"]
@@ -699,42 +699,42 @@
       "from": "decide",
       "to": "charter",
       "label": "risk levels",
-      "files": ["docs/decide.md"]
+      "files": ["docs/governance/decide.md"]
     },
     {
       "id": "deliver-charter",
       "from": "deliver",
       "to": "charter",
       "label": "risk levels",
-      "files": ["docs/deliver.md"]
+      "files": ["docs/governance/deliver.md"]
     },
     {
       "id": "data-charter",
       "from": "data",
       "to": "charter",
       "label": "risk levels",
-      "files": ["docs/data.md"]
+      "files": ["docs/governance/data.md"]
     },
     {
       "id": "human-agent-charter",
       "from": "human-agent",
       "to": "charter",
       "label": "risk levels",
-      "files": ["docs/human-agent.md"]
+      "files": ["docs/governance/human-agent.md"]
     },
     {
       "id": "evolve-charter",
       "from": "evolve",
       "to": "charter",
       "label": "boundaries, risk levels",
-      "files": ["docs/evolve.md"]
+      "files": ["docs/governance/evolve.md"]
     },
     {
       "id": "grow-charter",
       "from": "grow",
       "to": "charter",
       "label": "authority, boundaries, risk levels",
-      "files": ["docs/grow.md"]
+      "files": ["docs/governance/grow.md"]
     },
     {
       "id": "decision-records-charter",

@@ -10,6 +10,14 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Data Department Work Guidelines work is re-pinned at v11.4.0 (`83dfcf85`): the model,
+  both guides, the term table and the README describe the guidelines as released there, with
+  the eight policy topics under `docs/governance/`, the consumer and ETHOS request records
+  under `docs/reference/`, the Skill's reading reference, and the verification specification's
+  two requirements for the installed proof and repository code. The 22 shifted and 18 moved
+  citations in each language are moved and the 52 touched ones reread; the nine files under
+  `docs/governance/` join their components, the guide gains the 11.4.0 section, and the
+  timeline gains the v11.4.0 event.
 - The Data Department Work Guidelines work is re-pinned at v11.3.0 (`fb6e07b7`): the model,
   both guides, the term table and the README describe the guidelines as released there, with the
   review-and-improve guide, the rewritten history map under `docs/reference/`, the

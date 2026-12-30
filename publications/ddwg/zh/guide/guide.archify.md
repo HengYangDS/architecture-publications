@@ -7,7 +7,7 @@
 - [改动先准入，后写入](block:p-change)：先选定一项正式变更，拿到自己的工作通道，再让确切路径通过准入。[](source:agents-change)
 - [检查通过不说明已被采用](block:p-open)：采用声明以证据为界，检查或路线能证明什么由它划定。[](source:map-maintain)
 
-@answer scope="DDWG v11.3.0 · 提交 fb6e07b7 · 文档、规格和配置"
+@answer scope="DDWG v11.4.0 · 提交 83dfcf85 · 文档、规格和配置"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:18
@@ -18,59 +18,59 @@
 @source map-groups title="任务地图的路线" path="docs/README.md" lines=16:87
 @source map-route title="顺着工作读下去" path="docs/README.md" lines=87:97
 @source map-maintain title="维护本仓库" path="docs/README.md" lines=99:111
-@source charter-purpose title="什么时候读章程" path="docs/charter.md" lines=10:19
-@source charter-words title="怎样读一条规则" path="docs/charter.md" lines=34:41
-@source charter-authority title="行动依据" path="docs/charter.md" lines=77:93
-@source charter-facts title="事实依据" path="docs/charter.md" lines=95:104
-@source charter-boundaries title="四条不能偏离的底线" path="docs/charter.md" lines=112:129
-@source charter-risk title="形式随风险而定" path="docs/charter.md" lines=151:159
-@source charter-review title="独立评审" path="docs/charter.md" lines=161:166
-@source charter-version title="指南的管理" path="docs/charter.md" lines=210:219
-@source decide-record title="记下选择和下一步行动" path="docs/decide.md" lines=157:166
-@source decide-act title="行动开始之后" path="docs/decide.md" lines=180:182
-@source deliver-loop title="工作循环" path="docs/deliver.md" lines=79:92
-@source deliver-states title="说做到哪一步，不说花了多少力气" path="docs/deliver.md" lines=94:112
-@source deliver-urgent title="紧急情况与例外" path="docs/deliver.md" lines=133:140
-@source data-close title="完成说法交给执行与交付收尾" path="docs/data.md" lines=90:95
-@source communicate-next title="完成报告与尚未界定的问题" path="docs/communicate.md" lines=215:217
-@source agent-model title="智能体怎样执行" path="docs/human-agent.md" lines=110:123
-@source agent-uses title="由别人负责的决策" path="docs/human-agent.md" lines=60:63
-@source evolve-governance title="规则要改，仍走贡献指南" path="docs/evolve.md" lines=77:79
+@source charter-purpose title="什么时候读章程" path="docs/governance/charter.md" lines=10:19
+@source charter-words title="怎样读一条规则" path="docs/governance/charter.md" lines=34:42
+@source charter-authority title="行动依据" path="docs/governance/charter.md" lines=78:94
+@source charter-facts title="事实依据" path="docs/governance/charter.md" lines=96:105
+@source charter-boundaries title="四条不能偏离的底线" path="docs/governance/charter.md" lines=113:130
+@source charter-risk title="形式随风险而定" path="docs/governance/charter.md" lines=152:160
+@source charter-review title="独立评审" path="docs/governance/charter.md" lines=162:167
+@source charter-version title="指南的管理" path="docs/governance/charter.md" lines=212:220
+@source decide-record title="记下选择和下一步行动" path="docs/governance/decide.md" lines=158:167
+@source decide-act title="行动开始之后" path="docs/governance/decide.md" lines=181:183
+@source deliver-loop title="工作循环" path="docs/governance/deliver.md" lines=77:90
+@source deliver-states title="报告达到的状态" path="docs/governance/deliver.md" lines=92:110
+@source deliver-urgent title="紧急情况与例外" path="docs/governance/deliver.md" lines=131:138
+@source data-close title="完成说法交给执行与交付收尾" path="docs/governance/data.md" lines=93:98
+@source communicate-next title="完成报告与尚未界定的问题" path="docs/governance/communicate.md" lines=211:213
+@source agent-model title="智能体怎样执行" path="docs/governance/human-agent.md" lines=110:123
+@source agent-uses title="由别人负责的决策" path="docs/governance/human-agent.md" lines=60:63
+@source evolve-governance title="规则要改，仍走贡献指南" path="docs/governance/evolve.md" lines=77:79
 @source records-register title="决策记录登记册" path="docs/decisions/README.md" lines=20:39
 @source dr4-decision title="DR-0004：正式变更的生命周期" path="docs/decisions/dr-0004-official-lifecycle.md" lines=22:36
 @source dr5-decision title="DR-0005：按已交付范围关闭" path="docs/decisions/dr-0005-change-closure-scope.md" lines=29:34
 @source dr5-alternatives title="DR-0005：被否决的备选方案" path="docs/decisions/dr-0005-change-closure-scope.md" lines=36:44
-@source gov-tasks title="任务怎样离开变更" path="openspec/config.yaml" lines=53:61
+@source gov-tasks title="任务怎样离开变更" path="openspec/config.yaml" lines=52:60
 @source dr7-decision title="DR-0007：主题就是规范文本" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="正式变更与 ETHOS 的职责" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="ETHOS 管什么" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="归档变更" path="docs/guides/land-and-publish.md" lines=67:76
+@source gov-archive title="归档变更" path="docs/guides/land-and-publish.md" lines=72:81
 @source gov-planes title="两个发布层面" path="docs/decisions/dr-0004-official-lifecycle.md" lines=44:46
-@source gov-peers title="每个平台各自的证据" path="openspec/specs/publication/spec.md" lines=32:40
-@source gov-version title="引用只认签名发布标签" path="openspec/specs/publication/spec.md" lines=79:87
-@source gov-checks title="检查命令与门禁登记表" path="CONTRIBUTING.md" lines=84:99
-@source gov-no-code title="无人负责的职责才写成代码" path="openspec/specs/verification/spec.md" lines=27:35
+@source gov-peers title="每个平台各自的证据" path="openspec/specs/publication/spec.md" lines=34:42
+@source gov-version title="引用只认签名发布标签" path="openspec/specs/publication/spec.md" lines=81:89
+@source gov-checks title="检查命令与门禁登记表" path="CONTRIBUTING.md" lines=90:106
+@source gov-no-code title="仓库代码只承担没有已安装检查负责的职责" path="openspec/specs/verification/spec.md" lines=47:59
 @source contrib-audience title="贡献指南写给谁" path="CONTRIBUTING.md" lines=3:8
 @source contrib-owners title="每条说法只有一个负责人" path="CONTRIBUTING.md" lines=10:18
-@source contrib-check title="检查跑什么" path="CONTRIBUTING.md" lines=84:89
-@source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=88:89
+@source contrib-check title="检查跑什么" path="CONTRIBUTING.md" lines=90:95
+@source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=94:95
 @source contrib-supply title="准备好 ETHOS" path="CONTRIBUTING.md" lines=20:39
 @source contrib-prepare title="准备版本" path="docs/guides/publish-a-release.md" lines=20:22
-@source contrib-prove title="核验、落地与发布" path="docs/guides/land-and-publish.md" lines=15:33
+@source contrib-prove title="核验、落地与发布" path="docs/guides/land-and-publish.md" lines=15:35
 @source contrib-cut title="定版并打标签" path="docs/guides/publish-a-release.md" lines=25:39
 @source contrib-publish title="创建发行版" path="docs/guides/publish-a-release.md" lines=40:49
-@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=50:62
+@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=50:66
 @source change-record title="一项变更的意图" path="CONTRIBUTING.md" lines=12:14
 @source change-admission title="写入之前先准入" path="CONTRIBUTING.md" lines=43:47
 @source specs-index title="承诺写在哪里" path="CONTRIBUTING.md" lines=12:13
 @source gd-entry title="按任务查找指南" path="openspec/specs/guidance-discovery/spec.md" lines=3:7
 @source gd-owner title="每条规范只归一处" path="openspec/specs/guidance-discovery/spec.md" lines=11:19
 @source gd-install title="阅读无需安装" path="openspec/specs/guidance-discovery/spec.md" lines=118:125
-@source verification-proof title="核验只用已安装的检查" path="openspec/specs/verification/spec.md" lines=10:19
-@source verification-isolation title="评审与受保护的 CI 相互隔离" path="openspec/specs/verification/spec.md" lines=43:49
+@source verification-proof title="已安装的证明核验源文件" path="openspec/specs/verification/spec.md" lines=32:38
+@source verification-isolation title="评审与受保护的 CI 相互隔离" path="openspec/specs/verification/spec.md" lines=10:16
 @source verification-review title="评审读者的理解" path="openspec/specs/guidance-discovery/spec.md" lines=144:157
 @source publication-identity title="版本号跟着对外表面走" path="openspec/specs/publication/spec.md" lines=11:17
-@source publication-history title="已发布的历史只按记录在案的例外改写" path="openspec/specs/publication/spec.md" lines=90:98
+@source publication-history title="已发布的历史只按记录在案的例外改写" path="openspec/specs/publication/spec.md" lines=92:100
 @source profile-sources title="规范来源" path=".ethos/profile.toml" lines=5:14
 @source release-peers title="发布声明" path=".ethos/release.toml" lines=1:22
 @source mise-supply title="按锁文件安装的 ETHOS" path=".config/mise/config.toml" lines=3:8
@@ -82,11 +82,12 @@
 @source skill-readme title="可选的 Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="更早的版本没有发布标签" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1668:1705
-@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=317:356
-@source changelog-1130 title="11.3.0 的发布" path="CHANGELOG.md" lines=15:153
-@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=155:224
-@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=226:315
+@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1697:1734
+@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=346:385
+@source changelog-1140 title="11.4.0 的发布" path="CHANGELOG.md" lines=15:43
+@source changelog-1130 title="11.3.0 的发布" path="CHANGELOG.md" lines=44:182
+@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=184:253
+@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=255:344
 
 ## 谁读这份指南，从哪里开始？ {#p-readers}
 
@@ -259,7 +260,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 
 ## 这套指南怎样走到今天？ {#p-history}
 
-正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十二个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.3.0 于 2026 年 12 月 30 日发布，也是其中最后一个。[](source:changelog-1130)
+正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十三个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.4.0 于 2026 年 12 月 30 日发布，也是其中最后一个。[](source:changelog-1140)
 
 @diagram timeline id=history source=history.timeline.json title="这套指南怎样走到今天"
 
