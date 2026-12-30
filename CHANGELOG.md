@@ -10,6 +10,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Film Kit work is re-pinned at v0.58.0 (`c2c28d18`): the model, both guides, the term table
+  and the README describe the engine as released there, with the `[text_review]` declaration and
+  the text review record that lets a film refuse narration until a passing review covers its
+  script. The 124 shifted citations in each language are moved and the 4 touched ones reread, and
+  the timeline gains the v0.58.0 event.
 - The Film Kit work is re-pinned at v0.57.0 (`503cfe84`): the model, both guides, the term table
   and the README describe the engine as released there, with the chapter hold and its
   `chapter-pause` check, a film's own language declarations and the picture values the caption

@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.57.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.58.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment, selection; and the runs of the narration command by Auditions and edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "503cfe84c81d08098505942fbfd9eeb615c458f7"
+    "revision": "c2c28d18e3220421fc743faea6c14395ac43f925"
   },
   "coverage": {
     "exclude": [
@@ -420,7 +420,7 @@
       "kind": "command",
       "details": {
         "runs": "synthesis, alignment, transcription",
-        "refuses": "before any step if the plan calls narration not ready"
+        "refuses": "before any step if the plan calls narration not ready or a required text review does not cover the current script"
       },
       "files": ["src/filmkit/narration/__init__.py", "src/filmkit/narration/narrate.py"]
     },
@@ -430,7 +430,7 @@
       "kind": "contract",
       "details": {
         "finds": "the film FILMKIT_ROOT names, or the nearest content/film.toml",
-        "declares": "file prefix, editions, fonts, player colours, review policy, source manifest, and each edition's picture words and caption size, checked first",
+        "declares": "file prefix, editions, fonts, player colours, review policy, whether narration requires a passed text review, source manifest, and each edition's picture words and caption size, checked first",
         "fixes": "60 fps, 48 kHz and -16.5 LUFS, with UHD and 1080p films, captioned and not",
         "languages": "each language's quotes and reading checks, a film naming its editions and declaring at its root a language the engine does not hold"
       },
@@ -831,7 +831,8 @@
         "prepares": "an independent round in one command: films laid out by round, prompts naming each by name and SHA-256, records",
         "measures": "rate, pauses, endings, levels, clarity, recognition and picture records",
         "reads": "each segment's clarity from frames centred in it, as reviewers do",
-        "judges": "each thought's ending as the assembly does"
+        "judges": "each thought's ending as the assembly does",
+        "requires": "a film may require a passed text review of each edition's current script before its narration"
       },
       "files": ["src/filmkit/review/"]
     },
