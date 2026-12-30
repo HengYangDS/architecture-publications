@@ -7,29 +7,29 @@
 - [A layout with an overlap is never drawn](block:p-layout), and a view that no layout draws is refused, not shrunk.[](source:contract-layout-floor)
 - [Only an accepted delivery is published](block:p-accept), and never over a different one.[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.31.1 · commit b93a53e7 · its source and its own documents · re-pin counts measured on 2026-12-27"
+@answer scope="Architecture Publisher v0.32.0 · commit da6c5cef · its source and its own documents · re-pin counts measured on 2026-12-30"
 @meta locale=en style=editorial feedback_links=false
-@source contract-product title="The product" path="docs/product-contract.md" lines=12:20
-@source contract-meaning title="Who owns meaning and form" path="docs/product-contract.md" lines=37:42
-@source contract-processing title="The six steps of a build" path="docs/product-contract.md" lines=73:85
-@source contract-bytes title="The same inputs, the same bytes" path="docs/product-contract.md" lines=87:89
-@source contract-guide title="The guide and the generated page" path="docs/product-contract.md" lines=142:152
-@source contract-layout-floor title="Cards, wires and no overlap" path="docs/product-contract.md" lines=165:178
-@source contract-acceptance title="Acceptance and publication" path="docs/product-contract.md" lines=194:198
-@source contract-counts title="Counts, never refusals" path="docs/product-contract.md" lines=209:211
+@source contract-product title="The product" path="docs/reference/product-contract.md" lines=12:20
+@source contract-meaning title="Who owns meaning and form" path="docs/reference/product-contract.md" lines=37:42
+@source contract-processing title="The six steps of a build" path="docs/reference/product-contract.md" lines=73:85
+@source contract-bytes title="The same inputs, the same bytes" path="docs/reference/product-contract.md" lines=87:89
+@source contract-guide title="The guide and the generated page" path="docs/reference/product-contract.md" lines=144:154
+@source contract-layout-floor title="Cards, wires and no overlap" path="docs/reference/product-contract.md" lines=167:180
+@source contract-acceptance title="Acceptance and publication" path="docs/reference/product-contract.md" lines=196:200
+@source contract-counts title="Counts, never refusals" path="docs/reference/product-contract.md" lines=211:213
 @source model-meaning title="The only source of meaning" path="docs/reference/model.md" lines=11:17
 @source model-fields title="Top-level fields" path="docs/reference/model.md" lines=61:89
-@source model-unknown title="Unknown fields" path="docs/reference/model.md" lines=108:109
-@source model-claims title="The most specific claim" path="docs/reference/model.md" lines=194:211
-@source model-repo title="Reading at the revision" path="docs/reference/model.md" lines=206:214
-@source model-version-one title="From earlier versions" path="docs/reference/model.md" lines=264:277
-@source model-coverage title="Coverage paths and globs" path="docs/reference/model.md" lines=290:296
-@source model-repin title="The re-pin worklist" path="docs/reference/model.md" lines=318:330
-@source model-shifted title="Shifted and touched citations" path="docs/reference/model.md" lines=332:335
+@source model-unknown title="Unknown fields" path="docs/reference/model.md" lines=110:111
+@source model-claims title="The most specific claim" path="docs/reference/model.md" lines=196:213
+@source model-repo title="Reading at the revision" path="docs/reference/model.md" lines=208:216
+@source model-version-one title="From earlier versions" path="docs/reference/model.md" lines=266:279
+@source model-coverage title="Coverage paths and globs" path="docs/reference/model.md" lines=292:298
+@source model-repin title="The re-pin worklist" path="docs/reference/model.md" lines=320:332
+@source model-shifted title="Shifted and touched citations" path="docs/reference/model.md" lines=334:337
 @source model-overview title="The overview a model states" path="docs/reference/overview.md" lines=11:17
-@source model-groups title="Groups" path="docs/reference/model.md" lines=495:511
-@source model-views title="Views" path="docs/reference/model.md" lines=513:528
-@source model-views-plan title="Declared and planned views" path="docs/reference/model.md" lines=571:574
+@source model-groups title="Groups" path="docs/reference/model.md" lines=497:513
+@source model-views title="Views" path="docs/reference/model.md" lines=515:530
+@source model-views-plan title="Declared and planned views" path="docs/reference/model.md" lines=573:576
 @source ops-check title="archpub check" path="docs/reference/operations.md" lines=100:112
 @source ops-needs title="What the publisher needs" path="docs/reference/operations.md" lines=63:73
 @source ops-build title="archpub build" path="docs/reference/operations.md" lines=113:115
@@ -59,8 +59,8 @@
 @source load-problems title="Every problem in one pass" path="src/model/load.mjs" lines=63:74
 @source load-files title="Claims and cited files" path="src/model/load.mjs" lines=166:204
 @source load-version title="A version 1 model" path="src/model/load.mjs" lines=206:216
-@source load-views title="Tiers or members" path="src/model/load.mjs" lines=424:457
-@source model-composition title="A view's composition" path="docs/reference/model.md" lines=536:549
+@source load-views title="Tiers or members" path="src/model/load.mjs" lines=420:453
+@source model-composition title="A view's composition" path="docs/reference/model.md" lines=538:551
 @source paths-coverage title="Checking the coverage scope" path="src/model/paths.mjs" lines=45:85
 @source git-read title="Read-only Git" path="src/sources/git.mjs" lines=8:31
 @source git-commit title="The pinned commit" path="src/sources/git.mjs" lines=68:78
@@ -86,7 +86,7 @@
 @source overview-forms title="What a statement may hold" path="src/model/overview.mjs" lines=1:10
 @source drawn-layout title="How the page is laid out" path="src/overview/drawn.typ" lines=3:11
 @source drawn-fit title="A page at two spacings" path="src/overview/drawn.typ" lines=757:776
-@source contract-plate-floor title="The plate quality floor" path="docs/product-contract.md" lines=165:171
+@source contract-plate-floor title="The plate quality floor" path="docs/reference/product-contract.md" lines=167:173
 @source ops-plate title="A plate" path="docs/reference/operations.md" lines=196:199
 @source ops-reading title="A plate's width and reading" path="docs/reference/operations.md" lines=214:221
 @source ops-edition title="The plates" path="docs/reference/operations.md" lines=223:242
@@ -129,19 +129,19 @@
 @source worklist-repin title="The worklist" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="A minimal model" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="The smallest model" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="The first release" path="CHANGELOG.md" lines=2124:2130
-@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1544:1549
-@source changelog-0250 title="The 0.29.0 release" path="CHANGELOG.md" lines=411:451
-@source changelog-0300 title="The 0.30.0 release" path="CHANGELOG.md" lines=266:290
-@source changelog-0311 title="The 0.31.1 release" path="CHANGELOG.md" lines=11:20
-@source changelog-0310 title="The 0.31.0 release" path="CHANGELOG.md" lines=22:265
-@source model-cards title="Every part is one card" path="docs/reference/model.md" lines=375:389
-@source model-ages title="The four age bands" path="docs/reference/model.md" lines=407:413
-@source model-count title="The number of cited files" path="docs/reference/model.md" lines=415:422
-@source model-palette title="Built-in palettes and a model's own" path="docs/reference/model.md" lines=451:464
-@source model-palette-rules title="The rules a palette must pass" path="docs/reference/model.md" lines=476:487
-@source model-no-strip title="When a card has no strip" path="docs/reference/model.md" lines=375:382
-@source model-palette-overview title="The overview in the same palette" path="docs/reference/model.md" lines=482:483
+@source changelog-first title="The first release" path="CHANGELOG.md" lines=2167:2173
+@source changelog-040 title="The 0.4.0 release" path="CHANGELOG.md" lines=1587:1592
+@source changelog-0250 title="The 0.29.0 release" path="CHANGELOG.md" lines=454:494
+@source changelog-0300 title="The 0.30.0 release" path="CHANGELOG.md" lines=309:333
+@source changelog-0311 title="The 0.31.1 release" path="CHANGELOG.md" lines=54:63
+@source changelog-0310 title="The 0.31.0 release" path="CHANGELOG.md" lines=65:308
+@source model-cards title="Every part is one card" path="docs/reference/model.md" lines=377:391
+@source model-ages title="The four age bands" path="docs/reference/model.md" lines=409:415
+@source model-count title="The number of cited files" path="docs/reference/model.md" lines=417:424
+@source model-palette title="Built-in palettes and a model's own" path="docs/reference/model.md" lines=453:466
+@source model-palette-rules title="The rules a palette must pass" path="docs/reference/model.md" lines=478:489
+@source model-no-strip title="When a card has no strip" path="docs/reference/model.md" lines=377:384
+@source model-palette-overview title="The overview in the same palette" path="docs/reference/model.md" lines=484:485
 @source ops-strip-box title="A card's box" path="docs/reference/operations.md" lines=211:212
 @source ops-acceptance-scope title="What acceptance establishes" path="docs/reference/operations.md" lines=479:480
 @source ops-colophon title="The colophon page" path="docs/reference/operations.md" lines=482:501
@@ -155,7 +155,7 @@
 @source bind-times title="Each file's last change" path="src/sources/bind.mjs" lines=78:94
 @source edition-read title="Reading the palette" path="src/model/palette.mjs" lines=277:310
 @source strip-marks title="What a strip shows" path="src/poster/strip.mjs" lines=6:15
-@source strip-lengths title="One strip length for the plates" path="docs/reference/model.md" lines=395:397
+@source strip-lengths title="One strip length for the plates" path="docs/reference/model.md" lines=397:399
 @source delivery-statement title="An in-toto Statement" path="src/delivery.mjs" lines=12:19
 @source delivery-sign title="Signing the record's exact bytes" path="src/delivery.mjs" lines=162:170
 @source delivery-check title="Verifying an acceptance" path="src/delivery.mjs" lines=325:344
@@ -163,8 +163,8 @@
 @source ops-key-line title="The key's line" path="docs/reference/operations.md" lines=254:256
 @source ops-title-block title="A plate's title block" path="docs/reference/operations.md" lines=246:254
 @source house-key title="A key set by its baseline" path="src/overview/house.typ" lines=766:770
-@source strip-key title="The key where strips are drawn" path="src/poster/strip.mjs" lines=208:214
-@source strip-hub title="The hub's line in the key" path="src/poster/strip.mjs" lines=256:259
+@source strip-key title="The key where strips are drawn" path="src/poster/strip.mjs" lines=207:213
+@source strip-hub title="The hub's line in the key" path="src/poster/strip.mjs" lines=255:258
 @source words-leads title="The words beside the hub's line" path="src/locale.mjs" lines=121:121
 @source locale-unspaced title="Languages written without word spaces" path="src/locale.mjs" lines=317:324
 @source text-paragraph title="A detail wrapped as a paragraph" path="src/poster/text.mjs" lines=347:351
@@ -417,19 +417,26 @@ Before moving `repository.revision` to a later commit, run `archpub check --agai
 | step-wl-uncovered | Newly uncovered files | Files of the scope that fall under no claim at the later commit.[](source:model-repin) | worklist-tree | wl-uncovered |
 | step-wl-citations | Cited line ranges | Each range the draft and its diagrams cite: the same, shifted, moved with its file, touched by a change, or gone.[](source:worklist-citation)[](source:model-repin) | worklist-tree | wl-citations |
 
-| Moving this work from 6163167a to b93a53e7 | Count |
+| Moving this work from b93a53e7 to da6c5cef | Count |
 | ------------------------------------------ | ----- |
-| Commits since the pin                      | 195   |
-| Owned files modified, of 134               | 73    |
+| Commits since the pin                      | 69    |
+| Owned files modified, of 166               | 19    |
 | Owned files moved                          | 0     |
-| Owned files deleted                        | 6     |
-| Owned files added                          | 38    |
-| Components with modified files             | 24    |
-| Relations whose cited files changed        | 41    |
+| Owned files deleted                        | 1     |
+| Owned files added                          | 2     |
+| Components with modified files             | 6     |
+| Relations whose cited files changed        | 2     |
 | Claims or relation files refused           | 0     |
-| Newly uncovered files                      | 1     |
+| Newly uncovered files                      | 0     |
 
-No claim and no relation file was refused, and one file fell under no claim: `src/typeface.mjs`, which the `typefaces` claim now takes. The 0.31.0 release modified 73 of the 134 files in scope and deleted 6, among them `src/poster/compose/composition.mjs`. It added 38 files, 37 of them taken by the claims they fall under. It draws every plate on one grid, moves a card's details into its note, lays a delivery out by kind and records manifest version 11.
+No claim and no relation file was refused, and no file fell under no claim. The 0.32.0 release changed 19 of the 166 files in scope:
+
+- `src/plates/sizes.mjs` was deleted.
+- `src/model/statements.mjs` and `src/plates/carrier-words.mjs` were added; the claims they fall under take them.
+- The structure page draws a tree of directory boxes, each labelled with the parts that own files under it.
+- The opened part page groups its files by directory and draws the relations that cite them.
+- The history page puts the key nodes on a serpentine river.
+- The change page draws the model's cards.
 
 @callout level=warning title="The build checks only that a cited range lies within its file"
 | After a re-pin, a shifted citation would cite other text. Move it to its new range, and reread every touched one.[](source:model-shifted) |

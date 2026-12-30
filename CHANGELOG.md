@@ -10,6 +10,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Architecture Publisher work is re-pinned at v0.32.0 (`da6c5cef`): the model, both guides,
+  the term table and the README describe the publisher as released there, with the repository
+  section's four pages redrawn as figures and the model's optional `history` and `changes`
+  lists with their two refusals. The 62 shifted and 9 moved citations in each language are
+  moved and the 3 touched ones reread, and the timeline gains the v0.32.0 event.
 - The Film Kit work is re-pinned at v0.58.0 (`c2c28d18`): the model, both guides, the term table
   and the README describe the engine as released there, with the `[text_review]` declaration and
   the text review record that lets a film refuse narration until a passing review covers its

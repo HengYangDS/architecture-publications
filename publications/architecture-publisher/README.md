@@ -2,8 +2,8 @@
 
 [`en/model.json`](en/model.json) is an Architecture Model of how Architecture
 Publisher turns an architecture model into the plates and a page. It pins
-`architecture-publisher` at v0.31.1
-(`b93a53e75a59f11a5395a48f1ba571b1abe0bcc5`), and its components own all 166
+`architecture-publisher` at v0.32.0
+(`da6c5cef6cccdde8d71a83100d0d3dbd40a7af6f`), and its components own all 167
 files of its coverage scope: the publisher's source under `src/`, its
 `package.json` and the manifests of its six vendored supplies. Thirty-three
 components, fifty-five relations and six views show one build from the author
@@ -22,17 +22,15 @@ plate and the plates a PDF, how a plate draws its parts as cards with the
 strips of their files, how the page and the overview are made and checked,
 what the manifest binds and how a delivery is accepted and published. It shows
 the releases that brought the publisher here and ends with what moving the pin
-changes. Each claim about the product cites a line range at v0.31.1, and the
+changes. Each claim about the product cites a line range at v0.32.0, and the
 diagrams the draft names sit beside it. The re-pin counts were measured on
-2026-12-27, when this work moved from v0.30.0 to v0.31.1. The 0.31.0 release
-modified 73 of the 134 files in scope, deleted 6 and added 38, and the move
-gave the new `src/typeface.mjs` to the typefaces claim; it draws every page
-style's figures on one grid, moves a card's details into the note beside the
-figure, lays a delivery out by kind, records manifest version 11, adds the
-page's spine and the reading, structure, opened part, history and change
-pages, and retires the `signature` page style and the rules that chose a
-composition. 0.31.1 fixed the preview labels' reading floor. No claim and no
-relation file was refused, and no file fell under no claim after the re-pin.
+2026-12-30, when this work moved from v0.31.1 to v0.32.0. The 0.32.0 release
+modified 19 of the 166 files in scope, deleted one (`src/plates/sizes.mjs`) and
+added two (`src/model/statements.mjs` and `src/plates/carrier-words.mjs`); it
+redraws the repository section's four pages as figures: a structure tree of
+directory boxes, the opened part's citing relations, the history's serpentine
+river and the change's cards. No claim and no relation file was refused, and no
+file fell under no claim after the re-pin.
 The move to v0.29.0 The move to v0.29.0
 moved `src/edition/` to `src/plates/`, `src/model/edition.mjs` to
 `src/model/palette.mjs` and `src/facts/edition.mjs` to `src/facts/plates.mjs`,

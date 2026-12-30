@@ -7,29 +7,29 @@
 - [有重叠的布局绝不画出](block:p-layout)；任何布局都画不出的视图会被拒绝，不会缩小。[](source:contract-layout-floor)
 - [只出版已验收的交付物](block:p-accept)，也绝不覆盖另一份不同的交付物。[](source:contract-acceptance)
 
-@answer scope="Architecture Publisher v0.31.1 · 提交 b93a53e7 · 源码与项目自身的文档 · 更换提交的计数测于 2026-12-27"
+@answer scope="Architecture Publisher v0.32.0 · 提交 da6c5cef · 源码与项目自身的文档 · 更换提交的计数测于 2026-12-30"
 @meta locale=zh-CN style=editorial feedback_links=false
-@source contract-product title="产品" path="docs/product-contract.md" lines=12:20
-@source contract-meaning title="含义与形式归谁" path="docs/product-contract.md" lines=37:42
-@source contract-processing title="一次构建的六步" path="docs/product-contract.md" lines=73:85
-@source contract-bytes title="相同输入，相同字节" path="docs/product-contract.md" lines=87:89
-@source contract-guide title="导读与自动生成的页面" path="docs/product-contract.md" lines=142:152
-@source contract-layout-floor title="卡片、连线，绝无重叠" path="docs/product-contract.md" lines=165:178
-@source contract-acceptance title="验收与出版" path="docs/product-contract.md" lines=194:198
-@source contract-counts title="只计数，不拒绝" path="docs/product-contract.md" lines=209:211
+@source contract-product title="产品" path="docs/reference/product-contract.md" lines=12:20
+@source contract-meaning title="含义与形式归谁" path="docs/reference/product-contract.md" lines=37:42
+@source contract-processing title="一次构建的六步" path="docs/reference/product-contract.md" lines=73:85
+@source contract-bytes title="相同输入，相同字节" path="docs/reference/product-contract.md" lines=87:89
+@source contract-guide title="导读与自动生成的页面" path="docs/reference/product-contract.md" lines=144:154
+@source contract-layout-floor title="卡片、连线，绝无重叠" path="docs/reference/product-contract.md" lines=167:180
+@source contract-acceptance title="验收与出版" path="docs/reference/product-contract.md" lines=196:200
+@source contract-counts title="只计数，不拒绝" path="docs/reference/product-contract.md" lines=211:213
 @source model-meaning title="含义的唯一来源" path="docs/reference/model.md" lines=11:17
 @source model-fields title="顶层字段" path="docs/reference/model.md" lines=61:89
-@source model-unknown title="未知字段" path="docs/reference/model.md" lines=108:109
-@source model-claims title="最具体的认领规则" path="docs/reference/model.md" lines=194:211
-@source model-repo title="按提交读取" path="docs/reference/model.md" lines=206:214
-@source model-version-one title="从早期版本转换" path="docs/reference/model.md" lines=264:277
-@source model-coverage title="覆盖路径与 glob" path="docs/reference/model.md" lines=290:296
-@source model-repin title="更换提交的待办清单" path="docs/reference/model.md" lines=318:330
-@source model-shifted title="偏移与被触及的引用" path="docs/reference/model.md" lines=332:335
+@source model-unknown title="未知字段" path="docs/reference/model.md" lines=110:111
+@source model-claims title="最具体的认领规则" path="docs/reference/model.md" lines=196:213
+@source model-repo title="按提交读取" path="docs/reference/model.md" lines=208:216
+@source model-version-one title="从早期版本转换" path="docs/reference/model.md" lines=266:279
+@source model-coverage title="覆盖路径与 glob" path="docs/reference/model.md" lines=292:298
+@source model-repin title="更换提交的待办清单" path="docs/reference/model.md" lines=320:332
+@source model-shifted title="偏移与被触及的引用" path="docs/reference/model.md" lines=334:337
 @source model-overview title="模型写明的总览" path="docs/reference/overview.md" lines=11:17
-@source model-groups title="分组" path="docs/reference/model.md" lines=495:511
-@source model-views title="视图" path="docs/reference/model.md" lines=513:528
-@source model-views-plan title="声明的视图与规划的视图" path="docs/reference/model.md" lines=571:574
+@source model-groups title="分组" path="docs/reference/model.md" lines=497:513
+@source model-views title="视图" path="docs/reference/model.md" lines=515:530
+@source model-views-plan title="声明的视图与规划的视图" path="docs/reference/model.md" lines=573:576
 @source ops-check title="archpub check" path="docs/reference/operations.md" lines=100:112
 @source ops-needs title="出版工具的依赖" path="docs/reference/operations.md" lines=63:73
 @source ops-build title="archpub build" path="docs/reference/operations.md" lines=113:115
@@ -59,8 +59,8 @@
 @source load-problems title="一遍报出全部问题" path="src/model/load.mjs" lines=63:74
 @source load-files title="认领规则与被引用的文件" path="src/model/load.mjs" lines=166:204
 @source load-version title="第 1 版模型" path="src/model/load.mjs" lines=206:216
-@source load-views title="tiers 或 members" path="src/model/load.mjs" lines=424:457
-@source model-composition title="视图的构图" path="docs/reference/model.md" lines=536:549
+@source load-views title="tiers 或 members" path="src/model/load.mjs" lines=420:453
+@source model-composition title="视图的构图" path="docs/reference/model.md" lines=538:551
 @source paths-coverage title="检查覆盖范围" path="src/model/paths.mjs" lines=45:85
 @source git-read title="只读的 Git" path="src/sources/git.mjs" lines=8:31
 @source git-commit title="固定的提交" path="src/sources/git.mjs" lines=68:78
@@ -86,7 +86,7 @@
 @source overview-forms title="总览里可以写什么" path="src/model/overview.mjs" lines=1:10
 @source drawn-layout title="版面怎样布局" path="src/overview/drawn.typ" lines=3:11
 @source drawn-fit title="两档间距各排一遍" path="src/overview/drawn.typ" lines=757:776
-@source contract-plate-floor title="图版质量底线" path="docs/product-contract.md" lines=165:171
+@source contract-plate-floor title="图版质量底线" path="docs/reference/product-contract.md" lines=167:173
 @source ops-plate title="图版" path="docs/reference/operations.md" lines=196:199
 @source ops-reading title="图版的宽度与说明栏" path="docs/reference/operations.md" lines=214:221
 @source ops-edition title="图册" path="docs/reference/operations.md" lines=223:242
@@ -129,19 +129,19 @@
 @source worklist-repin title="待办清单" path="src/sources/worklist.mjs" lines=97:110
 @source model-smallest title="最小模型" path="docs/reference/model.md" lines=26:28
 @source model-minimal title="最小的模型" path="docs/reference/model.md" lines=33:58
-@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=2124:2130
-@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1544:1549
-@source changelog-0250 title="0.29.0 版本" path="CHANGELOG.md" lines=411:451
-@source changelog-0300 title="0.30.0 版本" path="CHANGELOG.md" lines=266:290
-@source changelog-0311 title="0.31.1 版本" path="CHANGELOG.md" lines=11:20
-@source changelog-0310 title="0.31.0 版本" path="CHANGELOG.md" lines=22:265
-@source model-cards title="每个组件一张卡片" path="docs/reference/model.md" lines=375:389
-@source model-ages title="新旧四档" path="docs/reference/model.md" lines=407:413
-@source model-count title="连线上的引用文件数" path="docs/reference/model.md" lines=415:422
-@source model-palette title="内置配色与自带配色" path="docs/reference/model.md" lines=451:464
-@source model-palette-rules title="自带配色要过的规则" path="docs/reference/model.md" lines=476:487
-@source model-no-strip title="卡片何时不画条带" path="docs/reference/model.md" lines=375:382
-@source model-palette-overview title="总览用同一套配色" path="docs/reference/model.md" lines=482:483
+@source changelog-first title="第一个版本" path="CHANGELOG.md" lines=2167:2173
+@source changelog-040 title="0.4.0 版本" path="CHANGELOG.md" lines=1587:1592
+@source changelog-0250 title="0.29.0 版本" path="CHANGELOG.md" lines=454:494
+@source changelog-0300 title="0.30.0 版本" path="CHANGELOG.md" lines=309:333
+@source changelog-0311 title="0.31.1 版本" path="CHANGELOG.md" lines=54:63
+@source changelog-0310 title="0.31.0 版本" path="CHANGELOG.md" lines=65:308
+@source model-cards title="每个组件一张卡片" path="docs/reference/model.md" lines=377:391
+@source model-ages title="新旧四档" path="docs/reference/model.md" lines=409:415
+@source model-count title="连线上的引用文件数" path="docs/reference/model.md" lines=417:424
+@source model-palette title="内置配色与自带配色" path="docs/reference/model.md" lines=453:466
+@source model-palette-rules title="自带配色要过的规则" path="docs/reference/model.md" lines=478:489
+@source model-no-strip title="卡片何时不画条带" path="docs/reference/model.md" lines=377:384
+@source model-palette-overview title="总览用同一套配色" path="docs/reference/model.md" lines=484:485
 @source ops-strip-box title="卡片所占的方框" path="docs/reference/operations.md" lines=211:212
 @source ops-acceptance-scope title="验收说明什么" path="docs/reference/operations.md" lines=479:480
 @source ops-colophon title="验收页" path="docs/reference/operations.md" lines=482:501
@@ -155,7 +155,7 @@
 @source bind-times title="每个文件最近一次改动" path="src/sources/bind.mjs" lines=78:94
 @source edition-read title="读取配色" path="src/model/palette.mjs" lines=277:310
 @source strip-marks title="条带画的是什么" path="src/poster/strip.mjs" lines=6:15
-@source strip-lengths title="全册条带同一比例" path="docs/reference/model.md" lines=395:397
+@source strip-lengths title="全册条带同一比例" path="docs/reference/model.md" lines=397:399
 @source delivery-statement title="一份 in-toto Statement" path="src/delivery.mjs" lines=12:19
 @source delivery-sign title="对记录的原始字节签名" path="src/delivery.mjs" lines=162:170
 @source delivery-check title="核验一次验收" path="src/delivery.mjs" lines=325:344
@@ -163,8 +163,8 @@
 @source ops-key-line title="图例所在的线" path="docs/reference/operations.md" lines=254:256
 @source ops-title-block title="图版的标题栏" path="docs/reference/operations.md" lines=246:254
 @source house-key title="按基线定位的图例" path="src/overview/house.typ" lines=766:770
-@source strip-key title="画条带时的图例" path="src/poster/strip.mjs" lines=208:214
-@source strip-hub title="图例里表示枢纽的线" path="src/poster/strip.mjs" lines=256:259
+@source strip-key title="画条带时的图例" path="src/poster/strip.mjs" lines=207:213
+@source strip-hub title="图例里表示枢纽的线" path="src/poster/strip.mjs" lines=255:258
 @source words-leads title="枢纽线旁的用语" path="src/locale.mjs" lines=121:121
 @source locale-unspaced title="词间不留空格的语言" path="src/locale.mjs" lines=317:324
 @source text-paragraph title="详情按段落断行" path="src/poster/text.mjs" lines=347:351
@@ -417,21 +417,26 @@ Architecture Publisher 的变更日志始于 2026 年 9 月 18 日的 0.1.0-alph
 | step-wl-uncovered | 新增未覆盖文件 | 在更晚的提交上，范围内任何认领规则都覆盖不到的文件。[](source:model-repin) | worklist-tree | wl-uncovered |
 | step-wl-citations | 引用区间 | 草稿和其中的图所引用的每个区间：不变、偏移、随文件移动、被改动触及，或消失。[](source:worklist-citation)[](source:model-repin) | worklist-tree | wl-citations |
 
-| 本作品从 6163167a 换到 b93a53e7 | 数量 |
+| 本作品从 b93a53e7 换到 da6c5cef | 数量 |
 | ------------------------------- | ---- |
-| 固定之后的提交                  | 195  |
-| 被修改的已归属文件（共 134 个） | 73   |
+| 固定之后的提交                  | 69   |
+| 被修改的已归属文件（共 166 个） | 19   |
 | 被移动的已归属文件              | 0    |
-| 被删除的已归属文件              | 6    |
-| 新增的已归属文件                | 38   |
-| 有文件被修改的组件              | 24   |
-| 被引用文件有变化的关系          | 41   |
+| 被删除的已归属文件              | 1    |
+| 新增的已归属文件                | 2    |
+| 有文件被修改的组件              | 6    |
+| 被引用文件有变化的关系          | 2    |
 | 被拒绝的认领规则或关系文件      | 0    |
-| 新增未覆盖文件                  | 1    |
+| 新增未覆盖文件                  | 0    |
 
-没有任何认领规则或关系文件被拒绝，只有一个文件不在任何认领规则之下：`src/typeface.mjs`，现已归入 `typefaces` 的认领。
+没有任何认领规则或关系文件被拒绝，也没有文件不在任何认领规则之下。0.32.0 版本改动了范围内 166 个文件中的 19 个：
 
-0.31.0 版本修改了范围内 134 个文件中的 73 个，删除了 6 个，其中包括 `src/poster/compose/composition.mjs`，新增了 38 个文件，其中 37 个归入各自所属的认领。它让所有图版共用一套网格，把卡片上的详情移到图旁的注记，按类别安排交付物的布局，并让清单记录第 11 版。
+- 删除了 `src/plates/sizes.mjs`。
+- 新增了 `src/model/statements.mjs` 与 `src/plates/carrier-words.mjs`，都归入各自所属的认领。
+- 结构页把目录画成框树，每个框上的标签是拥有其下文件的部件。
+- 打开部件页按目录归组文件，并画出引用它们的每条关系。
+- 历史页把关键节点放在一条蜿蜒的河上。
+- 变更页画出模型给出的卡片。
 
 @callout level=warning title="构建只检查引用区间是否落在文件内"
 | 更换固定的提交后，引用一旦偏移，就会指向其他文字。要把它移到新区间，并重读每个被触及的引用。[](source:model-shifted) |
