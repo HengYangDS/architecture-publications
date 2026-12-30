@@ -82,8 +82,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 487,
-          "end_line": 520,
+          "line": 501,
+          "end_line": 534,
           "label": "Receipt"
         }
       ]
@@ -105,8 +105,8 @@
       "sources": [
         {
           "path": "src/filmkit/soundtrack/assembly.py",
-          "line": 594,
-          "end_line": 610,
+          "line": 608,
+          "end_line": 624,
           "label": "Timeline"
         }
       ]
@@ -215,8 +215,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 699,
-          "end_line": 709,
+          "line": 705,
+          "end_line": 715,
           "label": "Record"
         }
       ]

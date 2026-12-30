@@ -6,7 +6,7 @@
   "title": "Film Kit",
   "question": "How does Film Kit rebuild a film's editions from its tracked sources, and what holds each step to its inputs?",
   "summary": "A pinned local voice model narrates each edition thought by thought; one soundtrack is assembled at one program level, the captions are timed, the picture is gated and rendered, and four films are packaged: a UHD master and a 1080p film, each with and without captions. Each step records the SHA-256 of what it read, and a later step refuses a record bound to other bytes.",
-  "scope": "The Film Kit engine as released at v0.55.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
+  "scope": "The Film Kit engine as released at v0.57.0: the src/filmkit package, with its Python modules, Node tools and language declarations, and the pyproject.toml and VERSION that package it.",
   "limits": [
     "A component lists only the files under the paths it claims, and a relation only the modules that make its call or run its process.",
     "A relation shows only a call or process call in the source, not runtime order. Four kinds of call are not drawn, and the web page names them: most reads of Spoken units and of Film and editions; the calls Verification and Review make across the build; Take judgment's calls into Alignment, selection; and the runs of the narration command by Auditions and edits.",
@@ -15,7 +15,7 @@
   "repository": {
     "name": "filmkit",
     "url": "https://github.com/HengYangDS/filmkit.git",
-    "revision": "d0de51dcd9108d20b4e9c8b45758b888b6f059eb"
+    "revision": "503cfe84c81d08098505942fbfd9eeb615c458f7"
   },
   "coverage": {
     "exclude": [
@@ -317,7 +317,10 @@
             "stage.json",
             "the script, timeline, assembly, soundtrack, source manifest and the edition's picture values"
           ],
-          ["picture-gates", "the composition, timeline, stylesheet, fonts and engine version"],
+          [
+            "picture-gates",
+            "the composition, timeline, the edition's picture values, stylesheet, fonts and engine version"
+          ],
           ["render receipt", "the staged document and the rendered picture"],
           [
             "film-package",
@@ -429,7 +432,7 @@
         "finds": "the film FILMKIT_ROOT names, or the nearest content/film.toml",
         "declares": "file prefix, editions, fonts, player colours, review policy, source manifest, and each edition's picture words and caption size, checked first",
         "fixes": "60 fps, 48 kHz and -16.5 LUFS, with UHD and 1080p films, captioned and not",
-        "languages": "each language's quotes and reading checks, a film naming its editions"
+        "languages": "each language's quotes and reading checks, a film naming its editions and declaring at its root a language the engine does not hold"
       },
       "files": [
         "src/filmkit/__init__.py",
@@ -465,7 +468,8 @@
         "captions": "caption terms that no caption sentence of the edition says",
         "written": "sources the engine writes whole, against its JSON form",
         "asks": "every source question at once, heavy and GPU nodes waiting for it",
-        "token": "each watched occurrence as the voice's own token reads it, refused if read otherwise unless its word says why or it was heard"
+        "token": "each watched occurrence as the voice's own token reads it, refused if read otherwise unless its word says why or it was heard",
+        "pauses": "a designed chapter pause shorter than the film's chapter_hold affords"
       },
       "files": [
         "src/filmkit/concepts.py",
@@ -630,7 +634,7 @@
         "keeps": "declared exceptions with reasons",
         "allows": "a name up to [picture.sync], else 1.5 s, early in its clause",
         "gates": "speech over a stage lit under [picture.lit] for the set time",
-        "binds": "its sources and engine version",
+        "binds": "its sources, the edition's picture values and the engine version",
         "refuses": "unmarked anchors the picture reads"
       },
       "files": [
