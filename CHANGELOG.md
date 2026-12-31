@@ -10,6 +10,13 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Data Department Work Guidelines work is re-pinned at v11.5.0 (`bd2b9588`): the model,
+  both guides, the term table and the README describe the guidelines as released there. The
+  34 shifted citations in each language move to their new ranges and the two touched ones
+  are reread: the release-cadence rule, the GitHub protected-branch push rule and the Change
+  relative-link rule enter the guide and the timeline gains the v11.5.0 event; the guide gains
+  the 11.5.0 section, and the VERSION fact in the model, left at 11.3.0 by the last re-pin,
+  now reads 11.5.0.
 - The root README names Architecture Publisher 0.32.0 as the release the works are built with
   and as the release Mise runs by name, in place of 0.31.1; all six works pass
   `archpub check --repo` under 0.32.0.

@@ -1,7 +1,7 @@
 # Data Department Work Guidelines: term renderings
 
 The renderings this work fixes before translation, used everywhere under `zh/`. In the Source column a code
-span is a path of `data-department-work-guidelines` at v11.4.0 (`83dfcf85`). Any other source is plain text:
+span is a path of `data-department-work-guidelines` at v11.5.0 (`bd2b9588`). Any other source is plain text:
 concepts.toml, with its term in parentheses, is the owner-approved concept contract of the DDWG film,
 `content/concepts.toml` of `data-department-work-guidelines-film` at v1.2.0 (`f286c43`). That contract renders
 Agent as 智能体 for this work, which takes precedence over the brief's shared rendering Agent → Agent. None of the

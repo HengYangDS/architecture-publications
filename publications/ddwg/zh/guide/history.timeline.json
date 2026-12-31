@@ -34,8 +34,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1697,
-          "end_line": 1734,
+          "line": 1712,
+          "end_line": 1749,
           "label": "4.0.0"
         }
       ]
@@ -49,8 +49,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1678,
-          "end_line": 1688,
+          "line": 1693,
+          "end_line": 1703,
           "label": "4.1.0"
         }
       ]
@@ -65,8 +65,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1631,
-          "end_line": 1651,
+          "line": 1646,
+          "end_line": 1666,
           "label": "5.0.0"
         }
       ]
@@ -80,8 +80,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1599,
-          "end_line": 1614,
+          "line": 1614,
+          "end_line": 1629,
           "label": "5.0.3"
         }
       ]
@@ -95,8 +95,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1550,
-          "end_line": 1571,
+          "line": 1565,
+          "end_line": 1586,
           "label": "5.1.0"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1413,
-          "end_line": 1437,
+          "line": 1428,
+          "end_line": 1452,
           "label": "7.0.0"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1397,
-          "end_line": 1411,
+          "line": 1412,
+          "end_line": 1426,
           "label": "7.0.1"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1341,
-          "end_line": 1370,
+          "line": 1356,
+          "end_line": 1385,
           "label": "7.0.4"
         }
       ]
@@ -156,8 +156,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1308,
-          "end_line": 1315,
+          "line": 1323,
+          "end_line": 1330,
           "label": "7.0.6"
         }
       ]
@@ -171,8 +171,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1183,
-          "end_line": 1248,
+          "line": 1198,
+          "end_line": 1263,
           "label": "7.0.12"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1017,
-          "end_line": 1181,
+          "line": 1032,
+          "end_line": 1196,
           "label": "8.0.0"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 952,
-          "end_line": 1015,
+          "line": 967,
+          "end_line": 1030,
           "label": "9.0.0"
         }
       ]
@@ -218,8 +218,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 927,
-          "end_line": 950,
+          "line": 942,
+          "end_line": 965,
           "label": "9.1.0"
         }
       ]
@@ -233,8 +233,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 901,
-          "end_line": 913,
+          "line": 916,
+          "end_line": 928,
           "label": "9.3.0"
         }
       ]
@@ -249,8 +249,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 871,
-          "end_line": 899,
+          "line": 886,
+          "end_line": 914,
           "label": "10.0.0"
         }
       ]
@@ -264,8 +264,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 826,
-          "end_line": 834,
+          "line": 841,
+          "end_line": 849,
           "label": "10.1.0"
         }
       ]
@@ -279,8 +279,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 782,
-          "end_line": 792,
+          "line": 797,
+          "end_line": 807,
           "label": "10.2.0"
         }
       ]
@@ -294,8 +294,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 756,
-          "end_line": 780,
+          "line": 771,
+          "end_line": 795,
           "label": "10.3.0"
         }
       ]
@@ -310,8 +310,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 346,
-          "end_line": 385,
+          "line": 361,
+          "end_line": 400,
           "label": "11.0.0"
         }
       ]
@@ -326,8 +326,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 255,
-          "end_line": 344,
+          "line": 270,
+          "end_line": 359,
           "label": "11.1.0"
         }
       ]
@@ -342,8 +342,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 184,
-          "end_line": 253,
+          "line": 199,
+          "end_line": 268,
           "label": "11.2.0"
         }
       ]
@@ -358,8 +358,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 44,
-          "end_line": 182,
+          "line": 59,
+          "end_line": 197,
           "label": "11.3.0"
         }
       ]
@@ -374,9 +374,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 43,
+          "line": 30,
+          "end_line": 58,
           "label": "11.4.0"
+        }
+      ]
+    },
+    {
+      "id": "v1150",
+      "at": "2026-12-31T11:54:49+08:00",
+      "lane": "repository",
+      "kind": "change",
+      "title": "v11.5.0 写明版本节奏、受保护分支推送与重读 Forge 查询",
+      "detail": "发布指南写明部门负责人要求或引用项目需要只有签名 tag 才能承载的变动时切版本，期间 Change 直接落 dev。GitHub 的受保护分支要等所需检查通过才接受推送，没有运行记录的提交要先发布 proposal ref；落地指南写明没得到回答的 Forge 查询要重读；openspec/config.yaml 写明 Change 自身的相对链接从归档前的目录解析。消费者记录把 architecture-publications 记为 v11.4.0 并移除 ddwg-film；请求记录把 Request 23 和 24 记为已发出并已答复。",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 28,
+          "label": "11.5.0"
         }
       ]
     }

@@ -7,7 +7,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
 - [Passing checks do not show adoption](block:p-open): the evidence-bounded use claim bounds what a passing check or route proves.[](source:map-maintain)
 
-@answer scope="DDWG v11.4.0 · commit 83dfcf85 · its documents, specs and configuration"
+@answer scope="DDWG v11.5.0 · commit bd2b9588 · its documents, specs and configuration"
 @meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:18
@@ -40,11 +40,12 @@ The guidelines are a documentation repository that members and Agents read witho
 @source dr4-decision title="DR-0004: the official lifecycle" path="docs/decisions/dr-0004-official-lifecycle.md" lines=22:36
 @source dr5-decision title="DR-0005: close on delivered scope" path="docs/decisions/dr-0005-change-closure-scope.md" lines=29:34
 @source dr5-alternatives title="DR-0005: rejected alternatives" path="docs/decisions/dr-0005-change-closure-scope.md" lines=36:44
-@source gov-tasks title="How a task leaves a Change" path="openspec/config.yaml" lines=52:60
+@source gov-tasks title="How a task leaves a Change" path="openspec/config.yaml" lines=55:63
+@source gov-links title="A Change's own relative links" path="openspec/config.yaml" lines=27:29
 @source dr7-decision title="DR-0007: the topics are the normative text" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="The official Change and what ETHOS owns" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="What ETHOS owns" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="Archive the Change" path="docs/guides/land-and-publish.md" lines=72:81
+@source gov-archive title="Archive the Change" path="docs/guides/land-and-publish.md" lines=74:83
 @source gov-planes title="Two publication planes" path="docs/decisions/dr-0004-official-lifecycle.md" lines=44:46
 @source gov-peers title="Each Forge's own evidence" path="openspec/specs/publication/spec.md" lines=34:42
 @source gov-version title="Citations name a signed release tag" path="openspec/specs/publication/spec.md" lines=81:89
@@ -55,11 +56,12 @@ The guidelines are a documentation repository that members and Agents read witho
 @source contrib-check title="What check runs" path="CONTRIBUTING.md" lines=90:95
 @source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=94:95
 @source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=20:39
-@source contrib-prepare title="Prepare the edition" path="docs/guides/publish-a-release.md" lines=20:22
+@source contrib-prepare title="Prepare the edition" path="docs/guides/publish-a-release.md" lines=22:24
+@source contrib-cadence title="When to cut an edition" path="docs/guides/publish-a-release.md" lines=10:14
 @source contrib-prove title="Prove, land and publish" path="docs/guides/land-and-publish.md" lines=15:35
-@source contrib-cut title="Cut and tag the release" path="docs/guides/publish-a-release.md" lines=25:39
-@source contrib-publish title="Create the Release" path="docs/guides/publish-a-release.md" lines=40:49
-@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=50:66
+@source contrib-cut title="Cut and tag the release" path="docs/guides/publish-a-release.md" lines=27:45
+@source contrib-publish title="Create the Release" path="docs/guides/publish-a-release.md" lines=46:55
+@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=56:72
 @source change-record title="A change's intent" path="CONTRIBUTING.md" lines=12:14
 @source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=43:47
 @source specs-index title="Where a promise lives" path="CONTRIBUTING.md" lines=12:13
@@ -82,12 +84,13 @@ The guidelines are a documentation repository that members and Agents read witho
 @source skill-readme title="The optional Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="Earlier editions had no release tags" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1697:1734
-@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=346:385
-@source changelog-1140 title="The 11.4.0 release" path="CHANGELOG.md" lines=15:43
-@source changelog-1130 title="The 11.3.0 release" path="CHANGELOG.md" lines=44:182
-@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=184:253
-@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=255:344
+@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1712:1749
+@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=361:400
+@source changelog-1150 title="The 11.5.0 release" path="CHANGELOG.md" lines=15:28
+@source changelog-1140 title="The 11.4.0 release" path="CHANGELOG.md" lines=30:58
+@source changelog-1130 title="The 11.3.0 release" path="CHANGELOG.md" lines=59:197
+@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=199:268
+@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=270:359
 
 ## Who reads the guidelines, and where do they start? {#p-readers}
 
@@ -200,6 +203,8 @@ Installed ETHOS owns attribution, the lane lease, admission, proof, acceptance a
 | step-ch-archive | Official Change | Acceptance into dev does not close delivery; the archive commit needs its own signature, proof and publication.[](source:gov-archive) | change-flow | ch-change |
 | step-ch-forge | Selected Forge | Each peer is published and verified independently; one peer's result proves nothing about the other.[](source:gov-peers) | change-flow | ch-forge |
 
+A relative link in a Change's own files resolves from `openspec/changes/<id>/` before archive and one directory deeper after it. The author writes `../../../` to reach the repository root and archive rewrites the depth.[](source:gov-links)
+
 ## What do the checks read? {#p-checks}
 
 The repository has no package, test or check command of its own; installed ETHOS runs every check.[](source:contrib-check)[](source:gov-no-code)
@@ -220,7 +225,7 @@ Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 
 ## How is a release published on two Forges? {#p-release}
 
-`VERSION` holds the one release identity, which the charter links to, and only the signed tag identifies the exact released content.[](source:gov-version)[](source:charter-version)[](source:version-file)
+`VERSION` holds the one release identity, which the charter links to, and only the signed tag identifies the exact released content.[](source:gov-version)[](source:charter-version)[](source:version-file) An edition is cut when the department head asks for one, or when a citing project needs a change only a signed release tag can carry. Changes land on `dev` between editions.[](source:contrib-cadence)
 
 @workflow id=release-flow title="One release on one selected Forge"
 | rl-prepare | Prepare the release | backend |
@@ -236,7 +241,7 @@ Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 @steps id=release-steps
 | step-rl-prepare | Prepare the release | Update `VERSION` under the official Change and keep notes under Unreleased, with no date before the cut.[](source:contrib-prepare) | release-flow | rl-prepare |
 | step-rl-prove | Prove and accept | Prove the exact commit and land it; archive only when every declared obligation has evidence.[](source:contrib-prove)[](source:gov-archive) | release-flow | rl-prove |
-| step-rl-cut | Cut and tag | Date the section, prove again, and after the selected Forge's source jobs pass, sign the annotated tag through `ethos land --release`.[](source:contrib-cut) | release-flow | rl-cut |
+| step-rl-cut | Cut and tag | Date the section, prove again, and after the selected Forge's source jobs pass, sign the annotated tag through `ethos land --release`. GitHub's protected branches accept a push only after the required check passes, so a head with no run there needs a proposal ref first.[](source:contrib-cut) | release-flow | rl-cut |
 | step-rl-publish | Create the Release | The notes open with a `History:` line linking the comparison, the Release carries a title, and no download is attached.[](source:contrib-publish) | release-flow | rl-publish |
 | step-rl-verify | Verify the release | Check that Forge's refs, Release and source jobs at the tag; keep the other peer's delivery open until its own checks pass.[](source:contrib-verify) | release-flow | rl-verify |
 
@@ -260,7 +265,7 @@ A task that leaves keeps its line, number and nesting without a checkbox, marked
 
 ## How did the guidelines get here? {#p-history}
 
-Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-three releases that changed what members, Agents or maintainers read. The latest release, v11.4.0 of 2026-12-30, is the last of them.[](source:changelog-1140)
+Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-four releases that changed what members, Agents or maintainers read. The latest release, v11.5.0 of 2026-12-31, is the last of them.[](source:changelog-1150)
 
 @diagram timeline id=history source=history.timeline.json title="How the guidelines got here"
 

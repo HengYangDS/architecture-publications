@@ -7,7 +7,7 @@
 - [改动先准入，后写入](block:p-change)：先选定一项正式变更，拿到自己的工作通道，再让确切路径通过准入。[](source:agents-change)
 - [检查通过不说明已被采用](block:p-open)：采用声明以证据为界，检查或路线能证明什么由它划定。[](source:map-maintain)
 
-@answer scope="DDWG v11.4.0 · 提交 83dfcf85 · 文档、规格和配置"
+@answer scope="DDWG v11.5.0 · 提交 bd2b9588 · 文档、规格和配置"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:18
@@ -40,11 +40,12 @@
 @source dr4-decision title="DR-0004：正式变更的生命周期" path="docs/decisions/dr-0004-official-lifecycle.md" lines=22:36
 @source dr5-decision title="DR-0005：按已交付范围关闭" path="docs/decisions/dr-0005-change-closure-scope.md" lines=29:34
 @source dr5-alternatives title="DR-0005：被否决的备选方案" path="docs/decisions/dr-0005-change-closure-scope.md" lines=36:44
-@source gov-tasks title="任务怎样离开变更" path="openspec/config.yaml" lines=52:60
+@source gov-tasks title="任务怎样离开变更" path="openspec/config.yaml" lines=55:63
+@source gov-links title="变更自身的相对链接" path="openspec/config.yaml" lines=27:29
 @source dr7-decision title="DR-0007：主题就是规范文本" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="正式变更与 ETHOS 的职责" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="ETHOS 管什么" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="归档变更" path="docs/guides/land-and-publish.md" lines=72:81
+@source gov-archive title="归档变更" path="docs/guides/land-and-publish.md" lines=74:83
 @source gov-planes title="两个发布层面" path="docs/decisions/dr-0004-official-lifecycle.md" lines=44:46
 @source gov-peers title="每个平台各自的证据" path="openspec/specs/publication/spec.md" lines=34:42
 @source gov-version title="引用只认签名发布标签" path="openspec/specs/publication/spec.md" lines=81:89
@@ -55,11 +56,12 @@
 @source contrib-check title="检查跑什么" path="CONTRIBUTING.md" lines=90:95
 @source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=94:95
 @source contrib-supply title="准备好 ETHOS" path="CONTRIBUTING.md" lines=20:39
-@source contrib-prepare title="准备版本" path="docs/guides/publish-a-release.md" lines=20:22
+@source contrib-prepare title="准备版本" path="docs/guides/publish-a-release.md" lines=22:24
+@source contrib-cadence title="何时切一个版本" path="docs/guides/publish-a-release.md" lines=10:14
 @source contrib-prove title="核验、落地与发布" path="docs/guides/land-and-publish.md" lines=15:35
-@source contrib-cut title="定版并打标签" path="docs/guides/publish-a-release.md" lines=25:39
-@source contrib-publish title="创建发行版" path="docs/guides/publish-a-release.md" lines=40:49
-@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=50:66
+@source contrib-cut title="定版并打标签" path="docs/guides/publish-a-release.md" lines=27:45
+@source contrib-publish title="创建发行版" path="docs/guides/publish-a-release.md" lines=46:55
+@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=56:72
 @source change-record title="一项变更的意图" path="CONTRIBUTING.md" lines=12:14
 @source change-admission title="写入之前先准入" path="CONTRIBUTING.md" lines=43:47
 @source specs-index title="承诺写在哪里" path="CONTRIBUTING.md" lines=12:13
@@ -82,12 +84,13 @@
 @source skill-readme title="可选的 Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="更早的版本没有发布标签" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1697:1734
-@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=346:385
-@source changelog-1140 title="11.4.0 的发布" path="CHANGELOG.md" lines=15:43
-@source changelog-1130 title="11.3.0 的发布" path="CHANGELOG.md" lines=44:182
-@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=184:253
-@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=255:344
+@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1712:1749
+@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=361:400
+@source changelog-1150 title="11.5.0 的发布" path="CHANGELOG.md" lines=15:28
+@source changelog-1140 title="11.4.0 的发布" path="CHANGELOG.md" lines=30:58
+@source changelog-1130 title="11.3.0 的发布" path="CHANGELOG.md" lines=59:197
+@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=199:268
+@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=270:359
 
 ## 谁读这份指南，从哪里开始？ {#p-readers}
 
@@ -200,6 +203,8 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 | step-ch-archive | 正式变更 | 验收进入 dev，交付并没有结束；归档提交还要有自己的签名、核验和发布。[](source:gov-archive) | change-flow | ch-change |
 | step-ch-forge | 所选平台 | 每个平台各自发布，发布后各自核验；一个平台的结果，证明不了另一个平台的任何事。[](source:gov-peers) | change-flow | ch-forge |
 
+变更自身的相对链接在归档前从 `openspec/changes/<id>/` 解析，归档后从深一层的目录解析。要指向仓库根目录就写 `../../../`，归档时由流程改写层级。[](source:gov-links)
+
 ## 各项检查读什么？ {#p-checks}
 
 仓库没有自己的软件包、测试或检查命令；每项检查都由已安装的 ETHOS 运行。[](source:contrib-check)[](source:gov-no-code)
@@ -220,7 +225,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 
 ## 一个版本怎样在两个平台上发布？ {#p-release}
 
-`VERSION` 记着唯一的发布标识，章程也链接到它；发布的确切内容，只有签名标签能认定。[](source:gov-version)[](source:charter-version)[](source:version-file)
+`VERSION` 记着唯一的发布标识，章程也链接到它；发布的确切内容，只有签名标签能认定。[](source:gov-version)[](source:charter-version)[](source:version-file) 部门负责人提出时，或引用这些指南的项目需要只有签名发布标签才能承载的变动时，就切一个版本。两版之间，变更直接落在 `dev` 上。[](source:contrib-cadence)
 
 @workflow id=release-flow title="一个版本，发布到选定的平台"
 | rl-prepare | 准备版本 | backend |
@@ -236,7 +241,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 @steps id=release-steps
 | step-rl-prepare | 准备版本 | 在正式变更里更新 `VERSION`，说明写在 Unreleased 一节，定版之前不写日期。[](source:contrib-prepare) | release-flow | rl-prepare |
 | step-rl-prove | 核验并验收 | 核验确切的提交并落地；每项已声明义务都有证据，才能归档。[](source:contrib-prove)[](source:gov-archive) | release-flow | rl-prove |
-| step-rl-cut | 定版并打标签 | 给这一节写上日期，再核验一次；所选平台的源文件作业通过后，用 `ethos land --release` 为带签名的标签签名。[](source:contrib-cut) | release-flow | rl-cut |
+| step-rl-cut | 定版并打标签 | 给这一节写上日期，再核验一次；所选平台的源文件作业通过后，用 `ethos land --release` 为带签名的标签签名。GitHub 的受保护分支要等所需检查通过才接受推送，所以在这个平台上还没有运行记录的提交，要先发布 proposal ref。[](source:contrib-cut) | release-flow | rl-cut |
 | step-rl-publish | 创建发行版 | 发布说明以一行 `History:` 链接版本对比开头，发行版写明标题，也不附带下载文件。[](source:contrib-publish) | release-flow | rl-publish |
 | step-rl-verify | 核验已发布的版本 | 核对这个标签在该平台上的 Git 引用、发行版和源文件作业；另一个平台的交付先不结，等它自己的检查通过。[](source:contrib-verify) | release-flow | rl-verify |
 
@@ -260,7 +265,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 
 ## 这套指南怎样走到今天？ {#p-history}
 
-正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十三个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.4.0 于 2026 年 12 月 30 日发布，也是其中最后一个。[](source:changelog-1140)
+正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十四个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.5.0 于 2026 年 12 月 31 日发布，也是其中最后一个。[](source:changelog-1150)
 
 @diagram timeline id=history source=history.timeline.json title="这套指南怎样走到今天"
 
