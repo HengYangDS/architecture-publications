@@ -10,6 +10,9 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The root README names Architecture Publisher 0.32.0 as the release the works are built with
+  and as the release Mise runs by name, in place of 0.31.1; all six works pass
+  `archpub check --repo` under 0.32.0.
 - The Data Department Work Guidelines work is re-pinned at v11.4.0 (`83dfcf85`): the model,
   both guides, the term table and the README describe the guidelines as released there, with
   the eight policy topics under `docs/governance/`, the consumer and ETHOS request records
