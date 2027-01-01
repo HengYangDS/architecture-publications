@@ -7,7 +7,7 @@ The guidelines are a documentation repository that members and Agents read witho
 - [A change is admitted before it is written](block:p-change): a selected Change, an owned lane and exact-path admission come first.[](source:agents-change)
 - [Passing checks do not show adoption](block:p-open): the evidence-bounded use claim bounds what a passing check or route proves.[](source:map-maintain)
 
-@answer scope="DDWG v11.5.0 · commit bd2b9588 · its documents, specs and configuration"
+@answer scope="DDWG v11.6.0 · commit 4fadfb5d · its documents, specs and configuration"
 @meta locale=en style=editorial feedback_links=false
 @source readme-start title="Start with your work question" path="README.md" lines=8:10
 @source readme-repo title="A documentation repository" path="README.md" lines=15:18
@@ -26,8 +26,8 @@ The guidelines are a documentation repository that members and Agents read witho
 @source charter-risk title="Form follows risk" path="docs/governance/charter.md" lines=152:160
 @source charter-review title="Independent review" path="docs/governance/charter.md" lines=162:167
 @source charter-version title="Guideline stewardship" path="docs/governance/charter.md" lines=212:220
-@source decide-record title="Record the choice and next action" path="docs/governance/decide.md" lines=158:167
-@source decide-act title="Once action begins" path="docs/governance/decide.md" lines=181:183
+@source decide-record title="Record the choice and next action" path="docs/governance/decide.md" lines=157:166
+@source decide-act title="Once action begins" path="docs/governance/decide.md" lines=180:182
 @source deliver-loop title="The working loop" path="docs/governance/deliver.md" lines=77:90
 @source deliver-states title="Report the state reached" path="docs/governance/deliver.md" lines=92:110
 @source deliver-urgent title="Emergencies and exceptions" path="docs/governance/deliver.md" lines=131:138
@@ -45,23 +45,25 @@ The guidelines are a documentation repository that members and Agents read witho
 @source dr7-decision title="DR-0007: the topics are the normative text" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="The official Change and what ETHOS owns" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="What ETHOS owns" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="Archive the Change" path="docs/guides/land-and-publish.md" lines=74:83
+@source gov-archive title="Archive the Change" path="docs/guides/land-and-publish.md" lines=95:106
 @source gov-planes title="Two publication planes" path="docs/decisions/dr-0004-official-lifecycle.md" lines=44:46
 @source gov-peers title="Each Forge's own evidence" path="openspec/specs/publication/spec.md" lines=34:42
 @source gov-version title="Citations name a signed release tag" path="openspec/specs/publication/spec.md" lines=81:89
-@source gov-checks title="The check command and the gate registry" path="CONTRIBUTING.md" lines=90:106
+@source gov-checks title="The check command and the gate registry" path="CONTRIBUTING.md" lines=90:109
 @source gov-no-code title="Repository code serves only a duty no installed check owns" path="openspec/specs/verification/spec.md" lines=47:59
 @source contrib-audience title="Who Contributing is for" path="CONTRIBUTING.md" lines=3:8
 @source contrib-owners title="One owner for every statement" path="CONTRIBUTING.md" lines=10:18
-@source contrib-check title="What check runs" path="CONTRIBUTING.md" lines=90:95
-@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=94:95
+@source contrib-check title="What check runs" path="CONTRIBUTING.md" lines=90:96
+@source contrib-spelling title="The spelling increment" path="CONTRIBUTING.md" lines=94:96
 @source contrib-supply title="Make ETHOS available" path="CONTRIBUTING.md" lines=20:39
 @source contrib-prepare title="Prepare the edition" path="docs/guides/publish-a-release.md" lines=22:24
 @source contrib-cadence title="When to cut an edition" path="docs/guides/publish-a-release.md" lines=10:14
-@source contrib-prove title="Prove, land and publish" path="docs/guides/land-and-publish.md" lines=15:35
-@source contrib-cut title="Cut and tag the release" path="docs/guides/publish-a-release.md" lines=27:45
-@source contrib-publish title="Create the Release" path="docs/guides/publish-a-release.md" lines=46:55
-@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=56:72
+@source contrib-prove title="Prove, land and publish" path="docs/guides/land-and-publish.md" lines=15:30
+@source contrib-cut title="Cut and tag the release" path="docs/guides/publish-a-release.md" lines=27:46
+@source contrib-publish title="Create the Release" path="docs/guides/publish-a-release.md" lines=47:56
+@source contrib-verify title="Verify the release" path="docs/guides/publish-a-release.md" lines=57:74
+@source contrib-observe title="Observe each Forge's run" path="docs/guides/land-and-publish.md" lines=59:77
+@source contrib-retire title="Retire the proposal ref" path="docs/guides/land-and-publish.md" lines=79:93
 @source change-record title="A change's intent" path="CONTRIBUTING.md" lines=12:14
 @source change-admission title="Admission before a write" path="CONTRIBUTING.md" lines=43:47
 @source specs-index title="Where a promise lives" path="CONTRIBUTING.md" lines=12:13
@@ -76,7 +78,7 @@ The guidelines are a documentation repository that members and Agents read witho
 @source profile-sources title="The normative sources" path=".ethos/profile.toml" lines=5:14
 @source release-peers title="The release declaration" path=".ethos/release.toml" lines=1:22
 @source mise-supply title="The locked ETHOS supply" path=".config/mise/config.toml" lines=3:8
-@source gates-registry title="The proof sets" path="system/gates.toml" lines=5:12
+@source gates-registry title="The proof sets" path="system/gates.toml" lines=5:13
 @source ci-projection title="Generated pipelines" path=".config/checks/ci-projection/policy.toml" lines=1:16
 @source ci-platform title="One platform, ARM macOS" path=".config/ci/verification.toml" lines=9:13
 @source github-job title="The GitHub job" path=".github/workflows/ci.yml" lines=36:43
@@ -84,13 +86,14 @@ The guidelines are a documentation repository that members and Agents read witho
 @source skill-readme title="The optional Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="Earlier editions had no release tags" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1712:1749
-@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=361:400
-@source changelog-1150 title="The 11.5.0 release" path="CHANGELOG.md" lines=15:28
-@source changelog-1140 title="The 11.4.0 release" path="CHANGELOG.md" lines=30:58
-@source changelog-1130 title="The 11.3.0 release" path="CHANGELOG.md" lines=59:197
-@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=199:268
-@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=270:359
+@source changelog-400 title="The 4.0.0 release" path="CHANGELOG.md" lines=1733:1770
+@source changelog-1100 title="The 11.0.0 release" path="CHANGELOG.md" lines=382:421
+@source changelog-1160 title="The 11.6.0 release" path="CHANGELOG.md" lines=15:34
+@source changelog-1150 title="The 11.5.0 release" path="CHANGELOG.md" lines=36:49
+@source changelog-1140 title="The 11.4.0 release" path="CHANGELOG.md" lines=51:79
+@source changelog-1130 title="The 11.3.0 release" path="CHANGELOG.md" lines=80:218
+@source changelog-1120 title="The 11.2.0 release" path="CHANGELOG.md" lines=220:289
+@source changelog-1110 title="The 11.1.0 release" path="CHANGELOG.md" lines=291:380
 
 ## Who reads the guidelines, and where do they start? {#p-readers}
 
@@ -203,7 +206,7 @@ Installed ETHOS owns attribution, the lane lease, admission, proof, acceptance a
 | step-ch-archive | Official Change | Acceptance into dev does not close delivery; the archive commit needs its own signature, proof and publication.[](source:gov-archive) | change-flow | ch-change |
 | step-ch-forge | Selected Forge | Each peer is published and verified independently; one peer's result proves nothing about the other.[](source:gov-peers) | change-flow | ch-forge |
 
-A relative link in a Change's own files resolves from `openspec/changes/<id>/` before archive and one directory deeper after it. The author writes `../../../` to reach the repository root and archive rewrites the depth.[](source:gov-links)
+A relative link in a Change's own files resolves from `openspec/changes/<id>/` before archive and one directory deeper after it. The author writes `../../../` to reach the repository root and archive rewrites the depth.[](source:gov-links) Each step's evidence is written to the main checkout's `build/evidence/<Change>/` and stays while its Change is the current evidence owner.[](source:contrib-prove)
 
 ## What do the checks read? {#p-checks}
 
@@ -220,6 +223,8 @@ The repository has no package, test or check command of its own; installed ETHOS
 | Generated CI                   | The verification parameters and runner declarations      |
 
 The gate registry declares which of these the full graph runs and which waits for a release, and Contributing names `mise run check` as the one command.[](source:gates-registry)[](source:gov-checks) Mise installs the one locked ETHOS release, which supplies its own Node, formatters and prose and link tools.[](source:mise-supply)[](source:contrib-supply) The common model generates both Forges' pipelines from the parameters, and every hosted job runs the same full graph.[](source:ci-projection)[](source:github-job)
+
+When a Change moves the locked ETHOS release, it runs `ethos status --json` on the lane and records the paradigm gaps it names. It also proves external links once, repairs every paradigm gap, and checks the `skills` gate's hold.[](source:gov-checks)
 
 Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 
@@ -250,6 +255,8 @@ Both Forges run CI on one platform, ARM macOS.[](source:ci-platform)
 | GitHub | An independent repository and CI/CD plane[](source:gov-planes) |
 | Per peer | Release acceptance rests on that peer's own evidence, not a two-Forge transaction[](source:gov-peers) |
 | Declared | The release declaration binds both peers and the accepted fast-forward mirror[](source:release-peers) |
+| Unacquired run | A GitHub run no hosted runner took reads `unacquired` with gap `hosted_run_unacquired`, an open state, and is rerun once.[](source:contrib-observe) |
+| Per-peer retirement | A peer whose preview stays unreadable is retired alone with `ethos publish --retire --peer PEER`; its failure holds only its own ref.[](source:contrib-retire) |
 
 ## Why one official Change, and when does it close? {#p-decisions}
 
@@ -265,7 +272,7 @@ A task that leaves keeps its line, number and nesting without a checkbox, marked
 
 ## How did the guidelines get here? {#p-history}
 
-Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-four releases that changed what members, Agents or maintainers read. The latest release, v11.5.0 of 2026-12-31, is the last of them.[](source:changelog-1150)
+Versioned releases begin with v4.0.0 on 2026-09-26; earlier branch editions had no release tags.[](source:changelog-intro)[](source:changelog-400) The timeline picks twenty-five releases that changed what members, Agents or maintainers read. The latest release, v11.6.0 of 2027-01-01, is the last of them.[](source:changelog-1160)
 
 @diagram timeline id=history source=history.timeline.json title="How the guidelines got here"
 

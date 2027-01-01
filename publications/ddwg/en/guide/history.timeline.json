@@ -34,8 +34,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1712,
-          "end_line": 1749,
+          "line": 1733,
+          "end_line": 1770,
           "label": "4.0.0"
         }
       ]
@@ -49,8 +49,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1693,
-          "end_line": 1703,
+          "line": 1714,
+          "end_line": 1724,
           "label": "4.1.0"
         }
       ]
@@ -65,8 +65,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1646,
-          "end_line": 1666,
+          "line": 1667,
+          "end_line": 1687,
           "label": "5.0.0"
         }
       ]
@@ -80,8 +80,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1614,
-          "end_line": 1629,
+          "line": 1635,
+          "end_line": 1650,
           "label": "5.0.3"
         }
       ]
@@ -95,8 +95,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1565,
-          "end_line": 1586,
+          "line": 1586,
+          "end_line": 1607,
           "label": "5.1.0"
         }
       ]
@@ -111,8 +111,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1428,
-          "end_line": 1452,
+          "line": 1449,
+          "end_line": 1473,
           "label": "7.0.0"
         }
       ]
@@ -126,8 +126,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1412,
-          "end_line": 1426,
+          "line": 1433,
+          "end_line": 1447,
           "label": "7.0.1"
         }
       ]
@@ -141,8 +141,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1356,
-          "end_line": 1385,
+          "line": 1377,
+          "end_line": 1406,
           "label": "7.0.4"
         }
       ]
@@ -156,8 +156,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1323,
-          "end_line": 1330,
+          "line": 1344,
+          "end_line": 1351,
           "label": "7.0.6"
         }
       ]
@@ -171,8 +171,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1198,
-          "end_line": 1263,
+          "line": 1219,
+          "end_line": 1284,
           "label": "7.0.12"
         }
       ]
@@ -187,8 +187,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 1032,
-          "end_line": 1196,
+          "line": 1053,
+          "end_line": 1217,
           "label": "8.0.0"
         }
       ]
@@ -203,8 +203,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 967,
-          "end_line": 1030,
+          "line": 988,
+          "end_line": 1051,
           "label": "9.0.0"
         }
       ]
@@ -218,8 +218,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 942,
-          "end_line": 965,
+          "line": 963,
+          "end_line": 986,
           "label": "9.1.0"
         }
       ]
@@ -233,8 +233,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 916,
-          "end_line": 928,
+          "line": 937,
+          "end_line": 949,
           "label": "9.3.0"
         }
       ]
@@ -249,8 +249,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 886,
-          "end_line": 914,
+          "line": 907,
+          "end_line": 935,
           "label": "10.0.0"
         }
       ]
@@ -264,8 +264,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 841,
-          "end_line": 849,
+          "line": 862,
+          "end_line": 870,
           "label": "10.1.0"
         }
       ]
@@ -279,8 +279,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 797,
-          "end_line": 807,
+          "line": 818,
+          "end_line": 828,
           "label": "10.2.0"
         }
       ]
@@ -294,8 +294,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 771,
-          "end_line": 795,
+          "line": 792,
+          "end_line": 816,
           "label": "10.3.0"
         }
       ]
@@ -310,8 +310,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 361,
-          "end_line": 400,
+          "line": 382,
+          "end_line": 421,
           "label": "11.0.0"
         }
       ]
@@ -326,8 +326,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 270,
-          "end_line": 359,
+          "line": 291,
+          "end_line": 380,
           "label": "11.1.0"
         }
       ]
@@ -342,8 +342,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 199,
-          "end_line": 268,
+          "line": 220,
+          "end_line": 289,
           "label": "11.2.0"
         }
       ]
@@ -358,8 +358,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 59,
-          "end_line": 197,
+          "line": 80,
+          "end_line": 218,
           "label": "11.3.0"
         }
       ]
@@ -374,8 +374,8 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 30,
-          "end_line": 58,
+          "line": 51,
+          "end_line": 79,
           "label": "11.4.0"
         }
       ]
@@ -390,9 +390,25 @@
       "sources": [
         {
           "path": "CHANGELOG.md",
-          "line": 15,
-          "end_line": 28,
+          "line": 36,
+          "end_line": 49,
           "label": "11.5.0"
+        }
+      ]
+    },
+    {
+      "id": "v1160",
+      "at": "2027-01-01T18:16:53+08:00",
+      "lane": "repository",
+      "kind": "change",
+      "title": "v11.6.0 Guides restated as sections, per-peer retire, unacquired runs and interim holds",
+      "detail": "The land, runner and download-retirement guides state each step as a section and the release guide cites them by anchor. The land guide states that ethos publish --retire --peer PEER retires one peer's proposal ref alone, that a GitHub run no hosted runner took reads unacquired with gap hosted_run_unacquired, and how long build/evidence/ stays. Contributing adds an ethos status --json reading to the ETHOS release steps and points the spelling increment and the skills gate to one table of interim holds in the request register, which records Requests 25 to 27 as answered.",
+      "sources": [
+        {
+          "path": "CHANGELOG.md",
+          "line": 15,
+          "end_line": 34,
+          "label": "11.6.0"
         }
       ]
     }

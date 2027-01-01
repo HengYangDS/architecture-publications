@@ -7,7 +7,7 @@
 - [改动先准入，后写入](block:p-change)：先选定一项正式变更，拿到自己的工作通道，再让确切路径通过准入。[](source:agents-change)
 - [检查通过不说明已被采用](block:p-open)：采用声明以证据为界，检查或路线能证明什么由它划定。[](source:map-maintain)
 
-@answer scope="DDWG v11.5.0 · 提交 bd2b9588 · 文档、规格和配置"
+@answer scope="DDWG v11.6.0 · 提交 4fadfb5d · 文档、规格和配置"
 @meta locale=zh-CN style=editorial feedback_links=false
 @source readme-start title="从工作问题开始" path="README.md" lines=8:10
 @source readme-repo title="文档仓库" path="README.md" lines=15:18
@@ -26,8 +26,8 @@
 @source charter-risk title="形式随风险而定" path="docs/governance/charter.md" lines=152:160
 @source charter-review title="独立评审" path="docs/governance/charter.md" lines=162:167
 @source charter-version title="指南的管理" path="docs/governance/charter.md" lines=212:220
-@source decide-record title="记下选择和下一步行动" path="docs/governance/decide.md" lines=158:167
-@source decide-act title="行动开始之后" path="docs/governance/decide.md" lines=181:183
+@source decide-record title="记下选择和下一步行动" path="docs/governance/decide.md" lines=157:166
+@source decide-act title="行动开始之后" path="docs/governance/decide.md" lines=180:182
 @source deliver-loop title="工作循环" path="docs/governance/deliver.md" lines=77:90
 @source deliver-states title="报告达到的状态" path="docs/governance/deliver.md" lines=92:110
 @source deliver-urgent title="紧急情况与例外" path="docs/governance/deliver.md" lines=131:138
@@ -45,23 +45,25 @@
 @source dr7-decision title="DR-0007：主题就是规范文本" path="docs/decisions/dr-0007-topics-are-the-normative-text.md" lines=28:34
 @source gov-change title="正式变更与 ETHOS 的职责" path="openspec/config.yaml" lines=3:6
 @source gov-authority title="ETHOS 管什么" path="openspec/config.yaml" lines=4:5
-@source gov-archive title="归档变更" path="docs/guides/land-and-publish.md" lines=74:83
+@source gov-archive title="归档变更" path="docs/guides/land-and-publish.md" lines=95:106
 @source gov-planes title="两个发布层面" path="docs/decisions/dr-0004-official-lifecycle.md" lines=44:46
 @source gov-peers title="每个平台各自的证据" path="openspec/specs/publication/spec.md" lines=34:42
 @source gov-version title="引用只认签名发布标签" path="openspec/specs/publication/spec.md" lines=81:89
-@source gov-checks title="检查命令与门禁登记表" path="CONTRIBUTING.md" lines=90:106
+@source gov-checks title="检查命令与门禁登记表" path="CONTRIBUTING.md" lines=90:109
 @source gov-no-code title="仓库代码只承担没有已安装检查负责的职责" path="openspec/specs/verification/spec.md" lines=47:59
 @source contrib-audience title="贡献指南写给谁" path="CONTRIBUTING.md" lines=3:8
 @source contrib-owners title="每条说法只有一个负责人" path="CONTRIBUTING.md" lines=10:18
-@source contrib-check title="检查跑什么" path="CONTRIBUTING.md" lines=90:95
-@source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=94:95
+@source contrib-check title="检查跑什么" path="CONTRIBUTING.md" lines=90:96
+@source contrib-spelling title="拼写增量" path="CONTRIBUTING.md" lines=94:96
 @source contrib-supply title="准备好 ETHOS" path="CONTRIBUTING.md" lines=20:39
 @source contrib-prepare title="准备版本" path="docs/guides/publish-a-release.md" lines=22:24
 @source contrib-cadence title="何时切一个版本" path="docs/guides/publish-a-release.md" lines=10:14
-@source contrib-prove title="核验、落地与发布" path="docs/guides/land-and-publish.md" lines=15:35
-@source contrib-cut title="定版并打标签" path="docs/guides/publish-a-release.md" lines=27:45
-@source contrib-publish title="创建发行版" path="docs/guides/publish-a-release.md" lines=46:55
-@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=56:72
+@source contrib-prove title="核验、落地与发布" path="docs/guides/land-and-publish.md" lines=15:30
+@source contrib-cut title="定版并打标签" path="docs/guides/publish-a-release.md" lines=27:46
+@source contrib-publish title="创建发行版" path="docs/guides/publish-a-release.md" lines=47:56
+@source contrib-verify title="核验已发布的版本" path="docs/guides/publish-a-release.md" lines=57:74
+@source contrib-observe title="观察各平台的运行" path="docs/guides/land-and-publish.md" lines=59:77
+@source contrib-retire title="退役 proposal ref" path="docs/guides/land-and-publish.md" lines=79:93
 @source change-record title="一项变更的意图" path="CONTRIBUTING.md" lines=12:14
 @source change-admission title="写入之前先准入" path="CONTRIBUTING.md" lines=43:47
 @source specs-index title="承诺写在哪里" path="CONTRIBUTING.md" lines=12:13
@@ -76,7 +78,7 @@
 @source profile-sources title="规范来源" path=".ethos/profile.toml" lines=5:14
 @source release-peers title="发布声明" path=".ethos/release.toml" lines=1:22
 @source mise-supply title="按锁文件安装的 ETHOS" path=".config/mise/config.toml" lines=3:8
-@source gates-registry title="核验集合" path="system/gates.toml" lines=5:12
+@source gates-registry title="核验集合" path="system/gates.toml" lines=5:13
 @source ci-projection title="生成的流水线" path=".config/checks/ci-projection/policy.toml" lines=1:16
 @source ci-platform title="只在 ARM macOS 上运行 CI" path=".config/ci/verification.toml" lines=9:13
 @source github-job title="GitHub 作业" path=".github/workflows/ci.yml" lines=36:43
@@ -84,13 +86,14 @@
 @source skill-readme title="可选的 Skill" path=".agents/skills/README.md" lines=3:5
 @source version-file title="VERSION" path="VERSION" lines=1:1
 @source changelog-intro title="更早的版本没有发布标签" path="CHANGELOG.md" lines=10:11
-@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1712:1749
-@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=361:400
-@source changelog-1150 title="11.5.0 的发布" path="CHANGELOG.md" lines=15:28
-@source changelog-1140 title="11.4.0 的发布" path="CHANGELOG.md" lines=30:58
-@source changelog-1130 title="11.3.0 的发布" path="CHANGELOG.md" lines=59:197
-@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=199:268
-@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=270:359
+@source changelog-400 title="4.0.0 的发布" path="CHANGELOG.md" lines=1733:1770
+@source changelog-1100 title="11.0.0 的发布" path="CHANGELOG.md" lines=382:421
+@source changelog-1160 title="11.6.0 的发布" path="CHANGELOG.md" lines=15:34
+@source changelog-1150 title="11.5.0 的发布" path="CHANGELOG.md" lines=36:49
+@source changelog-1140 title="11.4.0 的发布" path="CHANGELOG.md" lines=51:79
+@source changelog-1130 title="11.3.0 的发布" path="CHANGELOG.md" lines=80:218
+@source changelog-1120 title="11.2.0 的发布" path="CHANGELOG.md" lines=220:289
+@source changelog-1110 title="11.1.0 的发布" path="CHANGELOG.md" lines=291:380
 
 ## 谁读这份指南，从哪里开始？ {#p-readers}
 
@@ -203,7 +206,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 | step-ch-archive | 正式变更 | 验收进入 dev，交付并没有结束；归档提交还要有自己的签名、核验和发布。[](source:gov-archive) | change-flow | ch-change |
 | step-ch-forge | 所选平台 | 每个平台各自发布，发布后各自核验；一个平台的结果，证明不了另一个平台的任何事。[](source:gov-peers) | change-flow | ch-forge |
 
-变更自身的相对链接在归档前从 `openspec/changes/<id>/` 解析，归档后从深一层的目录解析。要指向仓库根目录就写 `../../../`，归档时由流程改写层级。[](source:gov-links)
+变更自身的相对链接在归档前从 `openspec/changes/<id>/` 解析，归档后从深一层的目录解析。要指向仓库根目录就写 `../../../`，归档时由流程改写层级。[](source:gov-links) 每一步的证据从一开始就写进主检出的 `build/evidence/<Change>/`，只要该变更还是当前证据的负责人，这些证据就留在那里。[](source:contrib-prove)
 
 ## 各项检查读什么？ {#p-checks}
 
@@ -220,6 +223,8 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 | 生成的 CI                   | 核验参数和 Runner 声明                       |
 
 门禁登记表写明哪些检查由全套核验运行、哪些等发布时再跑，贡献指南把 `mise run check` 写成唯一的命令。[](source:gates-registry)[](source:gov-checks)Mise 安装锁文件固定的那一个 ETHOS 版本，这个版本自带 Node、格式化工具，以及行文和链接工具。[](source:mise-supply)[](source:contrib-supply)通用模型依据核验参数生成两个平台的流水线，每个托管作业都运行同样的全套核验。[](source:ci-projection)[](source:github-job)
+
+变更移动锁定的 ETHOS 版本时，要在车道上运行 `ethos status --json`，并把它点名的范式缺口记进变更。它还要运行一次外部链接核验，修好每一个范式缺口，并检查 `skills` 门禁的暂留条件。[](source:gov-checks)
 
 两个平台的 CI 都只在 ARM macOS 上运行。[](source:ci-platform)
 
@@ -250,6 +255,8 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 | GitHub | 独立的仓库与 CI/CD 层面[](source:gov-planes) |
 | 按平台 | 发布验收靠该平台自己的证据，不是两个平台之间的事务[](source:gov-peers) |
 | 已声明 | 发布声明绑定两个平台，以及已验收内容的快进镜像[](source:release-peers) |
+| 无人接单的运行 | 没有托管运行器接单的 GitHub 运行读作 `unacquired`，缺口是 `hosted_run_unacquired`，属于未定状态，重跑一次即可。[](source:contrib-observe) |
+| 按平台退役 | 预览一直读不到的平台，用 `ethos publish --retire --peer PEER` 单独退役；它的失败只挡住自己这一个 ref。[](source:contrib-retire) |
 
 ## 为什么只走一项正式变更？它什么时候关闭？ {#p-decisions}
 
@@ -265,7 +272,7 @@ OpenSpec 工作空间里的三份能力规格，保存这个仓库对读者、�
 
 ## 这套指南怎样走到今天？ {#p-history}
 
-正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十四个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.5.0 于 2026 年 12 月 31 日发布，也是其中最后一个。[](source:changelog-1150)
+正式的版本号从 v4.0.0 开始，这一版于 2026 年 9 月 26 日发布；此前各分支版本都没有打发布标签。[](source:changelog-intro)[](source:changelog-400)时间线从中挑出二十五个版本，都改变了成员、智能体或维护者读到的内容。最新的版本 v11.6.0 于 2027 年 1 月 1 日发布，也是其中最后一个。[](source:changelog-1160)
 
 @diagram timeline id=history source=history.timeline.json title="这套指南怎样走到今天"
 

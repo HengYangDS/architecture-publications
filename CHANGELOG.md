@@ -10,6 +10,12 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Data Department Work Guidelines work is re-pinned at v11.6.0 (`4fadfb5d`): the model,
+  both guides, the term table and the README describe the guidelines as released there. The
+  35 shifted citations in each language move to their new ranges and the nine touched ones
+  are reread: the land guide's section restructure, the per-peer proposal-ref retirement,
+  the GitHub unacquired run, the evidence retention, the ETHOS release steps and the
+  interim holds enter the guide and the timeline gains the v11.6.0 event.
 - The Film Kit work is re-pinned at v0.61.0 (`8fc274a`): the model, both guides, the term
   table and the README describe the engine as released there. The 127 shifted citations in
   each language move to their new ranges and the three touched ones are reread; the guide
