@@ -86,8 +86,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 547,
-          "end_line": 713,
+          "line": 552,
+          "end_line": 718,
           "label": "Gate"
         }
       ]

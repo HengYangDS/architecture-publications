@@ -215,8 +215,8 @@
       "sources": [
         {
           "path": "src/filmkit/picture/gates.py",
-          "line": 705,
-          "end_line": 715,
+          "line": 710,
+          "end_line": 720,
           "label": "Record"
         }
       ]

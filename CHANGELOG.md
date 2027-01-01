@@ -10,6 +10,11 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The Film Kit work is re-pinned at v0.61.0 (`8fc274a`): the model, both guides, the term
+  table and the README describe the engine as released there. The 127 shifted citations in
+  each language move to their new ranges and the three touched ones are reread; the guide
+  states the memory reading in the run record, the flow primitive and the flow sweep of the
+  motion audit, and the timeline gains the v0.60.0 and v0.61.0 events.
 - The Data Department Work Guidelines work is re-pinned at v11.5.0 (`bd2b9588`): the model,
   both guides, the term table and the README describe the guidelines as released there. The
   34 shifted citations in each language move to their new ranges and the two touched ones

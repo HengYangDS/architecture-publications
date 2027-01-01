@@ -7,7 +7,7 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 - [A take reaches the soundtrack only if it ends naturally](block:p-takes), or if the film declares a tail release for its join.[](source:abrupt)
 - [The picture renders only after its gate passes](block:p-picture) for the current composition, timeline, stylesheet, fonts and engine version.[](source:render-gate)
 
-@answer scope="Film Kit v0.59.0 · commit 80e760e · its source and its own documents"
+@answer scope="Film Kit v0.61.0 · commit 8fc274a · its source and its own documents"
 @meta locale=en style=editorial feedback_links=false
 @source readme-what title="What Film Kit does" path="README.md" lines=3:3
 @source spec-rate title="Frame rate" path="src/filmkit/film.py" lines=50:51
@@ -15,65 +15,67 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source withdrawn-uncaptioned title="The uncaptioned picture is drawn from its own stage" path="src/filmkit/withdrawn.py" lines=305:305
 @source spec-sound title="Sample rate and program level" path="src/filmkit/specification.py" lines=10:21
 @source sample-declaration title="The sample film's declaration" path="examples/sample-film/content/film.toml" lines=6:29
-@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1723:1727
-@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=1436:1451
-@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=1419:1435
-@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=1388:1394
-@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=1382:1386
-@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=1369:1380
-@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=1347:1367
-@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=1322:1345
-@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=1314:1320
-@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=1308:1312
-@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=1256:1306
-@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=1248:1254
-@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=1215:1246
-@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=1184:1207
-@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=1162:1182
-@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=1155:1160
-@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=1133:1153
-@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=1120:1131
-@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=1101:1118
-@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=1086:1099
-@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=1060:1084
-@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=1045:1058
-@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=1028:1043
-@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=998:1026
-@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=983:996
-@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=977:981
-@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=965:975
-@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=957:963
-@source changelog-0370 title="The 0.37.0 changes" path="CHANGELOG.md" lines=928:955
-@source changelog-0371 title="The 0.37.1 fix" path="CHANGELOG.md" lines=922:926
-@source changelog-0380 title="The 0.38.0 changes" path="CHANGELOG.md" lines=902:920
-@source changelog-0390 title="The 0.39.0 changes" path="CHANGELOG.md" lines=863:900
-@source changelog-0400 title="The 0.40.0 changes" path="CHANGELOG.md" lines=840:861
-@source changelog-0410 title="The 0.41.0 changes" path="CHANGELOG.md" lines=804:838
-@source changelog-0420 title="The 0.42.0 changes" path="CHANGELOG.md" lines=782:802
-@source changelog-0430 title="The 0.43.0 changes" path="CHANGELOG.md" lines=774:780
-@source changelog-0440 title="The 0.44.0 changes" path="CHANGELOG.md" lines=760:772
-@source changelog-0441 title="The 0.44.1 fix" path="CHANGELOG.md" lines=740:758
-@source changelog-0442 title="The 0.44.2 supply" path="CHANGELOG.md" lines=729:738
-@source changelog-0450 title="The 0.45.0 release" path="CHANGELOG.md" lines=689:727
-@source changelog-0460 title="The 0.46.0 release" path="CHANGELOG.md" lines=676:687
-@source changelog-0470 title="The 0.47.0 release" path="CHANGELOG.md" lines=606:674
-@source changelog-0471 title="The 0.47.1 fix" path="CHANGELOG.md" lines=589:604
-@source changelog-0480 title="The 0.48.0 release" path="CHANGELOG.md" lines=472:587
-@source changelog-0490 title="The 0.49.0 changes" path="CHANGELOG.md" lines=306:470
-@source changelog-0491 title="The 0.49.1 fix" path="CHANGELOG.md" lines=291:304
-@source changelog-0500 title="The 0.50.0 changes" path="CHANGELOG.md" lines=274:289
-@source changelog-0510 title="The 0.51.0 changes" path="CHANGELOG.md" lines=246:272
-@source changelog-0520 title="The 0.52.0 changes" path="CHANGELOG.md" lines=229:244
-@source changelog-0521 title="The 0.52.1 fix" path="CHANGELOG.md" lines=219:227
-@source changelog-0530 title="The 0.53.0 changes" path="CHANGELOG.md" lines=169:217
-@source changelog-0540 title="The 0.54.0 changes" path="CHANGELOG.md" lines=126:143
-@source changelog-0550 title="The 0.55.0 changes" path="CHANGELOG.md" lines=101:124
-@source changelog-0551 title="The 0.55.1 fix" path="CHANGELOG.md" lines=88:99
-@source changelog-0560 title="The 0.56.0 changes" path="CHANGELOG.md" lines=71:86
-@source changelog-0570 title="The 0.57.0 changes" path="CHANGELOG.md" lines=45:69
-@source changelog-0580 title="The 0.58.0 changes" path="CHANGELOG.md" lines=33:43
-@source changelog-0590 title="The 0.59.0 changes" path="CHANGELOG.md" lines=7:31
-@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=1663:1663
+@source changelog-010 title="The 0.1.0 release" path="CHANGELOG.md" lines=1759:1763
+@source changelog-019 title="The 0.19.0 changes" path="CHANGELOG.md" lines=1472:1487
+@source changelog-020 title="The 0.20.0 changes" path="CHANGELOG.md" lines=1455:1471
+@source changelog-0211 title="The 0.21.1 changes" path="CHANGELOG.md" lines=1424:1430
+@source changelog-0212 title="The 0.21.2 release" path="CHANGELOG.md" lines=1418:1422
+@source changelog-0213 title="The 0.21.3 release" path="CHANGELOG.md" lines=1405:1416
+@source changelog-0220 title="The 0.22.0 changes" path="CHANGELOG.md" lines=1383:1403
+@source changelog-0221 title="The 0.22.1 release" path="CHANGELOG.md" lines=1358:1381
+@source changelog-0222 title="The 0.22.2 fixes" path="CHANGELOG.md" lines=1350:1356
+@source changelog-0223 title="The 0.22.3 addition" path="CHANGELOG.md" lines=1344:1348
+@source changelog-0230 title="The 0.23.0 changes" path="CHANGELOG.md" lines=1292:1342
+@source changelog-0231 title="The 0.23.1 release" path="CHANGELOG.md" lines=1284:1290
+@source changelog-0240 title="The 0.24.0 changes" path="CHANGELOG.md" lines=1251:1282
+@source changelog-0250 title="The 0.25.0 changes" path="CHANGELOG.md" lines=1220:1243
+@source changelog-0260 title="The 0.26.0 changes" path="CHANGELOG.md" lines=1198:1218
+@source changelog-0261 title="The 0.26.1 release" path="CHANGELOG.md" lines=1191:1196
+@source changelog-0270 title="The 0.27.0 changes" path="CHANGELOG.md" lines=1169:1189
+@source changelog-0280 title="The 0.28.0 changes" path="CHANGELOG.md" lines=1156:1167
+@source changelog-0290 title="The 0.29.0 changes" path="CHANGELOG.md" lines=1137:1154
+@source changelog-0300 title="The 0.30.0 changes" path="CHANGELOG.md" lines=1122:1135
+@source changelog-0310 title="The 0.31.0 changes" path="CHANGELOG.md" lines=1096:1120
+@source changelog-0320 title="The 0.32.0 changes" path="CHANGELOG.md" lines=1081:1094
+@source changelog-0330 title="The 0.33.0 changes" path="CHANGELOG.md" lines=1064:1079
+@source changelog-0340 title="The 0.34.0 changes" path="CHANGELOG.md" lines=1034:1062
+@source changelog-0341 title="The 0.34.1 release" path="CHANGELOG.md" lines=1019:1032
+@source changelog-0342 title="The 0.34.2 release" path="CHANGELOG.md" lines=1013:1017
+@source changelog-0350 title="The 0.35.0 changes" path="CHANGELOG.md" lines=1001:1011
+@source changelog-0360 title="The 0.36.0 changes" path="CHANGELOG.md" lines=993:999
+@source changelog-0370 title="The 0.37.0 changes" path="CHANGELOG.md" lines=964:991
+@source changelog-0371 title="The 0.37.1 fix" path="CHANGELOG.md" lines=958:962
+@source changelog-0380 title="The 0.38.0 changes" path="CHANGELOG.md" lines=938:956
+@source changelog-0390 title="The 0.39.0 changes" path="CHANGELOG.md" lines=899:936
+@source changelog-0400 title="The 0.40.0 changes" path="CHANGELOG.md" lines=876:897
+@source changelog-0410 title="The 0.41.0 changes" path="CHANGELOG.md" lines=840:874
+@source changelog-0420 title="The 0.42.0 changes" path="CHANGELOG.md" lines=818:838
+@source changelog-0430 title="The 0.43.0 changes" path="CHANGELOG.md" lines=810:816
+@source changelog-0440 title="The 0.44.0 changes" path="CHANGELOG.md" lines=796:808
+@source changelog-0441 title="The 0.44.1 fix" path="CHANGELOG.md" lines=776:794
+@source changelog-0442 title="The 0.44.2 supply" path="CHANGELOG.md" lines=765:774
+@source changelog-0450 title="The 0.45.0 release" path="CHANGELOG.md" lines=725:763
+@source changelog-0460 title="The 0.46.0 release" path="CHANGELOG.md" lines=712:723
+@source changelog-0470 title="The 0.47.0 release" path="CHANGELOG.md" lines=642:710
+@source changelog-0471 title="The 0.47.1 fix" path="CHANGELOG.md" lines=625:640
+@source changelog-0480 title="The 0.48.0 release" path="CHANGELOG.md" lines=508:623
+@source changelog-0490 title="The 0.49.0 changes" path="CHANGELOG.md" lines=342:506
+@source changelog-0491 title="The 0.49.1 fix" path="CHANGELOG.md" lines=327:340
+@source changelog-0500 title="The 0.50.0 changes" path="CHANGELOG.md" lines=310:325
+@source changelog-0510 title="The 0.51.0 changes" path="CHANGELOG.md" lines=282:308
+@source changelog-0520 title="The 0.52.0 changes" path="CHANGELOG.md" lines=265:280
+@source changelog-0521 title="The 0.52.1 fix" path="CHANGELOG.md" lines=255:263
+@source changelog-0530 title="The 0.53.0 changes" path="CHANGELOG.md" lines=205:253
+@source changelog-0540 title="The 0.54.0 changes" path="CHANGELOG.md" lines=162:179
+@source changelog-0550 title="The 0.55.0 changes" path="CHANGELOG.md" lines=137:160
+@source changelog-0551 title="The 0.55.1 fix" path="CHANGELOG.md" lines=124:135
+@source changelog-0560 title="The 0.56.0 changes" path="CHANGELOG.md" lines=107:122
+@source changelog-0570 title="The 0.57.0 changes" path="CHANGELOG.md" lines=81:105
+@source changelog-0580 title="The 0.58.0 changes" path="CHANGELOG.md" lines=69:79
+@source changelog-0610 title="The 0.61.0 changes" path="CHANGELOG.md" lines=7:26
+@source changelog-0600 title="The 0.60.0 changes" path="CHANGELOG.md" lines=28:41
+@source changelog-0590 title="The 0.59.0 changes" path="CHANGELOG.md" lines=43:67
+@source changelog-050 title="The 0.5.0 note on endings" path="CHANGELOG.md" lines=1699:1699
 @source readme-engine title="The engine carries no film's content" path="README.md" lines=3:3
 @source readme-requirements title="Prepare the host" path="docs/install.md" lines=15:18
 @source readme-layout title="A film's layout" path="docs/film-layout.md" lines=11:30
@@ -85,9 +87,9 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source verbs-targets title="A target" path="docs/verbs.md" lines=76:76
 @source docs-build title="Building a film" path="docs/build-a-film.md" lines=13:13
 @source docs-supply-first title="Supply runs first" path="docs/build-a-film.md" lines=17:17
-@source readme-dev title="Development" path="CONTRIBUTING.md" lines=50:52
+@source readme-dev title="Development" path="CONTRIBUTING.md" lines=53:55
 @source agents-contract title="The engine contract" path="AGENTS.md" lines=13:20
-@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=1623:1623
+@source changelog-pin title="A film keeps its pin" path="CHANGELOG.md" lines=1659:1659
 @source film-root title="Finding the film" path="src/filmkit/repository.py" lines=53:75
 @source film-load title="Checking the declaration" path="src/filmkit/film.py" lines=710:721
 @source languages-doc title="One declaration per language" path="src/filmkit/languages/en.toml" lines=1:3
@@ -99,11 +101,11 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source build-doc title="Building from the run records" path="src/filmkit/graph/build.py" lines=1:51
 @source plan-doc title="A node's state" path="src/filmkit/graph/plan.py" lines=1:27
 @source plan-holds title="What the source check holds" path="src/filmkit/graph/plan.py" lines=391:415
-@source records-doc title="The run record" path="src/filmkit/graph/records.py" lines=1:21
-@source runs-doc title="A run measured and recorded" path="src/filmkit/graph/runs.py" lines=1:38
+@source records-doc title="The run record" path="src/filmkit/graph/records.py" lines=1:22
+@source runs-doc title="A run measured and recorded" path="src/filmkit/graph/runs.py" lines=1:39
 @source verify-doc title="filmkit verify" path="src/filmkit/graph/verify.py" lines=1:15
 @source places-doc title="A run's key folder" path="src/filmkit/graph/places.py" lines=1:8
-@source browser-pin title="The browser build a record pins" path="src/filmkit/graph/runs.py" lines=246:271
+@source browser-pin title="The browser build a record pins" path="src/filmkit/graph/runs.py" lines=284:309
 @source renditions title="The four delivered films" path="src/filmkit/production.py" lines=124:136
 @source program-level title="One program level" path="src/filmkit/specification.py" lines=19:21
 @source narrate-gate title="Narration waits for the source check" path="src/filmkit/narration/narrate.py" lines=8:13
@@ -159,7 +161,7 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source phrasing-terms title="A phrasing that keeps no term" path="src/filmkit/captions/phrasing.py" lines=18:20
 @source gate-doc title="The picture gate" path="src/filmkit/picture/gates.py" lines=1:60
 @source frame-gates title="Rules from the reviews" path="src/filmkit/picture/gates.py" lines=101:102
-@source gate-check title="check-picture" path="src/filmkit/picture/gates.py" lines=547:713
+@source gate-check title="check-picture" path="src/filmkit/picture/gates.py" lines=552:718
 @source detail-gates-doc title="Detail findings and exceptions" path="src/filmkit/picture/detail_gates.py" lines=1:17
 @source spacing-doc title="The space around a label, gated" path="src/filmkit/picture/spacing_gates.py" lines=1:9
 @source spacing-audit title="The four spacing floors" path="src/filmkit/picture/frame-audit/spacing.mjs" lines=1:14
@@ -186,6 +188,8 @@ Film Kit rebuilds a film's editions, one for each language the film declares, fr
 @source preview-doc title="A stretch previewed" path="src/filmkit/picture/preview.py" lines=1:25
 @source tools-doc title="The Node tool runner" path="src/filmkit/tools.py" lines=1:35
 @source headless-doc title="The composition, run headlessly" path="src/filmkit/picture/headless-composition.mjs" lines=1:15
+@source motion-flows title="A flow judged at every phase of its clock" path="src/filmkit/picture/motion-audit/flows.mjs" lines=1:9
+@source flow-primitive title="The flow primitive" path="src/filmkit/picture/library/drawing/flows.js" lines=1:13
 @source detail-audit-doc title="The detail audit" path="src/filmkit/picture/detail-audit.mjs" lines=1:17
 @source mass-audit-doc title="The mass audit" path="src/filmkit/picture/mass-audit.mjs" lines=1:35
 @source package-doc title="Packaging" path="src/filmkit/delivery/packaging.py" lines=1:32
@@ -340,11 +344,13 @@ A record names the SHA-256 of the files its step read, and the step that reads t
 | step-rec-package | film-package.json | Binds both pictures and their equivalence record, the soundtrack, cover, script, chapters and the film's `VERSION`, and each film's own SHA-256.[](source:package-inputs)[](source:package-film) | records-erd | rec-package |
 
 @callout level=note title="A run record for every node"
-| Every node's run writes a run record: each input and output by its path, size, time and SHA-256, the engine and its pins, and the outcome.[](source:records-doc) It also states the run's start, seconds, phases and the host's 1-minute load at both ends.[](source:records-doc)[](source:runs-doc) Where a node reads only part of a source, such as a table of the declaration, the record states that part by its own digest.[](source:records-doc) `filmkit plan` judges each node by its record, and `filmkit verify` refuses bytes that no record of a declared writer accounts for.[](source:plan-doc)[](source:verify-doc) |
+| Every node's run writes a run record: each input and output by its path, size, time and SHA-256, the engine and its pins, and the outcome.[](source:records-doc) It also states the run's start, seconds, phases and the host's 1-minute load and memory at both ends.[](source:records-doc)[](source:runs-doc) Where a node reads only part of a source, such as a table of the declaration, the record states that part by its own digest.[](source:records-doc) `filmkit plan` judges each node by its record, and `filmkit verify` refuses bytes that no record of a declared writer accounts for.[](source:plan-doc)[](source:verify-doc) |
 
 ## What must pass before the picture renders? {#p-picture}
 
 The frame, motion and detail audits run the film's own composition headlessly, on a canvas stand-in.[](source:headless-doc)[](source:detail-audit-doc) The mass audit draws the uncaptioned stage as the renderer does, and encodes nothing.[](source:mass-audit-doc) `filmkit preview` takes a stretch of an edition from the narrated build as it stands and judges it as the gate does. Unless it only audits, it then draws the stretch at 1080p with its sound.[](source:preview-doc)
+
+The shared drawing library holds the flow primitive, and each flow drawn publishes its way and dots in the layout for the audit to read.[](source:flow-primitive) Where a flow's way moves between frames, the motion audit sweeps its clock every 0.1 s and records the worst phase as a pace finding.[](source:motion-flows)
 
 @sequence id=picture-flow title="From stage to a validated picture"
 | actor pic-command | Build graph | frontend | source:build-doc |
@@ -428,7 +434,7 @@ For a film of two editions, delivery fills the film's delivery folder with exact
 
 ## How did Film Kit get here? {#p-history}
 
-Film Kit released v0.1.0 on 30 October 2026 and v0.59.0 on 30 December.[](source:changelog-010)[](source:changelog-0590) The timeline shows the sixty releases that changed how a film is made, v0.57.0, v0.58.0 and v0.59.0 the latest of them.[](source:changelog-0570)[](source:changelog-0580)[](source:changelog-0590) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
+Film Kit released v0.1.0 on 30 October 2026 and v0.61.0 on 31 December.[](source:changelog-010)[](source:changelog-0610) The timeline shows the sixty-two releases that changed how a film is made, v0.59.0, v0.60.0 and v0.61.0 the latest of them.[](source:changelog-0590)[](source:changelog-0600)[](source:changelog-0610) It also shows the patch releases v0.21.1 and v0.21.2, which moved only the repository's tools and pinned packages.[](source:changelog-0211)[](source:changelog-0212) The v0.21.3 release did the same and is not on the timeline.[](source:changelog-0213)
 
 The v0.26.1, v0.34.1, v0.34.2 and v0.44.2 releases changed only the repository's tools, CI and locks, and are not on the timeline either.[](source:changelog-0261)[](source:changelog-0341)[](source:changelog-0342)[](source:changelog-0442) The v0.36.0 release moved most of the README to pages under `docs/` and moved the repository to a newer ETHOS. It changed no engine code and no film's output, so it is not on the timeline.[](source:changelog-0360)
 
