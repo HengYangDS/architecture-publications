@@ -1270,7 +1270,7 @@
       "id": "native-evidence-evidence-store",
       "from": "native-evidence",
       "to": "evidence-store",
-      "label": "keeps receipts",
+      "label": "keeps a receipt",
       "files": [
         "src/ethos/adapters/gates/javascript/execution.py",
         "src/ethos/adapters/gates/native/attempt.py"
@@ -1435,7 +1435,7 @@
       "id": "work-lane-hooks",
       "from": "work-lane",
       "to": "hooks",
-      "label": "activates hooks",
+      "label": "enables hooks",
       "files": [
         "src/ethos/adapters/mutation/lane_lifecycle/candidate_projection.py",
         "src/ethos/adapters/mutation/lane_lifecycle/merge.py",

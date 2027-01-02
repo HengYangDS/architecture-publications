@@ -10,6 +10,10 @@ Versions below `1.0.0` remain pre-release contracts and may contain incompatible
 
 ### Changed
 
+- The ETHOS work clears the two `citation_count_touches` warnings `archpub check` reported on the
+  English model at v0.32.0: the `native-evidence-evidence-store` relation label reads `keeps a
+receipt` and the `work-lane-hooks` label reads `enables hooks`, so each count has a clear place
+  beside its label.
 - The Data Department Work Guidelines work is re-pinned at v11.6.0 (`4fadfb5d`): the model,
   both guides, the term table and the README describe the guidelines as released there. The
   35 shifted citations in each language move to their new ranges and the nine touched ones
